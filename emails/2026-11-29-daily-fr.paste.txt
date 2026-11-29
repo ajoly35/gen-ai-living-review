@@ -1,0 +1,53 @@
+# IA et travail, en bref : 29 novembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Une nouvelle étude de Google DeepMind demande pourquoi l'IA bat les humains aux tests sans avoir encore changé ni les entreprises ni les emplois.
+- Sa réponse : l'IA coopère encore mal avec d'autres IA. Tant que c'est le cas, des équipes humaines aux talents variés battent une machine pourtant plus douée.
+- Les salaires peuvent reculer bien avant l'emploi. Et si l'IA apprend à se coordonner, la bascule pourrait être brutale, au profit d'entreprises géantes dirigées par des machines.
+
+## La nouvelle recherche, en mots simples
+
+### L'IA douée pour les tâches change peu de choses ; l'IA capable de travailler en équipe pourrait tout changer
+
+**Ce qu'elle explore.** Alex Imas, Andrew Koh et Shane Legg décrivent sur le papier une économie où des humains et des copies d'une IA rejoignent des entreprises en concurrence pour les clients. Ils distinguent deux types d'aptitudes. D'un côté, le savoir-faire direct, comme écrire ou coder. De l'autre, la capacité à coopérer avec des collègues, qui permet à une entreprise de produire plus en grandissant. Ils observent ensuite ce qui arrive aux entreprises, à l'emploi et aux salaires quand l'IA progresse sur l'un ou l'autre terrain.
+
+**Pourquoi c'est important.** L'IA fait déjà jeu égal avec les humains sur bien des tests, mais l'emploi a à peine bougé. Les auteurs avancent une raison simple. Un programmeur et un rédacteur réunis peuvent battre une IA meilleure que chacun d'eux pris isolément, parce que chacun compense les lacunes de l'autre. Dans l'exemple chiffré de l'étude, une IA du niveau d'une personne moyenne laisse tout le monde en poste, mais fait baisser le salaire des spécialistes de près d'un tiers et celui des managers de près de moitié. Dupliquer une machine à bas coût fait disparaître la rareté qui soutenait les hauts salaires.
+
+**Ce que cela change aux preuves.** Des progrès limités à l'exécution des tâches réduisent la taille des entreprises et donnent plus de valeur à ceux qui coordonnent les autres. C'est bien ce que l'on voit aujourd'hui : des start-up plus légères, moins d'échelons et un besoin toujours solide de managers expérimentés. Le vrai basculement n'arrive que si les copies d'une IA apprennent à travailler ensemble sans les frictions propres aux équipes humaines. Une seule très grande entreprise d'IA pourrait alors rafler un marché entier, et les emplois tomberaient d'un coup. Gardons en tête qu'il s'agit d'un exercice théorique, pas d'une mesure sur le terrain, et que ses auteurs travaillent pour un laboratoire d'IA.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#imas-koh-and-legg-2026-organizing-intelligence) · [Article](https://arxiv.org/abs/2611.05417)
+
+## Comment les pièces s'assemblent
+
+Cette lettre suit d'habitude deux mouvements. L'IA aide une entreprise soit à produire plus avec les mêmes équipes, soit à produire autant avec moins de monde. L'étude du jour ouvre un troisième angle : jusqu'où une entreprise peut grandir, et qui orchestre l'ensemble. Tant que l'IA dépend d'humains pour se coordonner, elle aide surtout les entreprises en place à produire davantage. Si elle finit par s'organiser seule, elle pourrait remplacer des entreprises entières.
+
+Ce cadre éclaire aussi pourquoi les salaires et les embauches de débutants bougent avant l'emploi global. Aux États-Unis, en Suède, au Royaume-Uni et en France, les recrutements de jeunes reculent dans les métiers où l'IA sert le plus, jusqu'à un quart de moins. Dans ces mêmes métiers, les salaires ont fléchi d'environ un vingtième, sans recul des effectifs. Le raisonnement des auteurs annonce exactement cette séquence : la paie encaisse le choc en premier, car l'IA banalise une compétence bien avant de rendre la personne inutile.
+
+Les travaux menés en entreprise montrent déjà que tout dépend de l'organisation du travail. L'article du jour pousse le raisonnement un cran plus loin. La vraie question n'est pas seulement comment les entreprises organisent leurs équipes autour de l'IA, mais si l'IA finira un jour par s'organiser toute seule. Personne ne sait quand cela arrivera, ni même si cela arrivera.
+
+## Une idée expliquée : à qui demander quand on bloque ? Comment l'IA change la hiérarchie au bureau
+
+Imaginez la rédaction d'un journal. Un jeune journaliste rédige les articles simples. Dès qu'un sujet devient délicat, à cause d'un risque juridique ou d'une source douteuse, il se tourne vers son chef de service. Les dossiers les plus épineux remontent jusqu'au rédacteur en chef. Chaque échelon règle ce qu'il sait traiter et transmet le reste au-dessus.
+
+Luis Garicano décrivait déjà les entreprises de cette façon en 2000. Comme le temps des experts coûte cher, on confie l'ordinaire aux débutants et on réserve les spécialistes aux cas rares. Quand l'information circule mieux, les débutants règlent davantage de problèmes seuls et l'entreprise a besoin de moins d'encadrants. Ide et Talamàs ont introduit l'IA dans ce schéma en 2025. Une IA cantonnée au rôle d'assistant aide surtout les moins expérimentés. Une IA capable d'agir seule, qu'elle rédige les papiers courants ou démêle les dossiers complexes, avantage plutôt les profils chevronnés et tire davantage la production vers le haut.
+
+L'étude du jour ajoute une nuance : ceux qui font travailler la rédaction ensemble prennent de la valeur à mesure que l'IA progresse, jusqu'à ce que l'IA apprenne à coordonner elle aussi.
+
+Pour un étudiant, mieux vaut apprendre un métier solide tout en sachant travailler avec d'autres spécialités. Pour un salarié, faire le lien entre ses collègues protège encore bien du remplacement, pour le moment. Pour un employeur, l'enjeu n'est pas seulement de savoir ce que l'IA produit, mais de décider qui filtrera demain les problèmes qui remontent.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Les barres orange comptent les études qui relèvent moins d'emplois, moins d'embauches ou des salaires en baisse ; le gris signale l'absence d'effet mesurable ; le bleu indique des gains. Les essais sur la vitesse d'exécution montrent des gains, les travaux sur les embauches pointent des baisses, et ceux sur l'emploi total ne voient encore rien bouger. Comme l'article du jour est purement théorique, il n'ajoute aucune barre au graphique. Il propose toutefois une clé de lecture : une IA brillante sur des tâches isolées mais piètre coéquipière peut gonfler la production et peser sur les salaires sans à peine entamer le nombre d'emplois.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

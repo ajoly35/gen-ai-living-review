@@ -1,0 +1,53 @@
+# AI and work, in brief: 29 November 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- A new study from Google DeepMind asks why AI can beat people on tests yet has barely changed firms or jobs.
+- Its answer: an AI is still poor at working with other AIs. Until that changes, a team of people with different skills can beat a smarter machine.
+- Wages can drop long before jobs disappear. And if AI learns to work as a team, the shift could happen all at once, bringing giant AI-run firms.
+
+## New research, in plain words
+
+### AI that is good at tasks changes little; AI that can work in teams could change everything
+
+**What it explores.** Alex Imas, Andrew Koh and Shane Legg build a model of an economy where people and copies of an AI join firms that compete for customers. They split ability into two parts. One is skill at the job itself, like writing or coding. The other is how well someone works with colleagues, helping a firm get more done as it grows. They then ask what happens to firms, jobs and pay as AI improves at each part.
+
+**Why it matters.** Today's AI already matches people on many tests, yet employment has barely budged. The study suggests why. A coder and a writer working together can beat an AI that outperforms either of them alone, because each covers the other's weak spots. In the authors' worked example, an AI as capable as the average person keeps everyone employed, but cuts pay for skilled workers by almost a third and pay for managers by nearly half. Cheap copies of a machine wipe out the scarcity that kept wages high.
+
+**How it fits the evidence.** Better task skills on their own shrink firms and make people who organise others more valuable. That matches what we see today: leaner startups, flatter teams and steady demand for experienced managers. The big shift happens only if copies of an AI learn to cooperate without the friction of human teams. Then a single huge AI firm could take over a large market, and jobs would vanish all at once. Keep in mind that this is a theoretical model, not a measurement, and the authors work for a company that builds AI.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#imas-koh-and-legg-2026-organizing-intelligence) · [Paper](https://arxiv.org/abs/2611.05417)
+
+## How it fits together
+
+The review follows two forces. AI can let a business do more with the same people, or do the same with fewer. Today's study adds a third question: how big firms can grow, and who organises them. As long as AI needs people to coordinate it, it mostly helps existing firms do more. If it learns to coordinate itself, it could replace whole firms instead.
+
+The study also helps explain why wages and entry-level hiring shift before overall employment does. In the United States, Sweden, the United Kingdom and France, hiring of young people into the jobs most open to AI has fallen by up to a quarter. Across those same AI-open jobs, pay has dropped by about a twentieth while total headcount has held steady. The model predicts this exact order: pay adjusts first, because AI makes a skill less scarce long before it makes the person unnecessary.
+
+Studies of real firms already show that how a company organises its work sets the direction of change. Today's paper takes that idea further. What matters is not just how firms organise people around AI, but whether AI will one day organise itself. Nobody knows when, or if, that will happen.
+
+## One idea, explained: who do you ask when you are stuck? How AI changes the office pecking order
+
+Picture a newsroom. A junior reporter writes routine stories. When a piece gets tricky, say over a legal question or a source who might be lying, the reporter asks the desk editor. The hardest cases go up to the editor in chief. Each level handles what it can and passes the rest up the chain.
+
+Luis Garicano described firms this way in 2000. Experts cost a lot, so firms let juniors handle everyday problems and save the experts for rare ones. When knowledge gets easier to look up, juniors solve more problems on their own, and firms need fewer managers. Ide and Talamàs brought AI into this picture in 2025. An AI that merely assists workers gives the biggest boost to the least experienced staff. An AI that works on its own, writing routine stories or cracking hard cases, helps the most experienced people most and raises output further.
+
+Today's study adds a twist: the people who keep the newsroom pulling together grow more valuable as AI gets better at tasks, right up until AI learns to coordinate too.
+
+For a student, the lesson is to learn not just one skill, but how to work across different skills. For a worker, the colleague who connects other people remains hard to replace for now. For an employer, the main question is not which tasks AI can take over, but who will still decide what gets passed up the chain.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Orange bars count studies finding fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue marks gains. Experiments on how fast people work show gains, studies of hiring show drops, and studies of overall employment find nothing yet. Because today's paper is a model, it adds no bar to the chart. Still, it offers a neat explanation for the pattern: AI that excels at tasks but struggles with teamwork can raise output and push down pay while leaving total job numbers roughly unchanged.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
