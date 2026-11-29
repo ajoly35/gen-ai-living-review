@@ -20,9 +20,9 @@ Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Lo
 
 Fernández-Villaverde, Jesús. 2026. *Saving for the Machines*. Working Paper No. 35964. NBER; PIER Working Paper 26-018, University of Pennsylvania. [Link](https://www.nber.org/papers/w35964).
 
-Fleck, Lara, Marie-Christine Fregin, Andries de Grip, and Sanne Steens. 2026. *AI Implementation at Work: Worker Preferences for Task Changes*. IZA Discussion Paper No. 19076. IZA@LISER Network, November. [Link](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes).
-
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
+
+Imas, Alex, Andrew Koh, and Shane Legg. 2026. *Organizing Intelligence*. arXiv:2611.05417. Google DeepMind, 31 October. [Link](https://arxiv.org/abs/2611.05417).
 
 Jones, Charles I., and Christopher Tonetti. 2026. *Past Automation and Future AI: How Weak Links Tame the Growth Explosion*. Working Paper No. 36050. NBER. [Link](https://www.nber.org/papers/w36050).
 

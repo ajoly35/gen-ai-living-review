@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Imas, Koh and Legg (2026), "Organizing Intelligence" {#imas-koh-and-legg-2026-organizing-intelligence}
+<!-- kind: paper -->
+
+Google DeepMind, prépublication arXiv (econ.TH), 31 octobre 2026. [Article](https://arxiv.org/abs/2611.05417). Modèle d'équilibre où agents humains et IA se répartissent entre firmes concurrentes, avec un exemple numérique ; théorie, pas de dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : comment les entreprises, les emplois et les salaires changent quand l'IA progresse dans les tâches, et séparément dans le travail avec d'autres IA.
+Pourquoi c'est important : l'étude explique pourquoi l'IA peut battre les humains aux tests sans changer grand-chose, et ce qui déclencherait un basculement soudain vers d'immenses firmes d'IA.
+Ce que cela change aux preuves : elle colle aux start-up plus légères, aux hiérarchies plus plates et à l'emploi stable d'aujourd'hui, et prévoit que les salaires baissent avant les emplois.
+
+**Ce que l'étude trouve.** La transformation dépend moins des compétences de l'IA dans les tâches que de la capacité des agents d'IA à se coordonner. Imas, Koh et Legg (2026) distinguent la compétence, qui élève le niveau de production, de la coordination, qui détermine comment la production évolue avec la taille de la firme. De meilleures compétences réduisent la taille des firmes d'IA et valorisent les coordinateurs humains. Dès que chaque copie d'IA supplémentaire apporte plus qu'elle ne coûte en frictions, un grand marché bascule vers une seule firme d'IA géante. Dans un exemple à 14 travailleurs, une IA au niveau humain moyen préserve tous les emplois mais fait passer le salaire des spécialistes de 4.15 à 2.90 et celui des coordinateurs de 2.41 à 1.30. Les pertes d'emplois sont graduelles dans les firmes mixtes, brutales quand des firmes purement IA évincent les firmes humaines.
+
+**Où cela se place.** Section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : le modèle étend Garicano (2000) et Ide et Talamàs (2025) à une IA capable de former ses propres firmes, et fait de la coordination, non de la compétence, la marge qui fixe la taille des firmes. La baisse des salaires avant celle des effectifs rejoint Azar et al. (2026). Pour la revue compagnon, la coordination est un second goulot d'étranglement, à côté des maillons faibles d'Aghion, Jones et Jones (2019).
+
+**Limite.** Modèle stylisé aux seuils non estimés ; ses chiffres illustrent des mécanismes, pas des prévisions. Les auteurs travaillent chez Google DeepMind, qui conçoit de tels systèmes.
+
 ### Naudé, Neves Sequeira and Almeida (2026), "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth" {#naud-neves-sequeira-and-almeida-2026-from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : l'étude confirme que l'emploi total n'a pas e
 **Où cela se place.** L'étude éclaire la section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et le terme d'échelle $$\eta_o-\sigma_o$$ des [Principaux constats](#main-patterns) : la substitution agit tout de suite, l'effet d'échelle arrive plus tard avec les nouvelles entreprises. Elle concorde avec l'emploi total stable de Humlum et Vestergaard (2025). Sa prédiction, des effets visibles d'abord dans les embauches vers les emplois exposés, rejoint Brynjolfsson et al. (2025) et Hosseini et Lichtinger (2025).
 
 **Limite.** Comme le notent les auteurs, l'absence d'effet par secteur ne distingue pas une diffusion lente d'un effet nul. Les deux auteurs travaillent chez micro1, une entreprise d'IA.
-
-### Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes" {#fleck-et-al-2026-ai-implementation-at-work-worker-preferences-for-task-changes}
-<!-- kind: paper -->
-
-Université de Maastricht, IZA Discussion Paper 19076, novembre 2026. [Article](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes). Expérience de choix discrets (les salariés choisissent entre des emplois hypothétiques) dans une entreprise industrielle ; préférences déclarées, pas de résultats observés, rapporté à titre de contexte.
-
-**En bref.**
-Ce qu'elle explore : si des contrôleurs qualité d'usine préfèrent une IA qui les aide à décider, ou une IA qui prend les cas faciles et ne leur laisse que les difficiles.
-Pourquoi c'est important : la façon dont une entreprise introduit l'IA détermine si les salariés l'acceptent et ce que devient leur emploi.
-Ce que cela change aux preuves : elle donne le point de vue des salariés sur le choix entre une IA qui aide et une IA qui remplace.
-
-**Ce que l'étude trouve.** Les salariés valorisent une IA d'aide à la décision comme une hausse de salaire de 3%, et une IA qui reprend les tâches faciles presque pas. L'échantillon compte 423 contrôleurs qualité d'un constructeur automobile multinational, surtout au Mexique et en Roumanie (4 992 choix entre des paires d'emplois). Par rapport à l'emploi sans IA (50 à 100 images faciles par minute), l'IA d'aide (30 à 60 images par minute, avec alertes) accroît la probabilité de choisir un emploi de 10.4 points, l'IA autonome (10 à 30 images difficiles par heure) de 3.0 points. Le consentement à payer est de 2.8% et 0.7% (faiblement significatif) du salaire. Les salariés qui jugeaient l'IA d'aide utile apprécient moins l'étape autonome.
-
-**Où cela se place.** L'étude éclaire la section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : les salariés préfèrent ce qu'Acemoglu et al. (2026) appellent une technologie d'augmentation à l'automatisation, et la valorisent comme une petite hausse de salaire. Elle signale un coût des déploiements par étapes, qui passent de l'augmentation à l'automatisation, une dimension que les études d'adoption par les entreprises n'observent pas.
-
-**Limite.** Les choix sont hypothétiques, dans une seule entreprise et un seul métier, auprès de salariés surtout féminins et de niveau d'études intermédiaire. L'entreprise a participé à la conception des choix, ce qui peut orienter la présentation de l'IA.

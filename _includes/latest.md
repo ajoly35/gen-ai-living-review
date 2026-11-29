@@ -1,5 +1,21 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Imas, Koh and Legg (2026), "Organizing Intelligence"
+<!-- kind: paper -->
+
+Google DeepMind, arXiv preprint (econ.TH), 31 October 2026. [Paper](https://arxiv.org/abs/2611.05417). Equilibrium model in which human and AI agents sort into competing firms, with a numerical example; theory, not a causal design.
+
+**In brief.**
+What it explores: How firms, jobs and pay change as AI gets better at tasks, and separately better at working with other AIs.
+Why it matters: It explains how AI can beat people on tests yet change little, and what could trigger a sudden shift to giant AI-run firms.
+How it fits the evidence: It matches today's leaner startups, flatter hierarchies and flat employment, and predicts that pay can fall before jobs do.
+
+**What it finds.** Transformation hinges less on AI's task skills than on how well AI agents coordinate. Imas, Koh and Legg (2026) separate competence, which raises output levels, from coordination, which sets how output scales with firm size. Better task skills shrink AI firms and favour human coordinators. Once each extra AI copy adds more than it costs in friction, a large market tips into one giant AI firm. In a 14-worker example, AI matching average human ability keeps everyone employed but cuts specialist wages from 4.15 to 2.90 and coordinator wages from 2.41 to 1.30. Job losses are gradual inside mixed firms, sudden when AI-only firms undercut human ones.
+
+**Where it fits.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): it extends Garicano (2000) and Ide and Talamàs (2025) to AI that can form its own firms, and makes coordination, not task skill, the margin that sets firm size. Wages falling before headcount matches Azar et al. (2026). For the companion review, coordination is a second bottleneck beside the weak links of Aghion, Jones and Jones (2019).
+
+**Caveat.** A stylised model with unestimated thresholds; its numbers illustrate mechanisms, not forecasts. The authors work at Google DeepMind, which builds such systems.
+
 ### Naudé, Neves Sequeira and Almeida (2026), "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth"
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ How it fits the evidence: It agrees that total jobs have not moved yet, and give
 **Where it fits.** It informs section [“Why these patterns: theory”](#why-these-patterns-theory) and the scale term $$\eta_o-\sigma_o$$ in [Main patterns](#main-patterns): substitution acts at once, scale arrives later with new firms. It matches flat totals in Humlum and Vestergaard (2025), and its prediction that effects show first in hiring into exposed jobs fits Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
 
 **Caveat.** As the authors note, the industry null cannot tell slow diffusion from no effect. Both authors work at micro1, an AI company.
-
-### Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes"
-<!-- kind: paper -->
-
-Maastricht University, IZA Discussion Paper 19076, November 2026. [Paper](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes). Discrete choice experiment (workers pick between hypothetical jobs) in one manufacturing firm; stated preferences, not observed outcomes, reported as context.
-
-**In brief.**
-What it explores: Whether factory inspectors prefer AI that helps them decide, or AI that takes over the easy cases and leaves them only the hard ones.
-Why it matters: How a firm brings in AI shapes whether workers accept it and what their jobs become.
-How it fits the evidence: It gives workers' own view on the choice between AI that helps and AI that replaces.
-
-**What it finds.** Workers value decision-support AI like a 3% pay rise, and AI that takes over easy tasks hardly at all. The sample is 423 quality control operators of a multinational automotive manufacturer, mostly in Mexico and Romania (4,992 choices between pairs of jobs). Against the job without AI (50 to 100 easy images a minute), decision-support AI (30 to 60 images a minute, with pop-up flags) raises a job's choice probability by 10.4 points, autonomous AI (10 to 30 hard images an hour) by 3.0 points. Willingness to pay is 2.8% and 0.7% (marginally significant) of salary. Workers who found the support AI useful liked the autonomous stage less.
-
-**Where it fits.** It informs section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): workers prefer what Acemoglu et al. (2026) call augmenting technology over automation, and value it like a small raise. It points to a cost of stepwise rollouts that move from augmentation to automation, a margin firm adoption studies do not observe.
-
-**Caveat.** Choices are hypothetical, in one firm and one occupation, among mostly female workers with intermediate education. The firm helped design the choices, which may frame how AI was presented.
