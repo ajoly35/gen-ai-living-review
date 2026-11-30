@@ -1,0 +1,61 @@
+# IA et travail, en bref : 30 novembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Selon des économistes de la banque centrale américaine, l'IA se voit surtout dans les dépenses en centres de données, ces bâtiments d'ordinateurs qui la font tourner, et pas encore dans l'emploi.
+- Sur le site de freelance Upwork, le travail de rédaction désormais confié à ChatGPT recule, alors que les projets intégrant l'IA achètent plus d'heures.
+- L'IA recompose les métiers plus qu'elle ne les supprime.
+
+## La nouvelle recherche, en mots simples
+
+### Aux États-Unis, l'IA est pour l'instant un boom du bâtiment plus qu'un boom de la productivité
+
+**Ce qu'elle explore.** Quatre économistes de la Réserve fédérale font le point sur ce que montrent les données américaines autour de l'IA : construction, revenus, prix, emploi et productivité. Il s'agit d'un bilan des connaissances, pas d'une nouvelle étude.
+
+**Pourquoi c'est important.** La trace la plus nette vient des dépenses. L'investissement dans les centres de données pourrait grimper d'environ 100 milliards de dollars en 2024 à près de neuf fois plus fin 2027, avec la moitié du matériel importée. Les trois plus grands laboratoires d'IA encaissent au moins 107 milliards de dollars par an, soit environ un cinquième de la production de logiciels en 2024. Malgré cela, seul un travailleur sur dix s'en sert tous les jours.
+
+**Ce que cela change aux preuves.** Comme la revue, les auteurs constatent de petits effets sur l'emploi, concentrés chez les jeunes qui débutent. La hausse récente de la productivité aurait d'ailleurs commencé avant ChatGPT. Enfin, les revenus cités ne sont pas vérifiés.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#carollo-et-al-2026-artificial-intelligence-and-the-us-economy-current-evidence) · [Article](https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm)
+
+### La rédaction en freelance recule, mais les projets d'IA sont plus gros et achètent plus d'heures
+
+**Ce qu'elle explore.** Des chercheurs d'OpenAI, qui produit ChatGPT, et d'Upwork, grande place de marché du freelance, comparent les requêtes envoyées à ChatGPT avec les missions proposées aux indépendants. Ils regardent aussi quelles tâches les clients associent dans leurs projets.
+
+**Pourquoi c'est important.** La rédaction pèse pour environ une conversation ChatGPT sur sept, contre une annonce Upwork sur cent, et ces offres de rédaction ont chuté plus de deux fois plus vite que l'ensemble du site entre 2023 et 2025. À l'inverse, les annonces avec IA proposent des budgets environ une fois et demie supérieurs aux annonces comparables sans IA, et les freelances retenus travaillent environ deux cinquièmes d'heures en plus sur trois mois, pour un tarif horaire quasi identique.
+
+**Ce que cela change aux preuves.** L'étude confirme que les rédacteurs freelances ont perdu du travail après l'arrivée de ChatGPT. L'apport nouveau concerne l'autre versant : les projets liés à l'IA combinent des tâches que les clients demandaient rarement ensemble jusque-là. Reste qu'une annonce ne vaut pas embauche, et que les auteurs sont salariés des entreprises étudiées.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#chin-et-al-2026-the-rebundling-of-freelance-work-in-the-ai-age) · [Article](https://arxiv.org/abs/2611.14708)
+
+## Comment les pièces s'assemblent
+
+L'IA permet de produire davantage, ou de faire la même chose avec moins de monde. L'étude sur le freelance illustre ces deux cas : la rédaction que les clients prennent désormais en charge eux-mêmes disparaît, alors que les projets liés à l'IA achètent plus d'heures humaines, à tarif inchangé.
+
+La Fed apporte la vue d'ensemble. Les dépenses dans l'IA sont massives, mais l'emploi et la productivité ont à peine bougé. L'effet se fait sentir en début de carrière. Aux États-Unis, en Suède, au Royaume-Uni et en France, les débutants des métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins qu'ailleurs. Les entreprises ralentissent le recrutement des jeunes plutôt que de licencier.
+
+Tout dépend de l'organisation du travail. Sur Upwork, les clients qui utilisent l'IA repensent leurs projets et associent vidéo et montage, ce qui fait naître de nouvelles tâches. Deux questions restent ouvertes : ces projets donnent-ils plus de travail au total, et qui garde l'argent des laboratoires d'IA ?
+
+## Une idée expliquée : trois sortes d'IA : remplacer, accélérer ou diffuser le savoir-faire
+
+Prenons une rédaction de journal. Un nouvel outil peut y agir de trois façons. Il peut remplacer une tâche : un logiciel rédige les résultats sportifs, et plus personne n'est payé pour les taper. Il peut accélérer une tâche : un journaliste qui transcrit ses entretiens en quelques minutes gagne du temps pour enquêter. Ou il peut diffuser le savoir-faire : un jeune journaliste bien assisté produit lui-même un graphique qui passait auparavant par le service données.
+
+Pour Daron Acemoglu, David Autor et Simon Johnson, ces technologies n'ont pas les mêmes effets sur les travailleurs. Remplacer des tâches réduit en général la part du revenu qui revient aux travailleurs. Accélérer le travail ou diffuser le savoir-faire peut faire monter les salaires, si la baisse des coûts attire assez de clients. Une quatrième voie, celle d'une IA qui crée des tâches exigeant de nouvelles compétences, reste la plus favorable aux travailleurs. Mais les entreprises risquent de pencher vers la première, qui rend leur personnel plus facile à remplacer.
+
+L'étude sur le freelance montre ces mécanismes sur un seul site. Les annonces de rédaction, là où l'IA remplace directement la tâche, reculent. Les projets qui associent vidéo par IA et montage forment des combinaisons inédites et se rapprochent de la quatrième voie. Pour un étudiant, la leçon consiste à apprendre à assembler les outils pour livrer un produit fini. Pour un employeur, choisir son IA revient à choisir ce que fera son personnel.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+L'orange indique moins d'emplois, d'embauches ou un salaire plus bas ; le gris, l'absence d'effet mesurable ; le bleu, des gains. Les études qui chronomètrent le travail relèvent des gains, celles sur les embauches observent des reculs, et celles sur l'emploi total ne trouvent encore rien. La synthèse de la Fed rejoint les barres grises. Comme l'étude sur le freelance compare des annonces, elle n'entre pas dans ce décompte ; elle y ajouterait une marque orange pour la rédaction et une bleue pour les projets liés à l'IA.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

@@ -1,0 +1,45 @@
+GEN-AI, JOBS AND GROWTH
+One new study on AI and work, checked against its full text.
+
+Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence"
+Federal Reserve Board, Finance and Economics Discussion Series 2026-074, 12 November 2026. Paper. Staff review of investment, adoption, price, labour and productivity data; descriptive synthesis, reported as context.
+
+What it finds. So far, AI shows up most clearly in US investment, not productivity. In a middle scenario, Carollo et al. (2026) see data centre investment climbing from about $100 billion in 2024 to over $880 billion by end-2027. That is above 2% of GDP, with about half of it imported. By 2026Q3, OpenAI, Anthropic and Google DeepMind were bringing in at least $107 billion a year, equal to about 19% of 2024 software gross output. Over 40% of workers use AI on the job, and 10% use it daily. Information equipment prices rose almost 8% in the year to March 2026. Labour effects look small and hit young workers, while the post-2023 productivity pickup mostly predates generative AI.
+
+Why it matters. This feeds into the companion review's section on what the data show so far: at the macro level, we see spending on AI rather than gains from using it. Long-run estimates run from 0.7% cumulative TFP over a decade (Acemoglu 2025) to 0.3 to 0.9 points a year. On labour, the authors read Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026) the same way as section “Exposure designs: hiring and entry”.
+
+Caveat. This paper pulls existing evidence together rather than producing new estimates. The revenue figures rely on unaudited company statements, and most of the analysis was finished in June 2026.
+
+https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm
+https://ajoly35.github.io/gen-ai-living-review/latest/#carollo-et-al-2026-artificial-intelligence-and-the-us-economy-current-evidence
+
+——————————————————————————————
+
+Chin et al. (2026), "The Rebundling of Freelance Work in the AI Age"
+OpenAI and Upwork research report, arXiv preprint (econ.GN), 10 November 2026. Paper. Compares ChatGPT conversations with Upwork job postings, 2023 to 2026; descriptive, outside the review's causal evidence standard; reported as context.
+
+What it finds. Tasks people often do in ChatGPT lost share on Upwork, while AI-related projects grew bigger and combined less familiar tasks. Chin et al. (2026) match over 36,000 ChatGPT conversations to 63 Upwork subcategories. Content writing accounts for 14.5% of conversations but just 1.3% of posts, and from H1 2023 to H1 2025 its postings fell over twice as fast as total postings. In 43 subcategories, heavier ChatGPT use went with a falling share of posts, or lighter use with a rising share. Compared with non-AI posts in the same subcategory and month, AI-related posts offer 52% higher fixed budgets and 41% more hours in 90 days, while hourly rates are only 1.5% higher. Rare task pairs make up 8.4% of pairs in AI posts, compared with 2.4% in others.
+
+Why it matters. In section “Online labour markets”, writing's shrinking share echoes Hui et al. (2024). Bigger task bundles at nearly flat hourly rates fit section “Does reorganisation create new tasks?”, in line with the task-chaining model of Demirer et al. (2026). Within Main patterns, these results point to scale over substitution, working through more hours per contract rather than higher pay.
+
+Caveat. The two datasets are not matched, and job postings do not track hires or earnings, so none of these estimates are causal. Also, the authors work at OpenAI and Upwork, whose products they study.
+
+https://arxiv.org/abs/2611.14708
+https://ajoly35.github.io/gen-ai-living-review/latest/#chin-et-al-2026-the-rebundling-of-freelance-work-in-the-ai-age
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

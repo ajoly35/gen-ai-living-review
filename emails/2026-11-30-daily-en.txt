@@ -1,0 +1,65 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- US central bank economists find that AI shows up mainly in spending on data centres, the computer-packed buildings that run it, rather than in higher output or fewer jobs.
+- On the freelance platform Upwork, writing gigs that people now hand to ChatGPT are drying up, while projects that use AI have bigger budgets and buy more hours.
+- So far, AI shifts money and reshapes jobs more than it eliminates them.
+
+New research, in plain words
+
+In the US, AI is so far a building boom more than a productivity boom
+
+What it explores. Four economists at the Federal Reserve Board pull together the available data on AI in the US economy, covering construction, revenues, prices, jobs and output per worker. This is a stocktake, not a new study.
+
+Why it matters. AI shows up clearest in spending. Investment in data centres could grow from about 100 billion dollars in 2024 to nearly nine times that by the end of 2027, with roughly half the equipment imported. The three biggest AI labs bring in at least 107 billion dollars a year, equal to about a fifth of the software industry's output in 2024. Even so, only one worker in ten uses AI every day.
+
+How it fits the evidence. Like my wider review, the authors see only small effects on jobs so far, mostly among young people starting their careers. They argue that the recent pickup in output per worker started before ChatGPT. One catch: their revenue figures come from unaudited company statements.
+
+Full entry · Paper
+
+Freelance writing is shrinking, but AI projects are bigger and buy more hours
+
+What it explores. Researchers at OpenAI, the maker of ChatGPT, and Upwork, a large freelance marketplace, compare what users ask ChatGPT to do with what clients pay freelancers to do. They also look at which tasks clients now group into a single job.
+
+Why it matters. Writing accounts for about one in seven ChatGPT conversations, yet only one in a hundred Upwork job ads. Between 2023 and 2025, writing ads fell more than twice as fast as ads overall. At the same time, ads for AI-related work offer budgets about half as large again as comparable ads without AI. Once hired, those freelancers work about two fifths more hours over their first three months, for nearly the same hourly pay.
+
+How it fits the evidence. Earlier research showed that freelance writers lost work after ChatGPT launched, and this study confirms it. The fresh angle is what happens elsewhere on the site: AI projects are bigger and pair tasks that clients rarely asked for together before. Keep in mind, though, that job ads are not actual hires, and the authors work for the two companies they study.
+
+Full entry · Paper
+
+How it fits together
+
+AI can help a firm produce more, or produce the same amount with fewer people. Today's freelance study catches both happening side by side. Routine writing gigs that clients can now handle themselves are disappearing, yet AI projects buy more hours of human labour at the same hourly rate.
+
+The Fed paper supplies the wider view. Spending on AI is vast, yet total employment and output per worker have barely budged. Where AI hurts, it hurts newcomers. Across the United States, Sweden, Britain and France, hiring of young people into entry-level jobs where AI can do much of the work has fallen by up to a quarter compared with other jobs. Rather than firing staff, firms are hiring fewer beginners.
+
+How firms organise work sets the outcome. Upwork clients who use AI are redesigning their projects, pairing video production with editing in ways that create new tasks. Two big questions remain open: whether these larger projects add up to more freelance work in total, and who ends up keeping the money the AI labs now bring in.
+
+One idea, explained: three kinds of AI: replace, speed up, or spread expertise
+
+Picture a newsroom. A new tool can change work there in three ways. It can replace a task: software writes up the sports scores, so nobody gets paid to type them out. It can speed up a task: a reporter transcribes interviews in minutes and spends the saved time chasing stories. Or it can spread expertise: a junior reporter with a capable AI assistant builds a chart that once required the data desk.
+
+Daron Acemoglu, David Autor and Simon Johnson point out that these are distinct kinds of technology, with distinct effects on workers. Tools that replace tasks tend to shrink workers' share of income. Tools that speed up work or spread expertise can lift pay, provided lower costs bring in enough extra demand. A fourth kind, AI that creates brand-new tasks calling for human skills, is the clearest win for workers. Left to themselves, the authors warn, firms may favour the first kind because it makes staff easier to replace.
+
+Today's freelance study captures this split on a single platform. Writing ads, where AI takes over the task, are shrinking. Projects that blend AI video with human editing create new combinations, much closer to that fourth kind. For students, the lesson is to learn how to pull different tools together into a finished product. For employers, choosing which AI to buy also means choosing what your people will do.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+In the chart, orange stands for fewer jobs, fewer hires or lower pay; grey means no measurable change; blue marks gains. Studies that time specific tasks find gains, studies of hiring find drops, and studies of overall employment find nothing yet. The Fed paper lines up with the grey bars. Because the freelance study compares job ads rather than tracking workers over time, it stays out of the tally, though its spirit would add an orange mark for writing and a blue one for AI projects.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
