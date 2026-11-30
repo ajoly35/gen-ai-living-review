@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence" {#carollo-et-al-2026-artificial-intelligence-and-the-us-economy-current-evidence}
+<!-- kind: paper -->
+
+Federal Reserve Board, Finance and Economics Discussion Series 2026-074, 12 novembre 2026. [Article](https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm). Revue par des économistes de la Fed des données d'investissement, d'adoption, de prix, d'emploi et de productivité ; synthèse descriptive, présentée comme contexte.
+
+**En bref.**
+Ce qu'elle explore : où l'IA apparaît déjà dans l'économie américaine : centres de données, revenus des entreprises d'IA, prix, emplois et productivité.
+Pourquoi c'est important : c'est la lecture des économistes de la Fed eux-mêmes. Les dépenses d'IA soutiennent l'investissement et certains prix, pas encore l'emploi ni la productivité d'ensemble.
+Ce que cela change aux preuves : elle confirme que les effets touchent surtout les jeunes de quelques métiers, et que les gains agrégés restent faibles.
+
+**Ce que l'étude trouve.** La marque la plus nette de l'IA sur l'économie américaine est pour l'instant l'investissement, pas la productivité. Dans un scénario médian, Carollo et al. (2026) projettent un investissement dans les centres de données passant d'environ &#36;100 milliards en 2024 à plus de &#36;880 milliards fin 2027, soit plus de 2% du PIB, dont environ la moitié importée. OpenAI, Anthropic et Google DeepMind réalisaient au moins &#36;107 milliards de revenus annualisés au troisième trimestre 2026, environ 19% de la production brute du logiciel en 2024. Plus de 40% des travailleurs utilisent l'IA au travail, 10% chaque jour. Les prix des équipements informatiques ont augmenté de près de 8% sur l'année jusqu'en mars 2026. Les effets sur l'emploi semblent faibles et concentrés sur les jeunes ; le regain de productivité après 2023 précède pour l'essentiel l'IA générative.
+
+**Où cela se place.** Pour la section de la revue compagnon sur ce que montrent les données : l'empreinte macroéconomique vient des dépenses d'IA, pas des gains de son usage. Les estimations de long terme vont de 0.7% de PGF cumulée sur une décennie (Acemoglu 2025) à 0.3 à 0.9 point par an. Sur l'emploi, l'étude lit Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026) comme la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry).
+
+**Limite.** Une synthèse, pas de nouvelles estimations. Les revenus reposent sur des déclarations d'entreprises non auditées, et l'essentiel de l'analyse date de juin 2026.
+
+### Chin et al. (2026), "The Rebundling of Freelance Work in the AI Age" {#chin-et-al-2026-the-rebundling-of-freelance-work-in-the-ai-age}
+<!-- kind: paper -->
+
+Rapport de recherche d'OpenAI et Upwork, prépublication arXiv (econ.GN), 10 novembre 2026. [Article](https://arxiv.org/abs/2611.14708). Compare les conversations ChatGPT aux offres de missions sur Upwork, de 2023 à 2026 ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : quelles missions de freelance reculent quand on peut demander à ChatGPT, et comment les clients assemblent désormais les tâches en projets.
+Pourquoi c'est important : l'IA retire du travail payé, comme la rédaction, mais les projets d'IA sont plus grands, plus variés et achètent plus d'heures.
+Ce que cela change aux preuves : elle confirme le recul de la rédaction en freelance et ajoute des premiers signes que l'IA crée de nouvelles combinaisons de tâches.
+
+**Ce que l'étude trouve.** Les missions que l'on fait souvent dans ChatGPT perdent des parts sur Upwork, tandis que les projets liés à l'IA deviennent plus grands et plus inédits. Chin et al. (2026) rattachent plus de 36,000 conversations ChatGPT à 63 sous-catégories d'Upwork. La rédaction de contenu pèse 14.5% des conversations mais 1.3% des offres, et ses offres ont baissé plus de deux fois plus vite que le total entre le S1 2023 et le S1 2025. Dans 43 sous-catégories, un usage de ChatGPT plus fort va avec une perte de parts, ou plus faible avec un gain. Face aux offres sans IA de même sous-catégorie et de même mois, les offres liées à l'IA proposent des budgets forfaitaires 52% plus élevés et 41% d'heures en plus sur 90 jours, mais des taux horaires à peine 1.5% plus hauts. Les paires de tâches rares forment 8.4% de leurs paires, contre 2.4%.
+
+**Où cela se place.** Section [« Marchés du travail en ligne »](#online-labour-markets) : la perte de parts de la rédaction rejoint Hui et al. (2024). Des paquets de tâches plus larges à taux horaire inchangé appuient la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks), comme dans le modèle d'enchaînement des tâches de Demirer et al. (2026), et favorisent l'échelle sur la substitution dans les [Principaux constats](#main-patterns), par plus d'heures par contrat plutôt que par un meilleur salaire.
+
+**Limite.** Les jeux de données ne sont pas appariés, et les offres ne sont ni des embauches ni des revenus : rien ici n'est causal. Les auteurs travaillent chez OpenAI et Upwork, dont les produits sont étudiés.
+
 ### Imas, Koh and Legg (2026), "Organizing Intelligence" {#imas-koh-and-legg-2026-organizing-intelligence}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : l'IA accélère chaque relecture mais attire p
 **Où cela se place.** L'étude éclaire la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : confier le premier tri à l'IA a déplacé le goulet vers la vérification humaine au lieu de libérer du temps, comme le temps de réunion inchangé chez Dillon et al. (2025). Elle prolonge Hoffmann et al. (2025), où un assistant de code détournait les développeurs de la coordination. La hausse des contributions après une relecture moins chère rappelle la force d'échelle des [Principaux constats](#main-patterns).
 
 **Limite.** Les mainteneurs ont choisi d'adopter l'outil, peut-être en anticipant plus d'activité ; les comparaisons de délais sont descriptives. L'échantillon couvre des projets Python libres populaires, pas des équipes salariées.
-
-### Björkegren, Lagakos and VanVuren (2026), "Will AI Growth Reach the Developing World?" {#bjrkegren-lagakos-and-vanvuren-2026-will-ai-growth-reach-the-developing-world}
-<!-- kind: paper -->
-
-Columbia, Boston University et Vanderbilt, NBER Working Paper 36035, novembre 2026. [Article](https://www.nber.org/papers/w36035). Modèle de croissance à deux pays avec un marché mondial de l'IA, simulé sur 25 ans ; théorie et calibration, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si les progrès rapides de l'IA enrichiront les pays pauvres autant que les pays riches, ou les laisseront plus loin derrière.
-Pourquoi c'est important : la plupart des prévisions sur l'IA et la croissance ne couvrent que les pays riches, où vit une minorité de la population mondiale.
-Ce que cela change aux preuves : l'étude transpose des scénarios conçus pour les États-Unis à un monde où les pays riches font monter le prix de l'IA.
-
-**Ce que l'étude trouve.** L'IA augmente les revenus de l'économie en développement, mais davantage ceux de l'économie avancée. Avec une productivité de l'IA qui croît de 15% ou de 50% par an, l'écart de revenu se creuse d'au moins 40% dans environ la moitié des scénarios. Si l'IA se substitue au travail et croît de 50% par an, tous les tirages divergent sans limite ; si elle le complète, l'écart typique est multiplié par 2.4. Le manque de compétences complémentaires et la demande d'IA des pays riches expliquent ce résultat. Une subvention à l'usage de l'IA rapporte 11 cents par dollar dépensé ; combler chaque année 1% de l'écart de productivité permet au pays pauvre de croître plus vite que le pays riche quand l'IA progresse modérément. Empêcher l'écart de consommation de se creuser exige des transferts de 1 à 15% du PIB de l'économie avancée, contre 0.22% pour l'aide américaine en 2024.
-
-**Où cela se place.** L'étude étend à deux économies partageant un même marché de l'IA les scénarios de gains par tâche de la revue compagnon (Korinek et al. 2026) et sa section sur qui capte les gains (Restrepo 2025). La saturation de la demande de biens intensifs en IA joue comme les maillons faibles de Jones et Tonetti (2026). Les pertes de salaire des travailleurs qualifiés dont l'IA fait les tâches rejoignent la section [« Approches par l'exposition : salaires »](#exposure-designs-wages).
-
-**Limite.** Les résultats dépendent de paramètres de substitution et de saturation non mesurés ; les intervalles à 95% sont dix fois plus larges que la trajectoire médiane. Björkegren a reçu des financements de recherche d'entreprises d'IA.
-
-### Esposito and Zhang (2026), "AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation" {#esposito-and-zhang-2026-ai-and-the-two-margins-of-work-why-job-losses-show-up-before-job-creation}
-<!-- kind: paper -->
-
-micro1 et Northeastern University, document de travail sur arXiv, 12 novembre 2026. [Article](https://arxiv.org/abs/2611.17530). Modèle calibré et comparaisons descriptives entre secteurs dans les données de flux d'emplois du Census et du BLS ; pas de dispositif causal, rapporté comme théorie et contexte.
-
-**En bref.**
-Ce qu'elle explore : si les emplois perdus dans les entreprises existantes apparaissent dans les statistiques plus tôt que ceux créés par de nouvelles entreprises et de nouveaux produits.
-Pourquoi c'est important : si le travail nouveau est compté en retard, les premiers chiffres feront paraître l'IA plus destructrice qu'elle ne l'est.
-Ce que cela change aux preuves : l'étude confirme que l'emploi total n'a pas encore bougé, et explique pourquoi les pertes apparaîtraient en premier.
-
-**Ce que l'étude trouve.** Dans le modèle, l'IA ne réduit les heures agrégées que si les produits mettent du temps à changer d'échelle : un gain d'efficacité soudain réduit immédiatement les heures salariées de 4.6%, alors que le même gain étalé sur sept ans, comme l'adoption observée, ne produit qu'un creux d'environ un quart de point de pourcentage. À l'ère de l'informatique (données du Census, 1982 à 1998), les entrants ont ajouté 2.78 millions d'emplois salariés par an quand les entreprises en place en perdaient environ 0.96 million en net, et les entreprises nées depuis 1978 détenaient 42% de la masse salariale en 1998. Dans les données du BLS pour 72 secteurs, du 4e trimestre 2022 au 1er trimestre 2026, les pertes des établissements existants augmentent de 1.1 point de l'emploi de 2019 par écart-type d'exposition aux modèles de langage, avec une erreur type de 1.9.
-
-**Où cela se place.** L'étude éclaire la section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et le terme d'échelle $$\eta_o-\sigma_o$$ des [Principaux constats](#main-patterns) : la substitution agit tout de suite, l'effet d'échelle arrive plus tard avec les nouvelles entreprises. Elle concorde avec l'emploi total stable de Humlum et Vestergaard (2025). Sa prédiction, des effets visibles d'abord dans les embauches vers les emplois exposés, rejoint Brynjolfsson et al. (2025) et Hosseini et Lichtinger (2025).
-
-**Limite.** Comme le notent les auteurs, l'absence d'effet par secteur ne distingue pas une diffusion lente d'un effet nul. Les deux auteurs travaillent chez micro1, une entreprise d'IA.

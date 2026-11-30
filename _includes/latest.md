@@ -1,5 +1,37 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence"
+<!-- kind: paper -->
+
+Federal Reserve Board, Finance and Economics Discussion Series 2026-074, 12 November 2026. [Paper](https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm). Staff review of investment, adoption, price, labour and productivity data; descriptive synthesis, reported as context.
+
+**In brief.**
+What it explores: Where AI already shows up in the US economy: data centres, AI company revenues, prices, jobs and productivity.
+Why it matters: It is Fed staff's own reading. AI spending is lifting investment and some prices, but not yet jobs or productivity overall.
+How it fits the evidence: It agrees that effects so far fall on young workers in a few occupations, and that aggregate gains are still small.
+
+**What it finds.** AI's clearest imprint on the US economy so far is investment, not productivity. In a middle scenario, Carollo et al. (2026) project data centre investment rising from about &#36;100 billion in 2024 to over &#36;880 billion by end-2027, above 2% of GDP, about half of it imported. OpenAI, Anthropic and Google DeepMind earned at least &#36;107 billion a year by 2026Q3, about 19% of 2024 software gross output. Over 40% of workers use AI at work, 10% daily. Information equipment prices rose almost 8% in the year to March 2026. Labour effects look small and fall on young workers; the post-2023 productivity pickup mostly predates generative AI.
+
+**Where it fits.** For the companion review's section on what the data show so far: the macro imprint is spending on AI, not gains from using it. Long-run estimates run from 0.7% cumulative TFP over a decade (Acemoglu 2025) to 0.3 to 0.9 points a year. On labour it reads Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026) as section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) does.
+
+**Caveat.** A synthesis, not new estimates. Revenue figures rest on unaudited company statements, and most of the analysis was completed in June 2026.
+
+### Chin et al. (2026), "The Rebundling of Freelance Work in the AI Age"
+<!-- kind: paper -->
+
+OpenAI and Upwork research report, arXiv preprint (econ.GN), 10 November 2026. [Paper](https://arxiv.org/abs/2611.14708). Compares ChatGPT conversations with Upwork job postings, 2023 to 2026; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Which freelance jobs lose ground when people can ask ChatGPT instead, and how clients now combine tasks into projects.
+Why it matters: AI removes some paid work, like writing, but AI projects are larger, more mixed and buy more hours.
+How it fits the evidence: It agrees that freelance writing lost demand, and adds early signs that AI work creates new combinations of tasks.
+
+**What it finds.** Freelance work people often do in ChatGPT lost share on Upwork, while AI projects grew larger and more novel. Chin et al. (2026) map over 36,000 ChatGPT conversations to 63 Upwork subcategories. Content writing is 14.5% of conversations but 1.3% of posts, and its postings fell over twice as fast as the total, H1 2023 to H1 2025. In 43 subcategories, higher ChatGPT use meant lost share, or lower use gains. Against non-AI posts in the same subcategory and month, AI-related posts offer 52% higher fixed budgets and 41% more hours in 90 days, but hourly rates only 1.5% higher. Rare task pairs are 8.4% of their pairs, against 2.4%.
+
+**Where it fits.** Section [“Online labour markets”](#online-labour-markets): the loss of share in writing matches Hui et al. (2024). Larger task bundles at unchanged hourly rates support section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks), as in the task-chaining model of Demirer et al. (2026), and favour scale over substitution in [Main patterns](#main-patterns), through more hours per contract rather than higher pay.
+
+**Caveat.** The datasets are not matched, and postings are not hires or earnings, so nothing here is causal. The authors work at OpenAI and Upwork, whose products are studied.
+
 ### Imas, Koh and Legg (2026), "Organizing Intelligence"
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ How it fits the evidence: AI sped up each review but drew more submissions, so t
 **Where it fits.** It informs section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): handing screening to AI moved the bottleneck to human verification instead of freeing time, as with the unchanged meeting time in Dillon et al. (2025). It extends Hoffmann et al. (2025), where a coding assistant moved developers away from coordination. More submissions after cheaper review echo the scale force in [Main patterns](#main-patterns).
 
 **Caveat.** Maintainers chose to adopt, perhaps when expecting more activity; merge-time comparisons are descriptive. The sample is popular Python open-source projects, not paid teams.
-
-### Björkegren, Lagakos and VanVuren (2026), "Will AI Growth Reach the Developing World?"
-<!-- kind: paper -->
-
-Columbia, Boston University and Vanderbilt, NBER Working Paper 36035, November 2026. [Paper](https://www.nber.org/papers/w36035). Two-country growth model with a world market for AI, simulated over 25 years; theory and calibration, not a causal design.
-
-**In brief.**
-What it explores: Whether fast progress in AI will lift poor countries as much as rich ones, or leave them further behind.
-Why it matters: Most AI growth forecasts cover only rich economies, home to a minority of the world's people.
-How it fits the evidence: It takes US growth scenarios to a world where rich countries bid up the price of AI.
-
-**What it finds.** AI raises developing-economy incomes, but advanced-economy incomes more. With AI productivity growing 15% or 50% a year, the income gap widens by at least 40% in about half of scenarios. If AI substitutes for labour and grows 50% a year, every draw diverges without bound; if it complements labour, the typical gap grows 2.4-fold. Missing complementary skills and rich-country demand for AI drive this. An AI-use subsidy returns 11 cents per dollar; closing 1% of the productivity gap yearly lets the poor economy outgrow the rich one under modest AI growth. Halting consumption divergence needs transfers of 1 to 15% of advanced-economy GDP, against 0.22% for US aid in 2024.
-
-**Where it fits.** It extends the companion review's task-gain scenarios (Korinek et al. 2026) and its section on who captures the gains (Restrepo 2025) to two economies sharing one AI market. Satiated demand for AI-intensive output acts like the weak links of Jones and Tonetti (2026). Wage losses for skilled workers whose tasks AI does match section [“Exposure designs: wages”](#exposure-designs-wages).
-
-**Caveat.** Results hinge on unmeasured substitution and satiation parameters; 95% bands are ten times wider than the median path. Björkegren has received research funding from AI companies.
-
-### Esposito and Zhang (2026), "AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation"
-<!-- kind: paper -->
-
-micro1 and Northeastern University, working paper on arXiv, 12 November 2026. [Paper](https://arxiv.org/abs/2611.17530). Calibrated model plus descriptive industry comparisons in Census and BLS job-flow data; not a causal design, reported as theory and context.
-
-**In brief.**
-What it explores: Whether jobs lost inside existing firms show up in the statistics sooner than jobs created by new firms and new products.
-Why it matters: If new work is counted late, early figures will make AI look more destructive than it is.
-How it fits the evidence: It agrees that total jobs have not moved yet, and gives a reason why losses would appear first.
-
-**What it finds.** In the model, AI cuts aggregate hours only if products take time to re-scale: a sudden efficiency gain cuts hired hours by 4.6% at once, while the same gain spread over seven years, like actual adoption, gives a dip of about a quarter of a percent. In the computing era (Census data, 1982 to 1998), entering firms added 2.78 million payroll jobs a year while incumbents shed about 0.96 million net, and firms born from 1978 held 42% of payroll by 1998. In BLS data for 72 industries, 2022Q4 to 2026Q1, incumbent losses rise by 1.1 points of 2019 employment per standard deviation of language-model exposure, standard error 1.9.
-
-**Where it fits.** It informs section [“Why these patterns: theory”](#why-these-patterns-theory) and the scale term $$\eta_o-\sigma_o$$ in [Main patterns](#main-patterns): substitution acts at once, scale arrives later with new firms. It matches flat totals in Humlum and Vestergaard (2025), and its prediction that effects show first in hiring into exposed jobs fits Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
-
-**Caveat.** As the authors note, the industry null cannot tell slow diffusion from no effect. Both authors work at micro1, an AI company.
