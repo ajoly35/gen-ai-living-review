@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity" {#levy-yeyati-2026-too-fast-to-adjust-ai-adoption-speed-and-finite-adjustment-capacity}
+<!-- kind: paper -->
+
+Universidad Torcuato Di Tella et Banque interaméricaine de développement, prépublication arXiv, 27 novembre 2026. [Article](https://arxiv.org/abs/2611.38254). Modèle calibré de suppressions d'emplois, d'une file d'attente de reconversion à capacité limitée et de sorties de la population active ; théorie, pas un dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : si la vitesse à laquelle l'IA se diffuse compte pour les travailleurs, même quand la part du travail qu'elle finit par prendre reste la même.
+Pourquoi c'est important : les places de formation sont limitées. Une vague rapide de pertes d'emploi crée des files d'attente, et davantage de personnes renoncent à travailler pour de bon.
+Ce que cela change aux preuves : il n'y a pas encore de licenciements massifs. Le modèle dit que, s'ils viennent, leur rythme pèsera autant que leur ampleur.
+
+**Ce que l'étude trouve.** La vitesse seule peut tripler la part des travailleurs déplacés qui quittent la population active. Levy Yeyati (2026) fixe à 35% la part des tâches finalement automatisées et compare une adoption qui met 14.6 ou 4.4 ans pour passer de 10 à 90% de ce point d'arrivée. Avec une capacité de reconversion de 2.625% de la population active par an, la sortie passe de 8.0% à 26.0% des travailleurs déplacés. L'adoption rapide doit relever la productivité de 7.2% à pleine adoption pour être neutre en bien-être, de 12.0% en production marchande. La calibration repose sur le Displaced Worker Supplement américain de janvier 2024 et sur les données de formation WIOA.
+
+**Où cela se place.** Pour la section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le rythme de l'adoption, et pas seulement son étendue, fixe le coût des suppressions d'emplois. L'étude prolonge Beraja et Zorzi (2025) avec une file de reconversion congestionnée et des sorties d'activité, ancrées sur Hyman et al. (2025). L'ajustement passant jusqu'ici par l'entrée et non par les licenciements (Tucker 2026), la file reste prospective.
+
+**Limite.** La capacité de reconversion varie selon des scénarios, elle n'est pas estimée. Le gain d'équilibre va de 3.8% à 9.9% quand la part automatisée passe de 25% à 45%.
+
 ### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence" {#carollo-et-al-2026-artificial-intelligence-and-the-us-economy-current-evidence}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : plus de gens vont au tribunal sans avocat, mai
 **Où cela se place.** L'étude éclaire la section [« Qui détient le savoir ? »](#who-holds-knowledge) : comme chez Garicano (2000), un savoir moins cher permet aux clients de résoudre eux-mêmes plus de problèmes, mais ici ce sont les ménages, non les entreprises, qui internalisent. La demande stable adressée aux cabinets haut de gamme favorise l'effet d'échelle plutôt que la substitution dans les [Principaux constats](#main-patterns). Elle ajoute un secteur à Esposito et Zhang (2026), où l'ajustement passe d'abord par une réallocation plutôt que par la création d'emplois.
 
 **Limite.** Les auteurs travaillent pour micro1, qui produit des évaluations d'IA juridique citées dans l'article. Les recours de détenus sont une comparaison imparfaite, et les tendances des cabinets précèdent l'IA générative.
-
-### Xu, Medappa and Tunc (2026), "Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer" {#xu-medappa-and-tunc-2026-does-the-ai-reviewer-alleviate-or-aggravate-the-maintenance-burden-evidence-from-github-copilot-reviewer}
-<!-- kind: paper -->
-
-Université de Tilburg, document de travail sur arXiv, 17 novembre 2026. [Article](https://arxiv.org/abs/2611.22793). Doubles différences échelonnées comparant les mainteneurs GitHub qui ont adopté un relecteur de code par IA à ceux qui ne l'avaient pas encore adopté ; modèles de survie pour le délai d'intégration.
-
-**En bref.**
-Ce qu'elle explore : ce qui arrive aux personnes qui vérifient le code quand un relecteur par IA rejoint des projets de logiciels libres.
-Pourquoi c'est important : quand l'IA rend le travail moins cher à produire, le vérifier devient le goulet d'étranglement.
-Ce que cela change aux preuves : l'IA accélère chaque relecture mais attire plus de contributions, si bien que la charge des vérificateurs humains augmente au lieu de baisser.
-
-**Ce que l'étude trouve.** Le relecteur par IA a alourdi la charge des mainteneurs. Les adoptants traitent environ 10% de demandes d'intégration (propositions de modification du code) en plus et 14% de commentaires de relecture en plus par demande, par rapport aux mainteneurs qui n'avaient pas encore adopté l'outil. Les demandes humaines augmentent de 8% et celles des robots de 5% ; la hausse des demandes humaines s'estompe après un mois et passe sous le groupe de comparaison, alors que celles des robots continuent de croître. Les demandes humaines rétrécissent (14.1% de lignes ajoutées en moins, 33.8% de fichiers en moins). Données : 3 937 dépôts Python, 689 mainteneurs adoptants et 1 902 autres, environ 975 000 demandes, en mensuel de mars 2024 à février 2026 (outil lancé en février 2025). Les demandes humaines relues par l'IA sont intégrées plus vite (taux d'intégration supérieur de 4.2%), celles des robots plus lentement (inférieur de 21.5%), que les demandes sans relecture par IA.
-
-**Où cela se place.** L'étude éclaire la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : confier le premier tri à l'IA a déplacé le goulet vers la vérification humaine au lieu de libérer du temps, comme le temps de réunion inchangé chez Dillon et al. (2025). Elle prolonge Hoffmann et al. (2025), où un assistant de code détournait les développeurs de la coordination. La hausse des contributions après une relecture moins chère rappelle la force d'échelle des [Principaux constats](#main-patterns).
-
-**Limite.** Les mainteneurs ont choisi d'adopter l'outil, peut-être en anticipant plus d'activité ; les comparaisons de délais sont descriptives. L'échantillon couvre des projets Python libres populaires, pas des équipes salariées.

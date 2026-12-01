@@ -36,6 +36,8 @@ Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory.
 
 Levy Yeyati, Eduardo. 2026. *Burning the Bridge: Agentification and Domestic Value Added*. arXiv:2611.31518. [Link](https://arxiv.org/abs/2611.31518).
 
+Levy Yeyati, Eduardo. 2026. *Too Fast to Adjust: AI Adoption Speed and Finite Adjustment Capacity*. arXiv:2611.38254. [Link](https://arxiv.org/abs/2611.38254).
+
 Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Stronger Artificial Intelligence Breakthroughs Hasten Their Own Exhaustion*. arXiv:2610.27296. [Link](https://arxiv.org/abs/2610.27296).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
@@ -57,8 +59,6 @@ Strauss, Delphine, Valentina Romei, and Sam Fleming. 2026. "What Is Behind the S
 Van Nieuwerburgh, Stijn, and Zijin Su. 2026. *Clouds of Credit: Mapping the Financial Web Behind AI Compute*. Working Paper No. 36032. NBER. [Link](https://www.nber.org/papers/w36032).
 
 Wilmers, Nathan, Maxim Massenkoff, and Peter McCrory. 2026. *Working with AI*. Research report. Anthropic, 23 November. [Link](https://www.anthropic.com/research/working-with-ai).
-
-Xu, Feiyang, Poonacha K. Medappa, and Murat M. Tunc. 2026. *Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer*. arXiv:2611.22793. [Link](https://arxiv.org/abs/2611.22793).
 
 Yang, Longqi, David Holtz, Sonia Jaffe, Siddharth Suri, Shilpi Sinha, Jeffrey Weston, Connor Joyce, Neha Shah, Kevin Sherman, Brent Hecht, and Jaime Teevan. 2022. “The Effects of Remote Work on Collaboration among Information Workers.” *Nature Human Behaviour* 6: 43–54.
 

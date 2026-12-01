@@ -1,5 +1,21 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity"
+<!-- kind: paper -->
+
+Universidad Torcuato Di Tella and Inter-American Development Bank, arXiv preprint, 27 November 2026. [Paper](https://arxiv.org/abs/2611.38254). Calibrated model of displacement, a retraining queue of limited capacity and exit from the labour force; theory, not a causal design.
+
+**In brief.**
+What it explores: Whether the speed at which AI spreads matters for workers, even when the amount of work it eventually takes over is the same.
+Why it matters: Retraining places are limited. A fast wave of job losses creates queues, and more of the workers who lose jobs give up on work for good.
+How it fits the evidence: There are no mass layoffs yet. The model says that if they come, their pace will weigh on the cost as much as their size.
+
+**What it finds.** Speed alone can triple the share of displaced workers who leave the labour force. Levy Yeyati (2026) fixes the automated share of tasks at 35% and compares adoption taking 14.6 or 4.4 years to go from 10 to 90% of that endpoint. With retraining capacity at 2.625% of the workforce a year, exit rises from 8.0% to 26.0% of displaced workers. Faster adoption must raise productivity by 7.2% at full adoption to break even in welfare, 12.0% in market output. The calibration uses the January 2024 US Displaced Worker Supplement and WIOA training records.
+
+**Where it fits.** For section [“Why these patterns: theory”](#why-these-patterns-theory): the pace of adoption, not only its extent, sets the cost of displacement. It extends Beraja and Zorzi (2025) with a congested retraining queue and labour-force exit, anchored on Hyman et al. (2025). Since adjustment so far runs through entry, not layoffs (Tucker 2026), the queue is prospective.
+
+**Caveat.** Retraining capacity is varied, not estimated. The break-even gain runs from 3.8% to 9.9% as the automated share goes from 25% to 45%.
+
 ### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence"
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ How it fits the evidence: More people now go to court without a lawyer, yet comp
 **Where it fits.** It informs section [“Who holds knowledge?”](#who-holds-knowledge): as in Garicano (2000), cheaper knowledge lets clients solve more problems themselves, but here households, not firms, take work in-house. Stable demand for premium firms favours scale over substitution in [Main patterns](#main-patterns). It adds a sector to Esposito and Zhang (2026), where adjustment shows up first as reallocation rather than job creation.
 
 **Caveat.** The authors work for micro1, which makes legal-AI benchmarks cited in the paper. Prisoner petitions are an imperfect comparison, and the law-firm patterns predate generative AI.
-
-### Xu, Medappa and Tunc (2026), "Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer"
-<!-- kind: paper -->
-
-Tilburg University, working paper on arXiv, 17 November 2026. [Paper](https://arxiv.org/abs/2611.22793). Staggered difference in differences comparing GitHub maintainers who adopted an AI code reviewer with those not yet adopting; survival models for time to merge.
-
-**In brief.**
-What it explores: What happens to the people who check code when an AI reviewer joins open-source software projects.
-Why it matters: As AI makes work cheaper to produce, checking it becomes the bottleneck.
-How it fits the evidence: AI sped up each review but drew more submissions, so the human checkers' workload rose rather than fell.
-
-**What it finds.** The AI reviewer raised maintainers' workload. Adopters handled about 10% more pull requests (proposed code changes) and 14% more review comments per request than maintainers who had not yet adopted. Human requests rose 8% and bot requests 5%; the human surge faded after a month and fell below the comparison group, while bot requests kept rising. Human requests shrank (14.1% fewer added lines, 33.8% fewer files). Data: 3,937 Python repositories, 689 adopting and 1,902 other maintainers, about 975,000 requests, monthly March 2024 to February 2026 (tool launched February 2025). AI-reviewed human requests merged faster (merge rate 4.2% higher), bot requests slower (21.5% lower), than requests without AI review.
-
-**Where it fits.** It informs section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): handing screening to AI moved the bottleneck to human verification instead of freeing time, as with the unchanged meeting time in Dillon et al. (2025). It extends Hoffmann et al. (2025), where a coding assistant moved developers away from coordination. More submissions after cheaper review echo the scale force in [Main patterns](#main-patterns).
-
-**Caveat.** Maintainers chose to adopt, perhaps when expecting more activity; merge-time comparisons are descriptive. The sample is popular Python open-source projects, not paid teams.
