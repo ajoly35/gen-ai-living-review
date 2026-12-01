@@ -1,0 +1,51 @@
+# IA et travail, en bref : 1er décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Une nouvelle étude pose une question que la plupart des prévisions ignorent : non pas combien de travail l'IA prendra, mais à quelle vitesse.
+- Si les mêmes pertes d'emploi arrivent en quatre ans environ au lieu de quinze, les formations saturent, et près d'une personne licenciée sur quatre pourrait renoncer à travailler pour de bon, contre une sur douze.
+- Jusqu'ici, l'IA a freiné les premiers emplois plutôt que provoqué des licenciements : c'est un avertissement pour la suite, pas un portrait du présent.
+
+## La nouvelle recherche, en mots simples
+
+### Si l'IA se diffuse trop vite, les files d'attente pour se former s'allongent et davantage de gens cessent de travailler
+
+**Ce qu'elle explore.** Eduardo Levy Yeyati, économiste à Buenos Aires qui travaille aussi pour la Banque interaméricaine de développement, modélise une économie où l'IA finit par reprendre environ un tiers des tâches. Il garde ce point d'arrivée fixe et ne fait varier que la vitesse. Dans un premier scénario, il faut une quinzaine d'années pour passer des premiers utilisateurs à presque tout le monde. Dans l'autre, environ quatre ans et demi.
+
+**Pourquoi c'est important.** Quitter un emploi pour en retrouver un autre demande du temps et un coup de main : des cours, des formateurs, des conseils, parfois un déménagement. Dans le modèle, le nombre de places de formation suffit tout juste au scénario lent, soit environ un travailleur sur quarante chaque année. Quand les mêmes pertes tombent trois fois plus vite, la file d'attente s'allonge, se former prend plus de temps et patienter décourage. La part de ceux qui sortent définitivement du marché du travail, via une pension d'invalidité ou une retraite anticipée, grimpe alors d'environ une personne sur douze à environ une sur quatre.
+
+**Ce que cela change aux preuves.** Les calculs s'appuient sur de vraies données américaines : une enquête menée en 2024 auprès de travailleurs ayant perdu leur emploi et les dossiers d'un programme fédéral de formation. En revanche, la vitesse d'adoption de l'IA et le nombre de places disponibles reposent sur des hypothèses, pas sur des observations. D'après l'étude, aller vite n'en vaut la peine que si l'IA relève à terme la production par travailleur d'au moins 7 % environ, ou de 12 % si l'on ne regarde que les revenus marchands.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#levy-yeyati-2026-too-fast-to-adjust-ai-adoption-speed-and-finite-adjustment-capacity) · [Article](https://arxiv.org/abs/2611.38254)
+
+## Comment les pièces s'assemblent
+
+Cette lettre suit toujours deux forces contraires. L'IA peut aider une entreprise à produire davantage, ce qui crée du travail, ou à produire autant avec moins de bras, ce qui en supprime. L'étude du jour tient cette seconde force pour acquise et observe ce qui arrive à ceux qui perdent leur poste. Sa conclusion : le rythme du choc compte presque autant que son ampleur. Une vague qu'un pays absorberait en quinze ans peut laisser des traces durables si elle déferle en quatre.
+
+Nous n'en sommes pas là. Aux États-Unis, en Suède, au Royaume-Uni et en France, le principal mouvement observé touche les embauches de jeunes dans les métiers les plus ouverts à l'IA, qui reculent jusqu'à un quart par rapport aux autres métiers. Les entreprises recrutent moins de débutants plutôt que de licencier. L'emploi total, les heures travaillées et les revenus n'ont presque pas bougé. Dans certains métiers, l'ajustement s'est fait par le salaire, en baisse d'environ un vingtième. La file d'attente du modèle reste donc presque vide aujourd'hui.
+
+Ce que nous ignorons encore, c'est précisément ce que le modèle laisse ouvert : à quelle vitesse l'IA entrera dans les entreprises, et à quel point cela dépend de leur fonctionnement interne. Celles qui sont bien gérées et savent réorganiser le travail avancent plus vite. Le message de l'étude est simple : il faut ouvrir les places de formation avant que la vague n'arrive, pas après.
+
+## Une idée expliquée : pourquoi le premier barreau de l'échelle disparaît le premier
+
+Prenez un service hospitalier. Les internes passent de longues nuits à rédiger des comptes rendus, vérifier des analyses et remplir des formulaires. C'est à travers ces corvées qu'ils apprennent à repérer le patient dont l'état décroche. Imaginez maintenant qu'un logiciel rédige les comptes rendus et signale les résultats anormaux. On a toujours besoin des médecins expérimentés pour trancher les cas délicats. Mais le travail routinier des internes a fondu, et avec lui une bonne raison d'en recruter autant.
+
+Les études menées sur de vraies entreprises racontent la même histoire. Aux États-Unis, Seyed Mahdi Hosseini et Guy Lichtinger ont comparé des entreprises qui ont commencé à utiliser l'IA à des entreprises semblables qui ne l'ont pas fait. Environ un an et demi plus tard, les premières comptaient près d'un dixième de juniors en moins, sans baisse chez les seniors. En France, Antonin Bergeaud et ses coauteurs montrent que les embauches en CDI de jeunes d'une vingtaine d'années ont chuté de plus d'un quart dans le cinquième des métiers les plus ouverts à l'IA, contre moins d'un dixième dans le cinquième le moins ouvert.
+
+Le travail des débutants part en premier parce qu'il est le plus facile à découper étape par étape. Si vous êtes étudiant, visez des postes qui exercent le jugement, pas seulement l'exécution. Si vous débutez, réclamez les dossiers compliqués. Et si vous recrutez, gardez ceci en tête : les juniors que vous n'embauchez pas aujourd'hui sont les seniors qui vous manqueront dans dix ans.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre additionne des études portant sur l'emploi, les embauches ou les salaires : l'orange indique moins d'emplois, moins d'embauches ou des salaires en baisse ; le gris, aucun effet mesurable ; le bleu, une hausse. Les expériences qui chronomètrent la vitesse d'exécution trouvent surtout des gains, les travaux sur les embauches relèvent des baisses, et ceux sur l'emploi total ne voient encore rien bouger. L'article du jour repose sur un modèle théorique et ne compte pas de vrais emplois : il n'ajoute donc aucune barre au graphique. Il montre en revanche ce que les barres grises pourraient devenir si l'IA se diffusait beaucoup plus vite qu'aujourd'hui.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

@@ -1,0 +1,31 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+Une nouvelle étude sur l'IA et le travail, vérifiée sur son texte intégral.
+
+Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity"
+Universidad Torcuato Di Tella et Banque interaméricaine de développement, prépublication arXiv, 27 novembre 2026. Article. Modèle calibré de suppressions d'emplois, d'une file d'attente de reconversion à capacité limitée et de sorties de la population active ; théorie, pas un dispositif causal.
+
+Ce que l'étude trouve. La vitesse d'adoption suffit à tripler la part des travailleurs évincés qui quittent la population active. Levy Yeyati (2026) fixe à 35% la part des tâches finalement automatisées, puis compare une transition qui met 14.6 ans contre 4.4 ans pour aller de 10 à 90% de cette cible. Si l'économie ne peut reconvertir que 2.625% de la population active par an, les sorties définitives d'activité grimpent de 8.0% à 26.0% des travailleurs déplacés. Pour ne pas dégrader le bien-être, l'adoption rapide doit alors hausser la productivité à terme de 7.2%, et de 12.0% pour la seule production marchande. Le modèle est calibré sur le Displaced Worker Supplement américain de janvier 2024 et sur les données de formation WIOA.
+
+Pourquoi c'est important. Ce papier alimente la section « Pourquoi ces régularités : la théorie » : le coût des pertes d'emplois dépend du rythme de l'adoption autant que de son ampleur. L'auteur prolonge le cadre de Beraja et Zorzi (2025) en y ajoutant un engorgement de la formation et des retraits d'activité, calibrés sur Hyman et al. (2025). Comme l'ajustement passe jusqu'ici par le ralentissement des embauches plutôt que par les licenciements (Tucker 2026), cette file d'attente reste théorique.
+
+Limite. La capacité de reconversion repose sur des scénarios fixés à l'avance plutôt que sur une estimation directe. De plus, le gain de productivité requis pour préserver le bien-être va de 3.8% à 9.9% lorsque la part des tâches automatisées passe de 25% à 45%.
+
+https://arxiv.org/abs/2611.38254
+https://ajoly35.github.io/gen-ai-living-review/fr/latest/#levy-yeyati-2026-too-fast-to-adjust-ai-adoption-speed-and-finite-adjustment-capacity
+
+——————————————————————————————
+
+IDÉES PRINCIPALES
+- De grands gains sur les tâches, aucun encore dans les agrégats. Dans les expériences de terrain, l'IA générative accroît la production sur des tâches étroites de 14 à 34%, surtout pour les travailleurs qui étaient les moins productifs auparavant. Dans les registres nordiques, l'emploi total, les heures et les revenus sont inchangés jusqu'ici.
+- L'ajustement passe par l'entrée, pas par les licenciements. Les embauches de jeunes dans les professions les plus exposées ont baissé aux États-Unis, en Suède, au Royaume-Uni et en France, jusqu'à un quart par rapport aux professions moins exposées, et les fins de contrat ont baissé aussi : les entreprises cessent d'embaucher des juniors plutôt que de licencier des salariés. Les embauches sont un petit flux, de sorte que le stock d'emplois évolue lentement et que les totaux paraissent stables.
+- Les professions exposées s'ajustent aussi par la rémunération. Les salaires des professions les plus exposées ont baissé d'environ 5% en 2026 sans changement des effectifs, et cela explique près d'un tiers de la baisse de la prime salariale des diplômés du supérieur.
+- Les résultats au niveau des entreprises divergent. Certaines entreprises adoptantes réduisent l'emploi junior d'environ 9% tandis que l'emploi senior est inchangé ; d'autres, surtout celles qui dépensent le plus en IA, ont crû et embauché davantage d'entrants. Qui compte comme entreprise adoptante explique une grande partie de l'écart, et savoir si la substitution ou l'échelle l'emporte est la grande question ouverte.
+- Les juniors perdent parce que leurs tâches sont les plus codifiables. L'IA accroît le plus la production des novices, mais l'embauche dépend de la demande pour la production de l'entreprise, pas de la production par travailleur. Si l'IA accomplit le travail routinier sur lequel les juniors se formaient, les entreprises ont moins de raisons de les embaucher et de les former.
+- L'organisation décide de la direction. La qualité du management, le coût de la réorganisation et la flexibilité du droit du travail déterminent la profondeur de l'adoption par les entreprises. Jusqu'ici, l'IA fait surtout gagner du temps au sein des emplois existants et fait descendre le savoir dans la hiérarchie ; de nouvelles tâches n'apparaissent que là où les employeurs se réorganisent.
+- Ce qui reste inconnu. La force de la réaction de la demande à une production moins chère, la part de la baisse de l'entrée qui revient à l'IA plutôt qu'au télétravail ou à un ralentissement amorcé en 2022, où s'arrête la baisse de l'entrée à mesure que les modèles s'améliorent, et qui capte les gains.
+
+Lire la revue complète: https://ajoly35.github.io/gen-ai-living-review/fr/
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.
