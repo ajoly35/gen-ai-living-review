@@ -121,6 +121,18 @@ ul.recent { list-style: none; padding: 0; } ul.recent li { margin: .5rem 0; }
 .recent-note { font-size: .85rem; color: var(--muted); }
 ul.emails { list-style: none; padding: 0; font-family: Inter, system-ui, sans-serif; font-size: .92rem; } ul.emails li { margin: .4rem 0; }
 
+/* Six topic boxes at the top of the home page (_includes/topic-boxes.html) and the threads on the topic pages */
+.thread-boxes { display: grid; grid-template-columns: 1fr; gap: .75rem; margin: 0 0 1.75rem; }
+@media (min-width: 40rem) { .thread-boxes { grid-template-columns: repeat(3, 1fr); } }
+.thread-box { display: flex; flex-direction: column; gap: .3rem; background: var(--panel); border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent); border-radius: 6px; padding: .85rem 1rem .8rem; text-decoration: none; color: var(--text); }
+.thread-box:hover { border-color: var(--accent); }
+.thread-box:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.thread-box-title { font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 1rem; line-height: 1.3; color: var(--accent); }
+.thread-box:hover .thread-box-title { text-decoration: underline; text-underline-offset: 2px; }
+.thread-box-text { font-size: .88rem; line-height: 1.4; }
+.thread-box-meta { font-family: Inter, system-ui, sans-serif; font-size: .76rem; color: var(--muted); margin-top: auto; padding-top: .35rem; }
+
 /* Research vitals */
 .vitals-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .75rem; margin: 1rem 0 1.5rem; }
 .vital { background: var(--panel); border-radius: 6px; padding: .8rem .9rem; }

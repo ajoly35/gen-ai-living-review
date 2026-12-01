@@ -13,7 +13,9 @@ permalink: /productivity/
 A reader's page for the productivity chapter: the terms the chapter uses and the recent papers on whether AI is moving them. Everything on this page is built from trackers of publicly available data and published papers. Sign up below for new papers on productivity.
 {:.lead}
 
-<p class="cta-row"><a class="btn btn-primary" href="#signup">Get new productivity papers by email</a> <a class="btn btn-secondary" href="{{ '/vitals/' | relative_url }}">Direction of the field</a></p>
+<p class="cta-row"><a class="btn btn-primary" href="#signup">Get new productivity papers by email</a> <a class="btn btn-secondary" href="#thread">The thread</a> <a class="btn btn-secondary" href="{{ '/vitals/' | relative_url }}">Direction of the field</a></p>
+
+{% include topic-thread.md topic="productivity" lang="en" %}
 
 ## The terms, as the chapter uses them
 
@@ -46,13 +48,5 @@ For generative AI, the first results are mixed. Adopters hire fewer juniors, wit
 {% endfor %}
 
 
-
-## Added recently on this topic
-
-{% assign pr = site.data.recent.productivity %}
-<ul class="recent">
-{% for e in pr %}<li><a href="{{ '/#' | append: e.anchor | relative_url }}">{{ e.title }}</a> <span class="recent-note">{{ e.note }}</span></li>
-{% endfor %}
-</ul>
 
 {% include signup.html topic="productivity" %}

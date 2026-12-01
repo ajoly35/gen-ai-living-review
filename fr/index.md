@@ -13,6 +13,8 @@ permalink: /fr/
 Ce que l'IA générative a fait jusqu'ici à l'emploi, aux embauches, aux heures et aux salaires, dispositif de recherche par dispositif, avec les écarts par expérience et par âge. Un nouvel article paraît dans l'encadré ci-dessous chaque matin ; la page des [articles récents]({{ '/fr/latest/' | relative_url }}) garde les vingt derniers, et la page [où va la recherche]({{ '/fr/vitals/' | relative_url }}) le montre en graphiques.
 {:.lead}
 
+{% include topic-boxes.html lang="fr" %}
+
 {% include fr/main-ideas.md %}
 
 {% include last-update.html lang="fr" %}

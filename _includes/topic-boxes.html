@@ -1,0 +1,25 @@
+{%- comment -%}
+The six topic boxes at the top of the home page. Usage: include topic-boxes.html lang="en"
+Titles, one-line descriptions and links: _data/topics.yml. Counts and dates: _data/threads.yml,
+written by scripts/build_threads.py from the topics comments in _includes/latest.md.
+{%- endcomment -%}
+{%- assign l = include.lang | default: "en" -%}
+<nav class="thread-boxes" aria-label="{% if l == 'fr' %}Les six fils thématiques{% else %}The six topic threads{% endif %}">
+{%- for tp in site.data.topics -%}
+{%- assign th = site.data.threads[tp.slug] -%}
+{%- assign href = tp.url -%}{%- if l == "fr" -%}{%- assign href = tp.url_fr -%}{%- endif %}
+<a class="thread-box" href="{{ href | relative_url }}"{% if l == "fr" and tp.fr_page == false %} hreflang="en"{% endif %}>
+<span class="thread-box-title">{{ tp.title[l] }}</span>
+<span class="thread-box-text">{{ tp.text[l] }}</span>
+<span class="thread-box-meta">
+{%- if th and th.count > 0 -%}
+{%- if l == "fr" -%}{{ th.count }} {% if th.count == 1 %}entrée{% else %}entrées{% endif %} · mis à jour le {{ th.updated_fr }}{% if tp.fr_page == false %} · page en anglais{% endif %}
+{%- else -%}{{ th.count }} {% if th.count == 1 %}entry{% else %}entries{% endif %} · updated {{ th.updated_en }}
+{%- endif -%}
+{%- else -%}
+{%- if l == "fr" -%}Pas encore d'entrée{% if tp.fr_page == false %} · page en anglais{% endif %}{%- else -%}No entries yet{%- endif -%}
+{%- endif -%}
+</span>
+</a>
+{%- endfor %}
+</nav>

@@ -12,9 +12,7 @@ permalink: /fr/policy/
 Ce qui est fait, et ce qui pourrait l'être, face aux effets de l'IA sur l'emploi : orientation des élèves et des étudiants, soutien aux jeunes sans emploi, formation, embauche. Chaque brief s'ouvre sur les chiffres officiels du chômage en France, au Royaume-Uni et aux États-Unis, et sur deux indicateurs de l'IA au travail. Écrit par un assistant IA à partir de sources officielles lues le jour même, sans relecture avant publication. [Le recevoir par courriel]({{ '/fr/subscribe/' | relative_url }}).
 {:.lead}
 
-## Les chiffres du jour
-
-{% include employment-table-fr.md %}
+{% include topic-thread.md topic="policy" lang="fr" %}
 
 ## Tous les briefs
 

@@ -13,7 +13,9 @@ permalink: /employment/
 What generative AI has done so far to employment, hiring, hours and wages, from the causal studies since 2023, with heterogeneity by experience and age. This page sums up the review's findings on the topic and lets you sign up for new papers on it.
 {:.lead}
 
-<p class="cta-row"><a class="btn btn-primary" href="#signup">Get new employment papers by email</a> <a class="btn btn-secondary" href="{{ '/#applied-micro-evidence' | relative_url }}">Read the review</a></p>
+<p class="cta-row"><a class="btn btn-primary" href="#signup">Get new employment papers by email</a> <a class="btn btn-secondary" href="#thread">The thread</a> <a class="btn btn-secondary" href="{{ '/#applied-micro-evidence' | relative_url }}">Read the review</a></p>
+
+{% include topic-thread.md topic="labour" lang="en" %}
 
 ## What the review finds
 
@@ -25,13 +27,5 @@ What generative AI has done so far to employment, hiring, hours and wages, from 
 The one-line summary, with each parameter's status, is in [Main patterns]({{ '/#main-patterns' | relative_url }}).
 
 
-
-## Added recently on this topic
-
-{% assign emp = site.data.recent.employment %}
-<ul class="recent">
-{% for e in emp %}<li><a href="{{ '/#' | append: e.anchor | relative_url }}">{{ e.title }}</a> <span class="recent-note">{{ e.note }}</span></li>
-{% endfor %}
-</ul>
 
 {% include signup.html topic="employment" %}

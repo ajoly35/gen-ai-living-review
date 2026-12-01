@@ -12,9 +12,7 @@ permalink: /policy/
 What is being done, and what could be done, about the effects of AI on jobs: guidance for pupils and students, support for young people out of work, training, hiring. Each brief opens with the official unemployment figures for France, the United Kingdom and the United States, and two trackers of AI at work. Written by an AI assistant from official sources read that day, not reviewed before it appears. [Get it by email]({{ '/subscribe/' | relative_url }}).
 {:.lead}
 
-## The numbers today
-
-{% include employment-table-en.md %}
+{% include topic-thread.md topic="policy" lang="en" %}
 
 ## All policy briefs
 

@@ -13,7 +13,9 @@ permalink: /growth/
 How AI could change the level and growth rate of output: the aggregation of measured task gains, the growth models in which AI automates goods and then ideas, and what GDP misses. This page sums up the companion growth review and lets you sign up for new papers on the topic.
 {:.lead}
 
-<p class="cta-row"><a class="btn btn-primary" href="#signup">Get new growth papers by email</a> <a class="btn btn-secondary" href="{{ '/#latest-research' | relative_url }}">Latest research</a></p>
+<p class="cta-row"><a class="btn btn-primary" href="#signup">Get new growth papers by email</a> <a class="btn btn-secondary" href="#thread">The thread</a> <a class="btn btn-secondary" href="{{ '/#latest-research' | relative_url }}">Latest research</a></p>
+
+{% include topic-thread.md topic="growth" lang="en" %}
 
 ## What the growth review finds
 
@@ -25,13 +27,5 @@ How AI could change the level and growth rate of output: the aggregation of meas
 The growth review is a companion to the employment review and is referenced from the [Latest research]({{ '/#latest-research' | relative_url }}) entries marked "companion review".
 
 
-
-## Added recently on this topic
-
-{% assign gr = site.data.recent.growth %}
-<ul class="recent">
-{% for e in gr %}<li><a href="{{ '/#' | append: e.anchor | relative_url }}">{{ e.title }}</a> <span class="recent-note">{{ e.note }}</span></li>
-{% endfor %}
-</ul>
 
 {% include signup.html topic="growth" %}

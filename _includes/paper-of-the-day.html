@@ -1,7 +1,8 @@
 {%- comment -%}
 Paper of the day: the newest entry of _includes/latest.md (or fr/latest.md) that is a paper, not a news item.
 Parameters: include.lang (en|fr). A paper entry has a quoted title in its heading and a [Paper]( or [Report]( link;
-entries whose provenance line says News report / News analysis, or that carry <!-- kind: news -->, are skipped.
+entries whose provenance line says News report / News analysis, or that carry <!-- kind: news --> or
+<!-- kind: practitioner --> (consultancy articles, essays, posts), are skipped.
 The routine may force the choice with <!-- kind: paper --> or <!-- kind: news --> right under a heading.
 {%- endcomment -%}
 {%- assign l = include.lang | default: "en" -%}
@@ -15,7 +16,7 @@ The routine may force the choice with <!-- kind: paper --> or <!-- kind: news --
   {%- if potd == "" -%}
     {%- assign is_paper = false -%}
     {%- if head contains "kind: paper" -%}{%- assign is_paper = true -%}
-    {%- elsif head contains "kind: news" -%}{%- assign is_paper = false -%}
+    {%- elsif head contains "kind: news" or head contains "kind: practitioner" -%}{%- assign is_paper = false -%}
     {%- elsif head contains "News report" or head contains "News analysis" or head contains "Article de presse" or head contains "Analyse journalistique" or head contains "Reportage" -%}{%- assign is_paper = false -%}
     {%- elsif head contains "[Paper](" or head contains "[Report](" or head contains "[Article](" or head contains "[Rapport](" -%}{%- assign is_paper = true -%}
     {%- endif -%}

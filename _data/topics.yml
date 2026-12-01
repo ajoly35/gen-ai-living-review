@@ -1,0 +1,63 @@
+# The six topics of the tracker: the boxes on the home page (_includes/topic-boxes.html) and the topic pages.
+# slug: used in the topics comment of each entry (_includes/latest.md) and by scripts/build_threads.py.
+# url_fr: the French page if there is one, else the English page with fr_page: false (the box then says so).
+- slug: growth
+  url: /growth/
+  url_fr: /growth/
+  fr_page: false
+  title:
+    en: "AI and growth"
+    fr: "IA et croissance"
+  text:
+    en: "Output and growth: growth models, the AI investment cycle, and who captures the gains."
+    fr: "Production et croissance : modèles de croissance, cycle d'investissement dans l'IA, partage des gains."
+- slug: productivity
+  url: /productivity/
+  url_fr: /productivity/
+  fr_page: false
+  title:
+    en: "AI and productivity"
+    fr: "IA et productivité"
+  text:
+    en: "Measured productivity, from firm studies to the national accounts."
+    fr: "La productivité mesurée, des études d'entreprises aux comptes nationaux."
+- slug: labour
+  url: /employment/
+  url_fr: /employment/
+  fr_page: false
+  title:
+    en: "AI and labour markets"
+    fr: "IA et marché du travail"
+  text:
+    en: "Employment, hiring, wages and worker flows, with the effects on young entrants."
+    fr: "Emploi, embauches, salaires et mobilités, avec les effets sur les jeunes entrants."
+- slug: reorganisation
+  url: /reorganisation/
+  url_fr: /fr/reorganisation/
+  fr_page: true
+  title:
+    en: "AI and reorganisation of work"
+    fr: "IA et réorganisation du travail"
+  text:
+    en: "How firms and teams reorganise around AI: management, coordination, hierarchy, adoption inside the firm."
+    fr: "Comment les entreprises et les équipes se réorganisent autour de l'IA : management, coordination, hiérarchie, adoption dans l'entreprise."
+- slug: tasks
+  url: /tasks/
+  url_fr: /fr/tasks/
+  fr_page: true
+  title:
+    en: "AI and tasks at work"
+    fr: "IA et tâches au travail"
+  text:
+    en: "What workers do with AI within their tasks: time use, checking its output, task-level gains and exposure."
+    fr: "Ce que les travailleurs font de l'IA dans leurs tâches : temps passé, vérification de ses résultats, gains et exposition par tâche."
+- slug: policy
+  url: /policy/
+  url_fr: /fr/policy/
+  fr_page: true
+  title:
+    en: "Policy responses"
+    fr: "Réponses des politiques publiques"
+  text:
+    en: "What governments do about AI and work: training, hiring, guidance, taxation."
+    fr: "Ce que font les pouvoirs publics face à l'IA et au travail : formation, embauche, orientation, fiscalité."

@@ -2,6 +2,7 @@ New papers on AI and labour markets and AI and growth, newest first, each placed
 
 ### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity"
 <!-- kind: paper -->
+<!-- topics: labour, policy -->
 
 Universidad Torcuato Di Tella and Inter-American Development Bank, arXiv preprint, 27 November 2026. [Paper](https://arxiv.org/abs/2611.38254). Calibrated model of displacement, a retraining queue of limited capacity and exit from the labour force; theory, not a causal design.
 
@@ -18,6 +19,7 @@ How it fits the evidence: There are no mass layoffs yet. The model says that if 
 
 ### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence"
 <!-- kind: paper -->
+<!-- topics: growth, productivity, labour -->
 
 Federal Reserve Board, Finance and Economics Discussion Series 2026-074, 12 November 2026. [Paper](https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm). Staff review of investment, adoption, price, labour and productivity data; descriptive synthesis, reported as context.
 
@@ -34,6 +36,7 @@ How it fits the evidence: It agrees that effects so far fall on young workers in
 
 ### Chin et al. (2026), "The Rebundling of Freelance Work in the AI Age"
 <!-- kind: paper -->
+<!-- topics: labour, tasks -->
 
 OpenAI and Upwork research report, arXiv preprint (econ.GN), 10 November 2026. [Paper](https://arxiv.org/abs/2611.14708). Compares ChatGPT conversations with Upwork job postings, 2023 to 2026; descriptive, outside the review's causal evidence standard; reported as context.
 
@@ -50,6 +53,7 @@ How it fits the evidence: It agrees that freelance writing lost demand, and adds
 
 ### Imas, Koh and Legg (2026), "Organizing Intelligence"
 <!-- kind: paper -->
+<!-- topics: reorganisation, labour -->
 
 Google DeepMind, arXiv preprint (econ.TH), 31 October 2026. [Paper](https://arxiv.org/abs/2611.05417). Equilibrium model in which human and AI agents sort into competing firms, with a numerical example; theory, not a causal design.
 
@@ -66,6 +70,7 @@ How it fits the evidence: It matches today's leaner startups, flatter hierarchie
 
 ### Naudé, Neves Sequeira and Almeida (2026), "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth"
 <!-- kind: paper -->
+<!-- topics: growth -->
 
 IZA Discussion Paper 19110, November 2026. [Paper](https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth). Semi-endogenous growth model of AI in research, calibrated to US automation shares, four scenarios; theory, not a causal design.
 
@@ -82,6 +87,7 @@ How it fits the evidence: It agrees that tasks people still do hold growth back,
 
 ### Wilmers, Massenkoff and McCrory (2026), "Working with AI"
 <!-- kind: paper -->
+<!-- topics: reorganisation, labour -->
 
 Anthropic Economics research report, 23 November 2026. [Report](https://www.anthropic.com/research/working-with-ai). Interviews at 58 US enterprise customers of Anthropic, coded by an AI model. Descriptive qualitative study, outside the review's causal evidence standard; reported as context.
 
@@ -98,6 +104,7 @@ How it fits the evidence: It matches the pattern of fewer new hires without layo
 
 ### Rost and Stephany (2026), "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk"
 <!-- kind: paper -->
+<!-- topics: labour, tasks -->
 
 ZEW Mannheim and Oxford Internet Institute, arXiv preprint, 25 November 2026. [Paper](https://arxiv.org/abs/2611.34099). Pre-registered survey experiment with managers of 1,435 German firms; outcomes are stated choices, not realised hiring.
 
@@ -114,6 +121,7 @@ How it fits the evidence: It supports the view that juniors lose because their t
 
 ### Bastani et al. (2026), "AI, Automation, and Fiscal Pressure"
 <!-- kind: paper -->
+<!-- topics: growth, policy -->
 
 Uppsala University and IFAU, arXiv preprint, 25 November 2026. [Paper](https://arxiv.org/abs/2611.34234). Two-sector task-based general equilibrium model with tax-funded public services, calibrated to 2023 accounts and tax data for the EU-27 and each member state; theory and calibration.
 
@@ -130,6 +138,7 @@ How it fits the evidence: It adds a public finance channel to the debate on who 
 
 ### Levy Yeyati (2026), "Burning the Bridge: Agentification and Domestic Value Added"
 <!-- kind: paper -->
+<!-- topics: growth -->
 
 Universidad Torcuato Di Tella and Inter-American Development Bank, arXiv preprint, 23 November 2026. [Paper](https://arxiv.org/abs/2611.31518). Small open economy model of firms importing foreign AI agents, with scenario maps calibrated to 2014 Brazilian and Mexican accounts; theory, not a causal design.
 
@@ -146,6 +155,7 @@ How it fits the evidence: It warns that productivity gains at adopting firms nee
 
 ### Raymond and Dillon (2026), "AI-Assisted Programming and Labor Demand"
 <!-- kind: paper -->
+<!-- topics: labour -->
 
 MIT and Microsoft Research, arXiv preprint, 23 November 2026. [Paper](https://arxiv.org/abs/2611.31083). Staggered difference in differences, with pre-scheduled GitHub contract reviews instrumenting Copilot adoption; 5,414 multinational firms, January 2021 to June 2025.
 
@@ -162,6 +172,7 @@ How it fits the evidence: It confirms, with a cleaner comparison than before, th
 
 ### Jones and Tonetti (2026), "Past Automation and Future AI: How Weak Links Tame the Growth Explosion"
 <!-- kind: paper -->
+<!-- topics: growth, productivity -->
 
 Stanford GSB, NBER Working Paper 36050, November 2026. [Paper](https://www.nber.org/papers/w36050). Task-based growth accounting for the US since 1950 and a calibrated model of endogenous automation; theory and measurement, not a causal design.
 
@@ -178,6 +189,7 @@ How it fits the evidence: Growth does speed up, but slowly: tasks people still d
 
 ### Fernández-Villaverde (2026), "Saving for the Machines"
 <!-- kind: paper -->
+<!-- topics: growth -->
 
 University of Pennsylvania, PIER Working Paper 26-018 (20 October 2026); NBER Working Paper 35964, November 2026. [Paper](https://www.nber.org/papers/w35964). Calibrated task-based growth model of the US with optimal saving; theory, not a causal design.
 
@@ -194,6 +206,7 @@ How it fits the evidence: Slow growth in other models may come from too little s
 
 ### Mohnen and Gans (2026), "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2"
 <!-- kind: paper -->
+<!-- topics: growth -->
 
 Ottawa and Toronto, NBER Working Paper 36045, November 2026. [Paper](https://www.nber.org/papers/w36045). Difference in differences with a continuous treatment: each protein's AlphaFold2 prediction confidence, before and after the July 2021 release; 530,471 proteins, 2017 to 2025.
 
@@ -210,6 +223,7 @@ How it fits the evidence: As with jobs, AI replaces the first step: fewer first 
 
 ### Borri et al. (2026), "The Rise of Agents and the Labor Market"
 <!-- kind: paper -->
+<!-- topics: labour -->
 
 Luiss, Dallas Fed, Rochester and Yale, arXiv preprint, 20 November 2026. [Paper](https://arxiv.org/abs/2611.27210). Stock-market exposure to AI agent use and job postings of 1,784 listed US firms; event study around Claude Code 2.0 (September 2025).
 
@@ -226,6 +240,7 @@ How it fits the evidence: It carries the finding of fewer first jobs, not layoff
 
 ### Van Nieuwerburgh and Su (2026), "Clouds of Credit: Mapping the Financial Web Behind AI Compute"
 <!-- kind: paper -->
+<!-- topics: growth -->
 
 Columbia Business School, NBER Working Paper 36032, November 2026. [Paper](https://www.nber.org/papers/w36032). Network model of NVIDIA, six hyperscalers, two AI labs, two neoclouds and data-centre landlords, calibrated to their claims at 30 June 2026; theory, not a causal design.
 
@@ -242,6 +257,7 @@ How it fits the evidence: It adds the money side to growth forecasts: firms may 
 
 ### Bekkerman et al. (2026), "Large Language Models Have Not Yet Transformed Science"
 <!-- kind: paper -->
+<!-- topics: growth -->
 
 New Jersey Institute of Technology, arXiv preprint, 17 November 2026. [Paper](https://arxiv.org/abs/2611.22975). Trend breaks at 2022 in 2.5 million papers, 2015 to 2025; descriptive, outside the review's causal evidence standard; context for AI and growth.
 
@@ -258,6 +274,7 @@ How it fits the evidence: As with jobs, the big picture barely moves: some words
 
 ### Ahn and Carollo (2026), "Artificial Intelligence and Labor Market Reallocation"
 <!-- kind: paper -->
+<!-- topics: labour -->
 
 Federal Reserve Board staff paper dated 16 July 2026, posted by the San Francisco Fed on 17 November 2026. [Paper](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/). US worker flows by AI exposure and adoption, before and after late 2022; group comparisons, not a causal design.
 
@@ -274,6 +291,7 @@ How it fits the evidence: It confirms AI works through fewer hires, not more fir
 
 ### Chow et al. (2026), "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues"
 <!-- kind: paper -->
+<!-- topics: tasks, reorganisation -->
 
 NYU, Illinois and Carnegie Mellon, arXiv preprint, 18 November 2026. [Paper](https://arxiv.org/abs/2611.25269). Randomised vignette experiment on 248 US knowledge workers; outcomes are stated intentions, not observed behaviour.
 
@@ -290,6 +308,7 @@ How it fits the evidence: A one-firm study found AI users met more colleagues; t
 
 ### Dueñas and Mandel (2026), "Structural economic change under the digital transformation"
 <!-- kind: paper -->
+<!-- topics: growth, labour -->
 
 Sant'Anna Pisa and Paris School of Economics, arXiv preprint, 19 November 2026. [Paper](https://arxiv.org/abs/2611.26338). Agent-based model of 163 industries in 49 economies, calibrated to 2022 input-output data; simulation, not a causal design.
 
@@ -306,6 +325,7 @@ How it fits the evidence: It finds output gains of a few per cent and modest but
 
 ### Zhang, Esposito and Yang (2026), "AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services"
 <!-- kind: paper -->
+<!-- topics: reorganisation, labour -->
 
 micro1 (an AI data and benchmark firm) and Northeastern University, working paper on arXiv, 17 November 2026. [Paper](https://arxiv.org/abs/2611.23354). Difference in differences across 89 federal court districts, civil cases against prisoner petitions; law-firm and employment evidence is descriptive.
 

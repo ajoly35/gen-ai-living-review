@@ -3,6 +3,16 @@
 # The LIFT paragraphs are the text published before 16 November 2026, unchanged.
 # us_values / lift_values are the figures printed if the live read fails; the page replaces them on load.
 
+# Topic pages (growth, productivity, employment, reorganisation, tasks, policy) show only the trackers whose list
+# below names the page's topic: {% include trackers.md lang="en" topic="labour" %}. Without a topic (home page)
+# the section is printed as before. Slugs: growth, productivity, labour, reorganisation, tasks, policy.
+topics:
+  use_at_work: [productivity, labour, reorganisation, tasks]   # GenAI Adoption Tracker, United States
+  job_postings: [labour, reorganisation]                       # LIFT, AI skills in French job postings and firms posting them
+  unemployment: [labour, policy]                               # INSEE, ONS, BLS table (_includes/employment-table-*.md)
+  science_patents: [growth]                                    # LIFT, AI in science and patents (link)
+  long_run_productivity: [growth, productivity]                # LIFT, Long Term Productivity Database (link)
+
 en:
   intro: "Two of the review's findings can be followed as they unfold."
   h_us: "Use at work: United States"
@@ -56,6 +66,12 @@ en:
   lift_embed_note: "Embedded from LIFT. <a href=\"https://heclift.github.io/website/en/ai-trackers/diffusion-emploi/index.html\">Open the tracker in its own page</a> for the sector, firm size, occupation, skills and map tabs, each with a CSV download."
   lift_other: "For the growth side of the review, LIFT also keeps an [AI diffusion in science and patents tracker](https://heclift.github.io/website/en/ai-trackers/diffusion-science/index.html) (European Patent Office patents citing AI research and AI publications, from REGPAT, OpenAlex and patCit, updated yearly) and a [long run productivity tracker](https://heclift.github.io/website/en/innovation-data/productivite/index.html) (GDP per head, hourly productivity and total factor productivity for 24 economies since 1890, from the Bergeaud, Cette and Lecat Long Term Productivity Database, version 2.7). The productivity series stop in 2024, before any effect of generative AI could appear."
   lift_sources: "Sources: LIFT, [AI diffusion (jobs) tracker](https://heclift.github.io/website/en/ai-trackers/diffusion-emploi/index.html), developed by Paul Delbouve (Collège de France, PSE, DGE) and Antonin Bergeaud (HEC Paris, LSE, CEPR), data updated quarterly; Aghion, Philippe, Antonin Bergeaud, Simon Bunel and Paul Delbouve. 2025. \"Diffusion de l'Intelligence Artificielle en France.\" LIFT Working Paper 2025-01, 10 July, forthcoming in *Économie et Statistique / Economics and Statistics*. [Link](https://heclift.github.io/website/pubs/ai-tracker/)."
+  # Topic pages only (the home page prints lift_other instead)
+  h_unemp: "The numbers today: unemployment in France, the United Kingdom and the United States"
+  h_science: "AI in science and patents"
+  science_para: "LIFT keeps an [AI diffusion in science and patents tracker](https://heclift.github.io/website/en/ai-trackers/diffusion-science/index.html): European Patent Office patents citing AI research and AI publications, from REGPAT, OpenAlex and patCit, updated yearly."
+  h_ltp: "Long run productivity"
+  ltp_para: "LIFT keeps a [long run productivity tracker](https://heclift.github.io/website/en/innovation-data/productivite/index.html): GDP per head, hourly productivity and total factor productivity for 24 economies since 1890, from the Bergeaud, Cette and Lecat Long Term Productivity Database, version 2.7. The productivity series stop in 2024, before any effect of generative AI could appear."
 
 fr:
   intro: "Deux des résultats de la revue peuvent être suivis au fil de l'eau."
@@ -110,3 +126,9 @@ fr:
   lift_embed_note: "Intégré depuis LIFT. <a href=\"https://heclift.github.io/website/en/ai-trackers/diffusion-emploi/index.html\">Ouvrir le tracker dans sa propre page</a> pour les onglets secteur, taille d'entreprise, profession, compétences et carte, chacun avec un téléchargement CSV."
   lift_other: "Pour le volet croissance de la revue, LIFT tient aussi un [tracker de la diffusion de l'IA dans la science et les brevets](https://heclift.github.io/website/en/ai-trackers/diffusion-science/index.html) (brevets de l'Office européen des brevets citant la recherche en IA et publications en IA, à partir de REGPAT, OpenAlex et patCit, mis à jour chaque année) et un [tracker de la productivité de long terme](https://heclift.github.io/website/en/innovation-data/productivite/index.html) (PIB par habitant, productivité horaire et productivité globale des facteurs pour 24 économies depuis 1890, à partir de la Long Term Productivity Database de Bergeaud, Cette et Lecat, version 2.7). Les séries de productivité s'arrêtent en 2024, avant qu'un quelconque effet de l'IA générative ait pu apparaître."
   lift_sources: "Sources : LIFT, [tracker de la diffusion de l'IA (emploi)](https://heclift.github.io/website/en/ai-trackers/diffusion-emploi/index.html), développé par Paul Delbouve (Collège de France, PSE, DGE) et Antonin Bergeaud (HEC Paris, LSE, CEPR), données mises à jour chaque trimestre ; Aghion, Philippe, Antonin Bergeaud, Simon Bunel et Paul Delbouve. 2025. \"Diffusion de l'Intelligence Artificielle en France.\" LIFT Working Paper 2025-01, 10 juillet, à paraître dans *Économie et Statistique / Economics and Statistics*. [Lien](https://heclift.github.io/website/pubs/ai-tracker/)."
+  # Pages thématiques seulement (la page d'accueil affiche lift_other)
+  h_unemp: "Les chiffres du jour : le chômage en France, au Royaume-Uni et aux États-Unis"
+  h_science: "L'IA dans la science et les brevets"
+  science_para: "LIFT tient un [tracker de la diffusion de l'IA dans la science et les brevets](https://heclift.github.io/website/en/ai-trackers/diffusion-science/index.html) : brevets de l'Office européen des brevets citant la recherche en IA et publications en IA, à partir de REGPAT, OpenAlex et patCit, mis à jour chaque année."
+  h_ltp: "Productivité de long terme"
+  ltp_para: "LIFT tient un [tracker de la productivité de long terme](https://heclift.github.io/website/en/innovation-data/productivite/index.html) : PIB par habitant, productivité horaire et productivité globale des facteurs pour 24 économies depuis 1890, à partir de la Long Term Productivity Database de Bergeaud, Cette et Lecat, version 2.7. Les séries de productivité s'arrêtent en 2024, avant qu'un quelconque effet de l'IA générative ait pu apparaître."

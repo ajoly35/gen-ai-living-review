@@ -1,0 +1,33 @@
+# Rebuilds the six topic threads (growth, productivity, labour, reorganisation, tasks, policy) after the Latest
+# research entries change. scripts/build_threads.py reads the "topics" comment under each entry heading in
+# _includes/latest.md and writes _includes/threads/ (English and French) and _data/threads.yml, which the home
+# page boxes and the topic pages read. Commits only when a thread file changed.
+#
+# Trigger: the end of "Email new papers" (.github/workflows/email.yml), which runs on every push that changes
+# _includes/latest.md. Running after it, not beside it, keeps this commit from racing with the email
+# workflow's own commit of emails/. The script is idempotent, so the extra runs (weekly digest, briefs) do nothing.
+name: Build topic threads
+on:
+  workflow_run:
+    workflows: ["Email new papers"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: threads
+jobs:
+  threads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }   # full history: the script dates each entry from the commit that added it
+      - run: python3 -I scripts/build_threads.py
+      - name: Commit if a thread changed
+        run: |
+          git config user.name "living-review-bot"; git config user.email "actions@users.noreply.github.com"
+          git add _includes/threads _data/threads.yml
+          if git diff --cached --quiet; then echo "threads unchanged"; exit 0; fi
+          git commit -m "Threads: $(date -u +%F)"
+          # another bot commit may land in between: replay ours on top and try again
+          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase origin main; done
+          exit 1
