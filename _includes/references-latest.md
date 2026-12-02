@@ -18,11 +18,11 @@ Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Ve
 
 Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the Age of AI*. Economic Commentary 2026-26. Federal Reserve Bank of Cleveland. [Link](https://doi.org/10.26509/frbc-ec-202626).
 
-Dueñas, Marco, and Antoine Mandel. 2026. *Structural Economic Change under the Digital Transformation*. arXiv:2611.26338. [Link](https://arxiv.org/abs/2611.26338).
-
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
 
 Fernández-Villaverde, Jesús. 2026. *Saving for the Machines*. Working Paper No. 35964. NBER; PIER Working Paper 26-018, University of Pennsylvania. [Link](https://www.nber.org/papers/w35964).
+
+Galor, Oded. 2026. *The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation*. Working Paper No. 36083. NBER. [Link](https://www.nber.org/papers/w36083).
 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
@@ -39,6 +39,8 @@ Levy Yeyati, Eduardo. 2026. *Burning the Bridge: Agentification and Domestic Val
 Levy Yeyati, Eduardo. 2026. *Too Fast to Adjust: AI Adoption Speed and Finite Adjustment Capacity*. arXiv:2611.38254. [Link](https://arxiv.org/abs/2611.38254).
 
 Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Stronger Artificial Intelligence Breakthroughs Hasten Their Own Exhaustion*. arXiv:2610.27296. [Link](https://arxiv.org/abs/2610.27296).
+
+Major, Mike. 2026. *Monitoring Early Effects of AI on the Labour Market*. Insight 2026-09. Reserve Bank of Australia, 9 November. [Link](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
 
@@ -61,5 +63,3 @@ Van Nieuwerburgh, Stijn, and Zijin Su. 2026. *Clouds of Credit: Mapping the Fina
 Wilmers, Nathan, Maxim Massenkoff, and Peter McCrory. 2026. *Working with AI*. Research report. Anthropic, 23 November. [Link](https://www.anthropic.com/research/working-with-ai).
 
 Yang, Longqi, David Holtz, Sonia Jaffe, Siddharth Suri, Shilpi Sinha, Jeffrey Weston, Connor Joyce, Neha Shah, Kevin Sherman, Brent Hecht, and Jaime Teevan. 2022. “The Effects of Remote Work on Collaboration among Information Workers.” *Nature Human Behaviour* 6: 43–54.
-
-Zhang, Liu, Mark Esposito, and Isabel Yang. 2026. *AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services*. arXiv:2611.23354. [Link](https://arxiv.org/abs/2611.23354).

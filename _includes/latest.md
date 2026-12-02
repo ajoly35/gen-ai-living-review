@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation"
+<!-- kind: paper -->
+<!-- topics: growth -->
+
+Brown University, NBER Working Paper 36083, November 2026, posted 30 November. [Paper](https://www.nber.org/papers/w36083). Growth theory with a cognitive threshold for autonomous AI research, illustrated by simulations; theory, not a causal design.
+
+**In brief.**
+What it explores: Why AI has not yet sped up productivity growth, and whether that calm could end once machines can do research on their own.
+Why it matters: Steady growth figures may say little about what comes next. A turning point could be building up unseen behind them.
+How it fits the evidence: It explains why aggregate gains are still small, but its predicted take-off rests on quantities nobody has measured yet.
+
+**What it finds.** Stable productivity growth can hide a coming break. In Galor (2026), AI raises output through its capability relative to knowledge, which stays constant on the balanced path, so growth looks steady. Absolute capability keeps rising towards a fixed threshold: machines must master the hardest task in the O-ring chain of research. Past it, AI innovates alone; growth settles higher or accelerates without bound, depending on how strongly autonomous research improves AI. A simulation starting in 2012 at 1.5% growth crosses the threshold in 2027 by construction; in the accelerating case, income grows about 30% a year in 2060, or 180% with 10% initial AI capability growth.
+
+**Where it fits.** Companion review, automating ideas and long-run growth: where Aghion, Jones and Jones (2019), Trammell and Korinek and Jones and Tonetti (2026) have automation speed growth up gradually, with bottlenecks, acceleration here is a phase transition. It reconciles small measured gains (Acemoglu 2025) with the explosive scenarios of Davidson et al.
+
+**Caveat.** Pure theory: the threshold, the strength of AI self-improvement and the dates are assumed; the author calls the simulations illustrative, not forecasts. Compute and capital bottlenecks, which could delay the transition, are left out.
+
+### Major (2026), "Monitoring Early Effects of AI on the Labour Market"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+Reserve Bank of Australia, Insight 2026-09, 9 November 2026. [Paper](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html). Labour data by occupational AI exposure and age around November 2022; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Whether AI has begun to change work in Australia, looking at the jobs most open to AI and at young workers.
+Why it matters: It is the central bank's new tool to tell early whether AI is changing how low unemployment can go without pushing up inflation.
+How it fits the evidence: The same pattern as in the US, Sweden and the UK: no wave of job losses, but softer outcomes for the young.
+
+**What it finds.** AI has not yet disrupted the Australian labour market, but young workers in the most exposed occupations are doing worse. Major (2026) sorts occupations into fifths by Jobs and Skills Australia automation exposure scores and tracks Labour Force Survey and job ad data from November 2022 to February 2026. New job ads slowed a little more in the most exposed fifth, led by clerks, programmers, ICT analysts, call centre workers and receptionists. Job-finding and job-loss rates show no gap. Employment and hours grew a little less in exposed occupations, and only there did 15 to 24 year olds fare worse than 25 to 64 year olds.
+
+**Where it fits.** For section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): Australia joins the US, Sweden, the UK and France in showing weaker youth outcomes in exposed occupations without more layoffs, as in Tucker (2026) and Lodefalk et al. (2026). Unlike Ahn and Carollo (2026) for the US, it finds no gap in job-finding rates.
+
+**Caveat.** Exposure measures potential, not use, and the note warns that the cyclical easing since 2022 and remote work hit the same groups. It shows charts, with no estimates or uncertainty bands.
+
 ### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity"
 <!-- kind: paper -->
 <!-- topics: labour, policy -->
@@ -305,37 +339,3 @@ How it fits the evidence: A one-firm study found AI users met more colleagues; t
 **Where it fits.** It informs section [“Who holds knowledge?”](#who-holds-knowledge): if AI answers the questions workers used to take to colleagues, it replaces the help layer of the Garicano (2000) hierarchy, as in Ide and Talamàs (2025). It contrasts with Soda, Iorio and Rizzo (2026), where Copilot adopters collaborated with more colleagues. The shared-workspace effect fits the review's point that organisation decides the direction.
 
 **Caveat.** Hypothetical scenarios measure intentions on the day, not behaviour over months. The sample is self-selected online workers who already trust AI, and effects are a fraction of a point on a five-point scale.
-
-### Dueñas and Mandel (2026), "Structural economic change under the digital transformation"
-<!-- kind: paper -->
-<!-- topics: growth, labour -->
-
-Sant'Anna Pisa and Paris School of Economics, arXiv preprint, 19 November 2026. [Paper](https://arxiv.org/abs/2611.26338). Agent-based model of 163 industries in 49 economies, calibrated to 2022 input-output data; simulation, not a causal design.
-
-**In brief.**
-What it explores: What happens worldwide if the industries supplying computing, software and telecoms become a third more productive over ten years.
-Why it matters: AI growth forecasts often stop at national output; who must change industry, and whether they can, decides who pays.
-How it fits the evidence: It finds output gains of a few per cent and modest but lasting pressure on workers in industries that pay less.
-
-**What it finds.** A 35% rise in digital suppliers' productivity (computing, telecoms, electronics, ICT services) over ten years raises GDP everywhere: about 3% in the EU, close to 6% in China. Gross output gains exceed value-added gains; value added falls in some sectors, such as agriculture and food in Mexico, India and Canada. When digital inputs substitute directly for capital and labour in the 49 industries OECD taxonomies rank most AI- or digital-exposed, digital value added rises by 48% (UK) to just over 70% (China). Labour moves into digital industries, largely from services. Without mobility, reallocation gaps reach 1.0 to 1.3% of employment in Germany and 0.5 to 0.7% in the US.
-
-**Where it fits.** For the companion review's section on aggregating task gains, it adds propagation through production networks: gains show up in gross output more than in value added, a channel Acemoglu (2025) and Korinek et al. (2026) abstract from. Persistent wage gaps across industries bear on whether displaced workers can move, as in Hyman et al. (2025).
-
-**Caveat.** The productivity shock is assumed, not estimated, and covers all digital suppliers rather than AI alone. Substitution elasticities are set, not measured, and labour gaps are wage-based pressures, not unemployment.
-
-### Zhang, Esposito and Yang (2026), "AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services"
-<!-- kind: paper -->
-<!-- topics: reorganisation, labour -->
-
-micro1 (an AI data and benchmark firm) and Northeastern University, working paper on arXiv, 17 November 2026. [Paper](https://arxiv.org/abs/2611.23354). Difference in differences across 89 federal court districts, civil cases against prisoner petitions; law-firm and employment evidence is descriptive.
-
-**In brief.**
-What it explores: Whether cheaper legal know-how from AI leads people and companies to do legal work themselves, or moves work between law firms.
-Why it matters: Professional services are where AI most promises cheap expertise; who keeps the work decides who gains.
-How it fits the evidence: More people now go to court without a lawyer, yet companies have not hired more in-house lawyers, and top firms charge more.
-
-**What it finds.** Self-representation rose but paid legal work did not shrink. Across 89 US federal districts, the share of non-prisoner civil cases with a self-represented party rose 6.6 percentage points more than for prisoner petitions between fiscal 2022 and 2025, or 5.7 points after removing an earlier trend. It reached 16.8% in fiscal 2025, against 9.5 to 12.1% for two decades, rising most in drafting-heavy civil rights cases (26% to 38%). Household legal spending stayed above its 2010 to 2019 trend. The in-house share of private-sector lawyers was 29.0% in 2024, against 28.7% in 2019. In 2025 Am Law 100 revenue grew 13% while billable hours rose 0.1%.
-
-**Where it fits.** It informs section [“Who holds knowledge?”](#who-holds-knowledge): as in Garicano (2000), cheaper knowledge lets clients solve more problems themselves, but here households, not firms, take work in-house. Stable demand for premium firms favours scale over substitution in [Main patterns](#main-patterns). It adds a sector to Esposito and Zhang (2026), where adjustment shows up first as reallocation rather than job creation.
-
-**Caveat.** The authors work for micro1, which makes legal-AI benchmarks cited in the paper. Prisoner petitions are an imperfect comparison, and the law-firm patterns predate generative AI.

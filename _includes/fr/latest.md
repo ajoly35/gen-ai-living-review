@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation" {#galor-2026-the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation}
+<!-- kind: paper -->
+
+Brown University, NBER Working Paper 36083, novembre 2026, mis en ligne le 30 novembre. [Article](https://www.nber.org/papers/w36083). Théorie de la croissance avec un seuil cognitif pour la recherche autonome par l'IA, illustrée par des simulations ; théorie, pas un dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : pourquoi l'IA n'a pas encore accéléré la croissance de la productivité, et si ce calme pourrait cesser quand les machines feront de la recherche seules.
+Pourquoi c'est important : des chiffres de croissance stables disent peu de la suite. Un tournant pourrait se préparer sans se voir.
+Ce que cela change aux preuves : l'étude explique pourquoi les gains agrégés restent faibles, mais le décollage qu'elle prévoit repose sur des grandeurs que personne n'a encore mesurées.
+
+**Ce que l'étude trouve.** Une croissance stable de la productivité peut cacher une rupture à venir. Chez Galor (2026), l'IA accroît la production selon sa capacité rapportée au stock de connaissances, qui reste constante sur le sentier équilibré : la croissance paraît stable. La capacité absolue progresse pourtant vers un seuil fixe : la recherche est une chaîne en O-ring, et les machines doivent en maîtriser la tâche la plus difficile. Au-delà, l'IA innove seule ; la croissance se stabilise plus haut ou s'accélère sans limite, selon la force avec laquelle la recherche autonome améliore l'IA. Une simulation partant de 2012 avec 1.5% de croissance franchit le seuil en 2027 par construction ; dans le cas accéléré, le revenu croît d'environ 30% par an en 2060, ou de 180% avec une croissance initiale de la capacité d'IA de 10%.
+
+**Où cela se place.** Revue compagnon, automatisation des idées et croissance de long terme : chez Aghion, Jones et Jones (2019), Trammell et Korinek et Jones et Tonetti (2026), l'automatisation accélère la croissance graduellement, freinée par des goulots d'étranglement ; ici, l'accélération est une transition de phase. L'étude concilie les faibles gains mesurés (Acemoglu 2025) et les scénarios explosifs de Davidson et al.
+
+**Limite.** Théorie pure : le seuil, la force de l'auto-amélioration de l'IA et les dates sont supposés ; l'auteur qualifie les simulations d'illustratives, non de prévisions. Les goulots de calcul et de capital, qui pourraient retarder la transition, sont exclus.
+
+### Major (2026), "Monitoring Early Effects of AI on the Labour Market" {#major-2026-monitoring-early-effects-of-ai-on-the-labour-market}
+<!-- kind: paper -->
+
+Reserve Bank of Australia, Insight 2026-09, 9 novembre 2026. [Article](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html). Données d'emploi par exposition des métiers à l'IA et par âge autour de novembre 2022 ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : si l'IA a commencé à changer le travail en Australie, en regardant les métiers les plus ouverts à l'IA et les jeunes.
+Pourquoi c'est important : c'est le nouvel outil de la banque centrale pour voir tôt si l'IA change le niveau de chômage compatible avec une inflation stable.
+Ce que cela change aux preuves : même tableau qu'aux États-Unis, en Suède et au Royaume-Uni : pas de vague de pertes d'emploi, mais des jeunes en moins bonne posture.
+
+**Ce que l'étude trouve.** L'IA n'a pas encore bouleversé le marché du travail australien, mais les jeunes des métiers les plus exposés s'en sortent moins bien. Major (2026) classe les métiers en cinquièmes selon les scores d'exposition à l'automatisation de Jobs and Skills Australia et suit l'enquête emploi et les offres d'emploi de novembre 2022 à février 2026. Les nouvelles offres ont un peu plus ralenti dans le cinquième le plus exposé, surtout pour les employés de bureau, les programmeurs, les analystes informatiques, les centres d'appel et les réceptionnistes. Les taux de retour à l'emploi et de perte d'emploi ne diffèrent pas. L'emploi et les heures ont un peu moins progressé dans les métiers exposés, et là seulement les 15 à 24 ans ont fait moins bien que les 25 à 64 ans.
+
+**Où cela se place.** Pour la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'Australie rejoint les États-Unis, la Suède, le Royaume-Uni et la France, avec des jeunes en moins bonne posture dans les métiers exposés sans hausse des licenciements, comme chez Tucker (2026) et Lodefalk et al. (2026). Contrairement à Ahn et Carollo (2026) pour les États-Unis, elle ne trouve pas d'écart de retour à l'emploi.
+
+**Limite.** L'exposition mesure un potentiel, pas un usage, et la note prévient que le ralentissement conjoncturel depuis 2022 et le télétravail touchent les mêmes groupes. Elle montre des graphiques, sans estimations ni intervalles d'incertitude.
+
 ### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity" {#levy-yeyati-2026-too-fast-to-adjust-ai-adoption-speed-and-finite-adjustment-capacity}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : une étude dans une entreprise trouvait que le
 **Où cela se place.** L'étude éclaire la section [« Qui détient le savoir ? »](#who-holds-knowledge) : si l'IA répond aux questions que les travailleurs posaient à leurs collègues, elle remplace l'étage d'aide de la hiérarchie de Garicano (2000), comme chez Ide et Talamàs (2025). Elle contraste avec Soda, Iorio et Rizzo (2026), où les utilisateurs de Copilot collaboraient avec davantage de collègues. L'effet des espaces partagés rejoint l'idée de la revue : l'organisation décide de la direction.
 
 **Limite.** Des scénarios fictifs mesurent des intentions sur le moment, non des comportements sur plusieurs mois. L'échantillon est fait de travailleurs en ligne volontaires qui font déjà confiance à l'IA, et les effets valent une fraction de point sur une échelle de cinq.
-
-### Dueñas and Mandel (2026), "Structural economic change under the digital transformation" {#dueas-and-mandel-2026-structural-economic-change-under-the-digital-transformation}
-<!-- kind: paper -->
-
-Sant'Anna Pise et Paris School of Economics, prépublication arXiv, 19 novembre 2026. [Article](https://arxiv.org/abs/2611.26338). Modèle multi-agents de 163 branches dans 49 économies, calibré sur les tableaux entrées-sorties de 2022 ; simulation, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : ce qui se passe dans le monde si les branches qui fournissent informatique, logiciels et télécoms deviennent un tiers plus productives en dix ans.
-Pourquoi c'est important : les prévisions de croissance liées à l'IA s'arrêtent souvent à la production nationale ; qui doit changer de secteur, et s'il le peut, décide de qui paie.
-Ce que cela change aux preuves : l'étude trouve des gains de production de quelques pour cent et une pression modeste mais durable sur les travailleurs des secteurs qui paient moins.
-
-**Ce que l'étude trouve.** Une hausse de 35% de la productivité des fournisseurs numériques (informatique, télécoms, électronique, services TIC) en dix ans augmente le PIB partout, d'environ 3% dans l'UE et de près de 6% en Chine. La production brute progresse plus que la valeur ajoutée ; celle-ci recule dans certains secteurs, comme l'agriculture et l'alimentation au Mexique, en Inde et au Canada. Quand les intrants numériques se substituent directement au capital et au travail dans les 49 branches que les taxonomies de l'OCDE classent comme les plus exposées au numérique ou à l'IA, la valeur ajoutée numérique augmente de 48% (Royaume-Uni) à un peu plus de 70% (Chine). Le travail se déplace vers le numérique, surtout depuis les services. Sans mobilité, les écarts de réallocation atteignent 1.0 à 1.3% de l'emploi en Allemagne et 0.5 à 0.7% aux États-Unis.
-
-**Où cela se place.** Pour la section de la revue compagnon sur l'agrégation des gains par tâche, l'étude ajoute la propagation par les réseaux de production : les gains apparaissent davantage dans la production brute que dans la valeur ajoutée, un canal dont Acemoglu (2025) et Korinek et al. (2026) font abstraction. Les écarts de salaire persistants entre branches éclairent la mobilité des travailleurs déplacés, comme chez Hyman et al. (2025).
-
-**Limite.** Le choc de productivité est supposé, non estimé, et porte sur tous les fournisseurs numériques, pas sur l'IA seule. Les élasticités de substitution sont fixées, non mesurées, et les écarts de main-d'œuvre sont des pressions salariales, pas du chômage.
-
-### Zhang, Esposito and Yang (2026), "AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services" {#zhang-esposito-and-yang-2026-ai-specialization-and-the-organization-of-knowledge-work-evidence-from-legal-services}
-<!-- kind: paper -->
-
-micro1 (entreprise de données et d'évaluation pour l'IA) et Northeastern University, document de travail sur arXiv, 17 novembre 2026. [Article](https://arxiv.org/abs/2611.23354). Doubles différences sur 89 districts fédéraux, affaires civiles contre recours de détenus ; les résultats sur les cabinets et l'emploi sont descriptifs.
-
-**En bref.**
-Ce qu'elle explore : si un savoir juridique rendu moins cher par l'IA pousse particuliers et entreprises à faire eux-mêmes le travail juridique, ou déplace le travail entre cabinets.
-Pourquoi c'est important : c'est dans les services professionnels que l'IA promet le plus une expertise bon marché ; qui garde le travail décide qui y gagne.
-Ce que cela change aux preuves : plus de gens vont au tribunal sans avocat, mais les entreprises n'embauchent pas plus de juristes internes, et les grands cabinets facturent plus cher.
-
-**Ce que l'étude trouve.** L'auto-représentation progresse, mais le travail juridique payé ne recule pas. Dans 89 districts fédéraux américains, la part des affaires civiles hors détenus avec une partie sans avocat augmente de 6.6 points de plus que pour les recours de détenus entre les exercices 2022 et 2025, soit 5.7 points une fois retirée une tendance antérieure. Elle atteint 16.8% en 2025, contre 9.5 à 12.1% pendant deux décennies, et monte surtout dans les affaires de droits civiques, riches en rédaction (de 26% à 38%). La dépense juridique des ménages reste au-dessus de sa tendance 2010 à 2019. La part des avocats du privé employés en entreprise est de 29.0% en 2024, contre 28.7% en 2019. En 2025, le chiffre d'affaires de l'Am Law 100 progresse de 13% pour des heures facturées en hausse de 0.1%.
-
-**Où cela se place.** L'étude éclaire la section [« Qui détient le savoir ? »](#who-holds-knowledge) : comme chez Garicano (2000), un savoir moins cher permet aux clients de résoudre eux-mêmes plus de problèmes, mais ici ce sont les ménages, non les entreprises, qui internalisent. La demande stable adressée aux cabinets haut de gamme favorise l'effet d'échelle plutôt que la substitution dans les [Principaux constats](#main-patterns). Elle ajoute un secteur à Esposito et Zhang (2026), où l'ajustement passe d'abord par une réallocation plutôt que par la création d'emplois.
-
-**Limite.** Les auteurs travaillent pour micro1, qui produit des évaluations d'IA juridique citées dans l'article. Les recours de détenus sont une comparaison imparfaite, et les tendances des cabinets précèdent l'IA générative.
