@@ -1,0 +1,61 @@
+# IA et travail, en bref : 2 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- La banque centrale australienne n'observe pas de vague de licenciements liée à l'IA, mais les jeunes dans les métiers les plus concernés par l'IA réussissent un peu moins bien que leurs aînés.
+- Voilà donc cinq pays riches qui dressent le même constat : moins de premiers emplois pour les jeunes, mais pas davantage de licenciements.
+- Un grand économiste de la croissance soutient que le calme actuel pourrait masquer une accélération brutale, le jour où l'IA mènera ses propres recherches seule.
+
+## La nouvelle recherche, en mots simples
+
+### En Australie, pas de vague de pertes d'emploi, mais les jeunes des métiers ouverts à l'IA décrochent
+
+**Ce qu'elle explore.** Mike Major, de la Reserve Bank of Australia, répartit les métiers en cinq groupes selon la place que peut y prendre l'IA, des moins touchés aux plus concernés comme les employés de bureau, les programmeurs ou les centres d'appel. Il suit l'évolution des offres, de l'emploi, des heures travaillées et du chômage entre novembre 2022, date de sortie de ChatGPT, et le début de 2026.
+
+**Pourquoi c'est important.** Les banques centrales doivent repérer tôt si l'IA modifie le taux de chômage compatible avec une inflation stable. Pour l'heure, la note relève peu de mouvements : par rapport aux autres groupes, le cinquième des métiers les plus ouverts à l'IA voit ses offres ralentir un peu plus vite, tandis que l'emploi et les heures y progressent un peu moins. Dans ces métiers, les salariés ne perdent pas plus souvent leur poste et ne mettent pas plus de temps à en retrouver un.
+
+**Ce que cela change aux preuves.** Un point recoupe le reste de la littérature : seuls les métiers les plus ouverts à l'IA voient les 15 à 24 ans reculer par rapport aux 25 à 64 ans. L'auteur publie des graphiques sans donner de chiffres exacts, et rappelle que le ralentissement du marché du travail et l'essor du télétravail pèsent sur ces mêmes jeunes.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#major-2026-monitoring-early-effects-of-ai-on-the-labour-market) · [Article](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html)
+
+### Une croissance calme aujourd'hui peut cacher une accélération soudaine, quand l'IA fera de la recherche seule
+
+**Ce qu'elle explore.** Oded Galor, à l'université Brown, cherche à comprendre pourquoi l'IA n'a pas encore accéléré la croissance économique, et si cette accalmie va durer. Il s'appuie sur un modèle théorique plutôt que sur des données : l'apport de l'IA dépend de ses capacités rapportées à l'ensemble de nos connaissances actuelles, une proportion qui reste à peu près stable pour l'instant. Or l'IA continue de s'améliorer.
+
+**Pourquoi c'est important.** Faire de la recherche demande d'enchaîner plusieurs étapes. Tant qu'un maillon réclame un humain, nous dictons le rythme du progrès. Dès que les machines maîtrisent toute la chaîne, elles peuvent se perfectionner elles-mêmes : la croissance s'installe alors à un palier supérieur ou s'emballe sans fin, selon la capacité de l'IA à améliorer l'IA.
+
+**Ce que cela change aux preuves.** Ce modèle montre comment de forts gains de vitesse sur des tâches précises peuvent coexister avec des statistiques nationales immobiles. Il ne fixe aucune date pour cette bascule : l'auteur présente ses simulations comme de simples illustrations, et non comme des prévisions.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#galor-2026-the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation) · [Article](https://www.nber.org/papers/w36083)
+
+## Comment les pièces s'assemblent
+
+L'IA modifie les embauches avant de toucher aux licenciements. Aux États-Unis, en Suède, au Royaume-Uni et en France, les recrutements de jeunes débutants dans les métiers les plus ouverts à l'IA reculent, jusqu'à baisser d'un quart par rapport aux autres professions. L'Australie prend aujourd'hui le même chemin, de façon plus atténuée et sans hausse des départs forcés. L'emploi total ne bouge presque pas, car les nouvelles embauches ne représentent qu'une petite fraction des effectifs.
+
+Face à l'IA, une entreprise peut produire autant avec moins de bras, ou produire davantage et recruter. En Australie, le premier mécanisme n'apparaît qu'au moment de l'embauche. La note ne précise pas si ces entreprises ont accru leurs ventes, ce qui trancherait la question du second.
+
+L'article de Galor nous rappelle que le calme plat des statistiques nationales ne garantit pas un avenir sans secousses. Trois inconnues demeurent : à quel rythme l'IA saura s'améliorer seule, si la baisse des coûts de production attirera de nouveaux acheteurs, et quelle part du recul de l'emploi des jeunes tient vraiment à l'IA plutôt qu'au télétravail ou à un marché de l'emploi moins dynamique.
+
+## Une idée expliquée : pas de vague de licenciements, mais moins de premiers emplois, comment les deux peuvent être vrais
+
+Prenons un journal où un outil d'IA écrit désormais les brèves courantes. La direction ne licencie personne. Mais lorsque deux jeunes journalistes s'en vont, la rédactrice en chef ne les remplace pas, et aucun stagiaire ne décroche de contrat. Au bout d'un an, l'équipe a légèrement fondu, uniquement parce que les débutants manquent à l'appel.
+
+Les études les plus solides racontent exactement cette histoire. À partir des statistiques publiques américaines, Tucker (2026) montre que dans le cinquième des secteurs et des États les plus ouverts à l'IA, l'emploi des 22 à 24 ans a chuté d'environ un huitième en deux ans et demi par rapport au reste de l'économie, faute d'embauches. En Suède, Lodefalk et ses coauteurs (2026) comptent environ un jeune sur vingt en moins dans les métiers les plus ouverts à l'IA début 2025, comparé aux autres métiers. À l'inverse, Humlum et Vestergaard (2025) n'observent aucun changement de salaire ni d'horaires chez les salariés danois équipés d'assistants conversationnels. Tout se tient : les salariés déjà en poste restent, mais la porte d'entrée s'entrouvre moins souvent.
+
+Pour les étudiants, décrocher un premier poste devient l'obstacle principal : accumuler de l'expérience tôt pendant ses études gagne en valeur. Pour les employeurs, la question se pose autrement : si vous arrêtez de recruter des juniors aujourd'hui, qui encadrera vos équipes dans dix ans ?
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre additionne les études portant sur l'emploi, les recrutements ou les salaires : en orange lorsqu'elles mesurent une baisse, en gris quand rien ne ressort, en bleu lorsqu'elles relèvent une hausse. Les expériences sur la vitesse d'exécution montrent des gains, les travaux sur les embauches pointent des reculs, et ceux sur l'emploi global ne décèlent encore rien. La note australienne se rangerait dans la catégorie « Descriptif ou enquête », majoritairement en gris avec une fine touche d'orange pour les jeunes. L'article de Galor traite de la croissance et non de l'emploi : il n'entrerait pas dans ce graphique.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

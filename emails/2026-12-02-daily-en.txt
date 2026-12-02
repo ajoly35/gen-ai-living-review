@@ -1,0 +1,65 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- Australia's central bank finds no wave of AI job losses, though young workers in the jobs most open to AI are faring a bit worse than older colleagues.
+- Five rich countries now show the same pattern: fewer first jobs for young people, and no rise in layoffs.
+- A leading growth economist argues that steady growth today could give way to a sudden speed-up once AI can do research on its own.
+
+New research, in plain words
+
+In Australia, no wave of AI job losses, but the young in AI-open jobs are slipping
+
+What it explores. Mike Major at the Reserve Bank of Australia sorts occupations into five groups, from least to most open to AI, with clerks, programmers and call centre staff at the top. He tracks job adverts, employment, hours worked and unemployment from November 2022, when ChatGPT launched, to early 2026.
+
+Why it matters. Central banks want early warning if AI shifts how low unemployment can go before prices rise. So far, this note finds little change. Compared with other work, job adverts in the most AI-open fifth slowed a bit more, while jobs and hours grew a bit less. Workers there were no more likely to lose their job, and took no longer to find a new one.
+
+How it fits the evidence. One detail matches earlier studies: workers aged 15 to 24 did worse than those aged 25 to 64, and only in the jobs most open to AI. The note gives charts rather than exact figures, and warns that a cooling job market and working from home hit those same young workers.
+
+Full entry · Paper
+
+Steady growth today may hide a sudden speed-up once AI can do research alone
+
+What it explores. Oded Galor at Brown University asks why AI has not yet sped up the economy, and whether that calm can last. He uses a model rather than data: AI helps in proportion to how capable it is compared with everything we already know, and that ratio stays roughly flat. Yet AI keeps getting better.
+
+Why it matters. Research works like a chain of steps. As long as one step still needs a person, humans set the pace of progress. Once machines can handle every step, they can improve themselves. Growth then either settles at a faster pace or keeps speeding up, depending on how much AI improves AI.
+
+How it fits the evidence. This explains why big gains on single tasks barely move national figures. It cannot say when the turning point will arrive: the author calls his simulations pictures, not forecasts.
+
+Full entry · Paper
+
+How it fits together
+
+AI is changing who gets hired before it changes who gets fired. In the United States, Sweden, the United Kingdom and France, young people starting out in the jobs most open to AI are hired less, by up to a quarter compared with other jobs. Australia now points the same way, more faintly, with no rise in layoffs. Total employment looks flat because new hires are a small flow.
+
+A firm can use AI to do the same work with fewer people, or to produce more and hire. In Australia, the first force shows up only at the entry door. The note cannot tell whether those firms sold more, which decides the second.
+
+Galor's paper reminds us that calm national figures today do not mean little will change. Big questions remain open: how fast AI improves itself, whether cheaper output will find buyers, and how much of the drop in first jobs comes from AI rather than remote work or a cooler job market.
+
+One idea, explained: no wave of layoffs, yet fewer first jobs: how both can be true
+
+Picture a newsroom where an AI tool now drafts routine stories. Nobody gets fired. Yet when two junior reporters leave, the editor does not replace them, and the interns get no job offers. A year later the newsroom is a bit smaller, and the gap is entirely missing beginners.
+
+The strongest studies find just that. In US government records, Tucker (2026) tracks 22 to 24 year olds in the fifth of industries and states most open to AI. Over two and a half years, their employment fell by about an eighth compared with others, mainly through slower hiring. In Sweden, Lodefalk and co-authors (2026) count about one in twenty fewer young people in the jobs most open to AI by early 2025. Meanwhile, Humlum and Vestergaard (2025) find no change in pay or hours for Danish chatbot users. Both results fit together because staff already inside keep their jobs, while the door opens less often.
+
+For a student, landing the first job is now the hard part, so early experience is worth chasing. For an employer, the question is simple: if you stop hiring beginners, who will be your senior staff in ten years?
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange for drops in jobs, hires or pay, grey for no measurable change, and blue for gains. Experiments on how fast people work find gains. Studies of who gets hired find drops, while studies of total employment find nothing yet. The Australian note would sit in the "Descriptive or survey" row, mostly grey, with a faint orange mark for young workers. Galor's paper studies growth rather than jobs, so it would not appear.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

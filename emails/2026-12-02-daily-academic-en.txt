@@ -1,0 +1,45 @@
+GEN-AI, JOBS AND GROWTH
+One new study on AI and work, checked against its full text.
+
+Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation"
+Brown University, NBER Working Paper 36083, November 2026, posted 30 November. Paper. Growth theory with a cognitive threshold for autonomous AI research, illustrated by simulations; theory, not a causal design.
+
+What it finds. Steady productivity growth can hide a coming break. In Galor (2026), AI raises output through its capability relative to knowledge. That ratio stays constant on the balanced path, so growth looks calm. Meanwhile, absolute capability keeps climbing toward a fixed threshold where machines master the hardest task in the O-ring chain of research. Past that point, AI innovates alone. Growth then settles higher or accelerates without bound, depending on how strongly autonomous research improves AI itself. A simulation starting in 2012 at 1.5% growth crosses the threshold in 2027 by construction. In the accelerating case, income grows about 30% a year in 2060, or 180% with 10% initial AI capability growth.
+
+Why it matters. Companion review, automating ideas and long-run growth: while Aghion, Jones and Jones (2019), Trammell and Korinek, and Jones and Tonetti (2026) have automation speed up growth gradually against bottlenecks, acceleration here is a phase transition. That reconciles small measured gains (Acemoglu 2025) with the explosive scenarios of Davidson et al.
+
+Caveat. This is pure theory. The threshold, the strength of AI self-improvement, and the dates are all assumed, and the author calls the simulations illustrative rather than forecasts. Compute and capital bottlenecks, which could delay the transition, are left out.
+
+https://www.nber.org/papers/w36083
+https://ajoly35.github.io/gen-ai-living-review/latest/#galor-2026-the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation
+
+——————————————————————————————
+
+Major (2026), "Monitoring Early Effects of AI on the Labour Market"
+Reserve Bank of Australia, Insight 2026-09, 9 November 2026. Paper. Labour data by occupational AI exposure and age around November 2022; descriptive, outside the review's causal evidence standard; reported as context.
+
+What it finds. AI has not disrupted Australia's labour market yet, though young workers in the most exposed jobs are falling behind. Major (2026) splits occupations into fifths using Jobs and Skills Australia automation exposure scores, then tracks Labour Force Survey and job ad data from November 2022 to February 2026. New job ads slowed slightly more in the most exposed fifth, driven by clerks, programmers, ICT analysts, call centre workers and receptionists. Job-finding and job-loss rates show no gap across groups. Employment and hours grew slightly slower in exposed jobs, and only in those roles did 15 to 24 year olds trail 25 to 64 year olds.
+
+Why it matters. For section “Exposure designs: hiring and entry”: Australia joins the US, Sweden, the UK and France in showing softer youth outcomes in exposed jobs without extra layoffs, matching Tucker (2026) and Lodefalk et al. (2026). Unlike Ahn and Carollo (2026) in the US, it sees no gap in job-finding rates.
+
+Caveat. Exposure scores capture potential, not actual use, and the note warns that remote work and the broader market slowdown since 2022 hit these exact same groups. Also, the note relies purely on charts, offering no point estimates or uncertainty bands.
+
+https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html
+https://ajoly35.github.io/gen-ai-living-review/latest/#major-2026-monitoring-early-effects-of-ai-on-the-labour-market
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
