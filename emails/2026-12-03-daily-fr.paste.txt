@@ -1,0 +1,53 @@
+# IA et travail, en bref : 3 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Dans les grands logiciels libres, les relecteurs refusent bien plus souvent le code qui semble écrit par l'IA : environ une fois sur deux, contre une fois sur six pour le reste.
+- Ils y laissent aussi un quart de commentaires détaillés en moins, même à qualité apparente égale.
+- L'IA accélère le travail de chacun, mais quelqu'un doit toujours relire derrière. Cette vérification devient une corvée nouvelle qui peut grignoter les gains.
+
+## La nouvelle recherche, en mots simples
+
+### Le code qui semble écrit par l'IA est bien plus souvent refusé par ceux qui le relisent
+
+**Ce qu'elle explore.** Sahiba Chopra, à l'université de Californie à Berkeley, analyse environ 14 000 propositions de modification soumises à 166 logiciels libres populaires. Un programme entraîné à repérer le code produit par l'IA trie ces envois, puis la chercheuse compare les deux groupes au sein d'un même projet et d'un même mois. Elle mène aussi une expérience où 83 programmeurs classent un même code accompagné de quatre notes différentes.
+
+**Pourquoi c'est important.** On évalue surtout l'IA en chronométrant une personne seule sur une tâche. Or, dans la plupart des métiers, l'un rédige pendant qu'un autre vérifie et valide. Ici, les relecteurs ont refusé le code semblant venir de l'IA environ une fois sur deux, contre une fois sur six pour le reste, et y ont laissé un quart de commentaires ligne à ligne en moins. S'ils soignent moins ce qu'ils croient produit par une machine, une partie du temps gagné par l'auteur se perd.
+
+**Ce que cela change aux preuves.** L'expérience explique ce qui bloque. Quand la note jointe au code décrivait l'effort fourni par l'auteur, les relecteurs le classaient aussi haut qu'un code sans mention de l'IA. Ce n'est donc pas l'IA en soi qui pose problème : faute de voir l'effort de l'auteur, les relecteurs en fournissent moins à leur tour. Reste une limite : l'étude ne suit que des programmeurs et repère le code qui ressemble à celui de l'IA, sans certitude sur son origine réelle.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#chopra-2026-not-worth-the-effort-generative-ai-and-effort-opacity-in-collaborative-work) · [Article](https://arxiv.org/abs/2612.00544)
+
+## Comment les pièces s'assemblent
+
+La première leçon de notre revue des études tient en peu de mots : l'IA apporte de gros gains sur des tâches précises, souvent d'un septième à un tiers, sans effet visible pour l'instant sur l'emploi ou la production totale. L'article du jour explique en partie ce décalage. Quand une personne boucle une tâche plus vite, d'autres doivent encore lire, vérifier et intégrer son travail. Si cette relecture se complique, l'équipe gagne moins de temps que l'individu.
+
+On retrouve aussi le rôle central de l'organisation. Une équipe qui demande à chacun de montrer ce qu'il a vérifié peut conserver le bénéfice de l'IA. Sans cette règle, elle risque de rejeter du bon travail. Une étude récente montrait déjà que des employés de bureau américains aidés par l'IA disaient moins demander d'aide à leurs collègues. L'outil pourrait ainsi appauvrir les échanges grâce auxquels une équipe apprend.
+
+Ce travail ne dit rien de l'emploi ni des salaires. Pourtant, tout se joue entre collègues : c'est là que des tâches plus rapides se transforment en hausse de la production ou en baisse des effectifs. La question reste entière.
+
+## Une idée expliquée : gagner une heure par semaine, ce n'est pas créer un emploi
+
+Imaginez un service hospitalier équipé d'un logiciel qui rédige les transmissions des infirmières. Chacune gagne du temps, mais si le planning reste figé, elles accomplissent simplement les mêmes tâches un peu plus vite. Un nouveau métier ne voit le jour que si le service consacre ce temps à autre chose, par exemple au suivi des patients après leur sortie.
+
+Le plus grand test de l'IA au bureau raconte la première moitié de l'histoire. Dillon et ses coauteurs ont confié l'assistant IA de Microsoft à une partie de 7 137 employés de bureau tirés au sort dans 66 entreprises, puis les ont comparés à leurs collègues restés sans outil. En six mois, les utilisateurs ont passé environ une heure et demie de moins par semaine sur leurs courriels, soit environ un huitième du temps qu'ils y consacraient. Faute d'accord entre collègues sur de nouvelles habitudes, ni le temps de réunion ni la répartition des tâches n'ont bougé.
+
+L'article du jour éclaire un revers supplémentaire : l'IA fait naître de nouvelles corvées, comme vérifier le travail qu'un collègue a produit avec la machine, et les reporte sur d'autres.
+
+Pour un salarié, le temps gagné ne vaut que par l'usage qu'en fait son équipe. Pour un employeur, les gains viennent du partage du travail, pas de l'outil seul. Pour un étudiant, la compétence qui gagne en valeur consiste à juger et vérifier un travail, pas seulement à le produire.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Les barres orange comptent les études qui relèvent moins d'emplois, d'embauches ou de salaire ; les grises, aucun effet mesurable ; les bleues, des gains. Les expériences sur des tâches isolées trouvent des gains, les travaux sur les embauches montrent des baisses, et ceux sur l'emploi total ne décèlent encore rien. L'étude du jour mesure la relecture du travail, ni l'emploi ni les salaires : elle n'entre donc pas dans ce graphique. Mais elle invite à lire avec prudence les barres bleues des expériences : le gain mesuré pour une personne seule peut fondre dès que d'autres doivent vérifier son travail.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

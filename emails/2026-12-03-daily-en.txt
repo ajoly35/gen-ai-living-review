@@ -1,0 +1,57 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- In big free software projects, reviewers turn down code that looks written by AI about one time in two, compared with about one in six for other code.
+- Reviewers also leave a quarter fewer detailed comments on it than on other code, even when the quality looks the same.
+- AI speeds up the writer, but someone still has to check the work. That checking is a new chore, and it can quietly eat up the gains.
+
+New research, in plain words
+
+Code that looks written by AI is rejected far more often by the people who review it
+
+What it explores. Sahiba Chopra, at the University of California, Berkeley, studies about 14,000 proposed changes sent to 166 popular free software projects. She uses a program trained to spot AI-written code to sort the changes, then compares the two groups inside the same project and the same month. She also ran an experiment where 83 programmers ranked the exact same piece of code under four different cover notes.
+
+Why it matters. Most of what we know about AI at work comes from timing one person on a single task. In most real jobs, though, one person drafts the work and someone else checks and approves it. Here, reviewers rejected code that looked AI-written about one time in two, against about one in six for the rest, and gave it a quarter fewer line-by-line comments. When reviewers put less care into suspected machine work, part of the time the writer saved gets lost further down the line.
+
+How it fits the evidence. The experiment shows why this happens. When the note attached to the code showed how much effort the author had put in, reviewers ranked it just as high as code that never mentioned AI. The problem is not AI itself. Reviewers simply cannot see the author's effort, so they put in less effort of their own. Keep in mind that the study only looks at programmers, and it tracks code that looks AI-written rather than code we know came from AI.
+
+Full entry · Paper
+
+How it fits together
+
+A central puzzle in our review is that AI brings big speedups on single tasks, often by a seventh to a third, yet shows no visible effect on total jobs or output. Today's paper offers one reason both facts can be true at once. When one person finishes a task faster, colleagues still have to read it, check it, and fit it into the wider project. If that checking gets harder or gets skipped, the team gains much less than the individual.
+
+This also backs up the idea that how a workplace is organised decides the outcome. A team that asks people to show what they checked can keep the benefits of AI. A team that does not may end up throwing good work away. Another recent study found that American office workers who used AI said they would ask colleagues for help less often. AI may thin out the everyday exchanges that help teams learn.
+
+This paper tells us nothing about jobs or pay. Still, the handoffs between colleagues are right where faster tasks turn into higher output, or into fewer staff. That link remains the biggest unknown.
+
+One idea, explained: Saving an hour a week is not the same as a new job
+
+Imagine a hospital ward that buys a machine to write up nurses' notes. Each nurse saves time, but unless the shift plan changes, the nurses just do the same duties a bit faster. A new role only appears if the ward uses that freed-up time for something fresh, such as checking in on patients after they go home.
+
+The largest office test of AI so far shows the first half of that story. Dillon and co-authors gave Microsoft's AI assistant by lottery to some of 7,137 office workers across 66 firms, and compared them with colleagues who did not get it. Over six months, workers with the tool spent about an hour and a half less each week on email, cutting their old email time by around an eighth. Time spent in meetings did not budge, because changing that requires colleagues to agree on new habits, and their overall mix of tasks stayed the same.
+
+Today's paper adds a twist: AI can also create chores, like checking a colleague's AI-made work, and those land on someone else.
+
+If you are a worker, the time you save is only worth what your team does with it. If you are an employer, real gains come from rethinking who does what, not just handing out software. And if you are a student, judging and checking work is becoming a more valuable skill than simply cranking it out.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+In our chart, orange bars count studies that find fewer jobs, fewer hires, or lower pay; grey bars count studies finding no measurable effect; blue bars count gains. Lab tests that time people on single tasks mostly find gains, studies of hiring mostly find drops, and studies of total employment find nothing yet. Today's paper looks at code reviews rather than jobs or pay, so it does not sit on the chart. Still, it offers a warning about those blue bars from task experiments: a speedup measured for one person working alone can shrink once colleagues have to check the output.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
