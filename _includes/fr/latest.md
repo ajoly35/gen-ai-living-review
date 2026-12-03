@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work" {#chopra-2026-not-worth-the-effort-generative-ai-and-effort-opacity-in-collaborative-work}
+<!-- kind: paper -->
+
+UC Berkeley Haas, prépublication arXiv, 30 novembre 2026. [Article](https://arxiv.org/abs/2612.00544). Comparaison des contributions de code qui semblent écrites par l'IA et des autres, au sein d'un même projet et d'un même mois, plus une expérience préenregistrée sur 83 développeurs ; l'expérience porte la preuve causale.
+
+**En bref.**
+Ce qu'elle explore : si un travail fait avec l'IA reçoit moins d'attention des collègues qui doivent le vérifier, ici du code proposé à des logiciels libres.
+Pourquoi c'est important : les gains de l'IA n'atteignent l'équipe que si quelqu'un relit le travail et s'en sert. Une relecture plus mince peut les gaspiller.
+Ce que cela change aux preuves : les expériences par tâche montrent de forts gains individuels ; celle-ci montre un coût d'équipe qu'elles ignorent, chez des programmeurs seulement.
+
+**Ce que l'étude trouve.** Le code qui semble écrit par l'IA est relu moins souvent et moins attentivement. Chopra (2026) applique un classificateur entraîné à 13 614 pull requests (propositions de modification du code) soumises à 166 projets Python libres populaires depuis l'arrivée de l'IA, et relues par une autre personne que l'auteur. Au sein d'un même projet et d'un même mois, les contributions repérées comme IA ont 32.2 points de pourcentage de chances de plus d'être rejetées, pour une base de 17.3%, et reçoivent 25% de commentaires ligne à ligne en moins (0.25 de moins, contre 0.97), qualité du code contrôlée. Dans une expérience préenregistrée, 83 développeurs ont classé un code identique sous quatre descriptions : montrer l'effort du contributeur relève la priorité du code déclaré fait avec l'IA de 0.76 rang, ce qui comble l'écart.
+
+**Où cela se place.** L'étude éclaire la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : vérifier la production de l'IA devient une tâche à part entière, dont le coût retombe sur les collègues. Les expériences par tâche, comme Brynjolfsson, Li et Raymond (2025) et Dillon et al. (2025), ne le comptent pas. Avec Chow et al. (2026), elle suggère que l'IA peut appauvrir les échanges par lesquels les équipes partagent le savoir, l'étage d'aide de Garicano (2000).
+
+**Limite.** Le classificateur repère le code qui ressemble à celui de l'IA, pas un usage vérifié, et ces contributions peuvent différer de façon invisible. L'expérience mesure des classements de contributions simulées, pas un vrai temps de relecture.
+
 ### Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation" {#galor-2026-the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : l'étude confirme que l'IA agit par moins d'em
 **Où cela se place.** L'étude étend la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) des jeunes entrants à l'ensemble des demandeurs d'emploi américains : comme chez Cline et Kaymak (2026) et Hosseini et Lichtinger (2025), l'ajustement passe par l'embauche, non par les séparations. Croiser exposition et adoption distingue le potentiel de l'usage, comme chez Massenkoff et McCrory (2026). La hausse des changements de tâches au sein des emplois rejoint la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks).
 
 **Limite.** L'adoption est mesurée par secteur à partir des offres d'emploi, et la rupture de fin 2022 coïncide avec la hausse des taux et le refroidissement des embauches dans la tech. Classer les chômeurs selon leur dernier métier écarte ceux qui cherchent un premier emploi.
-
-### Chow et al. (2026), "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues" {#chow-et-al-2026-ai-induced-social-erosion-using-llms-for-work-tasks-reduces-help-seeking-intentions-towards-colleagues}
-<!-- kind: paper -->
-
-NYU, Illinois et Carnegie Mellon, prépublication arXiv, 18 novembre 2026. [Article](https://arxiv.org/abs/2611.25269). Expérience randomisée par vignettes auprès de 248 travailleurs du savoir américains ; les résultats portent sur des intentions déclarées, non sur des comportements observés.
-
-**En bref.**
-Ce qu'elle explore : si les employés de bureau qui se font aider par l'IA sur une tâche se tournent ensuite moins vers leurs collègues.
-Pourquoi c'est important : demander à un collègue, c'est ainsi que les nouveaux apprennent et que les équipes se soudent ; si l'IA prend ces questions, les deux peuvent s'affaiblir.
-Ce que cela change aux preuves : une étude dans une entreprise trouvait que les utilisateurs d'IA voyaient plus de collègues ; celle-ci mesure des intentions, non des actes.
-
-**Ce que l'étude trouve.** Imaginer une tâche faite avec l'IA réduit l'envie déclarée de demander de l'aide à un collègue. 248 travailleurs du savoir américains, utilisateurs hebdomadaires de l'IA, notent chacun dix scénarios fictifs (2 444 notes) sur des échelles de 1 à 5. Avec l'IA, la recherche d'aide baisse de 0.24 point et le lien ressenti avec le collègue de 0.25 point, par rapport aux mêmes tâches faites sans IA. La baisse est la plus forte pour le remue-méninges (0.41 point) et la relecture (0.26), non significative pour la recherche de réassurance et d'information. Utiliser l'IA dans un espace visible des collègues, plutôt qu'en privé, augmente la recherche d'aide de 0.31 point. Déléguer la tâche à l'IA plutôt que s'en faire assister ne change rien.
-
-**Où cela se place.** L'étude éclaire la section [« Qui détient le savoir ? »](#who-holds-knowledge) : si l'IA répond aux questions que les travailleurs posaient à leurs collègues, elle remplace l'étage d'aide de la hiérarchie de Garicano (2000), comme chez Ide et Talamàs (2025). Elle contraste avec Soda, Iorio et Rizzo (2026), où les utilisateurs de Copilot collaboraient avec davantage de collègues. L'effet des espaces partagés rejoint l'idée de la revue : l'organisation décide de la direction.
-
-**Limite.** Des scénarios fictifs mesurent des intentions sur le moment, non des comportements sur plusieurs mois. L'échantillon est fait de travailleurs en ligne volontaires qui font déjà confiance à l'IA, et les effets valent une fraction de point sur une échelle de cinq.

@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work"
+<!-- kind: paper -->
+<!-- topics: tasks, reorganisation -->
+
+UC Berkeley Haas, arXiv preprint, 30 November 2026. [Paper](https://arxiv.org/abs/2612.00544). Comparison of AI-looking and other code submissions within project and month, plus a preregistered experiment on 83 developers; the experiment carries the causal evidence.
+
+**In brief.**
+What it explores: Whether work made with AI gets less attention from the colleagues who must check it, here code sent to open-source software projects.
+Why it matters: AI's gains reach a team only if someone reviews and builds on the work. Thinner review can waste those gains.
+How it fits the evidence: Task experiments show large gains for individuals; this shows a team-level cost they miss, among programmers only.
+
+**What it finds.** Code that looks AI-written gets less, and less careful, review. Chopra (2026) applies a trained classifier to 13,614 pull requests (proposed code changes) sent to 166 popular open-source Python projects in the AI era and reviewed by someone else. Within the same project and month, AI-predicted submissions are 32.2 percentage points more likely to be rejected, from a 17.3% baseline, and get 25% fewer line-by-line comments (0.25 fewer, from 0.97), with code-quality controls. In a preregistered experiment, 83 developers ranked identical code under four descriptions: showing the contributor's effort raised the priority of AI-disclosed code by 0.76 rank points, closing the gap.
+
+**Where it fits.** It informs section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): checking AI output becomes a task in itself, borne by colleagues and missed by task experiments such as Brynjolfsson, Li and Raymond (2025) and Dillon et al. (2025) miss. With Chow et al. (2026), it suggests AI can thin the exchanges through which teams share knowledge, the help layer of Garicano (2000).
+
+**Caveat.** The classifier flags code that looks AI-written, not verified use, and such submissions may differ in unseen ways. The experiment measures rankings of simulated submissions, not real review time.
+
 ### Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation"
 <!-- kind: paper -->
 <!-- topics: growth -->
@@ -322,20 +339,3 @@ How it fits the evidence: It confirms AI works through fewer hires, not more fir
 **Where it fits.** It extends section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) from young entrants to all US job seekers: as in Cline and Kaymak (2026) and Hosseini and Lichtinger (2025), adjustment runs through hiring, not separations. Splitting exposure by adoption separates potential from use, as in Massenkoff and McCrory (2026). Rising within-job task switching fits section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks).
 
 **Caveat.** Adoption is an industry measure from postings, and the late-2022 break coincides with rate rises and the cooling of tech hiring. Classing the unemployed by last occupation leaves out first-job seekers.
-
-### Chow et al. (2026), "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues"
-<!-- kind: paper -->
-<!-- topics: tasks, reorganisation -->
-
-NYU, Illinois and Carnegie Mellon, arXiv preprint, 18 November 2026. [Paper](https://arxiv.org/abs/2611.25269). Randomised vignette experiment on 248 US knowledge workers; outcomes are stated intentions, not observed behaviour.
-
-**In brief.**
-What it explores: Whether office workers who get help from AI on a task then turn to their colleagues less.
-Why it matters: Asking colleagues is how newcomers learn and how teams bond; if AI takes those questions, both may weaken.
-How it fits the evidence: A one-firm study found AI users met more colleagues; this one measures intentions, not actions.
-
-**What it finds.** Imagining a task done with AI lowered workers' stated wish to ask a colleague for help. 248 US knowledge workers who use AI weekly each rated ten hypothetical scenarios (2,444 ratings) on 1 to 5 scales. With AI, help-seeking fell by 0.24 points and felt connection to the colleague by 0.25 points, relative to the same tasks without AI. The drop was largest for brainstorming (0.41 points) and proofing (0.26), and not significant for reassurance and search. Using AI in a workspace colleagues can see, rather than privately, raised help-seeking by 0.31 points. Delegating the task to AI, rather than being assisted, made no difference.
-
-**Where it fits.** It informs section [“Who holds knowledge?”](#who-holds-knowledge): if AI answers the questions workers used to take to colleagues, it replaces the help layer of the Garicano (2000) hierarchy, as in Ide and Talamàs (2025). It contrasts with Soda, Iorio and Rizzo (2026), where Copilot adopters collaborated with more colleagues. The shared-workspace effect fits the review's point that organisation decides the direction.
-
-**Caveat.** Hypothetical scenarios measure intentions on the day, not behaviour over months. The sample is self-selected online workers who already trust AI, and effects are a fraction of a point on a five-point scale.
