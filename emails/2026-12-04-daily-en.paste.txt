@@ -1,0 +1,53 @@
+# AI and work, in brief: 4 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- In a new study of 667 people taking a quiz, a chatbot helped them get right answers on about a sixth to a quarter more of all questions.
+- People did not simply copy the machine: they improved even on questions the chatbot got wrong by itself.
+- Working well with AI looks like its own skill: the top performers alone are not always the top performers with AI.
+
+## New research, in plain words
+
+### People who talked problems through with a chatbot did better than either could alone
+
+**What it explores.** Christoph Riedl and Ben Weidmann revisit an online study where 667 people answered short quiz questions on maths, physics and moral reasoning. Participants worked alone first, and then with either a strong or a much weaker chatbot, assigned by lot. The authors ask a clear question: when people score higher with a chatbot, are they just copying its answers, or figuring things out together?
+
+**Why it matters.** Working alone, people got just over half the questions right. With the weak chatbot, they got about one in six more questions right; with the strong one, about one in four more. Their scores rose even on questions the chatbot failed on its own, which rules out simple copying. The gap between the strongest and weakest participants shrank by more than half. Also, the top scorers working alone were only loosely the same people who scored best with the chatbot. By contrast, when people received fixed machine advice with no back-and-forth chat, they improved only when the machine was right.
+
+**How it fits the evidence.** Workplace studies, like those in customer support centres, already show that AI helps the least experienced workers the most. This paper agrees and offers an explanation: the back-and-forth conversation matters, and some people are better at it than others. One big caveat remains: these are short quiz questions paying a few cents each, not a full day's job.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#riedl-and-weidmann-2026-quantifying-human-ai-synergy) · [Paper](https://arxiv.org/abs/2611.36154)
+
+## How it fits together
+
+Our review tracks two competing forces. AI can help a firm produce more, or let it produce the same output with fewer workers. Today's paper looks one level down, at a single task, where the picture is clearest: people get more done with AI, and the weakest performers gain the most. Workplace trials in American call centres, consulting firms and software teams show the same pattern, with gains of roughly a seventh to a third on the tasks measured.
+
+This study adds a twist on who benefits. If working well with AI is its own distinct skill, then the ranking of who does a job best can shuffle once AI arrives. That matters for young workers. Our review shows that in the United States, Sweden, the United Kingdom and France, hiring of beginners in the jobs most open to AI has fallen by up to a quarter compared with other jobs. If the prized skill is now guiding the machine rather than doing routine tasks by hand, employers may start looking for different signs of talent.
+
+We still do not know whether faster task completion leads to more jobs or fewer. That depends on whether lower costs bring in more customers, and on how firms reorganise work around the tool. A short quiz cannot answer that, though it does show that the person using AI matters just as much as the software.
+
+## One idea, explained: How economists tell an effect from a coincidence
+
+Imagine a hospital ward brings in a new patient monitor, and the next month fewer patients deteriorate. Did the monitor do it? Maybe. Or maybe new nurses joined the ward, or the sickest patients were sent elsewhere. Watching two things happen at the same time does not prove that one made the other happen.
+
+Economists tackle this by setting up a fair comparison. The gold standard is a lottery: hand the tool to a group chosen by chance, withhold it from another, and compare the two. Luck ensures the two groups match in every other respect. The next best option is to track the same workers before and after they get the tool, while comparing them against similar workers who did not get it yet. Brynjolfsson, Li and Raymond used this method with 5,179 customer support agents who received an AI assistant at staggered dates. Agents resolved about a seventh more issues per hour overall, and the least productive agents resolved about a third more.
+
+Today's study shows a further step: asking not only whether people did better, but why. By checking questions the chatbot got wrong alone, the authors could rule out simple copying.
+
+Here is a practical rule of thumb when reading the news. Whenever a headline claims AI boosted or slashed something, ask: compared with whom? Without a fair comparison group, treat the claim as coincidence until proven otherwise.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar tallies studies on employment, hiring or wages. Orange marks studies finding fewer jobs, slower hiring or lower pay; grey means no clear change; blue means gains. Trials measuring how fast people work show gains; studies tracking who gets hired show drops; studies of overall employment show nothing so far. Today's paper does not measure jobs, so it gets no bar here. Still, it sits right alongside the workplace trials on the blue side, helping explain why the least skilled workers see the largest gains.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

@@ -1,0 +1,57 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La nouvelle recherche du jour sur l'IA et le travail, en mots simples.
+
+IA et travail, en bref
+
+
+
+Aujourd'hui en trois lignes
+
+- Une nouvelle étude auprès de 667 participants répondant à des questions de quiz montre qu'un chatbot apporte un sixième à un quart de bonnes réponses en plus.
+- Les participants ne se contentent pas de recopier la machine : ils s'améliorent même sur les questions que le chatbot rate tout seul.
+- Bien travailler avec l'IA ressemble à une compétence distincte : les meilleurs en solo ne sont pas toujours les meilleurs avec l'IA.
+
+La nouvelle recherche, en mots simples
+
+Ceux qui réfléchissent avec un chatbot font mieux que chacun des deux seul
+
+Ce qu'elle explore. Christoph Riedl et Ben Weidmann reprennent une étude en ligne où 667 personnes ont répondu à de courtes questions de quiz en mathématiques, en physique et en raisonnement moral. Elles l'ont fait d'abord seules, puis avec un chatbot performant ou beaucoup plus faible, attribué par tirage au sort. Les chercheurs posent une question simple : quand on réussit mieux avec le chatbot, recopie-t-on ses réponses ou construit-on une solution ensemble ?
+
+Pourquoi c'est important. Seuls, les participants trouvent un peu plus de la moitié des bonnes réponses. Par rapport à ce score en solo, ils en trouvent environ une sur six de plus avec le chatbot faible, et environ une sur quatre de plus avec le chatbot performant. Ils s'améliorent même sur les questions que le chatbot échoue à résoudre seul, ce qu'une simple copie ne peut pas expliquer. L'écart entre les meilleurs et les moins bons se réduit de plus de moitié. Par ailleurs, ceux qui excellent seuls ne sont que vaguement les mêmes que ceux qui excellent avec le chatbot. À l'inverse, quand les participants reçoivent le conseil figé d'une machine, sans pouvoir dialoguer, ils ne progressent que lorsque la machine a raison.
+
+Ce que cela change aux preuves. Les études menées dans de vraies entreprises, comme des centres d'assistance client, montrent déjà que l'IA aide surtout les salariés les moins expérimentés. Ces travaux vont dans le même sens et avancent une explication : l'échange compte, et certains mènent mieux la conversation que d'autres. Une réserve importante demeure tout de même : il s'agit ici de questions de quiz payées quelques centimes, pas d'une vraie journée de travail.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Notre revue de littérature suit deux mouvements opposés. L'IA peut aider une entreprise à produire davantage, ou lui permettre de produire autant avec moins de personnel. L'étude du jour regarde à plus petite échelle, au niveau d'une tâche précise, là où les constats sont les plus clairs : avec l'IA, on abat plus de travail, et les moins performants au départ progressent le plus. Des expériences menées dans des centres d'appels américains, des cabinets de conseil et des équipes de développeurs aboutissent au même résultat, avec des gains d'environ un septième à un tiers sur les tâches étudiées.
+
+Cette étude apporte surtout une nuance sur l'identité des gagnants. Si utiliser l'IA est une compétence en soi, la hiérarchie des meilleurs dans un métier peut bouger à l'arrivée de l'outil. C'est un point important pour les jeunes. Notre revue de littérature montre qu'aux États-Unis, en Suède, au Royaume-Uni et en France, les débutants dans les métiers les plus touchés par l'IA subissent une baisse des embauches, jusqu'à un quart de moins par rapport aux autres métiers. Si le savoir-faire décisif consiste désormais à bien guider la machine plutôt qu'à exécuter les tâches courantes soi-même, les employeurs pourraient chercher d'autres critères de recrutement.
+
+Ce qu'on ne sait toujours pas, c'est si des tâches plus rapides se traduisent par plus d'emplois ou par moins. Cela dépend de ce que les clients achètent de plus quand le travail devient moins cher, et de la façon dont les entreprises s'organisent autour de l'outil. Un quiz ne peut pas le dire, mais il montre que les personnes qui utilisent l'IA comptent autant que l'outil.
+
+Une idée expliquée : comment les économistes distinguent un effet d'une coïncidence
+
+Imaginez qu'un service hospitalier adopte un nouveau moniteur et que, le mois suivant, l'état de santé de moins de patients se dégrade. Le moniteur a-t-il aidé ? Peut-être. Mais le service a aussi pu accueillir de nouvelles infirmières, ou voir les patients les plus graves orientés ailleurs. Observer deux faits au même moment ne prouve pas que l'un entraîne l'autre.
+
+Pour trancher, les économistes cherchent un point de comparaison équitable. L'idéal reste le tirage au sort : on confie l'outil à des personnes choisies au hasard, pas aux autres, puis on compare les deux groupes. Le hasard garantit que les deux groupes se ressemblent sur tout le reste. L'autre méthode consiste à suivre les mêmes travailleurs avant et après l'arrivée de l'outil, en les comparant à des collègues similaires qui ne l'ont pas reçu au même moment. C'est ce qu'ont fait Brynjolfsson, Li et Raymond auprès de 5 179 agents d'assistance client équipés d'un assistant IA à des dates différentes. Par rapport à ceux qui n'avaient pas encore l'outil, les agents équipés ont résolu environ un septième de problèmes en plus par heure, et les moins productifs environ un tiers de plus.
+
+L'étude du jour va un pas plus loin : elle demande non seulement si les gens font mieux, mais pourquoi. En regardant les questions que le chatbot rate seul, les auteurs écartent la simple copie.
+
+Pour le lecteur, la règle à retenir est simple. Quand un titre de presse affirme que l'IA a fait monter ou baisser un chiffre, posez-vous la question : par rapport à qui ? Sans comparaison équitable, ce chiffre reste une coïncidence jusqu'à preuve du contraire.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre du graphique compte des études portant sur l'emploi, les embauches ou les salaires. En orange, les études qui relèvent moins d'emplois, moins d'embauches ou des salaires plus bas ; en gris, celles qui ne mesurent aucun effet ; en bleu, celles qui observent des gains. Les expériences mesurant la vitesse d'exécution trouvent des gains, les études sur les embauches relèvent des baisses, et celles sur l'emploi total ne détectent encore rien. L'étude du jour ne compte pas d'emplois et n'a donc pas sa propre barre. Elle se place toutefois aux côtés des expériences, côté bleu, et aide à comprendre pourquoi celles-ci observent les plus fortes progressions chez les moins qualifiés.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.
