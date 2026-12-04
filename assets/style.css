@@ -171,3 +171,8 @@ table.ch6 td p{margin:.2rem 0}
 .ch6-maj{color:#777;font-size:.75rem}
 .ch6-refs-t{font-size:.75rem;color:#666;margin-top:.5rem!important;text-transform:uppercase;letter-spacing:.03em}
 .ch6-refs{font-size:.8rem;margin:.2rem 0 0 1rem;padding:0}
+
+/* Link to the monthly review at the top of the home page */
+.monthly-link { border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px; padding: .55rem .8rem; font-family: Inter, system-ui, sans-serif; font-size: .92rem; }
+.monthly-link a { color: var(--text); text-decoration: none; }
+.monthly-link a:hover strong { text-decoration: underline; }
