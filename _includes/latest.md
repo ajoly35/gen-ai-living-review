@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Riedl and Weidmann (2026), "Quantifying Human-AI Synergy"
+<!-- kind: paper -->
+<!-- topics: tasks -->
+
+Northeastern University and UCL, arXiv preprint, 26 November 2026. [Paper](https://arxiv.org/abs/2611.36154). Reanalysis of an online experiment: 667 people answer quiz questions alone, then with a randomly assigned chatbot; a second randomised dataset is a check.
+
+**In brief.**
+What it explores: Whether people working with a chatbot just copy its answers or solve more together, and who does it best.
+Why it matters: If working well with AI is a separate skill, the best performers alone are not always the best performers with AI.
+How it fits the evidence: It agrees that AI helps weaker performers most, as in workplace experiments, but on quiz questions, not real jobs.
+
+**What it finds.** Working with a chatbot raises accuracy by more than copying would, through a skill distinct from solo skill. Riedl and Weidmann (2026) reanalyse ChatBench: 667 online participants answered three multiple-choice questions in maths, physics and moral reasoning alone, then nine with GPT-4o or Llama-3.1-8B, assigned at random. Alone they scored 55.5%; the chatbot added 16 points with Llama and 24 with GPT-4o, with gains even on questions the AI failed alone. The spread between users shrank by 59%. Solo and collaborative ability correlate at only 0.34, so rankings reshuffle. With one-way AI advice (1,621 people), gains came only where the AI was right.
+
+**Where it fits.** It informs section [“Field experiments”](#field-experiments) and the productivity gain $$\pi_o$$: as in Brynjolfsson, Li and Raymond (2025) and Noy and Zhang (2023), AI helps weaker performers most. It adds that a distinct skill, working with the AI, decides who gains, in line with Deming (2017) on social skills. Gains on questions the AI cannot solve arise only through dialogue, which qualifies Dell’Acqua et al. (2023).
+
+**Caveat.** Short multiple-choice questions paid at a piece rate are not real work. The AI phase always followed the solo phase, though a check finds no order bias; solo ability rests on three questions per person.
+
 ### Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work"
 <!-- kind: paper -->
 <!-- topics: tasks, reorganisation -->
@@ -322,20 +339,3 @@ How it fits the evidence: As with jobs, the big picture barely moves: some words
 **Where it fits.** For the companion review's section on automating ideas: Hermle et al. (2026) find heavy research use of AI and project up to a doubling of output; here, three years in, field-level practice follows pre-2022 trends, except paper counts. As for jobs (Humlum and Vestergaard 2025), task gains have not reached aggregates, closer to Aghion, Jones and Jones (2019) than to Davidson et al.
 
 **Caveat.** Writing traits and paper counts are weak proxies for ideas or quality. There is no comparison group, and three post-2022 years are short and blurred by the COVID rebound.
-
-### Ahn and Carollo (2026), "Artificial Intelligence and Labor Market Reallocation"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-Federal Reserve Board staff paper dated 16 July 2026, posted by the San Francisco Fed on 17 November 2026. [Paper](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/). US worker flows by AI exposure and adoption, before and after late 2022; group comparisons, not a causal design.
-
-**In brief.**
-What it explores: How AI has changed Americans' chances of finding a job, losing one or changing jobs since ChatGPT arrived.
-Why it matters: If AI slows hiring without layoffs, unemployment can creep up quietly; central banks need to see it early.
-How it fits the evidence: It confirms AI works through fewer hires, not more firings, and puts a first number on unemployment.
-
-**What it finds.** Since late 2022, US workers whose jobs are most open to AI, in industries that adopt it, find work more slowly; job loss barely moved. The authors link Current Population Survey records (2012 to May 2026) to OpenAI- and Anthropic-based exposure scores and to Lightcast's share of postings asking for AI skills. Unemployment in this high-exposure, high-adoption group rose by slightly under 1 percentage point from end-2022 to May 2026, against 0.4 points for the low-exposure, low-adoption group. Job-to-job moves fell, switching activities within the same job rose, and exposed workers' wage-growth premium faded. The natural rate of unemployment rose by about 0.2 points, with wide uncertainty.
-
-**Where it fits.** It extends section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) from young entrants to all US job seekers: as in Cline and Kaymak (2026) and Hosseini and Lichtinger (2025), adjustment runs through hiring, not separations. Splitting exposure by adoption separates potential from use, as in Massenkoff and McCrory (2026). Rising within-job task switching fits section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks).
-
-**Caveat.** Adoption is an industry measure from postings, and the late-2022 break coincides with rate rises and the cooling of tech hiring. Classing the unemployed by last occupation leaves out first-job seekers.

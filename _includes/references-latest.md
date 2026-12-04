@@ -52,6 +52,8 @@ Naudé, Wim, Tiago Neves Sequeira, and Derick Almeida. 2026. *From Automation to
 
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 
+Riedl, Christoph, and Ben Weidmann. 2026. *Quantifying Human-AI Synergy*. arXiv:2611.36154. [Link](https://arxiv.org/abs/2611.36154).
+
 Rost, Vincent, and Fabian Stephany. 2026. *Will AI Replace Juniors? How Task Complexity Reduces Automation Risk*. arXiv:2611.34099. [Link](https://arxiv.org/abs/2611.34099).
 
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).

@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Riedl and Weidmann (2026), "Quantifying Human-AI Synergy" {#riedl-and-weidmann-2026-quantifying-human-ai-synergy}
+<!-- kind: paper -->
+
+Northeastern University et UCL, prépublication arXiv, 26 novembre 2026. [Article](https://arxiv.org/abs/2611.36154). Nouvelle analyse d'une expérience en ligne : 667 personnes répondent à des questions de quiz seules, puis avec un chatbot attribué au hasard ; un second jeu de données randomisé sert de contrôle.
+
+**En bref.**
+Ce qu'elle explore : si les personnes qui travaillent avec un chatbot recopient ses réponses ou résolvent davantage ensemble, et qui s'y prend le mieux.
+Pourquoi c'est important : si bien travailler avec l'IA est une compétence à part, les meilleurs seuls ne sont pas toujours les meilleurs avec l'IA.
+Ce que cela change aux preuves : elle confirme que l'IA aide surtout les moins performants, comme au travail, mais sur des questions de quiz, pas sur de vrais emplois.
+
+**Ce que l'étude trouve.** Travailler avec un chatbot améliore la précision au-delà de ce que la simple copie permettrait, grâce à une compétence distincte de la compétence individuelle. Riedl et Weidmann (2026) réanalysent ChatBench : 667 participants en ligne ont répondu seuls à trois questions à choix multiples de mathématiques, de physique et de raisonnement moral, puis à neuf avec GPT-4o ou Llama-3.1-8B, attribué au hasard. Seuls, ils obtenaient 55.5% de bonnes réponses ; le chatbot ajoute 16 points avec Llama et 24 avec GPT-4o, avec des gains même sur les questions que l'IA rate seule. La dispersion entre participants se réduit de 59%. Capacité seul et capacité de collaboration ne sont corrélées qu'à 0.34 : les classements changent. Avec un conseil d'IA à sens unique (1 621 personnes), les gains n'apparaissent que là où l'IA a raison.
+
+**Où cela se place.** L'étude éclaire la section [« Expériences de terrain »](#field-experiments) et le gain de productivité $$\pi_o$$ : comme Brynjolfsson, Li et Raymond (2025) et Noy et Zhang (2023), elle trouve que l'IA aide surtout les moins performants. Elle ajoute qu'une compétence distincte, travailler avec l'IA, décide de qui gagne, en accord avec Deming (2017) sur les compétences sociales. Les gains sur les questions que l'IA ne résout pas seule n'apparaissent que par le dialogue, ce qui nuance Dell’Acqua et al. (2023).
+
+**Limite.** De courtes questions à choix multiples payées à la pièce ne sont pas un vrai travail. La phase avec IA suit toujours la phase seule, même si un contrôle ne trouve pas de biais d'ordre ; la capacité individuelle repose sur trois questions par personne.
+
 ### Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work" {#chopra-2026-not-worth-the-effort-generative-ai-and-effort-opacity-in-collaborative-work}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : comme pour l'emploi, la vue d'ensemble bouge �
 **Où cela se place.** Pour la section de la revue compagnon sur l'automatisation des idées : Hermle et al. (2026) trouvent un usage intensif de l'IA en recherche et projettent jusqu'à un doublement de la production ; ici, trois ans après, les pratiques des disciplines suivent leurs tendances d'avant 2022, sauf le nombre d'articles. Comme pour l'emploi (Humlum et Vestergaard 2025), les gains par tâche n'atteignent pas les agrégats, plus près d'Aghion, Jones et Jones (2019) que de Davidson et al.
 
 **Limite.** Les traits d'écriture et le nombre d'articles mesurent mal les idées ou la qualité. Il n'y a pas de groupe de comparaison, et trois années après 2022 sont une fenêtre courte, brouillée par le rebond post-COVID.
-
-### Ahn and Carollo (2026), "Artificial Intelligence and Labor Market Reallocation" {#ahn-and-carollo-2026-artificial-intelligence-and-labor-market-reallocation}
-<!-- kind: paper -->
-
-Document de travail des services de la Réserve fédérale daté du 16 juillet 2026, mis en ligne par la Fed de San Francisco le 17 novembre 2026. [Article](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/). Flux de travailleurs américains selon l'exposition à l'IA et son adoption, avant et après fin 2022 ; comparaisons de groupes, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : comment l'IA a changé, depuis l'arrivée de ChatGPT, les chances des Américains de trouver un emploi, de le perdre ou d'en changer.
-Pourquoi c'est important : si l'IA freine l'embauche sans licenciements, le chômage peut monter en silence ; les banques centrales doivent le voir tôt.
-Ce que cela change aux preuves : l'étude confirme que l'IA agit par moins d'embauches, non par plus de licenciements, et chiffre pour la première fois l'effet sur le chômage.
-
-**Ce que l'étude trouve.** Depuis fin 2022, les travailleurs américains dont l'emploi est le plus exposé à l'IA, dans les secteurs qui l'adoptent, retrouvent un emploi plus lentement ; les pertes d'emploi ont à peine bougé. Les auteurs relient les données de la Current Population Survey (2012 à mai 2026) à des scores d'exposition fondés sur OpenAI et Anthropic et à la part des offres Lightcast demandant des compétences en IA. Le chômage de ce groupe très exposé et fort adoptant a augmenté d'un peu moins de 1 point de pourcentage entre fin 2022 et mai 2026, contre 0.4 point pour le groupe peu exposé et faible adoptant. Les passages d'un emploi à l'autre ont reculé, les changements d'activité au sein d'un même emploi ont augmenté, et la prime de croissance salariale des travailleurs exposés s'est effacée. Le taux de chômage naturel aurait augmenté d'environ 0.2 point, avec une forte incertitude.
-
-**Où cela se place.** L'étude étend la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) des jeunes entrants à l'ensemble des demandeurs d'emploi américains : comme chez Cline et Kaymak (2026) et Hosseini et Lichtinger (2025), l'ajustement passe par l'embauche, non par les séparations. Croiser exposition et adoption distingue le potentiel de l'usage, comme chez Massenkoff et McCrory (2026). La hausse des changements de tâches au sein des emplois rejoint la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks).
-
-**Limite.** L'adoption est mesurée par secteur à partir des offres d'emploi, et la rupture de fin 2022 coïncide avec la hausse des taux et le refroidissement des embauches dans la tech. Classer les chômeurs selon leur dernier métier écarte ceux qui cherchent un premier emploi.
