@@ -1,0 +1,61 @@
+# IA et travail, en bref : 5 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Sur plus de 8 000 employeurs interrogés par l'OCDE dans 13 pays, environ une entreprise sur cent équipée de l'IA dit que l'outil a beaucoup pesé dans une baisse d'effectifs.
+- Quand l'IA coûte des postes, les débutants et les moins qualifiés sont les premiers touchés, par un gel des embauches plutôt que par des licenciements.
+- La plupart des adultes ont essayé l'IA, mais moins d'un sur dix s'en sert tous les jours au travail : le gain de croissance est bien là, mais il reste modeste.
+
+## La nouvelle recherche, en mots simples
+
+### Très peu d'employeurs suppriment des postes à cause de l'IA, mais alors les débutants paient
+
+**Ce qu'elle explore.** L'OCDE, le club des économies riches, a sondé plus de 8 000 employeurs et 22 000 salariés dans 13 pays, ainsi qu'au Japon. Elle leur a demandé comment leurs effectifs avaient évolué l'an dernier et quel rôle l'IA avait joué.
+
+**Pourquoi c'est important.** Cette enquête pose directement la question aux entreprises. Parmi celles qui utilisent l'IA, environ une entreprise sur dix a réduit ses effectifs, et moins d'une sur dix dans ce groupe cite l'IA comme raison importante. Au total, ces entreprises ont trois fois plus souvent grandi que réduit leurs équipes. Quand l'IA a pesé dans des suppressions de postes, près de la moitié des employeurs disent que les débutants ont été plus touchés ; moins d'un sur dix observe l'inverse.
+
+**Ce que cela change aux preuves.** Ces réponses rejoignent ce qu'on observe dans les registres d'embauche américains, suédois, britanniques et français : pas de vague de licenciements, mais moins de premiers emplois. Une limite toutefois : chaque entreprise évalue elle-même le rôle de l'IA, et celles qui ont fermé n'ont pas répondu.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#oecd-2026-the-employment-impact-of-ai-evidence-from-the-2026-oecd-ai-surveys-of-employers-and-workers) · [Rapport](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf)
+
+### La plupart des adultes ont essayé l'IA, mais moins d'un sur dix s'en sert chaque jour au travail
+
+**Ce qu'elle explore.** Dans ses prévisions semestrielles, l'OCDE consacre un chapitre à l'IA. À partir d'une enquête menée auprès de près de 70 000 adultes dans 62 pays, elle calcule de combien l'usage actuel pourrait accélérer la croissance.
+
+**Pourquoi c'est important.** Dans la plupart des pays riches et des grands pays émergents, trois à quatre adultes sur cinq utilisent un chatbot de temps en temps, mais moins d'un sur dix s'en sert chaque jour au travail. Même à ce rythme, l'IA suffirait à ajouter un cinquième à trois cinquièmes de point par an à la croissance de la productivité. C'est bien moins que l'apport d'internet aux États-Unis vers 2000.
+
+**Ce que cela change aux preuves.** Ce gain ne se voit pas encore dans les chiffres nationaux : les entreprises doivent d'abord se réorganiser pour transformer le temps gagné en production. L'estimation reste modérée, loin des scénarios d'emballement.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#oecd-2026-adopting-artificial-intelligence-from-technological-promise-to-economic-gains) · [Rapport](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf)
+
+## Comment les pièces s'assemblent
+
+L'IA peut aider une entreprise à produire plus, ce qui demande des bras, ou à produire autant avec moins de monde. Chez les utilisateurs d'IA, le premier effet domine le plus souvent pour l'instant. Le second se manifeste tout en bas de l'échelle. Dans quatre pays, les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont embauchés jusqu'à un quart de moins que dans les autres métiers, et les employeurs confirment que les réductions ciblent les débutants.
+
+Le chapitre sur la croissance explique pourquoi les totaux bougent à peine. L'usage est répandu, mais il reste en surface : un salarié sur cinq seulement se sert de l'IA pour le cœur de son métier. Sans réorganisation, le temps gagné ne se traduit pas en production.
+
+Reste à voir si cet équilibre va durer. Les grandes entreprises utilisent l'IA plus en profondeur et lui attribuent des suppressions de postes trois fois plus souvent que les petites. Si les plus petites leur emboîtent le pas, la balance pourrait basculer.
+
+## Une idée expliquée : un métier que l'IA pourrait faire n'est pas un métier que l'IA fait
+
+Imaginez une rédaction qui reçoit un outil capable d'écrire de courtes brèves. Sur le papier, il pourrait assurer une bonne partie de la journée d'un journaliste. En pratique, on le cantonne à la météo et aux résultats sportifs, parce que relire prend du temps et que personne n'a repensé l'organisation du travail. Ce que l'outil pourrait faire et ce qu'on lui fait faire sont deux choses bien distinctes.
+
+Des chercheurs ont d'abord évalué, tâche par tâche, ce qu'un chatbot pourrait accélérer (Eloundou et ses coauteurs, 2024). D'autres ont ensuite comparé ces notes à ce que les utilisateurs demandent vraiment à un chatbot (Massenkoff et McCrory, 2026). En informatique et en mathématiques, l'IA pourrait aider sur presque toutes les tâches, mais l'usage réel n'en couvre qu'environ un tiers. L'enquête de l'OCDE retrouve ce même écart dans la plupart des métiers.
+
+Pour un salarié ou un étudiant : ne vous arrêtez pas aux listes de « métiers que l'IA peut faire », regardez plutôt si les employeurs de votre secteur changent vraiment leur façon de travailler. Pour un employeur, c'est dans cet écart que dorment les gains.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre compte les études sur l'emploi, les embauches ou les salaires : orange pour les pertes, gris sans effet mesurable, bleu pour les gains. Les expériences observent des gains, les études sur les embauches montrent des baisses, et celles sur l'emploi total ne voient encore rien bouger. Comme l'enquête du jour interroge les entreprises sans comparer des groupes semblables, elle n'a pas de barre. Ses résultats se liraient en gris et bleu pour les effectifs, et en orange pour les débutants.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

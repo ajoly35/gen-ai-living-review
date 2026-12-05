@@ -1,0 +1,37 @@
+# New study: The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers
+
+*One new study on AI and work, checked against its full text.*
+
+## OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers"
+
+OECD policy brief, 1 December 2026. [Report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf). 2026 surveys of over 8,000 employers and 22,000 workers in 13 OECD countries, plus Japan; descriptive survey evidence, outside the review's causal evidence standard; reported as context.
+
+**What it finds.** AI has rarely caused job cuts so far, and when it has, early-career workers took the hit. Among employers using AI, 11% cut headcount in the past year, and 9% of those say AI played a major role, which comes to about 1% of all adopters. Adopters raised headcount (39%) far more often than they cut it, and they cut jobs no more often than non-adopters (12%). Where AI played any part in cuts, 47% of employers say early-career staff were hit harder, while 9% say the opposite. Among those AI-related cuts, 38% came through hiring freezes and 28% through redundancies. Employers with 250 or more staff report a major AI role three times as often as those under 50 (19% against 6%).
+
+**Why it matters.** For section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), employers' own answers match the entry-level squeeze in Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026): cuts fall on beginners through hiring freezes rather than layoffs. That adopters grow more often than they shrink also fits the scale side of section [“Firm adoption studies”](#firm-adoption-studies).
+
+*Caveat.* These are self-reports from surviving employers, and blaming a job cut on AI is a judgement call. Only 1.7% of adopters report AI cuts that hit beginners harder, too few to break down by country or industry.
+
+## OECD (2026), "Adopting Artificial Intelligence: From Technological Promise to Economic Gains"
+
+OECD Economic Outlook, Volume 2026 Issue 2, chapter 2, preliminary version, December 2026. [Report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf). New survey of nearly 70,000 adults in 62 countries and calibrated growth accounting in the Acemoglu (2025) framework; not a causal design.
+
+**What it finds.** Current AI use already allows a modest productivity gain, though the data do not show it yet. In the new OECD Global Economic Survey on AI, 60 to 75% of adults in most OECD and G20 countries use generative AI, but under 10% use it daily for work. By combining usage intensity with a 30% task-level gain and exposure figures from Eloundou et al. (2024), the chapter finds scope for 0.2 to 0.6 percentage points a year of multifactor productivity growth since late 2022. That sits close to the earlier OECD projection of 0.18 to 0.65 points a year over a decade. Sector and macro studies find small or no effects so far.
+
+**Why it matters.** This feeds into the companion review's sections on what the data show so far and on adding up task gains. It applies Acemoglu (2025) to measured usage and lands between Acemoglu (2025) and Korinek et al. (2026). Like Carollo et al. (2026), it reads the missing aggregate gain as a productivity J-curve, and notes that US digital investment now exceeds its dot-com peak relative to GDP.
+
+*Caveat.* The gain represents potential scope, not a measurement. It assumes a 30% task gain and assumes saved time turns into output. The chapter is a preliminary version and may change.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

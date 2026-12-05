@@ -1,0 +1,65 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- The OECD surveyed over 8,000 employers in 13 countries on AI: among firms using it, only about one in a hundred say it was a big reason to cut staff.
+- When AI does cost jobs, beginners and less skilled staff take the hit, more often through hiring freezes than firings.
+- Most adults have tried AI, yet fewer than one in ten use it every day at work, leaving a real but small boost to growth.
+
+New research, in plain words
+
+Very few employers say AI made them cut jobs, but when it does, beginners pay
+
+What it explores. The OECD, the club of rich economies, surveyed more than 8,000 employers and 22,000 workers in 13 countries, plus Japan. It asked whether headcounts rose or fell last year, and what role AI played.
+
+Why it matters. Most studies guess AI's effect from the tasks it could do. This one asks employers directly. About one in ten AI-using firms cut staff, and fewer than one in ten of those called AI a big reason. Firms using AI were three times as likely to grow as to shrink. Where AI played a role in cuts, nearly half of employers said beginners took the hit; fewer than one in ten said experienced staff did.
+
+How it fits the evidence. This lines up with hiring records in the United States, Sweden, Britain and France: no wave of layoffs, just fewer entry-level jobs. One catch: firms decide for themselves what caused a cut, and closed firms could not answer.
+
+Full entry · Report
+
+Most adults have tried AI, but fewer than one in ten use it every working day
+
+What it explores. The OECD's twice-yearly forecast devotes a chapter to AI. Drawing on a new survey of nearly 70,000 adults across 62 countries, it estimates how much faster economies could grow based on current AI use.
+
+Why it matters. In most rich and large emerging economies, three to four adults in five use AI chatbots at least occasionally. Fewer than one in ten use them daily at work. Even so, the OECD calculates this could add between a fifth and three fifths of a percentage point a year to productivity growth, well short of what computers and the internet gave the United States around 2000.
+
+How it fits the evidence. Official data do not show this boost yet. Firms have to rethink how they work before saved time turns into extra output. The figure lines up with cautious forecasts, far from runaway growth.
+
+Full entry · Report
+
+How it fits together
+
+AI can help a firm produce more, requiring extra staff, or produce the same with fewer people. Inside AI-using firms, the first effect wins out more often so far. The second shows up on the bottom rung. Across four countries, young people entering jobs most suited to AI see hiring drop by up to a quarter compared with other roles, and employers today confirm that beginners bear the cuts.
+
+The growth chapter explains why the overall numbers barely budge. Adoption is wide but shallow: only about one employee in five uses AI for the core of their job. Until firms reorganize their work around it, saving time on a task will not yield more output.
+
+Nobody knows if this will last. Large firms use AI more deeply and blame it for job cuts three times as often as small firms do. If smaller firms catch up, the balance could tip.
+
+One idea, explained: A job that AI could do is not a job AI does
+
+Picture a newsroom given a tool that drafts short articles. On paper, the software could handle much of a reporter's day. In reality, the editor uses it only for weather and sports scores, because checking drafts takes time and nobody has redesigned the daily routine. What a tool can do and how a workplace actually uses it are two different things.
+
+Researchers first scored, task by task, how much of each job a chatbot could speed up (Eloundou and co-authors, 2024). Newer work compared those scores against what people actually ask chatbots to do (Massenkoff and McCrory, 2026). In computer and maths roles, AI could theoretically help with almost every task, yet real-world use covers only about a third. The OECD survey spots this same gap across most jobs.
+
+For a worker or a student: look past lists of "jobs AI can do" and ask whether employers in your field are changing how the work is done. For an employer, the gap is where the untapped gains lie.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange for losses, grey for no clear effect, blue for gains. Speed trials show gains, hiring data show drops, and overall employment shows nothing yet. Because today's employer survey asks firms directly instead of comparing similar groups, it gets no bar. Its findings would score grey and blue for total headcount, and orange for beginners.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
