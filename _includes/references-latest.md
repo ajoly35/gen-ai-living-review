@@ -4,8 +4,6 @@ Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor 
 
 Bastani, Spencer, Georg Graetz, Bernat Pla, and Oskar Nordström Skans. 2026. *AI, Automation, and Fiscal Pressure*. arXiv:2611.34234. [Link](https://arxiv.org/abs/2611.34234).
 
-Bekkerman, Ron, Nichole Li, Bahareh Kargar, and Mark Somers. 2026. *Large Language Models Have Not Yet Transformed Science*. arXiv:2611.22975. [Link](https://arxiv.org/abs/2611.22975).
-
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
 
 Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise of Agents and the Labor Market*. arXiv:2611.27210. [Link](https://arxiv.org/abs/2611.27210).
@@ -50,6 +48,10 @@ Mohnen, Myra, and Joshua S. Gans. 2026. *How AI Impacts the Quest for Knowledge:
 
 Naudé, Wim, Tiago Neves Sequeira, and Derick Almeida. 2026. *From Automation to Acceleration: Transitional Regimes in AI-Driven Growth*. IZA Discussion Paper No. 19110. IZA@LISER Network, November. [Link](https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth).
 
+OECD. 2026a. *Adopting Artificial Intelligence: From Technological Promise to Economic Gains*. Chapter 2 in *OECD Economic Outlook, Volume 2026 Issue 2*, preliminary version. OECD Publishing, Paris, December. [Link](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf).
+
+OECD. 2026b. *The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers*. OECD Policy Brief, 1 December. OECD Publishing, Paris. [Link](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf).
+
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 
 Riedl, Christoph, and Ben Weidmann. 2026. *Quantifying Human-AI Synergy*. arXiv:2611.36154. [Link](https://arxiv.org/abs/2611.36154).
@@ -61,8 +63,6 @@ Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. 
 Soda, Giuseppe, Alessandro Iorio, and Leonardo Rizzo. 2026. *The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers*. arXiv:2610.32461. [Link](https://arxiv.org/abs/2610.32461).
 
 Strauss, Delphine, Valentina Romei, and Sam Fleming. 2026. "What Is Behind the Surprising Resilience of the UK Economy?" *Financial Times*, 17 October.
-
-Van Nieuwerburgh, Stijn, and Zijin Su. 2026. *Clouds of Credit: Mapping the Financial Web Behind AI Compute*. Working Paper No. 36032. NBER. [Link](https://www.nber.org/papers/w36032).
 
 Wilmers, Nathan, Maxim Massenkoff, and Peter McCrory. 2026. *Working with AI*. Research report. Anthropic, 23 November. [Link](https://www.anthropic.com/research/working-with-ai).
 

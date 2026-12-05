@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers" {#oecd-2026-the-employment-impact-of-ai-evidence-from-the-2026-oecd-ai-surveys-of-employers-and-workers}
+<!-- kind: paper -->
+
+Note de politique de l'OCDE, 1er décembre 2026. [Rapport](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf). Enquêtes 2026 auprès de plus de 8 000 employeurs et 22 000 travailleurs dans 13 pays de l'OCDE, plus le Japon ; enquête descriptive, hors du standard de preuve causale de la revue ; présentée comme contexte.
+
+**En bref.**
+Ce qu'elle explore : si les employeurs des pays riches suppriment des emplois à cause de l'IA, qui en pâtit quand ils le font, et à quel point les salariés s'inquiètent.
+Pourquoi c'est important : elle interroge directement les entreprises de 13 pays, au lieu de déduire l'effet des métiers que l'IA pourrait faire.
+Ce que cela change aux preuves : elle rejoint la revue : pas de vague de licenciements, et quand l'IA coûte des emplois, ce sont les débutants qui paient, souvent par un gel des embauches.
+
+**Ce que l'étude trouve.** L'IA a rarement causé des suppressions d'emplois jusqu'ici, et quand c'est le cas, les salariés en début de carrière en ont fait les frais. Parmi les employeurs qui utilisent l'IA, 11% ont réduit leurs effectifs sur l'année écoulée, et 9% d'entre eux disent que l'IA y a joué un rôle majeur : environ 1% des utilisateurs. Ces employeurs ont plus souvent augmenté leurs effectifs (39%) que réduit, et ne les réduisent pas plus que les non-utilisateurs (12%). Quand l'IA a joué un rôle, 47% des employeurs disent que les débutants ont été plus touchés, 9% l'inverse ; 38% ont réduit par gel des embauches, 28% par licenciements. Les employeurs de 250 salariés ou plus citent un rôle majeur de l'IA trois fois plus souvent que ceux de moins de 50 (19% contre 6%).
+
+**Où cela se place.** Pour la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : les déclarations des employeurs confirment la marge d'entrée de Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026), les réductions passant par le gel des embauches de débutants plutôt que par des licenciements. Que les utilisateurs embauchent plus souvent qu'ils ne réduisent rejoint l'effet d'échelle de la section [« Études d’adoption par les entreprises »](#firm-adoption-studies).
+
+**Limite.** Les employeurs survivants parlent d'eux-mêmes, et imputer une réduction à l'IA relève du jugement. Seuls 1.7% des utilisateurs déclarent des réductions liées à l'IA touchant davantage les débutants, trop peu pour ventiler par pays ou secteur.
+
+### OECD (2026), "Adopting Artificial Intelligence: From Technological Promise to Economic Gains" {#oecd-2026-adopting-artificial-intelligence-from-technological-promise-to-economic-gains}
+<!-- kind: paper -->
+
+Perspectives économiques de l'OCDE, volume 2026 numéro 2, chapitre 2, version préliminaire, décembre 2026. [Rapport](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf). Nouvelle enquête auprès de près de 70 000 adultes dans 62 pays et comptabilité de la croissance calibrée dans le cadre d'Acemoglu (2025) ; pas un dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : à quel point on utilise l'IA au travail dans le monde, et de combien cela pourrait accélérer la croissance.
+Pourquoi c'est important : c'est la position officielle de l'OCDE. L'usage de l'IA est large mais superficiel, et la croissance qu'il permet n'apparaît pas encore dans les chiffres.
+Ce que cela change aux preuves : elle se range du côté des prévisions modérées : un gain de croissance réel mais modeste, loin des scénarios explosifs.
+
+**Ce que l'étude trouve.** L'usage actuel de l'IA permet déjà un gain de productivité modeste, que les données ne montrent pas encore. Dans la nouvelle enquête mondiale de l'OCDE sur l'IA, 60 à 75% des adultes de la plupart des pays de l'OCDE et du G20 utilisent l'IA générative, mais moins de 10% l'utilisent chaque jour au travail. En combinant l'intensité d'usage avec un gain de 30% par tâche et l'exposition d'Eloundou et al. (2024), le chapitre trouve une marge de 0.2 à 0.6 point de pourcentage par an de croissance de la productivité globale des facteurs depuis fin 2022, proche de la projection antérieure de l'OCDE de 0.18 à 0.65 point par an sur dix ans. Les études sectorielles et macroéconomiques ne trouvent encore que des effets faibles ou nuls.
+
+**Où cela se place.** Pour les sections de la revue compagnon sur ce que montrent les données et sur l'agrégation des gains par tâche : le chapitre applique Acemoglu (2025) à l'usage mesuré et se situe entre Acemoglu (2025) et Korinek et al. (2026). Il lit l'absence de gain agrégé comme une courbe en J de la productivité, en accord avec Carollo et al. (2026), et note que l'investissement numérique américain dépasse désormais son pic de la bulle internet en part du PIB.
+
+**Limite.** Le gain est une marge, pas une mesure : il suppose un gain de 30% par tâche et que le temps gagné devient de la production. Le chapitre est une version préliminaire et peut changer.
+
 ### Riedl and Weidmann (2026), "Quantifying Human-AI Synergy" {#riedl-and-weidmann-2026-quantifying-human-ai-synergy}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : l'étude étend aux agents le constat de moins
 **Où cela se place.** L'étude étend aux agents la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : comme chez Hosseini et Lichtinger (2025) et Ahn et Carollo (2026), l'ajustement passe par moins d'embauches juniors. Des salaires affichés stables contrastent avec les baisses de salaire d'Azar et al. (2026). Les scores par métier (Eloundou et al. 2024) apportent peu une fois l'exposition de l'entreprise connue, ce qui rejoint Massenkoff et McCrory (2026) : l'exposition n'est pas l'usage.
 
 **Limite.** L'exposition est lue dans les cours boursiers, qui peuvent aussi anticiper des chocs de demande. Les offres ne sont pas des embauches, l'échantillon se limite aux entreprises cotées, et le trafic OpenRouter peut mal représenter l'usage d'agents dans les grandes entreprises.
-
-### Van Nieuwerburgh and Su (2026), "Clouds of Credit: Mapping the Financial Web Behind AI Compute" {#van-nieuwerburgh-and-su-2026-clouds-of-credit-mapping-the-financial-web-behind-ai-compute}
-<!-- kind: paper -->
-
-Columbia Business School, NBER Working Paper 36032, novembre 2026. [Article](https://www.nber.org/papers/w36032). Modèle de réseau de NVIDIA, six hyperscalers, deux laboratoires d'IA, deux neoclouds et des bailleurs de centres de données, calibré sur leurs engagements au 30 juin 2026 ; théorie, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : comment les milliers de milliards empruntés et promis pour bâtir les centres de données de l'IA lient fabricants de puces, cloud, laboratoires et prêteurs, et qui perd si l'IA déçoit.
-Pourquoi c'est important : la croissance par l'IA suppose ces investissements. S'ils sont trop gros ou trop endettés, une déception peut frapper durement épargnants et prêteurs.
-Ce que cela change aux preuves : l'étude ajoute le financement aux prévisions de croissance : les entreprises pourraient bâtir environ moitié plus que ce qui est bon pour la société.
-
-**Ce que l'étude trouve.** Les entreprises surinvestissent dans la puissance de calcul, et la dette fragilise le réseau. À l'équilibre, le réseau ajoute 277.5 GW de calcul pour &#36;6.30 billions (milliers de milliards) d'investissement, 55% au-dessus des 178.9 GW du planificateur, car chaque entreprise ignore que sa capacité réduit les revenus de ses rivales. La dette finance environ 59% de l'expansion ; la dette bancaire passe de 5.9% à 26.3% des fonds propres. Si la productivité de l'IA s'avère très faible (un état de probabilité 25%), les investisseurs extérieurs perdent &#36;16.87 billions, contre &#36;8.8 billions sans l'expansion ; les prêteurs extérieurs perdent environ 42% de leur mise. Bloquer la propagation des impayés entre entreprises réduit les pertes d'environ 30%.
-
-**Où cela se place.** Pour la section de la revue compagnon sur l'agrégation des gains par tâche : des scénarios comme Korinek et al. (2026) prennent la trajectoire du calcul comme donnée ; ici, des entreprises en concurrence la choisissent et la dépassent. L'étude calibre sur des contrats mesurés la course à l'investissement de Rungcharoenkitkul (2026) et prolonge Van Nieuwerburgh (2026). Elle décrit le risque baissier de l'expansion, non une prévision de croissance.
-
-**Limite.** Les états de productivité, leurs probabilités et de nombreuses expositions de firmes privées sont des hypothèses. Les valeurs de marché disciplinent la calibration, donc toute erreur d'évaluation se transmet aux résultats, et le modèle n'a qu'une période, sans rétroaction sur l'économie.
-
-### Bekkerman et al. (2026), "Large Language Models Have Not Yet Transformed Science" {#bekkerman-et-al-2026-large-language-models-have-not-yet-transformed-science}
-<!-- kind: paper -->
-
-New Jersey Institute of Technology, prépublication arXiv, 17 novembre 2026. [Article](https://arxiv.org/abs/2611.22975). Ruptures de tendance en 2022 sur 2.5 millions d'articles, 2015 à 2025 ; descriptive, hors du standard de preuve causale de la revue ; contexte pour l'IA et la croissance.
-
-**En bref.**
-Ce qu'elle explore : si les chatbots ont changé, depuis fin 2022, la façon dont la science s'écrit, s'organise et se produit, sur 2.5 millions d'articles.
-Pourquoi c'est important : les prévisions de croissance rapide portée par l'IA supposent qu'elle accélère la recherche. L'étude vérifie si des disciplines entières ont déjà bougé.
-Ce que cela change aux preuves : comme pour l'emploi, la vue d'ensemble bouge à peine : certains mots ont changé, mais la plupart des tendances longues se poursuivent.
-
-**Ce que l'étude trouve.** Au-delà du choix des mots, la science suit après 2022 ses tendances antérieures, avec peu de ruptures détectables. Les données couvrent 2.5 millions d'articles en texte intégral en informatique, mathématiques et physique (arXiv) et en sciences de la santé et de la vie (PubMed Central). Sur 14,484 racines de mots courants, 796 bondissent après 2022, 71 montent puis retombent (« delve » culmine en 2024) et 199 reculent. La diversité lexicale ne change de pente dans aucune discipline, et la densité de termes scientifiques continue de croître. La taille des équipes poursuit sa hausse d'avant, sauf en informatique en Asie. Le nombre d'articles croît plus vite après 2022 en informatique et en physique ; le bond de 2023 en biomédecine suit un creux lié au COVID.
-
-**Où cela se place.** Pour la section de la revue compagnon sur l'automatisation des idées : Hermle et al. (2026) trouvent un usage intensif de l'IA en recherche et projettent jusqu'à un doublement de la production ; ici, trois ans après, les pratiques des disciplines suivent leurs tendances d'avant 2022, sauf le nombre d'articles. Comme pour l'emploi (Humlum et Vestergaard 2025), les gains par tâche n'atteignent pas les agrégats, plus près d'Aghion, Jones et Jones (2019) que de Davidson et al.
-
-**Limite.** Les traits d'écriture et le nombre d'articles mesurent mal les idées ou la qualité. Il n'y a pas de groupe de comparaison, et trois années après 2022 sont une fenêtre courte, brouillée par le rebond post-COVID.

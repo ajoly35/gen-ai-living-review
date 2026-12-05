@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers"
+<!-- kind: paper -->
+<!-- topics: labour, policy -->
+
+OECD policy brief, 1 December 2026. [Report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf). 2026 surveys of over 8,000 employers and 22,000 workers in 13 OECD countries, plus Japan; descriptive survey evidence, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Whether employers in rich countries are cutting jobs because of AI, who loses out when they do, and how worried workers are.
+Why it matters: It asks firms directly, across 13 countries, rather than guessing from which jobs AI could do.
+How it fits the evidence: It matches the review: no wave of layoffs, and where AI does cost jobs, beginners bear it, often through hiring freezes.
+
+**What it finds.** AI has rarely driven job cuts so far, and when it has, early-career workers bore them. Among AI-adopting employers, 11% cut headcount in the past year and 9% of those say AI played a major role: about 1% of adopters. Adopters were more likely to raise headcount (39%) than cut it, and no more likely to cut than non-adopters (12%). Where AI played any role in cuts, 47% of employers say early-career staff were hit harder, 9% the opposite; 38% cut through hiring freezes, 28% through redundancies. Employers with 250 or more staff cite a major AI role three times as often as those under 50 (19% against 6%).
+
+**Where it fits.** For section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): employers' own reports confirm the entry margin in Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), with cuts falling on beginners through hiring freezes rather than layoffs. Adopters growing more often than shrinking fits the scale side of section [“Firm adoption studies”](#firm-adoption-studies).
+
+**Caveat.** Surviving employers report on themselves, and blaming AI for a cut is a judgement call. Only 1.7% of adopters report AI cuts that hit beginners harder, too few to split by country or industry.
+
+### OECD (2026), "Adopting Artificial Intelligence: From Technological Promise to Economic Gains"
+<!-- kind: paper -->
+<!-- topics: productivity, growth -->
+
+OECD Economic Outlook, Volume 2026 Issue 2, chapter 2, preliminary version, December 2026. [Report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf). New survey of nearly 70,000 adults in 62 countries and calibrated growth accounting in the Acemoglu (2025) framework; not a causal design.
+
+**In brief.**
+What it explores: How widely people use AI at work across the world, and how much faster that could make economies grow.
+Why it matters: It is the OECD's official view. AI use is wide but shallow, and the growth it makes possible is not yet in the figures.
+How it fits the evidence: It sides with the moderate forecasts: a real but modest lift to growth, far from the explosive scenarios.
+
+**What it finds.** AI use to date already allows a modest productivity gain that the data do not yet show. In the new OECD Global Economic Survey on AI, 60 to 75% of adults in most OECD and G20 countries use generative AI, but under 10% use it daily for work. Combining usage intensity with a 30% task-level gain and Eloundou et al. (2024) exposure, the chapter finds scope for 0.2 to 0.6 percentage points a year of multifactor productivity growth since late 2022, close to the earlier OECD projection of 0.18 to 0.65 points a year over a decade. Sector and macro studies find small or no effects so far.
+
+**Where it fits.** For the companion review's sections on what the data show so far and on aggregating task gains: it applies Acemoglu (2025) to measured usage and lands between Acemoglu (2025) and Korinek et al. (2026). It reads the missing aggregate gain as a productivity J-curve, consistent with Carollo et al. (2026), and notes that US digital investment now exceeds its dot-com peak relative to GDP.
+
+**Caveat.** The gain is a scope, not a measurement: it assumes a 30% task gain and that saved time becomes output. The chapter is a preliminary version and may change.
+
 ### Riedl and Weidmann (2026), "Quantifying Human-AI Synergy"
 <!-- kind: paper -->
 <!-- topics: tasks -->
@@ -305,37 +339,3 @@ How it fits the evidence: It carries the finding of fewer first jobs, not layoff
 **Where it fits.** It extends section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) to agents: as in Hosseini and Lichtinger (2025) and Ahn and Carollo (2026), adjustment runs through fewer junior hires. Flat advertised wages contrast with the pay cuts in Azar et al. (2026). Occupation scores (Eloundou et al. 2024) add little once firm exposure is known, consistent with Massenkoff and McCrory (2026): exposure is not use.
 
 **Caveat.** Exposure is read from stock prices, which may also price expected demand shocks. Postings are not hires, the sample is listed firms, and OpenRouter traffic may not represent agent use inside large companies.
-
-### Van Nieuwerburgh and Su (2026), "Clouds of Credit: Mapping the Financial Web Behind AI Compute"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-Columbia Business School, NBER Working Paper 36032, November 2026. [Paper](https://www.nber.org/papers/w36032). Network model of NVIDIA, six hyperscalers, two AI labs, two neoclouds and data-centre landlords, calibrated to their claims at 30 June 2026; theory, not a causal design.
-
-**In brief.**
-What it explores: How the trillions borrowed and promised to build AI data centres tie chipmakers, cloud firms, AI labs and lenders together, and who loses if AI disappoints.
-Why it matters: Growth from AI needs this buildout. If it is too big or too indebted, a disappointment could hit savers and lenders hard.
-How it fits the evidence: It adds the money side to growth forecasts: firms may build about half again more than is best for society.
-
-**What it finds.** Firms overbuild AI compute, and debt makes the network fragile. In equilibrium the network adds 277.5 GW of compute for &#36;6.30 trillion of capital spending, 55% above the planner's 178.9 GW, because each firm ignores how its capacity cuts rivals' revenue. Debt finances about 59% of the expansion; lender debt rises from 5.9% to 26.3% of equity. If AI productivity turns out very low (a state given 25% probability), outside investors lose &#36;16.87 trillion, against &#36;8.8 trillion without the buildout; outside lenders lose about 42% of their stake. Blocking payment spillovers between firms cuts losses by about 30%.
-
-**Where it fits.** For the companion review's section on aggregating task gains: scenarios such as Korinek et al. (2026) take the compute path as given; here competing firms choose it and overshoot. It calibrates the AI investment race of Rungcharoenkitkul (2026) on measured contracts and extends Van Nieuwerburgh (2026). It describes the downside of the buildout, not a growth forecast.
-
-**Caveat.** Productivity states, their probabilities and many private-firm exposures are assumptions. Market values discipline the calibration, so any mispricing passes into the results, and the model has one period with no feedback to the wider economy.
-
-### Bekkerman et al. (2026), "Large Language Models Have Not Yet Transformed Science"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-New Jersey Institute of Technology, arXiv preprint, 17 November 2026. [Paper](https://arxiv.org/abs/2611.22975). Trend breaks at 2022 in 2.5 million papers, 2015 to 2025; descriptive, outside the review's causal evidence standard; context for AI and growth.
-
-**In brief.**
-What it explores: Whether chatbots have changed how science is written, organised and produced since late 2022, across 2.5 million research papers.
-Why it matters: Forecasts of fast AI-led growth rest on AI speeding up research. This checks whether whole fields have shifted yet.
-How it fits the evidence: As with jobs, the big picture barely moves: some words changed, but most long-run trends carried on.
-
-**What it finds.** Beyond word choice, science after 2022 follows its earlier trends with few detectable breaks. The data are 2.5 million full-text papers in computer science, mathematics and physics (arXiv) and health and life sciences (PubMed Central). Of 14,484 common word roots, 796 surge after 2022, 71 rise then fall ("delve" peaks in 2024) and 199 decline. Lexical diversity shows no slope change in any field, and the density of scientific terms keeps rising. Team sizes keep rising as before, except in Asian computer science. Paper counts grow faster after 2022 in computer science and physics; the 2023 jump in biomedicine follows a COVID-era dip.
-
-**Where it fits.** For the companion review's section on automating ideas: Hermle et al. (2026) find heavy research use of AI and project up to a doubling of output; here, three years in, field-level practice follows pre-2022 trends, except paper counts. As for jobs (Humlum and Vestergaard 2025), task gains have not reached aggregates, closer to Aghion, Jones and Jones (2019) than to Davidson et al.
-
-**Caveat.** Writing traits and paper counts are weak proxies for ideas or quality. There is no comparison group, and three post-2022 years are short and blurred by the COVID rebound.
