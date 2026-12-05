@@ -22,13 +22,13 @@
   },
   {
    "key": "us",
-   "period": "2026-10",
-   "period_en": "October 2026",
-   "period_fr": "octobre 2026",
-   "all": 4.1,
-   "all_prev": null,
+   "period": "2026-11",
+   "period_en": "November 2026",
+   "period_fr": "novembre 2026",
+   "all": 4.0,
+   "all_prev": 4.5,
    "youth": 9.3,
-   "youth_prev": null
+   "youth_prev": 10.6
   }
  ],
  "adoption": {
@@ -51,5 +51,5 @@
   "quarter_en": "Q3 2025",
   "quarter_fr": "3e trimestre 2025"
  },
- "updated": "2026-11-22"
+ "updated": "2026-12-05"
 }
