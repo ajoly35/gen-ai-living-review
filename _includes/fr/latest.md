@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes" {#dominski-boes-and-lee-2026-advancing-ai-capabilities-and-evolving-labor-outcomes}
+<!-- kind: paper -->
+
+Document de travail arXiv econ.GN, version 5, 2 décembre 2026. [Article](https://arxiv.org/abs/2507.08244). Dispositif d'exposition : professions américaines comparées selon la hausse de leur exposition à l'IA, des chatbots aux agents, avec un placebo 2017 à 2022 ; les auteurs ne revendiquent pas d'effet causal.
+
+**En bref.**
+Ce qu'elle explore : si les métiers américains que l'IA sait mieux faire depuis 2023 ont perdu des salariés jusqu'à mi-2026, et lesquels.
+Pourquoi c'est important : elle utilise la grande enquête américaine auprès des ménages jusqu'à mi-2026 et suit l'IA des chatbots aux agents.
+Ce que cela change aux preuves : elle rejoint la revue : l'emploi total tient, les jeunes entrants reculent, ici surtout les non-diplômés des métiers de bureau et de relation client.
+
+**Ce que l'étude trouve.** Le nombre de salariés de moins de 30 ans a baissé dans les professions dont l'exposition à l'IA a le plus augmenté, sans baisse de l'emploi total. À partir de la Current Population Survey sur 451 professions, les auteurs comparent les premiers semestres 2023 et 2026 entre professions à main-d'œuvre comparable. Un écart type de hausse d'exposition en plus correspond à environ 8% de moins de 30 ans en moins, environ 10% chez les non-diplômés ; les fenêtres finissant en 2025 donnent 3 à 5%. Leur chômage n'a pas augmenté. L'emploi total varie de −1.89 point de log, non distinguable de zéro. Les métiers de bureau et de relation client portent la baisse ; 2017 à 2022 n'en montre aucune.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude confirme la marge d'entrée de Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026), avec un emploi total stable comme chez Humlum et Vestergaard (2025). Elle déplace la perte des développeurs vers les employés de bureau non diplômés, à la différence de Raymond et Dillon (2026). Tenir compte du télétravail en retire au plus la moitié, ce qui répond en partie à Emanuel et al. (2026).
+
+**Limite.** Des modèles de langage ont noté l'exposition en 2026, après les résultats observés, et l'enquête est mince par profession. Une partie vient de l'emploi des jeunes resté stable dans la santé et les services en présentiel, le groupe de comparaison.
+
 ### OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers" {#oecd-2026-the-employment-impact-of-ai-evidence-from-the-2026-oecd-ai-surveys-of-employers-and-workers}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : comme pour l'emploi, l'IA remplace la premièr
 **Où cela se place.** Pour la section de la revue compagnon sur l'automatisation des idées : l'IA abaisse le coût de bâtir sur des résultats connus plus qu'elle n'étend la frontière, un canal absent des boucles de rétroaction de la recherche de Davidson et al. (2026) et de Trammell et Korinek (2026). L'étude précise Lu et al. (2026) sur l'épuisement des percées et fait écho à la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'IA se substitue au premier échelon.
 
 **Limite.** La confiance n'est pas aléatoire : les protéines peu sûres sont plus longues et mieux étudiées. Les premières expériences ne baissent qu'en 2022 et 2023, puis reviennent près de zéro, et les dépôts comptent les expériences réussies, pas les tentatives.
-
-### Borri et al. (2026), "The Rise of Agents and the Labor Market" {#borri-et-al-2026-the-rise-of-agents-and-the-labor-market}
-<!-- kind: paper -->
-
-Luiss, Fed de Dallas, Rochester et Yale, prépublication arXiv, 20 novembre 2026. [Article](https://arxiv.org/abs/2611.27210). Exposition boursière à l'usage d'agents d'IA et offres d'emploi de 1,784 entreprises cotées américaines ; étude d'événement autour de Claude Code 2.0 (septembre 2025).
-
-**En bref.**
-Ce qu'elle explore : si les entreprises américaines les plus ouvertes aux agents d'IA, des logiciels qui enchaînent seuls plusieurs tâches, ont publié moins d'offres d'emploi une fois les agents améliorés.
-Pourquoi c'est important : un agent peut reprendre une chaîne de travail entière, pas une seule tâche. Si les entreprises proposent moins de postes juniors, les débutants le sentent d'abord.
-Ce que cela change aux preuves : l'étude étend aux agents le constat de moins de premiers emplois, sans licenciements, établi pour les chatbots.
-
-**Ce que l'étude trouve.** Les entreprises plus exposées aux agents d'IA ont publié moins d'offres une fois les agents améliorés, surtout pour des postes juniors. L'exposition mesure comment le rendement boursier d'une entreprise suit l'usage hebdomadaire de jetons agentiques sur OpenRouter (environ 2% des jetons d'IA mondiaux) ; les offres sont 34.8 millions d'annonces Lightcast, de janvier 2022 à juillet 2026. Après Claude Code 2.0 (29 septembre 2025), les entreprises plus exposées d'un écart type avant la sortie voient leurs offres croître de 4.73% de moins sur six mois, sans écart auparavant ; l'estimation en panel est de 2.11%. Les offres non seniors baissent de 4.54% ; les offres seniors ne varient pas significativement. Les salaires affichés tiennent. L'exposition à l'IA en général ne prédit rien une fois l'exposition agentique incluse.
-
-**Où cela se place.** L'étude étend aux agents la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : comme chez Hosseini et Lichtinger (2025) et Ahn et Carollo (2026), l'ajustement passe par moins d'embauches juniors. Des salaires affichés stables contrastent avec les baisses de salaire d'Azar et al. (2026). Les scores par métier (Eloundou et al. 2024) apportent peu une fois l'exposition de l'entreprise connue, ce qui rejoint Massenkoff et McCrory (2026) : l'exposition n'est pas l'usage.
-
-**Limite.** L'exposition est lue dans les cours boursiers, qui peuvent aussi anticiper des chocs de demande. Les offres ne sont pas des embauches, l'échantillon se limite aux entreprises cotées, et le trafic OpenRouter peut mal représenter l'usage d'agents dans les grandes entreprises.

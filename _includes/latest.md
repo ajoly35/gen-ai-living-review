@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+arXiv econ.GN working paper, version 5, 2 December 2026. [Paper](https://arxiv.org/abs/2507.08244). Exposure design: US occupations compared by how much AI exposure rose from chatbots to agents, with a 2017 to 2022 placebo; the authors do not claim a causal effect.
+
+**In brief.**
+What it explores: Whether US jobs that AI grew better at from 2023 to mid-2026 lost workers, and which ones.
+Why it matters: It uses the main US household survey to mid-2026 and tracks AI from chatbots to agents.
+How it fits the evidence: It matches the review: total jobs hold up, young entrants fall, here mostly non-graduates in clerical and customer service work.
+
+**What it finds.** Workers under 30 fell in occupations whose AI exposure rose most, while total employment did not. Using the Current Population Survey for 451 occupations, the authors compare the first halves of 2023 and 2026 across occupations with similar workforces. One standard deviation more exposure growth means about 8% fewer workers under 30, about 10% fewer without a degree; windows ending in 2025 give 3 to 5%. Their unemployment did not rise. Total employment moved by −1.89 log points, not distinguishable from zero. Office and customer service jobs drive the decline; 2017 to 2022 shows none.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms the entry margin of Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), with flat totals as in Humlum and Vestergaard (2025). It moves the loss from coders to non-graduate clerical workers, unlike Raymond and Dillon (2026). Holding remote work fixed removes at most half, answering part of Emanuel et al. (2026).
+
+**Caveat.** Language models rated exposure in 2026, after the outcomes, and the survey is thin by occupation. Part of it reflects young jobs holding up in healthcare and in-person services, the comparison group.
+
 ### OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers"
 <!-- kind: paper -->
 <!-- topics: labour, policy -->
@@ -322,20 +339,3 @@ How it fits the evidence: As with jobs, AI replaces the first step: fewer first 
 **Where it fits.** For the companion review's section on automating ideas: AI lowers the cost of building on known results more than it extends the frontier, a channel absent from the research feedback loops of Davidson et al. (2026) and Trammell and Korinek (2026). It sharpens Lu et al. (2026) on breakthroughs exhausting themselves, and mirrors section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): AI substitutes for the first rung.
 
 **Caveat.** Confidence is not random: low-confidence proteins are longer and better studied. First experiments fall only in 2022 and 2023, then return near zero, and deposits count successful experiments, not attempts.
-
-### Borri et al. (2026), "The Rise of Agents and the Labor Market"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-Luiss, Dallas Fed, Rochester and Yale, arXiv preprint, 20 November 2026. [Paper](https://arxiv.org/abs/2611.27210). Stock-market exposure to AI agent use and job postings of 1,784 listed US firms; event study around Claude Code 2.0 (September 2025).
-
-**In brief.**
-What it explores: Whether US companies most open to AI agents, software that carries out multi-step tasks on its own, advertised fewer jobs once agents improved.
-Why it matters: Agents can take over whole chains of work, not single tasks. If firms advertise fewer junior jobs, entrants feel it first.
-How it fits the evidence: It carries the finding of fewer first jobs, not layoffs, from chatbots to agents.
-
-**What it finds.** Firms more exposed to AI agents advertised fewer jobs once agents improved, mostly junior ones. Exposure is how a firm's stock return moves with weekly agentic token use on OpenRouter (about 2% of global AI tokens); postings are 34.8 million Lightcast ads, January 2022 to July 2026. After Claude Code 2.0 (29 September 2025), firms one standard deviation more exposed beforehand saw 4.73% lower six-month posting growth, with no gap before; the panel estimate is 2.11%. Non-senior postings fell 4.54%; senior ones showed no significant change. Advertised wages held. Broad AI exposure predicts nothing once agentic exposure is included.
-
-**Where it fits.** It extends section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) to agents: as in Hosseini and Lichtinger (2025) and Ahn and Carollo (2026), adjustment runs through fewer junior hires. Flat advertised wages contrast with the pay cuts in Azar et al. (2026). Occupation scores (Eloundou et al. 2024) add little once firm exposure is known, consistent with Massenkoff and McCrory (2026): exposure is not use.
-
-**Caveat.** Exposure is read from stock prices, which may also price expected demand shocks. Postings are not hires, the sample is listed firms, and OpenRouter traffic may not represent agent use inside large companies.
