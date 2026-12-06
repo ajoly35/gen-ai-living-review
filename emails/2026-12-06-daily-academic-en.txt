@@ -1,0 +1,31 @@
+GEN-AI, JOBS AND GROWTH
+One new study on AI and work, checked against its full text.
+
+Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes"
+arXiv econ.GN working paper, version 5, 2 December 2026. Paper. Exposure design: US occupations compared by how much AI exposure rose from chatbots to agents, with a 2017 to 2022 placebo; the authors do not claim a causal effect.
+
+What it finds. Employment among workers under 30 fell in the occupations where AI exposure rose most, while overall headcount held steady. Using the Current Population Survey across 451 occupations, the authors compare the first halves of 2023 and 2026 among jobs with similar workforces. One standard deviation more growth in exposure meant about 8% fewer workers under 30, and about 10% fewer among those without a degree; shorter windows ending in 2025 give drops of 3 to 5%. Unemployment among these young workers did not rise, and total employment moved by −1.89 log points, indistinguishable from zero. Office and customer service jobs drive the drop, and data from 2017 to 2022 show no similar pattern.
+
+Why it matters. Under section “Exposure designs: hiring and entry”, this study confirms the entry-level drop seen in Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), paired with flat total employment as in Humlum and Vestergaard (2025). Unlike Raymond and Dillon (2026), it finds the losses among non-graduate clerical workers rather than coders. Holding remote work fixed removes at most half the effect, answering part of Emanuel et al. (2026).
+
+Caveat. Language models rated exposure in 2026, after the employment outcomes occurred, and the survey gets thin at the occupation level. Part of the gap also reflects young workers' jobs holding up in healthcare and in-person services, which form the comparison group.
+
+https://arxiv.org/abs/2507.08244
+https://ajoly35.github.io/gen-ai-living-review/latest/#dominski-boes-and-lee-2026-advancing-ai-capabilities-and-evolving-labor-outcomes
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

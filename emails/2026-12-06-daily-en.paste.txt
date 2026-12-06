@@ -1,0 +1,53 @@
+# AI and work, in brief: 6 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- A new US study finds fewer workers under 30 in the jobs where AI has improved most since 2023, while total jobs in those occupations held steady.
+- Young people without a degree in office and customer service roles account for most of the drop, not young programmers.
+- Firms are not laying them off. Fewer of them are getting hired in the first place, matching the pattern the review finds in Europe.
+
+## New research, in plain words
+
+### Fewer young people work in the office jobs AI has learned to do, but nobody is being fired
+
+**What it explores.** Jacob Dominski, Tyler Boes and Yong Suk Lee draw on the main US household survey, covering about 450 occupations up to the middle of 2026. They score each occupation on how much of its work AI could handle at each stage, from early chatbots to today's AI agents. They then compare occupations where AI improved a lot with similar ones where it improved less.
+
+**Why it matters.** Public worry mostly centres on graduates and programmers, yet this study points elsewhere. In the occupations where AI's reach grew most, the number of workers under 30 fell by about a twelfth for a typical step up in AI's reach, and by about a tenth among those without a degree. Office and customer service roles drive that drop. Meanwhile, graduates in their thirties and forties in the same occupations gained full-time work.
+
+**How it fits the evidence.** Young workers in these roles did not become more likely to be unemployed, which shows the drop comes from slower hiring rather than layoffs. Total employment in these occupations barely budged. Running the same comparison for 2017 to 2022, before chatbots existed, turns up nothing. Still, the authors do not claim AI caused the change, and their scores of what AI can do were put together in 2026, after the fact.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#dominski-boes-and-lee-2026-advancing-ai-capabilities-and-evolving-labor-outcomes) · [Paper](https://arxiv.org/abs/2507.08244)
+
+## How it fits together
+
+The review's central finding is that AI is changing who gets hired, not who gets pushed out. Today's study brings in a large US survey with data running up to this summer. Studies in the United States, Sweden, the United Kingdom and France had already shown that young people entering the jobs most open to AI get hired less often, by up to a quarter compared with other jobs. Here the gap is about a twelfth for a typical difference between occupations, and it has widened: ending the same comparison in 2025 showed about half as much.
+
+Two forces pull against each other whenever a firm adopts AI. It can do more with the same staff, or do the same work with fewer people. In these office and customer service jobs, the second force seems to win out for beginners, while experienced graduates do fine. That matches the view that AI first takes over the routine tasks juniors used to learn on. The twist is that the young workers losing out mostly lack a degree, a group that gets far less attention.
+
+How much of this comes down to AI remains unknown. The study cannot see which employers actually use AI. Plenty else changed over the same period, from interest rates to working from home. That last shift is today's idea.
+
+## One idea, explained: was it AI, or working from home?
+
+Picture a newsroom that brings in AI writing tools in 2023, a year after half its staff went home to work. In 2025 it hires fewer trainee reporters. Was that the AI? Maybe. Yet trainees learn by sitting beside senior editors, and with the desk half empty, training them got harder. Two changes hit together, and hiring figures alone cannot tell them apart.
+
+Economists run into the same puzzle. ChatGPT arrived right after the big move to remote work, and the jobs AI handles best are often the easiest to do from home. Emanuel and co-authors (2026) show that young engineers lost much of their on-the-job feedback when their firm shut its offices.
+
+Today's study tries to tease the two apart. When the authors account for how much remote work grew in each occupation, the drop in young workers barely moves. When they also account for how common remote work already was, up to half of the drop disappears, though at least half stays. Working from home explains part of the story, then, just not all of it.
+
+For a worker or an employer, the takeaway is simple: before blaming AI for a change, or giving it credit, ask what else changed at the same time.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Orange marks fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue marks gains. Grouping the results by method makes the point clear: experiments on how fast people work find gains, studies of who gets hired find drops, and studies of total employment find nothing yet. Today's paper would add an orange mark among hiring studies, for young people entering, and a grey mark among studies of total jobs.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
