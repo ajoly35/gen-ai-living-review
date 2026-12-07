@@ -19,17 +19,17 @@ labour:
   updated_en: "6 December 2026"
   updated_fr: "6 décembre 2026"
 reorganisation:
-  count: 5
+  count: 6
   practitioner: 0
-  updated: "2026-12-03"
-  updated_en: "3 December 2026"
-  updated_fr: "3 décembre 2026"
+  updated: "2026-12-07"
+  updated_en: "7 December 2026"
+  updated_fr: "7 décembre 2026"
 tasks:
-  count: 5
+  count: 6
   practitioner: 0
-  updated: "2026-12-04"
-  updated_en: "4 December 2026"
-  updated_fr: "4 décembre 2026"
+  updated: "2026-12-07"
+  updated_en: "7 December 2026"
+  updated_fr: "7 décembre 2026"
 policy:
   count: 3
   practitioner: 0
