@@ -1,0 +1,143 @@
+GEN-AI, JOBS AND GROWTH
+The studies added to the living review this week.
+
+Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation"
+OECD Artificial Intelligence Papers No. 68, with Eurofound, November 2026. Paper. Worker surveys (PIAAC, EWCS): changes in tasks and autonomy across occupations compared by AI exposure; descriptive, outside the review's causal evidence standard; reported as context.
+
+What it finds. Work organisation changed only slightly more in AI-exposed occupations than in less exposed ones, and not towards tighter control. The authors compare changes across occupation-country cells between waves of two surveys: PIAAC (2011 to 2018 versus 2022 to 2023, across 881 cells) and the EWCS (2015 versus 2024 in EU members, across 558 cells), holding education, sex, age and country fixed. An extra standard deviation of AI exposure goes with a yearly drop of 0.0017 in the share of workers doing monotonous tasks. It also goes with a yearly rise of 0.0011 in reading memos and emails, and of 0.0012 in job satisfaction. Exposure shows no link to complex problem solving, teamwork, or most measures of worker discretion. Rising education levels explain more of the shifts.
+
+Why it matters. In Section “Does reorganisation create new tasks?”, these worker reports match Dillon et al. (2025), who found that AI saved time without changing the task mix. What shifts occur favour routine information work rather than complex tasks. Workers report no tighter pacing or lost autonomy. That little changes without deliberate job redesign also matches Wilmers, Massenkoff and McCrory (2026), who find that gains grow with deeper reorganisation.
+
+Caveat. AI exposure is not actual AI use, and the second PIAAC wave ended in mid-2023, just months after ChatGPT arrived. Two-digit occupation groups are broad, and these small correlations are not causal.
+
+https://doi.org/10.1787/5a208f6b-en
+https://ajoly35.github.io/gen-ai-living-review/latest/#adascalitei-broecke-and-saint-martin-2026-artificial-intelligence-and-work-organisation
+
+——————————————————————————————
+
+Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes"
+arXiv econ.GN working paper, version 5, 2 December 2026. Paper. Exposure design: US occupations compared by how much AI exposure rose from chatbots to agents, with a 2017 to 2022 placebo; the authors do not claim a causal effect.
+
+What it finds. Occupations where AI exposure grew most lost workers under 30, while overall employment held steady. Drawing on the Current Population Survey across 451 occupations, the authors compare the first half of 2023 with the first half of 2026 among occupations with similar workforces. A one standard deviation larger jump in exposure brings roughly 8% fewer workers under 30, and about 10% fewer without a degree. Stopping the window in 2025 cuts those drops to 3 to 5%. Unemployment for these young workers did not rise. Total employment shifted by −1.89 log points, statistically no different from zero. Office and customer service roles drive the drop, and the 2017 to 2022 data show no such pattern.
+
+Why it matters. Section “Exposure designs: hiring and entry”: it confirms the entry-level squeeze in Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), alongside flat overall employment as in Humlum and Vestergaard (2025). Unlike Raymond and Dillon (2026), it finds the losses among non-graduate clerical staff rather than coders. Controlling for remote work explains away at most half the drop, addressing part of Emanuel et al. (2026).
+
+Caveat. Language models scored exposure in 2026, after the job changes happened, and the survey sample gets thin within single occupations. Some of the gap also comes from the comparison group, since youth employment held up well in healthcare and in-person services.
+
+https://arxiv.org/abs/2507.08244
+https://ajoly35.github.io/gen-ai-living-review/latest/#dominski-boes-and-lee-2026-advancing-ai-capabilities-and-evolving-labor-outcomes
+
+——————————————————————————————
+
+OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers"
+OECD policy brief, 1 December 2026. Report. 2026 surveys of over 8,000 employers and 22,000 workers in 13 OECD countries, plus Japan; descriptive survey evidence, outside the review's causal evidence standard; reported as context.
+
+What it finds. So far, AI has rarely driven job cuts, and early-career workers took the hit when it did. Among employers using AI, 11% cut headcount in the past year, and 9% of those say AI played a major role. That works out to about 1% of adopters. Adopters were more likely to add staff (39%) than to cut them, and they cut jobs at about the same rate as non-adopters (12%). Where AI played any role in cuts, 47% of employers say early-career staff were hit harder, while 9% say the opposite. Some 38% trimmed headcount through hiring freezes, compared with 28% through redundancies. Firms with 250 or more staff cite a major AI role three times as often as firms with under 50 (19% against 6%).
+
+Why it matters. For section “Exposure designs: hiring and entry”, what employers report themselves backs up the entry-level findings in Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026): cuts fall on beginners through hiring freezes rather than layoffs. That adopters grow more often than they shrink also fits the scale story in section “Firm adoption studies”.
+
+Caveat. These are self-reports from surviving employers, and deciding whether AI caused a job cut is a judgement call. Only 1.7% of adopters report AI cuts that hit beginners harder, which is too small a group to split by country or industry.
+
+https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf
+https://ajoly35.github.io/gen-ai-living-review/latest/#oecd-2026-the-employment-impact-of-ai-evidence-from-the-2026-oecd-ai-surveys-of-employers-and-workers
+
+——————————————————————————————
+
+OECD (2026), "Adopting Artificial Intelligence: From Technological Promise to Economic Gains"
+OECD Economic Outlook, Volume 2026 Issue 2, chapter 2, preliminary version, December 2026. Report. New survey of nearly 70,000 adults in 62 countries and calibrated growth accounting in the Acemoglu (2025) framework; not a causal design.
+
+What it finds. Current AI use already makes room for a modest productivity gain, though the data do not show it yet. The new OECD Global Economic Survey on AI finds that 60 to 75% of adults in most OECD and G20 countries use generative AI, while under 10% use it daily at work. Pairing this usage intensity with a 30% task-level gain and task exposure from Eloundou et al. (2024), the chapter sees room for 0.2 to 0.6 percentage points a year of multifactor productivity growth since late 2022. That sits close to the earlier OECD projection of 0.18 to 0.65 points a year over a decade. Sector and macro studies find little to no effect so far.
+
+Why it matters. In the companion review's sections on what the data show so far and on aggregating task gains, this chapter applies Acemoglu (2025) to measured usage and lands between Acemoglu (2025) and Korinek et al. (2026). It interprets the missing aggregate gain as a productivity J-curve, in line with Carollo et al. (2026), and notes that US digital investment as a share of GDP now beats its dot-com peak.
+
+Caveat. The figure reflects potential room for growth, not a direct measurement. It assumes a 30% task gain and assumes that workers turn saved time into extra output. The chapter is a preliminary version and may change.
+
+https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf
+https://ajoly35.github.io/gen-ai-living-review/latest/#oecd-2026-adopting-artificial-intelligence-from-technological-promise-to-economic-gains
+
+——————————————————————————————
+
+Riedl and Weidmann (2026), "Quantifying Human-AI Synergy"
+Northeastern University and UCL, arXiv preprint, 26 November 2026. Paper. Reanalysis of an online experiment: 667 people answer quiz questions alone, then with a randomly assigned chatbot; a second randomised dataset is a check.
+
+What it finds. Working with a chatbot beats just copying its answers, and doing it well takes a different skill from working alone. Riedl and Weidmann (2026) reanalyse ChatBench, where 667 online participants answered three multiple-choice questions in maths, physics and moral reasoning alone, then nine with randomly assigned GPT-4o or Llama-3.1-8B. Working alone, participants scored 55.5%. Adding Llama raised scores by 16 points, and GPT-4o by 24 points, including gains on questions the AI got wrong on its own. The gap between users narrowed by 59%. Solo ability and AI-collaboration ability correlate at just 0.34, which reshuffles the rankings. By contrast, when 1,621 people received one-way AI advice without dialogue, scores improved only when the AI was right.
+
+Why it matters. This feeds into section “Field experiments” and the productivity gain \pi_o. Like Brynjolfsson, Li and Raymond (2025) and Noy and Zhang (2023), it finds that AI helps weaker performers most. It adds that a separate skill, working with the AI, shapes who benefits, echoing Deming (2017) on social skills. People improve on questions the AI fails only when they can chat back and forth, a nuance to Dell’Acqua et al. (2023).
+
+Caveat. Answering short multiple-choice questions for a piece rate is not a real job. Also, everyone worked with the AI after working alone, though a check shows no order bias, and each person's solo ability is measured on just three questions.
+
+https://arxiv.org/abs/2611.36154
+https://ajoly35.github.io/gen-ai-living-review/latest/#riedl-and-weidmann-2026-quantifying-human-ai-synergy
+
+——————————————————————————————
+
+Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work"
+UC Berkeley Haas, arXiv preprint, 30 November 2026. Paper. Comparison of AI-looking and other code submissions within project and month, plus a preregistered experiment on 83 developers; the experiment carries the causal evidence.
+
+What it finds. Code that looks AI-written gets less, and less careful, review. Chopra (2026) runs a trained classifier on 13,614 pull requests (proposed code changes) sent to 166 popular open-source Python projects in the AI era and reviewed by someone else. Comparing submissions within the same project and month, and controlling for code quality, AI-predicted code is 32.2 percentage points more likely to be rejected, up from a 17.3% baseline. It also gets 25% fewer line-by-line comments (0.25 fewer, down from 0.97). In a preregistered experiment, 83 developers ranked identical code under four descriptions. Showing the contributor's effort raised the priority of AI-disclosed code by 0.76 rank points, closing the gap.
+
+Why it matters. This feeds into the section “Does reorganisation create new tasks?”. Checking AI output becomes a task of its own that falls on colleagues, a cost missed by individual task experiments such as Brynjolfsson, Li and Raymond (2025) and Dillon et al. (2025). Alongside Chow et al. (2026), it suggests AI can thin out the exchanges through which teams share knowledge, the help layer in Garicano (2000).
+
+Caveat. The classifier flags code that looks AI-written rather than verified AI use, and those submissions may differ in unseen ways. The experiment also measures rankings of simulated submissions, not real review time.
+
+https://arxiv.org/abs/2612.00544
+https://ajoly35.github.io/gen-ai-living-review/latest/#chopra-2026-not-worth-the-effort-generative-ai-and-effort-opacity-in-collaborative-work
+
+——————————————————————————————
+
+Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation"
+Brown University, NBER Working Paper 36083, November 2026, posted 30 November. Paper. Growth theory with a cognitive threshold for autonomous AI research, illustrated by simulations; theory, not a causal design.
+
+What it finds. Steady productivity growth can hide a coming break. In Galor (2026), AI boosts output via its capability relative to human knowledge. On a balanced path, this ratio stays flat, so growth looks stable. Meanwhile, absolute capability climbs toward a fixed threshold where machines master the hardest link in the O-ring chain of research. Past that point, AI innovates alone. Growth either steps up to a higher rate or accelerates without limit, depending on how much autonomous research improves AI itself. One simulation starts in 2012 at 1.5% growth and crosses the threshold in 2027 by design. In the accelerating case, annual income growth hits about 30% by 2060, or 180% if initial AI capability grows at 10%.
+
+Why it matters. In our companion review on automating ideas and long-run growth, papers by Aghion, Jones and Jones (2019), Trammell and Korinek, and Jones and Tonetti (2026) show automation speeding up growth gradually against bottlenecks. Here, acceleration is a sudden phase transition. This bridges the gap between small measured gains (Acemoglu 2025) and the explosive scenarios of Davidson et al.
+
+Caveat. This is pure theory. The threshold, the strength of AI self-improvement, and the dates are all assumed. The author calls the simulations illustrative, not forecasts. The model also leaves out compute and capital bottlenecks that could delay the shift.
+
+https://www.nber.org/papers/w36083
+https://ajoly35.github.io/gen-ai-living-review/latest/#galor-2026-the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation
+
+——————————————————————————————
+
+Major (2026), "Monitoring Early Effects of AI on the Labour Market"
+Reserve Bank of Australia, Insight 2026-09, 9 November 2026. Paper. Labour data by occupational AI exposure and age around November 2022; descriptive, outside the review's causal evidence standard; reported as context.
+
+What it finds. AI has not yet shaken up Australia's labour market, though young workers in the most exposed occupations are falling behind. Major (2026) splits occupations into fifths using Jobs and Skills Australia automation exposure scores, then tracks Labour Force Survey and job ad data from November 2022 to February 2026. New job ads slowed slightly more in the most exposed fifth, driven by clerks, programmers, ICT analysts, call centre workers and receptionists. Job-finding and job-loss rates show no gap across exposure groups. Employment and hours grew slightly less in exposed occupations. Only in those exposed jobs did 15 to 24 year olds do worse than 25 to 64 year olds.
+
+Why it matters. For section “Exposure designs: hiring and entry”: Australia joins the US, Sweden, the UK and France in showing weaker youth outcomes in exposed occupations without higher layoffs, matching Tucker (2026) and Lodefalk et al. (2026). Unlike Ahn and Carollo (2026) in the US, this study finds no gap in job-finding rates.
+
+Caveat. Exposure scores capture potential rather than actual AI use. The note also warns that remote work and the cyclical slowdown since 2022 hit these same groups. Finally, it relies on charts alone, offering no formal estimates or uncertainty bands.
+
+https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html
+https://ajoly35.github.io/gen-ai-living-review/latest/#major-2026-monitoring-early-effects-of-ai-on-the-labour-market
+
+——————————————————————————————
+
+Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity"
+Universidad Torcuato Di Tella and Inter-American Development Bank, arXiv preprint, 27 November 2026. Paper. Calibrated model of displacement, a retraining queue of limited capacity and exit from the labour force; theory, not a causal design.
+
+What it finds. Faster adoption alone can triple the share of displaced workers who quit the labour force. Levy Yeyati (2026) holds the automated share of tasks at 35% and compares transitions that take 14.6 years versus 4.4 years to move from 10 to 90% of that endpoint. When retraining capacity is capped at 2.625% of the workforce a year, labour-force exit jumps from 8.0% to 26.0% of displaced workers. To break even on welfare, faster adoption must lift productivity by 7.2% at full adoption, and by 12.0% to break even on market output. The model is calibrated on the January 2024 US Displaced Worker Supplement and WIOA training records.
+
+Why it matters. For section “Why these patterns: theory”: the cost of displacement depends on the speed of adoption, not just its scale. The paper builds on Beraja and Zorzi (2025) by adding a congested retraining queue and labour-force exit, drawing on Hyman et al. (2025). Because adjustment so far happens through hiring rather than layoffs (Tucker 2026), this queue remains theoretical for now.
+
+Caveat. The paper varies retraining capacity rather than estimating it. As the automated share of tasks shifts from 25% to 45%, the break-even productivity gain ranges from 3.8% to 9.9%.
+
+https://arxiv.org/abs/2611.38254
+https://ajoly35.github.io/gen-ai-living-review/latest/#levy-yeyati-2026-too-fast-to-adjust-ai-adoption-speed-and-finite-adjustment-capacity
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
