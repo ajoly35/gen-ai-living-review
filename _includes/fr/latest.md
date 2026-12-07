@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation" {#adascalitei-broecke-and-saint-martin-2026-artificial-intelligence-and-work-organisation}
+<!-- kind: paper -->
+
+OECD Artificial Intelligence Papers n° 68, avec Eurofound, novembre 2026. [Article](https://doi.org/10.1787/5a208f6b-en). Enquêtes auprès des travailleurs (PIAAC, EWCS) : évolution des tâches et de l'autonomie selon l'exposition des professions à l'IA ; étude descriptive, hors du standard de preuve causale de la revue ; présentée comme contexte.
+
+**En bref.**
+Ce qu'elle explore : si les métiers où l'IA peut faire davantage ont vu changer l'organisation du travail, d'environ 2011 à 2024.
+Pourquoi c'est important : la crainte d'un travail plus rigide, rythmé par la machine, peut être confrontée à ce que disent les salariés eux-mêmes.
+Ce que cela change aux preuves : elle rejoint la revue : l'IA change encore peu l'organisation du travail, sauf si l'entreprise repense les postes.
+
+**Ce que l'étude trouve.** Le travail n'a changé qu'un peu plus dans les professions exposées à l'IA, et pas vers davantage de contrôle. Les auteurs comparent l'évolution entre vagues d'enquête par cellule profession-pays : PIAAC (2011 à 2018 contre 2022 à 2023 ; 881 cellules) et EWCS (2015 contre 2024, États membres de l'UE ; 558 cellules), à éducation, sexe, âge et pays donnés. Un écart-type d'exposition en plus va avec une variation annuelle plus faible de 0.0017 de la part des salariés aux tâches monotones, et plus forte de 0.0011 pour la lecture de notes et de courriels et de 0.0012 pour la satisfaction au travail. L'exposition est sans lien avec la résolution de problèmes complexes et avec la plupart des mesures d'autonomie et de travail en équipe. La hausse du niveau d'éducation suit davantage ces changements.
+
+**Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : les déclarations des salariés confirment Dillon et al. (2025), où l'IA faisait gagner du temps sans changer la composition des tâches. Les changements touchent le traitement routinier de l'information, non les tâches complexes. Aucun signe de cadence plus serrée ni de perte d'autonomie, et l'absence de changement sans réorganisation rejoint Wilmers, Massenkoff et McCrory (2026), où la valeur croît avec la profondeur de la réorganisation.
+
+**Limite.** L'exposition n'est pas l'usage, et le second cycle PIAAC s'achève mi-2023, quelques mois après ChatGPT. Les professions à deux chiffres sont grossières, et ces faibles corrélations ne sont pas causales.
+
 ### Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes" {#dominski-boes-and-lee-2026-advancing-ai-capabilities-and-evolving-labor-outcomes}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : la croissance lente d'autres modèles peut ven
 **Où cela se place.** Pour les sections de la revue compagnon sur l'automatisation des biens et services et sur qui capte les gains : l'étude étend Imas et Moll (2026) à l'épargne optimale et aux tâches complémentaires, et soutient qu'une épargne optimale transforme l'accélération lente de Jones et Tonetti (2026) en croissance à deux chiffres. Des salaires plafonnés par le coût des machines rejoignent Restrepo (2025).
 
 **Limite.** Ce sont des repères, pas des prévisions : le sentier d'automatisation est supposé, et le boom repose sur un ménage à durée de vie infinie capable d'épargner plus de la moitié de la production.
-
-### Mohnen and Gans (2026), "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2" {#mohnen-and-gans-2026-how-ai-impacts-the-quest-for-knowledge-evidence-from-alphafold2}
-<!-- kind: paper -->
-
-Ottawa et Toronto, NBER Working Paper 36045, novembre 2026. [Article](https://www.nber.org/papers/w36045). Différence de différences à traitement continu : confiance de la prédiction d'AlphaFold2 pour chaque protéine, avant et après sa sortie en juillet 2021 ; 530,471 protéines, 2017 à 2025.
-
-**En bref.**
-Ce qu'elle explore : si un outil d'IA qui prédit la forme des protéines a poussé les biologistes vers des protéines nouvelles et inconnues, ou vers celles déjà connues.
-Pourquoi c'est important : l'espoir d'une croissance plus rapide repose sur une IA qui accélère la découverte. Si l'IA ramène les chercheurs en terrain connu, le savoir progresse moins vite.
-Ce que cela change aux preuves : comme pour l'emploi, l'IA remplace la première étape : moins de premières découvertes, plus de travaux de suite sur le déjà connu.
-
-**Ce que l'étude trouve.** Là où les prédictions d'AlphaFold2 sont plus sûres, les expériences se déplacent des protéines inexplorées vers les protéines déjà étudiées. Les données relient 530,471 protéines à 92,918 expériences déposées dans la Protein Data Bank, de 2017 à 2025, et comparent les protéines aux prédictions plus ou moins sûres, avant et après juillet 2021. Passer du quartile de confiance le plus bas au plus haut réduit d'environ 0.16 point de pourcentage la probabilité annuelle qu'une protéine éloignée de toute structure connue reçoive sa première expérience, soit près de la moitié de son taux d'avant la sortie (0.35%). Les premières structures d'un groupe de protéines similaires baissent de 24% ; les expériences de suite augmentent de 19%, les complexes de 26%, le total de 13%.
-
-**Où cela se place.** Pour la section de la revue compagnon sur l'automatisation des idées : l'IA abaisse le coût de bâtir sur des résultats connus plus qu'elle n'étend la frontière, un canal absent des boucles de rétroaction de la recherche de Davidson et al. (2026) et de Trammell et Korinek (2026). L'étude précise Lu et al. (2026) sur l'épuisement des percées et fait écho à la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'IA se substitue au premier échelon.
-
-**Limite.** La confiance n'est pas aléatoire : les protéines peu sûres sont plus longues et mieux étudiées. Les premières expériences ne baissent qu'en 2022 et 2023, puis reviennent près de zéro, et les dépôts comptent les expériences réussies, pas les tentatives.

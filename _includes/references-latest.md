@@ -1,3 +1,5 @@
+Adascalitei, Dragos, Stijn Broecke, and Anne Saint-Martin. 2026. *Artificial Intelligence and Work Organisation*. OECD Artificial Intelligence Papers No. 68. OECD Publishing, Paris, November. [Link](https://doi.org/10.1787/5a208f6b-en).
+
 Aghion, Philippe, Benjamin F. Jones, and Charles I. Jones. 2019. “Artificial Intelligence and Economic Growth.” In *The Economics of Artificial Intelligence: An Agenda*, edited by Ajay Agrawal, Joshua Gans, and Avi Goldfarb, 237–82. University of Chicago Press.
 
 Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor Market Reallocation*. Working paper. Board of Governors of the Federal Reserve System, 16 July; posted by the Federal Reserve Bank of San Francisco, 17 November. [Link](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/).
@@ -45,8 +47,6 @@ Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Str
 Major, Mike. 2026. *Monitoring Early Effects of AI on the Labour Market*. Insight 2026-09. Reserve Bank of Australia, 9 November. [Link](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
-
-Mohnen, Myra, and Joshua S. Gans. 2026. *How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2*. Working Paper No. 36045. NBER. [Link](https://www.nber.org/papers/w36045).
 
 Naudé, Wim, Tiago Neves Sequeira, and Derick Almeida. 2026. *From Automation to Acceleration: Transitional Regimes in AI-Driven Growth*. IZA Discussion Paper No. 19110. IZA@LISER Network, November. [Link](https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth).
 

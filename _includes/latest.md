@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation"
+<!-- kind: paper -->
+<!-- topics: reorganisation, tasks -->
+
+OECD Artificial Intelligence Papers No. 68, with Eurofound, November 2026. [Paper](https://doi.org/10.1787/5a208f6b-en). Worker surveys (PIAAC, EWCS): changes in tasks and autonomy across occupations compared by AI exposure; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Whether jobs that AI can do more of changed in how work is organised, from about 2011 to 2024.
+Why it matters: Fears that AI makes work more rigid and machine-paced can be checked against what workers themselves report.
+How it fits the evidence: It matches the review: so far AI changes little in how work is organised unless firms redesign jobs around it.
+
+**What it finds.** Work changed only slightly more in AI-exposed occupations, and not towards tighter control. The authors compare changes between survey waves across occupation-country cells: PIAAC (2011 to 2018 against 2022 to 2023; 881 cells) and EWCS (2015 against 2024, EU members; 558 cells), holding education, sex, age and country fixed. One standard deviation more exposure goes with a yearly change smaller by 0.0017 in the share doing monotonous tasks, and larger by 0.0011 in reading memos and e-mails and by 0.0012 in job satisfaction. Exposure is unrelated to complex problem solving and to most measures of discretion and teamwork. Rising education tracks more of the changes.
+
+**Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): worker reports confirm Dillon et al. (2025), where AI saved time but left the mix of tasks unchanged. Shifts go to routine information work, not complex tasks. No sign of tighter pacing or lost autonomy, and the absence of change without redesign fits Wilmers, Massenkoff and McCrory (2026), where value rises with the depth of reorganisation.
+
+**Caveat.** Exposure is not use, and the second PIAAC cycle ended by mid-2023, months after ChatGPT. Two-digit occupations are coarse, and the small correlations are not causal.
+
 ### Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -322,20 +339,3 @@ How it fits the evidence: Slow growth in other models may come from too little s
 **Where it fits.** For the companion review's sections on automating goods and services and on who captures the gains: it extends Imas and Moll (2026) to optimal saving and complementary tasks, and argues that optimal saving turns the slow acceleration of Jones and Tonetti (2026) into double-digit growth. Wages capped by the cost of machines echo Restrepo (2025).
 
 **Caveat.** These are benchmarks, not forecasts: the automation path is assumed, and the boom rests on an infinitely lived household able to save over half of output.
-
-### Mohnen and Gans (2026), "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-Ottawa and Toronto, NBER Working Paper 36045, November 2026. [Paper](https://www.nber.org/papers/w36045). Difference in differences with a continuous treatment: each protein's AlphaFold2 prediction confidence, before and after the July 2021 release; 530,471 proteins, 2017 to 2025.
-
-**In brief.**
-What it explores: Whether an AI tool that predicts the shape of proteins led biologists to study new, unknown proteins, or to dig deeper into ones already known.
-Why it matters: Hopes of faster growth rest on AI speeding up discovery. If AI steers scientists towards familiar ground, new knowledge may grow more slowly than hoped.
-How it fits the evidence: As with jobs, AI replaces the first step: fewer first discoveries, more follow-up work on what is already known.
-
-**What it finds.** Where AlphaFold2's predictions are more confident, experiments shift from unexplored proteins to proteins already studied. The data link 530,471 proteins to 92,918 experiments deposited in the Protein Data Bank, 2017 to 2025, comparing proteins with more and less confident predictions before and after July 2021. Moving from the bottom to the top quartile of confidence lowers the annual chance that a protein far from any known structure gets its first experiment by about 0.16 percentage points, close to half its pre-release rate of 0.35%. First structures in a group of similar proteins fall 24%; follow-up experiments rise 19%, complexes 26%, total experiments 13%.
-
-**Where it fits.** For the companion review's section on automating ideas: AI lowers the cost of building on known results more than it extends the frontier, a channel absent from the research feedback loops of Davidson et al. (2026) and Trammell and Korinek (2026). It sharpens Lu et al. (2026) on breakthroughs exhausting themselves, and mirrors section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): AI substitutes for the first rung.
-
-**Caveat.** Confidence is not random: low-confidence proteins are longer and better studied. First experiments fall only in 2022 and 2023, then return near zero, and deposits count successful experiments, not attempts.
