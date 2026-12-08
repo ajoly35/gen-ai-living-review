@@ -1,0 +1,67 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- America's main household survey now backs up earlier payroll records: fewer 22- to 25-year-olds work in the jobs most open to AI, compared with older workers.
+- The drop is roughly half as large as the payroll data suggested, and most of it happened over the past year.
+- A new theory paper warns that entry-level jobs are also how companies spot future managers, so handing that work to AI brings a hidden cost years later.
+
+New research, in plain words
+
+Fewer young Americans work in the jobs most open to AI, but by less than first thought
+
+What it explores. Manu Bhardwaj looks at the Current Population Survey, the big monthly poll behind the US unemployment rate, from 2015 to October 2026. He compares the jobs most open to AI against the rest, using a test plan written down before he looked at any results.
+
+Why it matters. Until now, the best-known numbers on AI and young workers came from the clients of a single payroll company. This paper checks that finding in public data. The pattern holds, though it is smaller. Relative to workers aged 35 to 49, young people's share in the jobs most open to AI fell by about a tenth, compared with about a fifth in the payroll numbers.
+
+How it fits the evidence. It lines up with the review's central pattern: fewer entry-level openings for young people, rather than mass layoffs. Two cautions apply. Part of the gap comes from older workers moving into these jobs, not young workers leaving them. Also, most of the change showed up only after late 2025.
+
+Full entry · Paper
+
+When AI makes every junior look good, firms struggle to pick their future bosses
+
+What it explores. Benson Leung models a two-tier firm made up of juniors and managers. Juniors produce output, and their work also shows the company who has the talent to move up. Because AI gives the biggest boost to weaker juniors, everyone's output starts looking the same.
+
+Why it matters. Handing junior tasks to AI cuts costs right away. Yet the firm can lose the day-to-day signals it needs to pick good managers for the future. Profits climb early on, then can drop years later when weaker managers end up in charge.
+
+How it fits the evidence. This is a theoretical model, not workplace data. Even so, it offers another reason why companies using the exact same tool make different calls on entry-level hiring. It also helps explain why some studies find flatter management structures after AI arrives, while others find fewer juniors per senior worker.
+
+Full entry · Paper
+
+How it fits together
+
+Our review's core takeaway is that AI is changing who gets hired, not the total number of jobs. Across the United States, Sweden, the United Kingdom and France, studies find up to a quarter fewer young people starting in the jobs most open to AI, compared with other roles. Overall employment has held steady. Today's US survey paper joins that group near the bottom of the range, with a drop of about a tenth.
+
+Why does this hit young workers? AI helps a company either produce more, which supports hiring, or produce the same output with fewer staff. Because AI excels at the routine tasks beginners usually cut their teeth on, that labour-saving force reaches them first. Leung's model points to an extra catch. Entry-level work doubles as an audition. Shrink it, and a company loses its way of spotting future talent.
+
+Organisation decides the direction: two firms with the same AI can make opposite choices about beginners. Much is still unknown. We cannot yet tell how much of the fall is AI and how much is remote work or the hiring slowdown that began in 2022. And the timing in today's survey, mostly in 2026, suggests the story may only be starting.
+
+One idea, explained: who do you ask when you are stuck? How AI changes the office pecking order
+
+Picture a hospital ward. A junior nurse takes care of routine patients. Trickier cases go up to a senior nurse, and the hardest ones land with the consultant. Economists call this setup a knowledge hierarchy, a concept Luis Garicano laid out in 2000. It lets a few top experts save their limited time for the problems nobody else can crack.
+
+Now hand each junior nurse a capable AI assistant. Questions that once went up the chain get settled right away. Ide and Talamàs (2025) trace out the result. Juniors tackle more on their own, each senior oversees a wider team, and company hierarchies flatten out.
+
+That gain carries a trade-off. When an assistant handles the straightforward questions, beginners get less hands-on practice and managers see less of how their juniors reason. In Leung's model, that blind spot makes it tougher to tell who deserves a promotion.
+
+If you are a student, your first job is not just where you learn the ropes; it is where bosses see what you can do. If you are already working, it pays to seek out the messy problems AI still gets wrong. And if you run a team, it makes sense to keep some tasks where juniors show their own thinking without AI.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+In the chart, orange marks fewer jobs, slower hiring or lower pay; grey marks no clear change; blue marks gains. Notice how the results split by method: workplace trials measuring speed show gains, studies of new hires show drops, and studies of overall employment find nothing so far. Today's survey paper adds one more orange mark to the group tracking young job starters, though a milder one than most.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

@@ -1,0 +1,37 @@
+# New study: Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026
+
+*One new study on AI and work, checked against its full text.*
+
+## Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026"
+
+arXiv econ.GN working paper, Unified Open Intelligence, 16 November 2026. [Paper](https://arxiv.org/abs/2612.08082). Pre-registered exposure design: ages 22 to 25 against 35 to 49, most against least exposed occupations, with a 2015 to 2019 placebo; the author does not claim a causal effect.
+
+**What it finds.** Young workers left the most exposed occupations, though less and later than payroll data suggest. Across 141 monthly Current Population Survey files (2015 to 2026), with exposure quintiles fixed in the year before ChatGPT, the ratio of employment in the top two quintiles to the bottom three fell 9.0% for ages 22 to 25 relative to ages 35 to 49, comparing December 2021 to November 2022 with December 2024 to October 2026. About 38% of this gap comes from the older workers' ratio rising. Compared with ages 50 to 64, the 5.0% drop is not distinguishable from zero. Most of the decline happens in 2026. Over the payroll study's window, the young workers' ratio fell 9.2%, compared with a 19% payroll gap.
+
+**Why it matters.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms Brynjolfsson et al. (2025) in public data at about half the size, and aligns with Dominski, Boes and Lee (2026). Like them, it cannot separate AI from remote work, a risk Emanuel et al. (2026) point out.
+
+*Caveat.* The survey tracks total employment rather than new hires, and the 2026 sample cells are the thinnest. Also, the base year was already lower than 2015 to 2019 levels, and the authors added the timing test after seeing the main results.
+
+## Leung (2026), "Artificial Intelligence, Screening, and the Promotion Pipeline"
+
+arXiv econ.TH working paper, Hong Kong Baptist University, 1 December 2026. [Paper](https://arxiv.org/abs/2612.01082). Theory: overlapping-generations model of a two-tier firm that learns junior workers' ability from their output; no data.
+
+**What it finds.** AI raises a firm's value only when higher output outweighs poorer manager selection. A firm may therefore let AI handle part of junior work, not all of it. Because AI helps weak workers most, it narrows performance gaps and blurs the signal used for screening. In process-driven firms, where top results depend little on who holds the job, AI shifts the hierarchy toward the bottom. In talent-driven firms, low AI use also makes the firm more bottom-heavy, whereas high use makes it more top-heavy and is more likely to hurt manager quality. Profit always rises at first, because poorly screened managers only take charge one promotion cycle later. Workers also invest less in their skills.
+
+**Why it matters.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and [“Who holds knowledge?”](#who-holds-knowledge): it adds a screening channel alongside the knowledge hierarchies of Ide and Talamàs (2025) and the training channel of Garicano and Rayo (2025). It also squares flatter firms after AI adoption with the drop in juniors per senior found in Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
+
+*Caveat.* The model assumes this loss of signal in reduced form rather than measuring it, and looks at a single firm with a fixed number of roles. Its predictions remain qualitative and untested.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

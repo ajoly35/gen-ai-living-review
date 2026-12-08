@@ -1,0 +1,63 @@
+# IA et travail, en bref : 8 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- La grande enquête américaine auprès des ménages confirme les données de paie : les jeunes de 22 à 25 ans sont moins nombreux à travailler dans les métiers les plus ouverts à l'IA, comparés aux travailleurs plus âgés.
+- L'écart fait environ la moitié de celui observé dans les données de paie, et il s'est surtout creusé depuis un an.
+- Un nouvel article théorique rappelle que les postes de junior servent aussi à repérer les futurs cadres : les confier à l'IA a un coût caché, visible seulement des années plus tard.
+
+## La nouvelle recherche, en mots simples
+
+### Moins de jeunes Américains dans les métiers les plus ouverts à l'IA, mais moins qu'on ne le pensait
+
+**Ce qu'elle explore.** Manu Bhardwaj exploite la Current Population Survey, la grande enquête mensuelle sur l'emploi américain, de 2015 à octobre 2026. Il compare les métiers les plus ouverts à l'IA aux autres métiers. Sa méthode de test a été déposée par écrit avant même de regarder les chiffres.
+
+**Pourquoi c'est important.** Jusqu'ici, le résultat le plus connu reposait sur les clients d'un seul prestataire de paie. Cette étude le vérifie sur des données publiques : la baisse est bien là, mais plus modeste. La part des jeunes dans les métiers les plus ouverts à l'IA a reculé d'environ un dixième par rapport aux 35 à 49 ans, là où les données de paie indiquaient environ un cinquième.
+
+**Ce que cela change aux preuves.** Cela confirme le constat central de notre revue : moins de premiers emplois pour les jeunes, mais pas de licenciements massifs. Deux nuances s'imposent toutefois. Une partie de l'écart vient de l'arrivée de salariés plus âgés dans ces métiers, plutôt que du départ des jeunes. Et l'essentiel de cette baisse n'apparaît que depuis fin 2025.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#bhardwaj-2026-young-workers-and-generative-ai-exposed-occupations-evidence-from-the-current-population-survey-2015-2026) · [Article](https://arxiv.org/abs/2612.08082)
+
+### Quand l'IA fait briller tous les juniors, l'entreprise peine à choisir ses futurs chefs
+
+**Ce qu'elle explore.** Benson Leung modélise une entreprise à deux niveaux : des juniors et des cadres. Les juniors produisent, mais leur travail révèle aussi à l'employeur qui a le talent pour devenir cadre. Comme l'IA aide surtout les moins performants, le travail de chacun finit par se ressembler.
+
+**Pourquoi c'est important.** Confier les tâches des juniors à l'IA réduit les coûts dans l'immédiat, mais prive l'entreprise d'indices précieux pour choisir ses futurs cadres. Les profits montent dans un premier temps, puis risquent de baisser lorsque des cadres moins bien choisis prennent les commandes.
+
+**Ce que cela change aux preuves.** C'est un modèle théorique, pas une étude empirique. Il offre une raison supplémentaire d'expliquer pourquoi deux entreprises équipées du même outil font des choix opposés concernant l'embauche des débutants.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#leung-2026-artificial-intelligence-screening-and-the-promotion-pipeline) · [Article](https://arxiv.org/abs/2612.01082)
+
+## Comment les pièces s'assemblent
+
+Le fil rouge de notre revue est que l'IA modifie pour l'instant qui entre dans l'emploi, pas combien de gens travaillent. Aux États-Unis, en Suède, au Royaume-Uni et en France, les études observent moins d'entrées de jeunes dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins que dans les autres métiers. L'emploi total, lui, ne bouge pas. L'enquête présentée aujourd'hui s'ajoute à cette liste, dans le bas de la fourchette, avec une baisse d'environ un dixième.
+
+Pourquoi les jeunes ? L'IA peut aider une entreprise à produire plus, et donc à embaucher, ou à produire autant avec moins de bras. Or les tâches routinières sur lesquelles les juniors se formaient sont justement celles que l'IA maîtrise le mieux : ce second effet les frappe donc en premier. L'article de Leung ajoute un troisième mécanisme. Un poste de junior sert aussi de période d'essai : le supprimer fait perdre un moyen de repérer les talents.
+
+L'organisation décide de la direction : deux entreprises avec la même IA peuvent faire des choix opposés sur les débutants. Beaucoup reste inconnu. On ne sait pas encore quelle part de la baisse vient de l'IA, et quelle part du télétravail ou du ralentissement des embauches commencé en 2022. Et le mouvement récent, surtout en 2026, suggère que l'histoire commence à peine.
+
+## Une idée expliquée : à qui demander quand on bloque ? Comment l'IA change la hiérarchie au bureau
+
+Imaginez un service hospitalier. Une jeune infirmière gère les cas courants. Dès qu'un cas sort de l'ordinaire, il passe à une infirmière expérimentée, et les dossiers les plus complexes remontent au médecin chef. C'est la hiérarchie de la connaissance décrite par Luis Garicano en 2000. Au sommet, les rares experts réservent leur temps précieux aux problèmes que personne en dessous ne sait résoudre.
+
+Équipez maintenant chaque jeune infirmière d'un bon assistant d'IA. Beaucoup de questions trouvent leur réponse sur place. Ide et Talamàs (2025) décrivent la suite : les juniors règlent plus de cas seuls, chaque senior peut encadrer une équipe plus large, et la hiérarchie de l'entreprise s'aplatit.
+
+Mais ce gain a un revers. Si l'assistant répond aux questions simples, les juniors s'exercent moins et les seniors voient moins comment ils raisonnent. Comme le montre Leung, il devient alors plus difficile de savoir qui promouvoir.
+
+Pour un étudiant, le premier emploi compte autant pour se faire remarquer que pour apprendre. Pour un salarié en poste, mieux vaut s'attaquer aux problèmes que l'IA ne sait pas résoudre. Pour un employeur, il faut préserver des tâches qui montrent ce que les juniors valent sans l'aide de l'IA.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+L'orange indique moins d'emplois, moins d'embauches ou des salaires plus bas ; le gris, aucun effet mesurable ; le bleu, des gains. Tout dépend de ce qu'on regarde : des gains dans les expériences qui mesurent la vitesse de travail, des baisses dans les études sur les embauches, et toujours rien sur l'emploi total. L'enquête du jour ajouterait un point orange parmi les études sur l'entrée des jeunes, d'une ampleur plus modeste que la plupart.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*
