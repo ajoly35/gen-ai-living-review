@@ -6,6 +6,8 @@ Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor 
 
 Bastani, Spencer, Georg Graetz, Bernat Pla, and Oskar Nordström Skans. 2026. *AI, Automation, and Fiscal Pressure*. arXiv:2611.34234. [Link](https://arxiv.org/abs/2611.34234).
 
+Bhardwaj, Manu. 2026. *Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026*. arXiv:2612.08082. Unified Open Intelligence, November. [Link](https://arxiv.org/abs/2612.08082).
+
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
 
 Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise of Agents and the Labor Market*. arXiv:2611.27210. [Link](https://arxiv.org/abs/2611.27210).
@@ -24,8 +26,6 @@ Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities 
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
 
-Fernández-Villaverde, Jesús. 2026. *Saving for the Machines*. Working Paper No. 35964. NBER; PIER Working Paper 26-018, University of Pennsylvania. [Link](https://www.nber.org/papers/w35964).
-
 Galor, Oded. 2026. *The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation*. Working Paper No. 36083. NBER. [Link](https://www.nber.org/papers/w36083).
 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
@@ -37,6 +37,8 @@ Jones, Charles I., and Christopher Tonetti. 2026. *Past Automation and Future AI
 Korinek, Anton, and Donghyun Suh. 2024. *Scenarios for the Transition to AGI*. Working Paper No. 32255. NBER. [Link](https://www.nber.org/papers/w32255).
 
 Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory. 2026. *Economic Scenarios for Transformative AI*. Working Paper No. 2026-02. The Anthropic Institute.
+
+Leung, Benson Tsz Kin. 2026. *Artificial Intelligence, Screening, and the Promotion Pipeline*. arXiv:2612.01082. Hong Kong Baptist University, November. [Link](https://arxiv.org/abs/2612.01082).
 
 Levy Yeyati, Eduardo. 2026. *Burning the Bridge: Agentification and Domestic Value Added*. arXiv:2611.31518. [Link](https://arxiv.org/abs/2611.31518).
 

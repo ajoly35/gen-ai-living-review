@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+arXiv econ.GN working paper, Unified Open Intelligence, 16 November 2026. [Paper](https://arxiv.org/abs/2612.08082). Pre-registered exposure design: ages 22 to 25 against 35 to 49, most against least exposed occupations, with a 2015 to 2019 placebo; the author does not claim a causal effect.
+
+**In brief.**
+What it explores: Whether the main US household survey shows young workers moving out of the jobs most open to AI since late 2022.
+Why it matters: It checks a much-cited payroll finding in public national data, with the test written down before any result was computed.
+How it fits the evidence: It confirms fewer young workers in AI-exposed jobs, at about half the payroll size, and mostly in 2026.
+
+**What it finds.** Young workers left the most exposed occupations, less and later than payroll data suggest. In 141 monthly Current Population Survey files (2015 to 2026), with exposure quintiles frozen in the year before ChatGPT, the ratio of employment in the top two to the bottom three quintiles fell 9.0% at ages 22 to 25 relative to ages 35 to 49, between December 2021 to November 2022 and December 2024 to October 2026. About 38% reflects the older ratio rising; against ages 50 to 64, the 5.0% is not distinguishable from zero. Most falls in 2026. At the payroll window, the young ratio fell 9.2%, against a 19% payroll gap.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms Brynjolfsson et al. (2025) in public data at about half the size, and matches Dominski, Boes and Lee (2026). It cannot separate AI from remote work, as Emanuel et al. (2026) warn.
+
+**Caveat.** The survey measures where people work, not hiring, and 2026 cells are the thinnest. The base year already sat below 2015 to 2019, and the timing test was added after the results.
+
+### Leung (2026), "Artificial Intelligence, Screening, and the Promotion Pipeline"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+arXiv econ.TH working paper, Hong Kong Baptist University, 1 December 2026. [Paper](https://arxiv.org/abs/2612.01082). Theory: overlapping-generations model of a two-tier firm that learns junior workers' ability from their output; no data.
+
+**In brief.**
+What it explores: What happens to promotions when AI makes every junior's work look alike, so the firm can no longer spot its future managers.
+Why it matters: Junior jobs are also a test of who should rise. Cutting them, or filling them with AI, can weaken a firm's future management.
+How it fits the evidence: It offers a reason, beyond output, why firms differ in cutting juniors, and warns that early gains may reverse.
+
+**What it finds.** AI raises a firm's value only if the output gain exceeds the cost of choosing managers less well, so a firm may want AI to do part of junior work but not all of it. Because AI lifts weak workers most, it compresses performance and weakens screening. In process-driven firms, where top results depend little on who holds the job, AI makes the hierarchy more bottom-heavy. In talent-driven firms it does so at low use but makes it more top-heavy at high use, and it more likely lowers manager quality. Profit always rises at first, since worse-screened managers arrive one promotion cycle later. Workers also invest less in skills.
+
+**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and [“Who holds knowledge?”](#who-holds-knowledge): it adds a screening channel to the knowledge hierarchies of Ide and Talamàs (2025) and the training channel of Garicano and Rayo (2025). It reconciles flatter firms after adoption with fewer juniors per senior in Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
+
+**Caveat.** The loss of signal is assumed in reduced form, not measured, and the model has one firm with a fixed number of positions. Predictions are qualitative and untested.
+
 ### Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation"
 <!-- kind: paper -->
 <!-- topics: reorganisation, tasks -->
@@ -305,37 +339,3 @@ How it fits the evidence: It confirms, with a cleaner comparison than before, th
 **Where it fits.** Section [“Firm adoption studies”](#firm-adoption-studies) gains its first adoption design that deals with selection. It confirms Hosseini and Lichtinger (2025) and Borri et al. (2026): fewer junior hires, no layoffs. Novice productivity gains (Brynjolfsson, Li and Raymond 2025; Dillon et al. 2025) do not raise demand for novices. Occupation-wide shocks explain at least half of the post-2022 fall in technical hiring, a warning for exposure designs.
 
 **Caveat.** Estimates cover large GitHub customers induced to adopt, over the first year. One author works at Microsoft, which owns GitHub and supplied the adoption data.
-
-### Jones and Tonetti (2026), "Past Automation and Future AI: How Weak Links Tame the Growth Explosion"
-<!-- kind: paper -->
-<!-- topics: growth, productivity -->
-
-Stanford GSB, NBER Working Paper 36050, November 2026. [Paper](https://www.nber.org/papers/w36050). Task-based growth accounting for the US since 1950 and a calibrated model of endogenous automation; theory and measurement, not a causal design.
-
-**In brief.**
-What it explores: How much past US growth came from machines taking over tasks, and how fast AI could speed growth up if that continues.
-Why it matters: Forecasts for AI range from little change to explosive growth. This paper anchors them in seventy years of data.
-How it fits the evidence: Growth does speed up, but slowly: tasks people still do hold the whole economy back for decades.
-
-**What it finds.** Automation drove almost all past US productivity growth, yet AI speeds growth up slowly because tasks people still do are weak links. In BEA and BLS industry accounts, with language models gauging the cost share of newly automated tasks, machines' task productivity grew 4.9 percentage points a year faster than labour's in private business since 1950. Freezing automated tasks at 1950 removes 91% of automation's TFP contribution. With an elasticity across tasks of 0.2 and past patterns continuing, growth reaches 3.2% in 2050 and 4.8% in 2075; GDP per person is 15% above trend in 2050. Growth explodes around 2150, or 2050 in a computer-sector calibration.
-
-**Where it fits.** For the companion review's sections on aggregating task gains and automating goods and services: it measures the Aghion, Jones and Jones (2019) bottleneck and finds it binding, so next-decade gains sit nearer Acemoglu (2025) than Korinek et al. (2026). Explosive growth (Davidson et al. 2026) comes late. Fernández-Villaverde (2026) argues optimal saving undoes much of the delay.
-
-**Caveat.** The cost share of newly automated tasks comes from language model queries, an untested measure, and the elasticity drives the timing. Jones is also at Anthropic.
-
-### Fernández-Villaverde (2026), "Saving for the Machines"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-University of Pennsylvania, PIER Working Paper 26-018 (20 October 2026); NBER Working Paper 35964, November 2026. [Paper](https://www.nber.org/papers/w35964). Calibrated task-based growth model of the US with optimal saving; theory, not a causal design.
-
-**In brief.**
-What it explores: Whether an economy where machines can do every job would grow fast, and who would save to pay for the machines.
-Why it matters: Building AI takes huge investment. If households do not save enough to pay for it, the promised boom may never come.
-How it fits the evidence: Slow growth in other models may come from too little saving, not only from tasks that people alone can do.
-
-**What it finds.** How much households save decides whether automation brings a growth boom, even when tasks are strong complements. In a model calibrated to the US in 2025, with every task automatable by 2045 and an elasticity across tasks of 0.2, growth in 2045 is 11.7% with optimal saving but 2.2% with saving fixed at its 2025 rate of 23%. Optimal saving rises to about 56% of output as machines earn more of income. The ten-year real yield jumps on impact from 5.1% to 13.6% (elasticity of one) or 9.3% (0.2). Wage earners without assets lose the equivalent of 40% to 65% of consumption.
-
-**Where it fits.** For the companion review's sections on automating goods and services and on who captures the gains: it extends Imas and Moll (2026) to optimal saving and complementary tasks, and argues that optimal saving turns the slow acceleration of Jones and Tonetti (2026) into double-digit growth. Wages capped by the cost of machines echo Restrepo (2025).
-
-**Caveat.** These are benchmarks, not forecasts: the automation path is assumed, and the boom rests on an infinitely lived household able to save over half of output.

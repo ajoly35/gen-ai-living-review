@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026" {#bhardwaj-2026-young-workers-and-generative-ai-exposed-occupations-evidence-from-the-current-population-survey-2015-2026}
+<!-- kind: paper -->
+
+Document de travail arXiv econ.GN, Unified Open Intelligence, 16 novembre 2026. [Article](https://arxiv.org/abs/2612.08082). Dispositif d'exposition pré-enregistré : 22 à 25 ans contre 35 à 49 ans, professions les plus contre les moins exposées, avec un placebo 2015 à 2019 ; l'auteur ne revendique pas d'effet causal.
+
+**En bref.**
+Ce qu'elle explore : si la grande enquête américaine auprès des ménages montre des jeunes quittant les métiers les plus ouverts à l'IA depuis fin 2022.
+Pourquoi c'est important : elle vérifie un résultat très cité, tiré de fiches de paie, sur des données publiques nationales, avec un test fixé avant tout calcul.
+Ce que cela change aux preuves : elle confirme moins de jeunes dans les métiers exposés, environ moitié moins que les fiches de paie, et surtout en 2026.
+
+**Ce que l'étude trouve.** Les jeunes ont quitté les professions les plus exposées, moins et plus tard que ne le suggèrent les données de paie. Dans 141 fichiers mensuels de la Current Population Survey (2015 à 2026), avec des quintiles d'exposition figés l'année précédant ChatGPT, le rapport entre l'emploi des deux quintiles supérieurs et celui des trois inférieurs a baissé de 9.0% chez les 22 à 25 ans par rapport aux 35 à 49 ans, entre décembre 2021 à novembre 2022 et décembre 2024 à octobre 2026. Environ 38% vient de la hausse du rapport des plus âgés ; face aux 50 à 64 ans, les 5.0% ne se distinguent pas de zéro. L'essentiel se produit en 2026. Sur la fenêtre des données de paie, le rapport des jeunes baisse de 9.2%, contre un écart de 19% dans ces données.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : elle confirme Brynjolfsson et al. (2025) sur données publiques, avec un effet environ deux fois plus faible, et rejoint Dominski, Boes et Lee (2026). Elle ne peut pas séparer l'IA du télétravail, comme le soulignent Emanuel et al. (2026).
+
+**Limite.** L'enquête mesure où les gens travaillent, pas les embauches, et les cellules de 2026 sont les plus minces. L'année de base était déjà sous le niveau de 2015 à 2019, et le test de calendrier a été ajouté après les résultats.
+
+### Leung (2026), "Artificial Intelligence, Screening, and the Promotion Pipeline" {#leung-2026-artificial-intelligence-screening-and-the-promotion-pipeline}
+<!-- kind: paper -->
+
+Document de travail arXiv econ.TH, Hong Kong Baptist University, 1er décembre 2026. [Article](https://arxiv.org/abs/2612.01082). Théorie : modèle à générations imbriquées d'une entreprise à deux niveaux qui apprend la compétence des juniors par leur production ; pas de données.
+
+**En bref.**
+Ce qu'elle explore : ce que deviennent les promotions quand l'IA rend le travail de tous les juniors semblable, et que l'entreprise ne repère plus ses futurs cadres.
+Pourquoi c'est important : les postes de junior servent aussi à tester qui doit monter. Les supprimer, ou les confier à l'IA, peut affaiblir l'encadrement futur.
+Ce que cela change aux preuves : elle donne une raison, au-delà de la production, aux écarts entre entreprises, et avertit que les gains initiaux peuvent s'inverser.
+
+**Ce que l'étude trouve.** L'IA n'accroît la valeur de l'entreprise que si le gain de production dépasse le coût d'une moins bonne sélection des cadres ; l'entreprise peut donc vouloir que l'IA fasse une partie du travail junior, pas tout. Comme l'IA aide surtout les moins compétents, elle resserre les performances et affaiblit la sélection. Dans les entreprises fondées sur les procédures, où les résultats au sommet dépendent peu du titulaire, l'IA élargit la base de la hiérarchie. Dans celles fondées sur le talent, elle le fait à faible usage mais alourdit le sommet à fort usage, et dégrade plus probablement la qualité des cadres. Le profit monte toujours d'abord, car les cadres moins bien sélectionnés arrivent un cycle de promotion plus tard. Les salariés investissent aussi moins dans leurs compétences.
+
+**Où cela se place.** Sections [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et [« Qui détient le savoir ? »](#who-holds-knowledge) : elle ajoute un canal de sélection aux hiérarchies de connaissance d'Ide et Talamàs (2025) et au canal de formation de Garicano et Rayo (2025). Elle concilie des entreprises plus plates après adoption et moins de juniors par senior chez Brynjolfsson et al. (2025) et Hosseini et Lichtinger (2025).
+
+**Limite.** La perte d'information est supposée sous forme réduite, non mesurée, et le modèle porte sur une seule entreprise au nombre de postes fixe. Les prédictions sont qualitatives et non testées.
+
 ### Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation" {#adascalitei-broecke-and-saint-martin-2026-artificial-intelligence-and-work-organisation}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : l'étude confirme, avec une comparaison plus p
 **Où cela se place.** La section [« Études d’adoption par les entreprises »](#firm-adoption-studies) gagne son premier dispositif d'adoption qui traite la sélection. L'étude confirme Hosseini et Lichtinger (2025) et Borri et al. (2026) : moins d'embauches juniors, pas de licenciements. Les gains de productivité des novices (Brynjolfsson, Li et Raymond 2025 ; Dillon et al. 2025) n'augmentent pas la demande de novices. Les chocs propres aux métiers expliquent au moins la moitié de la baisse des embauches techniques après 2022, un avertissement pour les dispositifs d'exposition.
 
 **Limite.** Les estimations portent sur de grands clients de GitHub amenés à adopter, sur la première année. Eleanor Dillon travaille chez Microsoft, propriétaire de GitHub et source des données d'adoption.
-
-### Jones and Tonetti (2026), "Past Automation and Future AI: How Weak Links Tame the Growth Explosion" {#jones-and-tonetti-2026-past-automation-and-future-ai-how-weak-links-tame-the-growth-explosion}
-<!-- kind: paper -->
-
-Stanford GSB, NBER Working Paper 36050, novembre 2026. [Article](https://www.nber.org/papers/w36050). Comptabilité de la croissance par tâches pour les États-Unis depuis 1950 et modèle calibré d'automatisation endogène ; théorie et mesure, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : quelle part de la croissance américaine passée vient des machines qui reprennent des tâches, et à quelle vitesse l'IA pourrait accélérer la croissance si cela continue.
-Pourquoi c'est important : les prévisions sur l'IA vont du statu quo à une croissance explosive. Cet article les ancre dans soixante-dix ans de données.
-Ce que cela change aux preuves : la croissance accélère, mais lentement : les tâches encore faites par des personnes freinent toute l'économie pendant des décennies.
-
-**Ce que l'étude trouve.** L'automatisation explique presque toute la croissance passée de la productivité américaine, mais l'IA n'accélère la croissance que lentement, car les tâches encore faites par des personnes sont des maillons faibles. Dans les comptes par industrie du BEA et du BLS, avec des modèles de langage pour estimer la part des coûts des tâches nouvellement automatisées, la productivité des machines dans les tâches croît de 4.9 points de pourcentage par an plus vite que celle du travail dans le secteur privé depuis 1950. Figer les tâches automatisées à 1950 supprime 91% de la contribution de l'automatisation à la croissance de la PGF. Avec une élasticité entre tâches de 0.2 et la poursuite des tendances passées, la croissance atteint 3.2% en 2050 et 4.8% en 2075 ; le PIB par habitant dépasse sa tendance de 15% en 2050. La croissance explose vers 2150, ou vers 2050 avec une calibration sur le secteur informatique.
-
-**Où cela se place.** Pour les sections de la revue compagnon sur l'agrégation des gains par tâche et sur l'automatisation des biens et services : l'étude mesure le goulot d'étranglement d'Aghion, Jones et Jones (2019) et le trouve contraignant, si bien que les gains de la prochaine décennie sont plus proches d'Acemoglu (2025) que de Korinek et al. (2026). La croissance explosive (Davidson et al. 2026) arrive tard. Fernández-Villaverde (2026) soutient qu'une épargne optimale efface une bonne part de ce retard.
-
-**Limite.** La part des coûts des tâches nouvellement automatisées vient de requêtes à des modèles de langage, une mesure non éprouvée, et l'élasticité détermine le calendrier. Jones est aussi chez Anthropic.
-
-### Fernández-Villaverde (2026), "Saving for the Machines" {#fernndez-villaverde-2026-saving-for-the-machines}
-<!-- kind: paper -->
-
-Université de Pennsylvanie, PIER Working Paper 26-018 (20 octobre 2026) ; NBER Working Paper 35964, novembre 2026. [Article](https://www.nber.org/papers/w35964). Modèle de croissance par tâches calibré sur les États-Unis, avec épargne optimale ; théorie, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si une économie où les machines peuvent faire tous les emplois croîtrait vite, et qui épargnerait pour payer les machines.
-Pourquoi c'est important : construire l'IA demande des investissements énormes. Si les ménages n'épargnent pas assez pour les financer, le boom promis peut ne jamais venir.
-Ce que cela change aux preuves : la croissance lente d'autres modèles peut venir d'une épargne trop faible, pas seulement des tâches que seules les personnes savent faire.
-
-**Ce que l'étude trouve.** Le niveau d'épargne des ménages décide si l'automatisation apporte un boom de croissance, même quand les tâches sont fortement complémentaires. Dans un modèle calibré sur les États-Unis en 2025, où toutes les tâches deviennent automatisables d'ici 2045 avec une élasticité entre tâches de 0.2, la croissance en 2045 est de 11.7% avec une épargne optimale, mais de 2.2% si l'épargne reste à son taux de 2025, 23%. L'épargne optimale monte à environ 56% de la production, car les machines captent une part croissante du revenu. Le taux réel à dix ans bondit à l'impact de 5.1% à 13.6% (élasticité de un) ou 9.3% (0.2). Les salariés sans patrimoine perdent l'équivalent de 40% à 65% de leur consommation.
-
-**Où cela se place.** Pour les sections de la revue compagnon sur l'automatisation des biens et services et sur qui capte les gains : l'étude étend Imas et Moll (2026) à l'épargne optimale et aux tâches complémentaires, et soutient qu'une épargne optimale transforme l'accélération lente de Jones et Tonetti (2026) en croissance à deux chiffres. Des salaires plafonnés par le coût des machines rejoignent Restrepo (2025).
-
-**Limite.** Ce sont des repères, pas des prévisions : le sentier d'automatisation est supposé, et le boom repose sur un ménage à durée de vie infinie capable d'épargner plus de la moitié de la production.
