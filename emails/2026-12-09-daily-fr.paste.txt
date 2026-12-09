@@ -1,0 +1,53 @@
+# IA et travail, en bref : 9 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Quand l'IA rédige les candidatures, tous les CV se valent en apparence et les employeurs peinent à repérer le bon profil.
+- Une nouvelle étude menée auprès de près de 10 000 entreprises américaines montre leur parade : davantage de cooptation et de recruteurs, des entretiens plus exigeants et moins d'embauches de débutants.
+- Ce phénomène pourrait expliquer environ un cinquième de la baisse supplémentaire des recrutements de jeunes Américains observée depuis 2022. L'IA n'a pas besoin de faire le travail d'un débutant pour lui coûter sa place.
+
+## La nouvelle recherche, en mots simples
+
+### Quand l'IA écrit tous les CV, les entreprises embauchent moins de débutants
+
+**Ce qu'elle explore.** Deux économistes du MIT, Arjun Ramani et Whitney Zhang, regardent comment le recrutement change quand les candidats rédigent leur dossier avec l'IA. Ils analysent environ 700 000 comptes rendus d'entretiens d'embauche publiés sur Glassdoor, issus de près de 10 000 entreprises américaines employant environ un salarié américain sur huit, et suivent des millions de profils LinkedIn.
+
+**Pourquoi c'est important.** Autrefois, un bon CV renseignait l'employeur parce qu'il demandait un vrai effort d'écriture. Rédigé par l'IA, il en dit moins : un profil réécrit par l'IA prédit le salaire suivant environ un sixième moins bien, tandis qu'un profil réécrit à la main ne perd rien. Les employeurs se rabattent donc sur ce que la machine ne peut pas imiter : les postes passés, les diplômes, la cooptation, les recruteurs et des entretiens plus corsés. Depuis 2023, la part des embauches issues de candidatures en ligne a reculé d'environ sept sur dix à six sur dix. Sans expérience à faire valoir, les débutants sont les premiers perdants.
+
+**Ce que cela change aux preuves.** Les chercheurs comparent les professions où un diplôme ou un poste précédent parle de lui-même, comme la médecine, à celles où il renseigne peu, comme la vente. Dans ce second groupe, l'embauche des débutants a reculé d'environ un sur vingt de plus que dans le premier, alors que celle des salariés expérimentés n'a presque pas bougé. Les entreprises ont maintenu le niveau de leurs recrues, mais en dépensant plus pour trier. Comme l'activité a pu évoluer différemment dans ces deux familles de métiers depuis 2022, ce chiffrage reste prudent plutôt que définitif.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#ramani-and-zhang-2026-adversarial-hiring) · [Article](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view)
+
+## Comment les pièces s'assemblent
+
+Le constat le plus clair de nos lectures jusqu'ici, c'est qu'il n'y a pas de vague de licenciements, mais moins de premiers emplois. Aux États-Unis, en Suède, au Royaume-Uni et en France, les embauches de jeunes reculent dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins que dans les autres professions. On l'explique d'ordinaire par le fait que l'IA reprend les tâches répétitives autrefois confiées aux juniors. L'étude du jour avance une autre piste : il suffit que l'IA rende les débutants plus durs à départager.
+
+La revue pèse d'habitude deux forces : l'IA aide une entreprise à faire plus, et elle embauche, ou à faire autant avec moins de monde. L'étude du jour décrit une troisième chose : un coût qui monte des deux côtés du bureau de recrutement. Les candidats font moins d'efforts pour écrire, les employeurs plus d'efforts pour vérifier, et c'est le débutant qui paie. L'organisation décide toujours de la direction. Les entreprises qui avaient adopté de bons tests en ligne, comme des exercices de programmation, ont embauché davantage et dans un vivier plus large. Celles submergées de candidatures soignées par l'IA ont fait l'inverse.
+
+Reste à savoir quelle part de la baisse des recrutements de jeunes vient de l'IA, et quelle part relève du télétravail ou du ralentissement amorcé en 2022. Pour les auteurs, ce mécanisme compte pour environ un cinquième de l'écart d'embauche entre les jeunes et leurs aînés, le reste tenant à d'autres causes.
+
+## Une idée expliquée : pourquoi le premier barreau de l'échelle disparaît le premier
+
+Prenez la rédaction d'un journal. Autrefois, les stagiaires écrivaient les brèves : la météo, la circulation, les résultats du conseil municipal. La tâche était ingrate, mais elle leur apprenait le métier et permettait aux chefs de repérer les talents. Aujourd'hui, un logiciel rédige ces brèves en quelques secondes. Les rédacteurs en chef choisissent toujours la une, mais le terrain d'apprentissage des stagiaires s'est réduit.
+
+Les études menées directement sur les entreprises confirment ce tableau. Aux États-Unis, Seyed Mahdi Hosseini et Guy Lichtinger ont comparé les entreprises ayant commencé à adopter l'IA à des entreprises similaires qui ne l'ont pas fait. Environ un an et demi plus tard, les premières employaient environ un dixième de juniors en moins, sans baisse chez les seniors. En France, Antonin Bergeaud et ses coauteurs observent que les embauches en CDI des moins de trente ans ont chuté de plus d'un quart dans le cinquième des métiers les plus ouverts à l'IA, contre moins d'un dixième dans le cinquième le moins ouvert.
+
+L'étude du jour ajoute un rebondissement : même quand le poste de stagiaire survit, chaque candidature semble désormais impeccable. Les juniors sont pénalisés deux fois. Leurs tâches sont les plus simples à confier à une machine, et ils ont le moins de preuves de ce qu'ils savent faire.
+
+Si vous êtes étudiant, accumulez des preuves que l'IA ne peut pas rédiger à votre place : de vrais projets, des stages et des personnes prêtes à se porter garantes. Si vous êtes employeur, un simple test pratique évaluant les compétences réelles permet d'élargir votre vivier au lieu de le rétrécir.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Orange indique moins d'emplois, moins d'embauches ou des salaires plus bas ; gris, aucun effet mesurable ; bleu, des gains. Tout tient à la méthode : des gains lors d'expériences sur la vitesse de travail, des reculs dans les études sur les recrutements, et toujours rien sur l'emploi total. L'étude du jour ajoute une marque orange du côté de l'embauche des jeunes, mais pour un motif inédit : ici, la machine ne fait pas le travail, elle brouille la lecture des CV.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

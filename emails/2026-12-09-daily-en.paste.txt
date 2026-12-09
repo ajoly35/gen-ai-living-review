@@ -1,0 +1,53 @@
+# AI and work, in brief: 9 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- When job seekers use AI to write their applications, every CV starts to look polished. Employers then struggle to spot the right person for the job.
+- A new study of nearly 10,000 US firms shows how employers push back: they rely more on referrals and recruiters, run tougher interviews, and hire fewer beginners.
+- This shift could explain about a fifth of the extra drop in hiring of young Americans since 2022. AI does not have to do the job to cost a beginner their start.
+
+## New research, in plain words
+
+### When AI writes every CV, firms hire fewer beginners
+
+**What it explores.** MIT economists Arjun Ramani and Whitney Zhang ask what happens to hiring when candidates use AI to write their applications. They track millions of LinkedIn profiles and read about 700,000 Glassdoor interview reports from nearly 10,000 US firms, which together employ about one American worker in eight.
+
+**Why it matters.** A good CV used to take effort, so it told an employer something real. When AI writes it, the words carry less weight. Profile text rewritten by AI predicts a person's next salary about a sixth less well, whereas text rewritten by people themselves loses no accuracy at all. Employers shift toward proof that AI cannot fake: past jobs, degrees, referrals, recruiters, and harder interviews. Since 2023, the share of hires coming from online applications has dropped from about seven in ten to six in ten. Beginners have no track record, so they lose out the most.
+
+**How it fits the evidence.** The authors compare fields where degrees or past jobs prove a lot, like medicine, against fields where they prove very little, like sales. In that second group, hiring of beginners dropped by around one in twenty more than in the first, while hiring of experienced staff barely budged. Firms kept up the quality of their new hires, though they spent more to find them. Still, these two groups of jobs may have faced different business demand since 2022, so treat this estimate with care.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#ramani-and-zhang-2026-adversarial-hiring) · [Paper](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view)
+
+## How it fits together
+
+Our wider review of the research points not to a wave of layoffs, but to fewer entry-level jobs. Across the United States, Sweden, the United Kingdom, and France, youth hiring has fallen by up to a quarter in the jobs most open to AI, compared with other jobs. Most people blame this on AI taking over the routine work juniors used to do. Today's study offers a second explanation: AI simply makes beginners harder to tell apart.
+
+The review usually weighs two forces: AI helping a business do more, so it hires, or do the same with fewer people. Today's paper describes a third thing: a cost that rises on both sides of the hiring desk. Candidates spend less effort writing, employers more effort checking, and the beginner pays. Organisation still decides the direction. Firms that once adopted good online tests, such as coding exercises, hired more people from a wider pool. Firms flooded with polished AI applications did the reverse.
+
+We still do not know how much of the drop in youth hiring comes from AI, rather than remote work or the broader slowdown that started in 2022. The authors reckon their hiring bottleneck accounts for about a fifth of the gap between young and older workers. That leaves most of the drop to other causes.
+
+## One idea, explained: why the first rung of the ladder is the first to go
+
+Picture a newsroom. Interns used to write the short pieces on weather, traffic, and local council results. The work was dull, yet it taught them the trade and helped editors spot talent. Today, software drafts those items in seconds. Editors still run the front page, while the interns' training ground has shrunk.
+
+Studies of real businesses back this up. In the United States, Seyed Mahdi Hosseini and Guy Lichtinger compared companies that started using AI in their daily work against similar companies that did not. About a year and a half later, the AI users employed roughly a tenth fewer juniors, with no drop in senior staff. In France, Antonin Bergeaud and his colleagues looked at permanent hires of people in their twenties. Hiring fell by more than a quarter in the fifth of jobs most open to AI, compared with a drop of less than a tenth in the fifth of jobs least open to it.
+
+Today's paper adds a twist: even when the intern's job survives, every application now reads like a good one. Juniors are hit twice. Their tasks are the easiest to hand to a machine, and they have the least proof of what they can do.
+
+If you are a student, build a record that AI cannot write for you: real projects, internships, and people who will vouch for your work. If you are an employer, a cheap test of real skill can widen your talent pool instead of shrinking it.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+In our chart, orange marks fewer jobs, fewer hires, or lower pay. Grey means no clear effect, and blue marks gains. Notice how the research method shapes the result: tests of how fast people work show gains, studies of who gets hired show drops, and counts of total jobs show nothing yet. Today's paper adds an orange mark to youth hiring for a new reason. Machines are not just doing the work; they are blurring the CV.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
