@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Ramani and Zhang (2026), "Adversarial Hiring"
+<!-- kind: paper -->
+<!-- topics: labour, reorganisation -->
+
+MIT job market paper, 7 December 2026. [Paper](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view). Event studies comparing occupations with few and many AI-proof signals (experience, credentials) before and after 2023, with a screening model.
+
+**In brief.**
+What it explores: Whether AI-written job applications make candidates harder to tell apart, and how firms react.
+Why it matters: It offers a new reason for fewer first jobs: AI does not do the work, it blurs the CV, so firms hire fewer beginners.
+How it fits the evidence: It accounts for about a fifth of the relative fall in young US hiring since 2022.
+
+**What it finds.** AI-written applications blur signals of ability; firms screen harder and hire fewer beginners. On US LinkedIn profiles, AI-written edits cut the extra power of profile text to predict the next wage by 17.5%; human edits do not. With 700,000 Glassdoor interview reports from nearly 10,000 firms and Revelio Labs profiles, occupations where experience and credentials reveal less are compared, 2024 to 2026 against 2019 to 2022. One standard deviation less of this "legibility" raises a defensive screening index (referrals, recruiters, harder interviews) by 0.28 standard deviations in entry-level roles, and lowers hiring of workers with under three years' experience by 4.7%. Experienced hiring barely moves.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it adds a channel for the fall in young hiring in Brynjolfsson et al. (2025), Tucker (2026) and Bhardwaj (2026) that runs through firms' ability to screen, the eligibility term $$ps_o$$, not task substitution. It gives evidence for the screening loss modelled by Leung (2026), and holds with controls for remote work, as Emanuel et al. (2026) urge.
+
+**Caveat.** Legibility is not random: occupations with set career paths may have had different demand since 2022. The one-fifth share treats the most legible fifth of occupations as untouched, a lower bound by the authors' account.
+
 ### Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -322,20 +339,3 @@ How it fits the evidence: It warns that productivity gains at adopting firms nee
 **Where it fits.** For the companion review's section on who captures the gains: it extends Restrepo (2025) and Imas and Moll (2026) to an open economy where rents go to foreign suppliers. It sharpens Björkegren, Lagakos and VanVuren (2026) on whether AI growth reaches developing countries, adding a balance of payments constraint.
 
 **Caveat.** Task replacement, agent costs and bargaining shares are not observed but varied as scenarios. The maps show where gains and losses occur, not where Brazil or Mexico stand today.
-
-### Raymond and Dillon (2026), "AI-Assisted Programming and Labor Demand"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-MIT and Microsoft Research, arXiv preprint, 23 November 2026. [Paper](https://arxiv.org/abs/2611.31083). Staggered difference in differences, with pre-scheduled GitHub contract reviews instrumenting Copilot adoption; 5,414 multinational firms, January 2021 to June 2025.
-
-**In brief.**
-What it explores: Whether large companies that gave their programmers an AI coding assistant then hired fewer programmers, and which ones.
-Why it matters: Beginners gain most from AI on single tasks. If firms still hire fewer of them, the first rung of a software career narrows.
-How it fits the evidence: It confirms, with a cleaner comparison than before, that firms adjust by hiring fewer juniors, not by laying people off.
-
-**What it finds.** Adopting GitHub Copilot cuts technical hiring, mostly of juniors in code-heavy roles, with no rise in separations. GitHub's adoption and contract records are linked to Revelio employment data for 5,414 firms holding 38% of the US programming workforce, comparing firms reviewed earlier with firms not yet reviewed. A review raises adoption by 20 percentage points within a year; monthly technical hiring is then 7.6% lower. Among firms induced to adopt, quarterly technical hiring falls 29%, from about 55 hires to 39, and junior software engineer hiring about 40%. Separations and technical headcount do not change.
-
-**Where it fits.** Section [“Firm adoption studies”](#firm-adoption-studies) gains its first adoption design that deals with selection. It confirms Hosseini and Lichtinger (2025) and Borri et al. (2026): fewer junior hires, no layoffs. Novice productivity gains (Brynjolfsson, Li and Raymond 2025; Dillon et al. 2025) do not raise demand for novices. Occupation-wide shocks explain at least half of the post-2022 fall in technical hiring, a warning for exposure designs.
-
-**Caveat.** Estimates cover large GitHub customers induced to adopt, over the first year. One author works at Microsoft, which owns GitHub and supplied the adoption data.

@@ -56,6 +56,8 @@ OECD. 2026a. *Adopting Artificial Intelligence: From Technological Promise to Ec
 
 OECD. 2026b. *The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers*. OECD Policy Brief, 1 December. OECD Publishing, Paris. [Link](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf).
 
+Ramani, Arjun, and Whitney Zhang. 2026. *Adversarial Hiring*. Job market paper, Department of Economics, MIT, 7 December. [Link](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view).
+
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 
 Riedl, Christoph, and Ben Weidmann. 2026. *Quantifying Human-AI Synergy*. arXiv:2611.36154. [Link](https://arxiv.org/abs/2611.36154).

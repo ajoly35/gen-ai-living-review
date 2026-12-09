@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Ramani and Zhang (2026), "Adversarial Hiring" {#ramani-and-zhang-2026-adversarial-hiring}
+<!-- kind: paper -->
+
+Job market paper du MIT, 7 décembre 2026. [Article](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view). Études d'événement comparant les professions à peu et à beaucoup de signaux à l'épreuve de l'IA (expérience, diplômes) avant et après 2023, avec un modèle de sélection.
+
+**En bref.**
+Ce qu'elle explore : si les candidatures écrites par l'IA rendent les candidats plus difficiles à départager, et comment les entreprises réagissent.
+Pourquoi c'est important : elle propose une nouvelle raison au recul des premiers emplois : l'IA ne fait pas le travail, elle brouille le CV, et l'on embauche moins de débutants.
+Ce que cela change aux preuves : elle explique environ un cinquième du recul relatif des embauches de jeunes aux États-Unis depuis 2022.
+
+**Ce que l'étude trouve.** Les candidatures écrites par l'IA brouillent les signaux de compétence ; les entreprises sélectionnent plus durement et embauchent moins de débutants. Sur les profils LinkedIn américains, les modifications écrites par l'IA réduisent de 17.5% le pouvoir supplémentaire du texte pour prédire le salaire suivant ; les modifications humaines, non. Avec 700 000 comptes rendus d'entretiens Glassdoor dans près de 10 000 entreprises et des profils Revelio Labs, les auteurs comparent les professions où l'expérience et les diplômes renseignent moins, 2024 à 2026 contre 2019 à 2022. Un écart type de « lisibilité » en moins accroît de 0.28 écart type un indice de sélection défensive (cooptation, recruteurs, entretiens plus durs) pour les postes de débutant, et réduit de 4.7% l'embauche des salariés ayant moins de trois ans d'expérience. L'embauche des expérimentés bouge à peine.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : elle ajoute au recul des embauches de jeunes chez Brynjolfsson et al. (2025), Tucker (2026) et Bhardwaj (2026) un canal qui passe par la capacité de sélection des entreprises, le terme d'éligibilité $$ps_o$$, et non par la substitution des tâches. Elle étaye la perte de sélection modélisée par Leung (2026) et résiste aux contrôles pour le télétravail demandés par Emanuel et al. (2026).
+
+**Limite.** La lisibilité n'est pas aléatoire : les professions à parcours balisé ont pu connaître une demande différente depuis 2022. La part d'un cinquième traite le cinquième le plus lisible comme épargné, une borne inférieure selon les auteurs.
+
 ### Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026" {#bhardwaj-2026-young-workers-and-generative-ai-exposed-occupations-evidence-from-the-current-population-survey-2015-2026}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : l'étude avertit que les gains de productivit�
 **Où cela se place.** Pour la section de la revue compagnon sur qui capte les gains : l'étude étend Restrepo (2025) et Imas et Moll (2026) à une économie ouverte où les rentes vont à des fournisseurs étrangers. Elle précise Björkegren, Lagakos et VanVuren (2026) sur la diffusion de la croissance due à l'IA aux pays en développement, en ajoutant une contrainte de balance des paiements.
 
 **Limite.** Le remplacement des tâches, le coût des agents et le pouvoir de négociation ne sont pas observés mais varient selon des scénarios. Les cartes montrent où se situent gains et pertes, pas où se trouvent aujourd'hui le Brésil ou le Mexique.
-
-### Raymond and Dillon (2026), "AI-Assisted Programming and Labor Demand" {#raymond-and-dillon-2026-ai-assisted-programming-and-labor-demand}
-<!-- kind: paper -->
-
-MIT et Microsoft Research, prépublication arXiv, 23 novembre 2026. [Article](https://arxiv.org/abs/2611.31083). Différence de différences échelonnée, les revues de contrat GitHub programmées à l'avance servant d'instrument à l'adoption de Copilot ; 5,414 entreprises multinationales, de janvier 2021 à juin 2025.
-
-**En bref.**
-Ce qu'elle explore : si les grandes entreprises qui ont donné à leurs programmeurs un assistant de code par IA ont ensuite embauché moins de programmeurs, et lesquels.
-Pourquoi c'est important : les débutants gagnent le plus à l'IA sur une tâche donnée. Si les entreprises en embauchent quand même moins, le premier échelon d'une carrière en informatique se rétrécit.
-Ce que cela change aux preuves : l'étude confirme, avec une comparaison plus propre qu'auparavant, que les entreprises s'ajustent en embauchant moins de juniors, pas en licenciant.
-
-**Ce que l'étude trouve.** Adopter GitHub Copilot réduit les embauches techniques, surtout de juniors dans les postes très centrés sur le code, sans hausse des départs. Les données d'adoption et de contrats de GitHub sont reliées aux données d'emploi de Revelio pour 5,414 entreprises qui emploient 38% des programmeurs américains ; on compare les entreprises revues plus tôt à celles pas encore revues. Une revue augmente l'adoption de 20 points de pourcentage en un an ; les embauches techniques mensuelles sont alors inférieures de 7.6%. Parmi les entreprises amenées à adopter, les embauches techniques trimestrielles baissent de 29%, d'environ 55 à 39, et celles d'ingénieurs logiciels juniors d'environ 40%. Les départs et l'effectif technique ne changent pas.
-
-**Où cela se place.** La section [« Études d’adoption par les entreprises »](#firm-adoption-studies) gagne son premier dispositif d'adoption qui traite la sélection. L'étude confirme Hosseini et Lichtinger (2025) et Borri et al. (2026) : moins d'embauches juniors, pas de licenciements. Les gains de productivité des novices (Brynjolfsson, Li et Raymond 2025 ; Dillon et al. 2025) n'augmentent pas la demande de novices. Les chocs propres aux métiers expliquent au moins la moitié de la baisse des embauches techniques après 2022, un avertissement pour les dispositifs d'exposition.
-
-**Limite.** Les estimations portent sur de grands clients de GitHub amenés à adopter, sur la première année. Eleanor Dillon travaille chez Microsoft, propriétaire de GitHub et source des données d'adoption.
