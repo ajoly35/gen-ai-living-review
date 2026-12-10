@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area" {#borlescu-et-al-2026-ai-at-work-perceived-productivity-gains-and-expectations-in-the-euro-area}
+<!-- kind: paper -->
+
+Bulletin de recherche de la BCE, Banque centrale européenne, 9 décembre 2026. [Article](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Enquête auprès des travailleurs (enquête sur les anticipations des consommateurs de la BCE, 2025 à 2026) avec une expérience d'enquête randomisée ; descriptif, présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : comment les travailleurs de la zone euro qui utilisent l'IA jugent son effet sur leur travail, et ce qu'ils attendent si l'IA en fait davantage.
+Pourquoi c'est important : seule la moitié environ des utilisateurs dit que l'IA leur permet d'en faire plus, et peu attendent une hausse de salaire.
+Ce que cela change aux preuves : elle rejoint les expériences qui trouvent des gains sur les tâches, mais vérifier le travail de l'IA en absorbe une partie.
+
+**Ce que l'étude trouve.** Environ la moitié des utilisateurs d'IA au travail perçoit des gains, et les travailleurs attendent des rendements plus faibles à mesure que l'IA prend en charge davantage de tâches. Dans la vague de juin 2026 de l'enquête sur les anticipations des consommateurs de la BCE, 56% des utilisateurs d'IA en emploi âgés de 18 à 64 ans déclarent accomplir plus de travail et 47% un travail de meilleure qualité ; ceux sans gain invoquent surtout le temps passé à vérifier ou corriger les résultats de l'IA, ou leur utilité limitée. Dans une expérience de septembre 2026, les travailleurs à qui l'on annonce que l'IA ferait 30% ou 50% de leurs tâches ont environ 4 et près de 8 points de pourcentage de plus de chances d'anticiper une productivité plus faible que ceux à qui l'on annonce 10%. En août 2026, la plupart s'attendaient à ce que l'IA laisse les salaires de leur secteur inchangés sur cinq ans ; environ un tiers anticipait une baisse.
+
+**Où cela se place.** Section [« Enquêtes auprès des travailleurs appariées aux registres »](#worker-surveys-linked-to-registers) : comme chez Humlum et Vestergaard (2025), les travailleurs déclarent des gains sur les tâches mais aucun gain de salaire. Le coût de vérification rejoint les gains de temps étroits de Dillon et al. (2025) et le goulot de la relecture chez Demirer et al. (2026). L'expérience met en garde contre une extrapolation des gains sur les tâches, $$\pi_o$$, proportionnelle à la part des tâches confiées à l'IA, comme le fait Acemoglu (2025).
+
+**Limite.** Il s'agit de perceptions et de scénarios hypothétiques, non de production mesurée. Le bulletin ne donne ni la taille des échantillons ni les résultats par pays ; l'analyse complète attend un document de travail de la BCE à paraître.
+
 ### Ramani and Zhang (2026), "Adversarial Hiring" {#ramani-and-zhang-2026-adversarial-hiring}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : l'étude ajoute un canal de finances publiques
 **Où cela se place.** Pour les sections de la revue compagnon sur l'agrégation des gains par tâche et sur qui capte les gains : l'étude reprend les économies de coût par tâche d'Acemoglu (2025) et la logique de Baumol d'Aghion, Jones et Jones (2019), mais c'est le canal de l'assiette, pas la maladie des coûts, qui crée la pression budgétaire. Elle complète Imas et Moll (2026) et Restrepo (2025) sur la baisse de la part du travail.
 
 **Limite.** L'automatisation est exogène, l'offre de capital parfaitement élastique, et le chômage est ignoré. Les résultats dépendent d'une économie initiale de 20% du coût par tâche automatisée et de la façon dont les États fixent l'offre de services.
-
-### Levy Yeyati (2026), "Burning the Bridge: Agentification and Domestic Value Added" {#levy-yeyati-2026-burning-the-bridge-agentification-and-domestic-value-added}
-<!-- kind: paper -->
-
-Universidad Torcuato Di Tella et Banque interaméricaine de développement, prépublication arXiv, 23 novembre 2026. [Article](https://arxiv.org/abs/2611.31518). Modèle de petite économie ouverte où les entreprises importent des agents d'IA étrangers, avec des cartes de scénarios calibrées sur les comptes 2014 du Brésil et du Mexique ; théorie, pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : ce que devient le revenu d'un pays à revenu intermédiaire quand ses entreprises confient du travail à des agents d'IA vendus par des sociétés étrangères.
-Pourquoi c'est important : chaque entreprise économise, mais les paiements partent à l'étranger. Le pays dans son ensemble peut s'appauvrir.
-Ce que cela change aux preuves : l'étude avertit que les gains de productivité des entreprises adoptantes ne deviennent pas forcément du revenu national quand l'IA est importée.
-
-**Ce que l'étude trouve.** Une fois les salaires au plancher de réservation des travailleurs, recourir davantage à des agents étrangers dans les services locaux réduit le revenu national, même si les agents sont bon marché. La valeur ajoutée réelle baisse aussi si les fournisseurs captent assez de l'économie réalisée : au-delà d'un pouvoir de négociation d'environ 0.15 dans les services locaux pour le Brésil (0.17 pour le Mexique). Les exportateurs peuvent payer les agents en vendant plus à l'étranger, d'où un seuil plus élevé, environ 0.66 pour le Brésil et 0.45 pour le Mexique. Avec les comptes WIOD de 2014, l'article chiffre la croissance des exportations nécessaire pour maintenir revenu et consommation. Des agents moins chers allègent l'exigence de consommation ; des prix à l'export plus bas l'alourdissent.
-
-**Où cela se place.** Pour la section de la revue compagnon sur qui capte les gains : l'étude étend Restrepo (2025) et Imas et Moll (2026) à une économie ouverte où les rentes vont à des fournisseurs étrangers. Elle précise Björkegren, Lagakos et VanVuren (2026) sur la diffusion de la croissance due à l'IA aux pays en développement, en ajoutant une contrainte de balance des paiements.
-
-**Limite.** Le remplacement des tâches, le coût des agents et le pouvoir de négociation ne sont pas observés mais varient selon des scénarios. Les cartes montrent où se situent gains et pertes, pas où se trouvent aujourd'hui le Brésil ou le Mexique.

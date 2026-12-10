@@ -10,6 +10,8 @@ Bhardwaj, Manu. 2026. *Young Workers and Generative-AI-Exposed Occupations: Evid
 
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
 
+Borlescu, Ana Maria, Dimitris Georgarakos, Geoff Kenny, Justus Meyer, and Trixi Pairan. 2026. *AI at Work: Perceived Productivity Gains and Expectations in the Euro Area*. Research Bulletin. European Central Bank, 9 December. [Link](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html).
+
 Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise of Agents and the Labor Market*. arXiv:2611.27210. [Link](https://arxiv.org/abs/2611.27210).
 
 Carollo, Nick, Leland D. Crane, Daniel Garcia Molina, and Joseph Nichols. 2026. *Artificial Intelligence and the U.S. Economy: Current Evidence*. Finance and Economics Discussion Series 2026-074. Board of Governors of the Federal Reserve System, 12 November. [Link](https://doi.org/10.17016/FEDS.2026.074).
@@ -39,8 +41,6 @@ Korinek, Anton, and Donghyun Suh. 2024. *Scenarios for the Transition to AGI*. W
 Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory. 2026. *Economic Scenarios for Transformative AI*. Working Paper No. 2026-02. The Anthropic Institute.
 
 Leung, Benson Tsz Kin. 2026. *Artificial Intelligence, Screening, and the Promotion Pipeline*. arXiv:2612.01082. Hong Kong Baptist University, November. [Link](https://arxiv.org/abs/2612.01082).
-
-Levy Yeyati, Eduardo. 2026. *Burning the Bridge: Agentification and Domestic Value Added*. arXiv:2611.31518. [Link](https://arxiv.org/abs/2611.31518).
 
 Levy Yeyati, Eduardo. 2026. *Too Fast to Adjust: AI Adoption Speed and Finite Adjustment Capacity*. arXiv:2611.38254. [Link](https://arxiv.org/abs/2611.38254).
 

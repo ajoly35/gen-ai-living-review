@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area"
+<!-- kind: paper -->
+<!-- topics: tasks -->
+
+ECB Research Bulletin, European Central Bank, 9 December 2026. [Paper](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Worker survey (ECB Consumer Expectations Survey, 2025 to 2026) with a randomised survey experiment; descriptive, reported as context.
+
+**In brief.**
+What it explores: How euro-area workers who use AI rate its effect on their work, and what they expect if AI does more.
+Why it matters: Only about half of users say AI lets them do more, and few expect it to raise their pay.
+How it fits the evidence: It matches experiments finding gains on tasks, but checking the AI's output eats part of them.
+
+**What it finds.** About half of workplace AI users perceive gains, and workers expect smaller returns as AI does more tasks. In the June 2026 ECB Consumer Expectations Survey, 56% of employed AI users aged 18 to 64 report completing more work and 47% better quality; those without gains mostly cite checking or correcting AI output, or limited usefulness. In a September 2026 experiment, workers told AI would do 30% or 50% of their tasks were about 4 and nearly 8 percentage points more likely to expect lower productivity than those told 10%. In August 2026, most expected unchanged sector wages over five years; roughly a third expected a fall.
+
+**Where it fits.** Section [“Worker surveys linked to registers”](#worker-surveys-linked-to-registers): like Humlum and Vestergaard (2025), workers report gains on tasks but no pay gain. The cost of checking output matches the narrow time savings of Dillon et al. (2025) and the review bottleneck of Demirer et al. (2026). The experiment cautions against scaling task gains, $$\pi_o$$, in proportion to the share of tasks AI performs, as Acemoglu (2025) does.
+
+**Caveat.** These are perceptions and hypothetical scenarios, not measured output. The bulletin reports neither sample sizes nor country results; the full analysis awaits a forthcoming ECB working paper.
+
 ### Ramani and Zhang (2026), "Adversarial Hiring"
 <!-- kind: paper -->
 <!-- topics: labour, reorganisation -->
@@ -322,20 +339,3 @@ How it fits the evidence: It adds a public finance channel to the debate on who 
 **Where it fits.** For the companion review's sections on aggregating task gains and on who captures the gains: it uses Acemoglu (2025) task cost savings and the Aghion, Jones and Jones (2019) Baumol logic, but finds the tax-base channel, not cost disease, drives fiscal pressure. It complements Imas and Moll (2026) and Restrepo (2025) on a falling labour share.
 
 **Caveat.** Automation is exogenous, capital supply perfectly elastic, and unemployment is left out. Results hinge on each automated task initially saving 20% of cost and on how governments set provision.
-
-### Levy Yeyati (2026), "Burning the Bridge: Agentification and Domestic Value Added"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-Universidad Torcuato Di Tella and Inter-American Development Bank, arXiv preprint, 23 November 2026. [Paper](https://arxiv.org/abs/2611.31518). Small open economy model of firms importing foreign AI agents, with scenario maps calibrated to 2014 Brazilian and Mexican accounts; theory, not a causal design.
-
-**In brief.**
-What it explores: What happens to a middle-income country's income when local firms hand work to AI agents sold by foreign companies.
-Why it matters: Each firm saves money, but the payments go abroad. The country as a whole can end up poorer.
-How it fits the evidence: It warns that productivity gains at adopting firms need not become national income where AI is imported.
-
-**What it finds.** Once wages hit workers' reservation floor, using more foreign agents in local services lowers domestic income even if agents are cheap. Real value added also falls if suppliers capture enough of the saving: above a bargaining share of about 0.15 in local services for Brazil (0.17 for Mexico). Exporters can pay for agents by selling more abroad, so their threshold is higher, about 0.66 for Brazil and 0.45 for Mexico. Using 2014 WIOD accounts, the paper maps how much export growth is needed to keep income and consumption unchanged. Cheaper agents ease the consumption requirement; lower export prices raise it.
-
-**Where it fits.** For the companion review's section on who captures the gains: it extends Restrepo (2025) and Imas and Moll (2026) to an open economy where rents go to foreign suppliers. It sharpens Björkegren, Lagakos and VanVuren (2026) on whether AI growth reaches developing countries, adding a balance of payments constraint.
-
-**Caveat.** Task replacement, agent costs and bargaining shares are not observed but varied as scenarios. The maps show where gains and losses occur, not where Brazil or Mexico stand today.
