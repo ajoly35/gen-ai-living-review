@@ -1,0 +1,57 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La nouvelle recherche du jour sur l'IA et le travail, en mots simples.
+
+IA et travail, en bref
+
+
+
+Aujourd'hui en trois lignes
+
+- Chez les Européens qui utilisent l'IA au travail, à peine plus de la moitié disent qu'elle les aide à produire davantage.
+- Ceux qui n'y gagnent rien pointent le temps passé à relire et corriger ce que sort la machine.
+- Rares sont ceux qui misent sur une hausse de salaire grâce à l'IA. Environ un tiers s'attendent plutôt à une baisse des paies dans leur secteur.
+
+La nouvelle recherche, en mots simples
+
+Seule la moitié environ des Européens qui utilisent l'IA au travail disent qu'elle les aide à en faire plus
+
+Ce qu'elle explore. En 2025 et 2026, des économistes de la Banque centrale européenne ont interrogé les travailleurs de la zone euro. Ils leur ont demandé si l'IA changeait le volume et la qualité de leur travail, et quel effet elle aurait sur les salaires de leur secteur d'ici cinq ans.
+
+Pourquoi c'est important. Un peu plus de la moitié des utilisateurs de l'IA disent abattre plus de travail, et près de la moitié trouvent le résultat meilleur. Les autres mettent en cause le temps perdu à vérifier et corriger la machine, ou un outil mal adapté à leur métier. La plupart anticipent des salaires stables dans leur secteur, et environ un tiers prévoient un recul.
+
+Ce que cela change aux preuves. Les chercheurs ont aussi réparti les répondants au hasard en trois groupes. Chacun devait imaginer que l'IA prenait en charge un dixième, près d'un tiers ou la moitié de ses tâches. Plus la part de l'IA grandit, plus les gens pensent que leur productivité va reculer plutôt que progresser : environ quatre personnes sur cent de plus dans le groupe intermédiaire par rapport au premier, et près de huit de plus dans le groupe à la moitié des tâches. Il s'agit bien sûr d'opinions, pas de mesures réelles.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Notre revue de littérature part d'un paradoxe : sur une tâche précise, l'IA accélère le travail d'un sixième à un tiers, mais dans des pays comme le Danemark, l'emploi, les heures travaillées et les salaires n'ont pas bougé. L'enquête du jour offre une explication simple. Aller plus vite sur une tâche ne suffit pas à produire plus au total. Relire, vérifier et corriger les textes de la machine avale souvent tout le temps gagné. Un grand essai mené avec un logiciel de bureau a montré la même chose : une heure et demie gagnée par semaine sur les courriels, et aucun changement sur le reste du poste.
+
+Cela éclaire aussi les deux forces : une entreprise qui gagne grâce à l'IA peut vendre plus, ou avoir besoin de moins de monde. Quand les gains sont inégaux, aucune des deux ne domine encore. D'où ce qu'on observe : pas de vague de licenciements, mais moins de premiers emplois pour les jeunes aux États-Unis, en Suède, au Royaume-Uni et en France, jusqu'à un quart de moins dans les métiers que l'IA peut le plus faire.
+
+Ce sont les réponses sur les salaires qui frappent le plus. Aux États-Unis, depuis 2022, la paie des métiers que l'IA peut largement accomplir a déjà décroché d'environ un vingtième par rapport aux autres professions, sans que le nombre d'emplois diminue. Les salariés européens semblent anticiper le même scénario. Pour les chercheurs, les fruits de l'IA pourraient aller aux entreprises, aux clients ou aux fournisseurs de logiciels plutôt qu'aux travailleurs. Tout dépendra de la manière dont les employeurs réorganiseront les postes autour de ces outils.
+
+Une idée expliquée : quand l'emploi reste mais que la paie baisse
+
+Prenez un service hospitalier équipé d'un logiciel qui rédige les lettres de sortie. Personne n'est licencié. Mais le jour où la secrétaire du service s'en va, l'hôpital recrute sa remplaçante à un échelon moins payé, car le poste exige désormais moins de qualifications.
+
+C'est le mécanisme décrit par Azar et ses coauteurs (2026). De 2018 à 2026, ils ont suivi les métiers américains où l'IA peut faire une grande part du travail, en les comparant à ceux où elle peut peu aider. En 2026, les salaires du premier groupe avaient reculé d'environ un vingtième face au second, alors que les effectifs restaient stables. Comme les diplômés du supérieur occupent souvent ces métiers très aidés par l'IA, ce tassement explique près d'un tiers de la baisse récente de l'avantage salarial lié au diplôme.
+
+Pourquoi les salaires baissent-ils ? Deux pistes : soit les employeurs ont moins besoin de ces profils, soit davantage de candidats peuvent désormais faire le travail. Comme les embauches ont ralenti, la piste d'un moindre besoin des entreprises tient la corde.
+
+Les salariés européens semblent déjà le sentir venir. Pour un travailleur, garder son poste face à l'IA n'empêche pas d'y perdre en salaire. Un étudiant ne doit plus seulement se demander « ce métier existera-t-il encore ? », mais aussi « paiera-t-il toujours bien ? ». Quant à l'employeur, embaucher à un échelon inférieur réduit les coûts tout de suite, au risque de manquer demain de personnel qui maîtrise tout le métier.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Tout tient à la méthode : gains dans les expériences sur la vitesse de travail, baisses dans les études sur les embauches, rien encore sur l'emploi total. L'enquête du jour n'aurait pas de barre à elle, car elle mesure des opinions, pas des faits. Elle se situe entre le bleu et le gris : des gains pour certains utilisateurs, aucun pour beaucoup d'autres.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.
