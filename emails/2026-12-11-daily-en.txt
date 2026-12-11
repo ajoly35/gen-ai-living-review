@@ -1,0 +1,67 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- Two new papers from researchers at Oxford, Stanford and other universities issue the same warning: we measure what AI could do far better than what it actually does.
+- Lists of jobs "at risk from AI" show where work might change, not whether anyone will lose a job.
+- AI firms keep records of what people ask their chatbots, which could fill the gap, yet no two firms count the same way.
+
+New research, in plain words
+
+Four AI companies publish what people use their chatbots for, and none of the figures can be added up
+
+What it explores. Anthropic, OpenAI, Microsoft and Google now publish anonymous summaries of what people ask their AI tools to do. Researchers from Oxford and Stanford read every report to see what they tell governments about jobs.
+
+Why it matters. These reports offer our closest look at how AI enters daily work. Yet each company groups tasks differently and publishes on its own schedule. Most report percentages rather than raw totals, so you cannot add the four together. They also miss much of the use inside big firms, and all use on Chinese platforms.
+
+How it fits the evidence. A chat log cannot tell us what the user would have done without AI. Would they have tackled the task alone, handed it to a colleague, or left it undone? The answer decides whether AI replaces a worker. The authors call for a standard quarterly report, along with safe access for researchers to match AI use against hiring and pay records.
+
+Full entry · Paper
+
+A job that AI could change is not a job that AI will destroy
+
+What it explores. Some of the researchers who built the scores behind headlines like "40% of jobs at risk" explain what those numbers really mean.
+
+Why it matters. A high score means tools exist that could handle or speed up many tasks in a given job. It does not tell us whether bosses will buy those tools, or what happens to the staff. One headline can put 40% of jobs at risk while another says 5%, and both can be honest.
+
+How it fits the evidence. Treat these scores like a hurricane map: they show where a storm could form, not which town it will hit. To turn that map into a real forecast, we have to track which firms switch AI on, which tasks shift, and who loses work as a result.
+
+Full entry · Paper
+
+How it fits together
+
+Neither paper adds new data, yet both explain why existing results pull in different directions. Most hiring studies score jobs by how much AI could do in theory, then compare top-scoring jobs with the rest. That comparison produced the finding of up to a quarter fewer entry-level jobs for young workers in the United States, Sweden, Britain and France. Those studies compare types of jobs, rather than comparing firms that use AI with firms that do not.
+
+That distinction matters for the two forces this newsletter tracks. A firm using AI might produce more and hire more people, or produce the same output with a smaller staff. A list of tasks AI could do cannot separate the two. Matching records of actual AI use to hiring and wage data can. Where researchers have done this, as in Denmark, they find time saved on tasks, with no change yet in jobs or pay.
+
+Big questions remain open. We still do not know how much of the drop in entry-level hiring comes from AI, rather than from remote work or a wider hiring slowdown that started in 2022. Better records of actual AI use will settle that.
+
+One idea, explained: a job that AI could do is not a job AI does
+
+Picture a bakery that hears about a new oven able to bake bread twice as fast. On paper, most of the baker's job is about to change. Yet the oven costs money, the kitchen needs a refit, and the owner might stick with the old kit. Until someone plugs the new oven in, the baker's day stays the same.
+
+Eloundou and colleagues (2024) scored every task in American jobs on whether an AI chatbot could cut the time it takes in half. Massenkoff and McCrory (2026) then checked those scores against what users actually ask Claude to do. In computer and maths jobs, AI could in theory help with almost all the work, yet in practice people used it for about a third. Three in ten workers had no recorded AI use at all.
+
+Saying "AI could do this" is only the start of the story. What happens next depends on whether bosses buy the tools, how they redesign the work, and whether sales grow.
+
+If you are a student, a job near the top of these lists is not a dead end; learning to work with AI pays off there. If you are a worker, what counts is how your employer responds. And if you run a firm, how to bring AI in is still your call.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Tests of how fast people work show clear gains. Studies that compare jobs AI could do against other jobs find slower hiring and lower pay. Studies of overall employment find no shift yet. Today's papers add no new bar to our chart because they bring no fresh data. Instead, they show why the middle group of studies needs careful reading: they sort jobs by what AI could do, not by what firms actually did.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

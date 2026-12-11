@@ -1,0 +1,37 @@
+# New study: Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs
+
+*One new study on AI and work, checked against its full text.*
+
+## Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs"
+
+Oxford Martin AI Governance Initiative and Stanford Digital Economy Lab, arXiv, 9 December 2026. [Paper](https://arxiv.org/abs/2612.15240). Review of AI developers' usage-data studies with a reporting proposal; descriptive, outside the review's causal evidence standard; reported as context.
+
+**What it finds.** Usage studies from the four developers share eight limitations, above all that their statistics cannot be compared or summed across platforms. Two involve reporting: mismatched taxonomies, units and release schedules, plus missing data on enterprise, cloud-hosted and Chinese platforms. Six involve measurement: representativeness, work versus non-work use, the user's occupation, new tasks, augmentation versus automation, and agentic use. Most releases report shares rather than levels. The authors propose a quarterly public core with shared definitions, user counts and work shares, alongside controlled access at statistical agencies to link usage with employer records. Among the findings they review, Anthropic's share of directive delegation rose from 27% to 39% between late 2024 and August 2025.
+
+**Why it matters.** Under section [“Key concepts and definitions”](#key-concepts-and-definitions), this qualifies observed exposure (Massenkoff and McCrory 2026). A transcript cannot show whether someone would otherwise have done the task unaided, delegated it or left it undone. Usage data therefore cannot yet separate labour saving from scale effects in Main patterns. Linking usage to firm records, as proposed, would do for platform data what Humlum and Vestergaard (2025) do with surveys and registers.
+
+*Caveat.* The paper offers no new estimates. Its value depends on developers reporting these figures, which the New Delhi commitments require only by June 2027.
+
+## Frank et al. (2026), "Making AI exposure meaningful: understanding potential, not prediction"
+
+Perspective, Case Western Reserve University and Stanford Digital Economy Lab, arXiv, 7 December 2026 (listed as "Exposed does not mean hosed"). [Paper](https://arxiv.org/abs/2612.11288). Conceptual essay with a research agenda; no new data, reported as context.
+
+**What it finds.** Exposure scores measure where work could change, not whether, when or how it will. Yet people routinely read them as forecasts. The authors point to four barriers. First, ambiguity over which AI and which disruption a score measures. Second, unreported uncertainty, as different metrics disagree most on the occupations rated most exposed. Third, rigid task lists like O\*NET, which get revised only about every five years. Fourth, missing adoption context, since firms with identical exposure vary in capital and willingness to invest. To fix this, they suggest using sensitivity ranges and embedding-based descriptions of work. They also call for testing each step from exposure to adoption, task change, restructuring and job loss, using staggered firm rollouts, within-firm occupation panels and unemployment insurance claims.
+
+**Why it matters.** Sections [“Key concepts and definitions”](#key-concepts-and-definitions) and [“Evaluation”](#evaluation): it formalises the gap between exposure and observed use found in Massenkoff and McCrory (2026), and agrees with Imas and Schaal (2026) that exposure cannot separate replacing workers from helping them. It also supports reading the studies in section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) as relative effects that still need adoption data.
+
+*Caveat.* This is an argument, not new evidence. Daniel Rock co-authored the exposure measure in Eloundou et al. (2024) and, as the paper discloses, directs Google's AI x Economy research programme.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

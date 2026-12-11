@@ -1,0 +1,63 @@
+# IA et travail, en bref : 11 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Deux nouveaux articles, venus d'Oxford, de Stanford et d'ailleurs, lancent la même alerte : on mesure bien mieux ce que l'IA pourrait faire que ce qu'elle fait vraiment.
+- Les listes de métiers « menacés par l'IA » montrent où le travail pourrait changer, pas qui perdra son poste.
+- Les données gardées par les entreprises d'IA sur ce qu'on demande à leurs assistants pourraient combler ce vide, mais chacune compte à sa manière.
+
+## La nouvelle recherche, en mots simples
+
+### Quatre entreprises d'IA publient ce que l'on fait de leurs assistants, et aucun de ces chiffres ne s'additionne
+
+**Ce qu'elle explore.** Anthropic, OpenAI, Microsoft et Google publient désormais des résumés anonymes de ce que les utilisateurs demandent à leurs outils d'IA. Une équipe d'Oxford et de Stanford les a tous lus pour voir ce qu'ils nous apprennent sur l'emploi.
+
+**Pourquoi c'est important.** Ce sont nos meilleures traces de l'IA au travail, mais chaque entreprise classe les tâches à sa manière et publie à son propre rythme. La plupart donnent des parts plutôt que des totaux, ce qui empêche de les additionner. Enfin, une bonne partie de l'usage en entreprise et la totalité des plateformes chinoises échappent à ces chiffres.
+
+**Ce que cela change aux preuves.** Lire une conversation ne dit pas ce qui se serait passé sans l'IA. La personne aurait-elle fait la tâche seule, l'aurait-elle confiée à un collègue ou abandonnée ? C'est là que se joue l'effet sur l'emploi. Les auteurs proposent un rapport trimestriel commun et un accès sécurisé pour relier cet usage aux embauches et aux salaires.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#sharp-et-al-2026-unlocking-ai-usage-data-for-labor-market-research-design-choices-and-tradeoffs) · [Article](https://arxiv.org/abs/2612.15240)
+
+### Un métier que l'IA pourrait changer n'est pas un métier que l'IA va supprimer
+
+**Ce qu'elle explore.** Des chercheurs qui ont aidé à construire les scores derrière des titres comme « 40 % des emplois menacés » expliquent ce que ces chiffres veulent vraiment dire.
+
+**Pourquoi c'est important.** Un tel score indique que des outils d'IA pourraient faire ou accélérer beaucoup de tâches dans un métier. Il ne dit pas si les employeurs les achèteront, ni ce que deviendront les salariés concernés. Un titre peut annoncer 40 % des emplois et un autre 5 %, tout en restant honnêtes tous les deux.
+
+**Ce que cela change aux preuves.** Lisez ces scores comme une carte des cyclones : elle montre où une tempête peut naître, pas quelle ville elle frappera. Pour en tirer une prévision, il faut suivre quelles entreprises adoptent l'IA, quelles tâches changent et qui perd ensuite son emploi.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#frank-et-al-2026-making-ai-exposure-meaningful-understanding-potential-not-prediction) · [Article](https://arxiv.org/abs/2612.11288)
+
+## Comment les pièces s'assemblent
+
+Aucun des deux articles n'apporte de résultat nouveau, mais ils expliquent pourquoi les preuves semblent se contredire. La plupart des études sur l'embauche classent les métiers selon ce que l'IA pourrait y faire, puis comparent le haut de la liste au reste. Elles relèvent jusqu'à un quart de premiers emplois en moins pour les jeunes aux États-Unis, en Suède, au Royaume-Uni et en France. Mais ces travaux comparent des métiers entre eux, pas des entreprises qui utilisent l'IA à celles qui ne l'utilisent pas.
+
+Or, face aux deux forces que suit cette revue, une entreprise équipée d'IA peut produire plus et embaucher davantage, ou produire autant avec moins de monde. Une liste de métiers ne permet pas de trancher. Il faut pour cela relier des données sur l'usage réel aux embauches et aux salaires. Au Danemark, où ces données existent, on observe un gain de temps, mais encore aucun effet sur l'emploi ou la paie.
+
+Reste à savoir quelle part du recul des premiers emplois vient de l'IA, plutôt que du télétravail ou d'un ralentissement commencé en 2022. De meilleures données sur l'usage réel permettront de le dire.
+
+## Une idée expliquée : un métier que l'IA pourrait faire n'est pas un métier qu'elle fait
+
+Imaginez une boulangerie qui découvre un four capable de cuire le pain deux fois plus vite. Sur le papier, le travail du boulanger pourrait beaucoup changer. Mais le four coûte cher, il faut réaménager le fournil et le patron peut préférer garder l'ancien. Tant que le nouveau four n'est pas allumé, rien ne change pour le boulanger.
+
+Eloundou et ses coauteurs (2024) ont noté chaque tâche des métiers américains pour voir si un assistant d'IA pourrait diviser par deux le temps qu'elle prend. Massenkoff et McCrory (2026) ont comparé ces notes à ce que les gens demandent vraiment à Claude. Dans les métiers de l'informatique et des mathématiques, l'IA pourrait en théorie aider sur presque tout le travail. En pratique, elle ne servait que pour environ un tiers, et trois travailleurs sur dix n'avaient aucun usage enregistré.
+
+Dire que « l'IA pourrait le faire » n'est donc que le début de l'histoire. La suite dépend de l'adoption par les employeurs, de la réorganisation du travail et de la demande.
+
+Pour un étudiant, un métier en haut de ces listes n'est pas condamné : savoir y travailler avec l'IA rapporte. Pour un salarié, tout dépend de son employeur. Et pour un employeur, la façon d'utiliser l'IA reste votre choix.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Les expériences sur la vitesse de travail montrent des gains. À l'inverse, les études qui comparent les métiers que l'IA pourrait faire aux autres métiers trouvent moins d'embauches et des salaires plus bas. Celles qui portent sur l'emploi total ne montrent encore rien. Les articles du jour n'ajoutent pas de barre, faute de résultat nouveau. Ils invitent surtout à lire les barres du milieu avec prudence : elles classent les métiers selon ce que l'IA pourrait faire, pas selon ce que les entreprises ont réellement fait.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*
