@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs"
+<!-- kind: paper -->
+<!-- topics: policy -->
+
+Oxford Martin AI Governance Initiative and Stanford Digital Economy Lab, arXiv, 9 December 2026. [Paper](https://arxiv.org/abs/2612.15240). Review of AI developers' usage-data studies with a reporting proposal; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: What records of what people ask AI chatbots can tell us about jobs, and how to make them more useful.
+Why it matters: Anthropic, OpenAI, Microsoft and Google each publish their own usage figures, and these cannot yet be compared or added up.
+How it fits the evidence: Knowing that AI did a task does not yet tell us whether the people who did it are hired or replaced.
+
+**What it finds.** The four developers' usage studies share eight limitations, chiefly that their statistics cannot be compared or summed across platforms. Two concern reporting: incomparable taxonomies, units and release schedules, and unreported enterprise, cloud-hosted and Chinese platform use. Six concern measurement: representativeness, work versus non-work use, the user's occupation, new tasks, augmentation versus automation, and agentic use. Most releases give shares, not levels. The authors propose a quarterly public core with shared definitions, user counts and work shares, plus controlled access linking usage to employer records at statistical agencies. Among reviewed findings, Anthropic's share of directive delegation rose from 27% to 39% between late 2024 and August 2025.
+
+**Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it qualifies observed exposure (Massenkoff and McCrory 2026): a transcript cannot show whether the task would otherwise have been done unaided, delegated or left undone. Usage data therefore cannot yet separate labour saving from scale effects in Main patterns. Its proposed firm-level linkage would replicate, for usage, what Humlum and Vestergaard (2025) do with surveys and registers.
+
+**Caveat.** No new estimates. Its value depends on developers reporting, which the New Delhi commitments require only by June 2027.
+
+### Frank et al. (2026), "Making AI exposure meaningful: understanding potential, not prediction"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+Perspective, Case Western Reserve University and Stanford Digital Economy Lab, arXiv, 7 December 2026 (listed as "Exposed does not mean hosed"). [Paper](https://arxiv.org/abs/2612.11288). Conceptual essay with a research agenda; no new data, reported as context.
+
+**In brief.**
+What it explores: Why a score saying AI could do much of a job is often misread as a forecast of job loss.
+Why it matters: Headlines saying 40% or 5% of jobs are exposed can both be defensible, yet neither says what will happen to workers.
+How it fits the evidence: It backs the review's reading: exposure marks where work may change, and real effects depend on whether firms adopt.
+
+**What it finds.** Exposure scores measure where work could change, not whether, when or how, yet are routinely read as forecasts. The authors identify four barriers: ambiguity about which AI and which disruption are measured; unreported uncertainty, with metrics disagreeing most on the occupations rated most exposed; rigid task taxonomies such as O\*NET, revised only about every five years; and missing adoption context, since firms with the same exposure differ in capital and willingness to invest. They propose sensitivity ranges, embedding-based descriptions of work, and testing each link from exposure to adoption, task change, restructuring and job loss, using staggered enterprise rollouts, within-firm occupation panels and unemployment insurance claims.
+
+**Where it fits.** Sections [“Key concepts and definitions”](#key-concepts-and-definitions) and [“Evaluation”](#evaluation): it formalises the gap between exposure and observed use in Massenkoff and McCrory (2026) and agrees with Imas and Schaal (2026) that exposure does not separate replacing workers from helping them. It supports reading the designs of section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) as relative effects needing adoption data.
+
+**Caveat.** An argument, not evidence. Daniel Rock co-authored the exposure measure of Eloundou et al. (2024) and, as the paper discloses, directs Google's AI x Economy research programme.
+
 ### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area"
 <!-- kind: paper -->
 <!-- topics: tasks -->
@@ -305,37 +339,3 @@ How it fits the evidence: It matches the pattern of fewer new hires without layo
 **Where it fits.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): reported value rises with the depth of reorganisation, which extends Dillon et al. (2025), where saved time did not become new tasks without redesign. Fewer hires without layoffs match Hosseini and Lichtinger (2025) and the entry margin in [Main patterns](#main-patterns). Cuts to offshore contractors are a margin that national registers cannot see.
 
 **Caveat.** Interviewees are Anthropic customers chosen for variety, not at random, and the authors work at Anthropic. Value is reported by interviewees and coded by an AI model, not measured.
-
-### Rost and Stephany (2026), "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk"
-<!-- kind: paper -->
-<!-- topics: labour, tasks -->
-
-ZEW Mannheim and Oxford Internet Institute, arXiv preprint, 25 November 2026. [Paper](https://arxiv.org/abs/2611.34099). Pre-registered survey experiment with managers of 1,435 German firms; outcomes are stated choices, not realised hiring.
-
-**In brief.**
-What it explores: Whether managers would use AI instead of hiring a beginner, and whether that depends on how routine the beginner's work is.
-Why it matters: If only routine starter work is at risk, beginners who take on tasks needing judgement keep a way in.
-How it fits the evidence: It supports the view that juniors lose because their tasks are easiest to write down as rules, not because they are junior.
-
-**What it finds.** Managers are less willing to replace a junior with AI when the work needs judgement. In the ZEW business survey, fielded June to August 2026, managers of German information-economy and manufacturing firms were randomly shown a lasting need for either standardised tasks or tasks needing judgement and context. Complex tasks lower willingness to use AI instead of hiring by 0.54 points on a five-point scale, from a mean of 3.21, and raise the importance of human review by 0.15 points, from 4.32. Asked before the scenario, 31% expect AI to cut their entry-level hiring over two years and 25% their experienced hiring; 5.5% and 10.1% expect increases.
-
-**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory): it tests the codifiability mechanism directly. Managers sort entry work by task, not by seniority, consistent with Hosseini and Lichtinger (2025) and Raymond and Dillon (2026). Expected cuts for experienced hires too contradict a simple story of seniors complementing AI. It identifies a mechanism, not the size of $$b_o$$ ([Main patterns](#main-patterns)).
-
-**Caveat.** Answers are stated intentions about a hypothetical, from frequent AI users; large firms are overrepresented. The expectation shares are descriptive and say nothing about how many hires change.
-
-### Bastani et al. (2026), "AI, Automation, and Fiscal Pressure"
-<!-- kind: paper -->
-<!-- topics: growth, policy -->
-
-Uppsala University and IFAU, arXiv preprint, 25 November 2026. [Paper](https://arxiv.org/abs/2611.34234). Two-sector task-based general equilibrium model with tax-funded public services, calibrated to 2023 accounts and tax data for the EU-27 and each member state; theory and calibration.
-
-**In brief.**
-What it explores: Whether growth driven by AI automation makes it easier or harder for European governments to pay for health care and schools.
-Why it matters: Many hope AI growth will ease tight budgets. If it shifts income from taxed wages to lightly taxed profits, deficits grow instead.
-How it fits the evidence: It adds a public finance channel to the debate on who captures AI gains: the state loses when the wage share falls.
-
-**What it finds.** Automation widens the primary deficit at unchanged tax rates if public services keep pace with demand. Labour is taxed at 37.0% and capital at 19.6% in the EU-27, so a lower labour share erodes the base. In the benchmark, the automated task share rises 5 points in the market sector and 2.5 in public services. Output grows 12.3%, and the deficit rises by 0.87 points of value added, almost all from the tax base. The rise runs from 0.41 points in Luxembourg to 1.43 in Slovakia. If public services are frozen in real terms, the deficit instead falls by 1.54 points.
-
-**Where it fits.** For the companion review's sections on aggregating task gains and on who captures the gains: it uses Acemoglu (2025) task cost savings and the Aghion, Jones and Jones (2019) Baumol logic, but finds the tax-base channel, not cost disease, drives fiscal pressure. It complements Imas and Moll (2026) and Restrepo (2025) on a falling labour share.
-
-**Caveat.** Automation is exogenous, capital supply perfectly elastic, and unemployment is left out. Results hinge on each automated task initially saving 20% of cost and on how governments set provision.

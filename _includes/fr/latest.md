@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs" {#sharp-et-al-2026-unlocking-ai-usage-data-for-labor-market-research-design-choices-and-tradeoffs}
+<!-- kind: paper -->
+
+Oxford Martin AI Governance Initiative et Stanford Digital Economy Lab, arXiv, 9 décembre 2026. [Article](https://arxiv.org/abs/2612.15240). Revue des études de données d'usage publiées par les développeurs d'IA, avec une proposition de normes de publication ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : ce que les traces de ce que l'on demande aux assistants d'IA peuvent dire de l'emploi, et comment les rendre plus utiles.
+Pourquoi c'est important : Anthropic, OpenAI, Microsoft et Google publient chacun leurs propres chiffres d'usage, qu'on ne peut encore ni comparer ni additionner.
+Ce que cela change aux preuves : savoir que l'IA a fait une tâche ne dit pas encore si ceux qui la faisaient sont embauchés ou remplacés.
+
+**Ce que l'étude trouve.** Les études d'usage des quatre développeurs partagent huit limites, au premier rang desquelles l'impossibilité de comparer ou d'additionner leurs statistiques entre plateformes. Deux tiennent à la publication : taxonomies, unités et calendriers incompatibles, et usages non publiés en entreprise, via les plateformes cloud ou sur les plateformes chinoises. Six tiennent à la mesure : représentativité, usage professionnel ou non, profession de l'utilisateur, tâches nouvelles, augmentation ou automatisation, usage agentique. La plupart des publications donnent des parts, non des niveaux. Les auteurs proposent un socle public trimestriel aux définitions communes, avec nombre d'utilisateurs et part d'usage professionnel, et un accès contrôlé reliant l'usage aux fichiers d'employeurs dans les instituts statistiques. Parmi les résultats recensés, la part de délégation directive chez Anthropic passe de 27% à 39% entre fin 2024 et août 2025.
+
+**Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : elle nuance l'exposition observée (Massenkoff et McCrory 2026), car une conversation ne montre pas si la tâche aurait sinon été faite sans aide, déléguée ou abandonnée. Les données d'usage ne séparent donc pas encore l'économie de travail de l'effet d'échelle dans les Principaux constats. L'appariement proposé au niveau des entreprises ferait, pour l'usage, ce que Humlum et Vestergaard (2025) font avec enquêtes et registres.
+
+**Limite.** Aucune estimation nouvelle. Sa portée dépend de la publication par les développeurs, que les engagements de New Delhi n'exigent qu'en juin 2027.
+
+### Frank et al. (2026), "Making AI exposure meaningful: understanding potential, not prediction" {#frank-et-al-2026-making-ai-exposure-meaningful-understanding-potential-not-prediction}
+<!-- kind: paper -->
+
+Perspective, Case Western Reserve University et Stanford Digital Economy Lab, arXiv, 7 décembre 2026 (référencé sous le titre "Exposed does not mean hosed"). [Article](https://arxiv.org/abs/2612.11288). Essai conceptuel avec un programme de recherche ; pas de données nouvelles, présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : pourquoi un score disant que l'IA pourrait faire une grande part d'un métier est souvent lu, à tort, comme une prévision de pertes d'emplois.
+Pourquoi c'est important : des titres annonçant 40% ou 5% d'emplois exposés peuvent être tous deux défendables, sans rien dire du sort des travailleurs.
+Ce que cela change aux preuves : elle conforte la lecture de la revue : l'exposition indique où le travail peut changer, l'effet réel dépend de l'adoption.
+
+**Ce que l'étude trouve.** Les scores d'exposition mesurent où le travail pourrait changer, non s'il changera, quand ni comment, mais sont couramment lus comme des prévisions. Les auteurs relèvent quatre obstacles : l'ambiguïté sur l'IA et la perturbation mesurées ; une incertitude non publiée, les mesures divergeant surtout sur les professions jugées les plus exposées ; des nomenclatures de tâches rigides comme O\*NET, révisée environ tous les cinq ans ; l'absence du contexte d'adoption, des entreprises également exposées différant par leur capital et leur volonté d'investir. Ils proposent des fourchettes de sensibilité, des descriptions du travail fondées sur des plongements sémantiques, et de tester chaque maillon, de l'exposition à l'adoption, au changement de tâches, à la réorganisation et à la perte d'emploi, grâce aux déploiements échelonnés en entreprise, à des panels de professions au sein des entreprises et aux demandes d'assurance chômage.
+
+**Où cela se place.** Sections [« Concepts clés et définitions »](#key-concepts-and-definitions) et [« Évaluation »](#evaluation) : elle formalise l'écart entre exposition et usage observé chez Massenkoff et McCrory (2026) et rejoint Imas et Schaal (2026) : l'exposition ne distingue pas le remplacement des travailleurs de l'aide qui leur est apportée. Elle invite à lire les dispositifs de la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) comme des effets relatifs, à interpréter avec des données d'adoption.
+
+**Limite.** Un argument, non une preuve. Daniel Rock a coconçu la mesure d'exposition d'Eloundou et al. (2024) et, comme l'article l'indique, dirige le programme de recherche AI x Economy de Google.
+
 ### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area" {#borlescu-et-al-2026-ai-at-work-perceived-productivity-gains-and-expectations-in-the-euro-area}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : l'étude concorde avec moins d'embauches sans 
 **Où cela se place.** Section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : la valeur déclarée croît avec l'ampleur de la réorganisation, ce qui prolonge Dillon et al. (2025), où le temps gagné ne devient pas de nouvelles tâches sans refonte. Moins d'embauches sans licenciements concorde avec Hosseini et Lichtinger (2025) et avec la marge d'entrée des [Principaux constats](#main-patterns). La baisse du recours aux prestataires étrangers est une marge invisible dans les registres nationaux.
 
 **Limite.** Les personnes interrogées sont des clients d'Anthropic choisis pour leur diversité, non au hasard, et les auteurs travaillent chez Anthropic. La valeur est déclarée et codée par un modèle d'IA, non mesurée.
-
-### Rost and Stephany (2026), "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk" {#rost-and-stephany-2026-will-ai-replace-juniors-how-task-complexity-reduces-automation-risk}
-<!-- kind: paper -->
-
-ZEW Mannheim et Oxford Internet Institute, prépublication arXiv, 25 novembre 2026. [Article](https://arxiv.org/abs/2611.34099). Expérience par questionnaire préenregistrée auprès des dirigeants de 1,435 entreprises allemandes ; les résultats sont des choix déclarés, pas des embauches réalisées.
-
-**En bref.**
-Ce qu'elle explore : si des dirigeants utiliseraient l'IA plutôt que d'embaucher un débutant, et si cela dépend du caractère routinier de son travail.
-Pourquoi c'est important : si seul le travail routinier des débutants est menacé, ceux qui prennent des tâches demandant du jugement gardent une porte d'entrée.
-Ce que cela change aux preuves : l'étude conforte l'idée que les juniors perdent parce que leurs tâches sont les plus faciles à mettre en règles, pas parce qu'ils sont juniors.
-
-**Ce que l'étude trouve.** Les dirigeants sont moins prêts à remplacer un junior par l'IA quand le travail demande du jugement. Dans l'enquête de conjoncture du ZEW, menée de juin à août 2026, des dirigeants d'entreprises allemandes de l'économie de l'information et de l'industrie se sont vu présenter au hasard un besoin durable portant soit sur des tâches standardisées, soit sur des tâches exigeant jugement et connaissance du contexte. Les tâches complexes réduisent la disposition à utiliser l'IA plutôt qu'embaucher de 0.54 point sur une échelle de cinq, depuis une moyenne de 3.21, et accroissent l'importance du contrôle humain de 0.15 point, depuis 4.32. Interrogés avant le scénario, 31% prévoient que l'IA réduira leurs embauches de débutants sur deux ans et 25% celles de salariés expérimentés ; 5.5% et 10.1% prévoient une hausse.
-
-**Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : l'étude teste directement le mécanisme de codifiabilité. Les dirigeants classent le travail d'entrée par tâche, non par ancienneté, ce qui concorde avec Hosseini et Lichtinger (2025) et Raymond et Dillon (2026). Les baisses attendues aussi pour les expérimentés contredisent un récit simple de complémentarité entre seniors et IA. Elle identifie un mécanisme, pas l'ampleur de $$b_o$$ ([Main patterns](#main-patterns)).
-
-**Limite.** Les réponses sont des intentions déclarées face à une situation hypothétique, venant d'utilisateurs fréquents de l'IA ; les grandes entreprises sont surreprésentées. Les parts d'anticipations sont descriptives et ne disent rien du nombre d'embauches concernées.
-
-### Bastani et al. (2026), "AI, Automation, and Fiscal Pressure" {#bastani-et-al-2026-ai-automation-and-fiscal-pressure}
-<!-- kind: paper -->
-
-Université d'Uppsala et IFAU, prépublication arXiv, 25 novembre 2026. [Article](https://arxiv.org/abs/2611.34234). Modèle d'équilibre général à deux secteurs fondé sur les tâches, avec des services publics financés par l'impôt, calibré sur les comptes et données fiscales 2023 de l'UE à 27 et de chaque État membre ; théorie et calibrage.
-
-**En bref.**
-Ce qu'elle explore : si la croissance tirée par l'automatisation par l'IA aide ou gêne les États européens pour financer la santé et l'école.
-Pourquoi c'est important : beaucoup espèrent que la croissance due à l'IA allégera des budgets tendus. Si elle déplace le revenu des salaires taxés vers des profits peu taxés, les déficits se creusent.
-Ce que cela change aux preuves : l'étude ajoute un canal de finances publiques au débat sur qui capte les gains de l'IA : l'État perd quand la part des salaires baisse.
-
-**Ce que l'étude trouve.** À taux d'imposition inchangés, l'automatisation creuse le déficit primaire si les services publics suivent la demande. Dans l'UE à 27, le travail est taxé à 37.0% et le capital à 19.6%, donc une part du travail plus faible érode l'assiette. Dans le scénario de référence, la part des tâches automatisées augmente de 5 points dans le secteur marchand et de 2.5 dans les services publics. La production croît de 12.3% et le déficit augmente de 0.87 point de valeur ajoutée, presque entièrement par l'assiette fiscale. La hausse va de 0.41 point au Luxembourg à 1.43 en Slovaquie. Si les services publics sont gelés en volume, le déficit baisse au contraire de 1.54 point.
-
-**Où cela se place.** Pour les sections de la revue compagnon sur l'agrégation des gains par tâche et sur qui capte les gains : l'étude reprend les économies de coût par tâche d'Acemoglu (2025) et la logique de Baumol d'Aghion, Jones et Jones (2019), mais c'est le canal de l'assiette, pas la maladie des coûts, qui crée la pression budgétaire. Elle complète Imas et Moll (2026) et Restrepo (2025) sur la baisse de la part du travail.
-
-**Limite.** L'automatisation est exogène, l'offre de capital parfaitement élastique, et le chômage est ignoré. Les résultats dépendent d'une économie initiale de 20% du coût par tâche automatisée et de la façon dont les États fixent l'offre de services.

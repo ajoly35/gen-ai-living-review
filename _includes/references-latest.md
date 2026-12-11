@@ -4,8 +4,6 @@ Aghion, Philippe, Benjamin F. Jones, and Charles I. Jones. 2019. “Artificial I
 
 Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor Market Reallocation*. Working paper. Board of Governors of the Federal Reserve System, 16 July; posted by the Federal Reserve Bank of San Francisco, 17 November. [Link](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/).
 
-Bastani, Spencer, Georg Graetz, Bernat Pla, and Oskar Nordström Skans. 2026. *AI, Automation, and Fiscal Pressure*. arXiv:2611.34234. [Link](https://arxiv.org/abs/2611.34234).
-
 Bhardwaj, Manu. 2026. *Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026*. arXiv:2612.08082. Unified Open Intelligence, November. [Link](https://arxiv.org/abs/2612.08082).
 
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
@@ -27,6 +25,8 @@ Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
+
+Frank, Morgan R., Daniel Rock, Matthew Beane, and Benjamin Labaschin. 2026. *Making AI Exposure Meaningful: Understanding Potential, Not Prediction*. Perspective. arXiv:2612.11288. [Link](https://arxiv.org/abs/2612.11288).
 
 Galor, Oded. 2026. *The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation*. Working Paper No. 36083. NBER. [Link](https://www.nber.org/papers/w36083).
 
@@ -62,9 +62,9 @@ Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor D
 
 Riedl, Christoph, and Ben Weidmann. 2026. *Quantifying Human-AI Synergy*. arXiv:2611.36154. [Link](https://arxiv.org/abs/2611.36154).
 
-Rost, Vincent, and Fabian Stephany. 2026. *Will AI Replace Juniors? How Task Complexity Reduces Automation Risk*. arXiv:2611.34099. [Link](https://arxiv.org/abs/2611.34099).
-
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).
+
+Sharp, Matthew, Ole Teutloff, Bharat Chandar, Mateo Petel, and Rishi Bommasani. 2026. *Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs*. arXiv:2612.15240. [Link](https://arxiv.org/abs/2612.15240).
 
 Soda, Giuseppe, Alessandro Iorio, and Leonardo Rizzo. 2026. *The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers*. arXiv:2610.32461. [Link](https://arxiv.org/abs/2610.32461).
 
