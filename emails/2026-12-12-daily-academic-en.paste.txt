@@ -1,0 +1,27 @@
+# New study: AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM
+
+*One new study on AI and work, checked against its full text.*
+
+## Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM"
+
+NIESR Discussion Paper No. 590, 4 December 2026. [Paper](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy). Simulations of a fixed-size AI shock in NiGEM, NIESR's semi-structural macro model; calibrated scenarios, not causal evidence.
+
+**What it finds.** Labour is the limiting factor. The model runs a shock that permanently raises UK potential output by 1% after three years, testing both capital-augmenting and labour-augmenting progress. It sets the elasticity of substitution between capital and labour (how easily machines replace workers) at 0.5, 1 or 1.5. GDP and real wages rise in every baseline, and rise further when gains augment labour. When gains augment capital and the two are complements (0.5), scarce labour bids up wages and Bank Rate, holds back investment and caps output. Unemployment rises at first. Adding a 0.5 point rise in the natural rate of unemployment, unwinding over ten years, cuts the gains sharply. With complements, GDP rises at first and then shrinks.
+
+**Why it matters.** In the companion growth review on adding up task gains over the next decade, this study takes a different tack from Acemoglu (2025) and Korinek et al. (2026): it fixes the shock's size and varies its type. Scarce complementary labour capping output echoes the bottlenecks in Aghion, Jones and Jones (2019) and Jones and Tonetti (2026). The natural-rate scenario shows the macro side of the skill mismatch in section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry).
+
+*Caveat.* The shock size is assumed rather than estimated, and AI hits only the UK, under a fixed exchange rate. NiGEM also relies on past aggregate relationships that may miss task reorganisation.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

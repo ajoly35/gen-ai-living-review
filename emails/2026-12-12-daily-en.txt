@@ -1,0 +1,57 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- Britain's oldest economic research institute asks what a modest AI boost would do to the whole UK economy over ten years.
+- Output and pay go up in every run. Yet if too few workers can use the new tools, the gains shrink, and in the worst case output drops back.
+- This is a model rather than a count of actual jobs, yet it puts people right at the centre of the growth story.
+
+New research, in plain words
+
+Britain gains from AI only as fast as its workers can keep up
+
+What it explores. Economists at the National Institute of Economic and Social Research in London plug a single fixed AI boost into their model of the British economy: after three years, the country can produce one hundredth more, permanently. What shifts from one run to the next is how AI helps. In some runs it makes machines more useful, in others it helps each worker. The authors also test different assumptions about how easily firms can swap people for machines.
+
+Why it matters. Most headlines obsess over the size of the AI boost. This study shows that the kind of boost matters just as much. Output and pay rise in every version. Yet when AI improves machines that still need human operators, companies soon run short of staff. Wages and interest rates climb, firms cut back on investment, and part of the gain evaporates. If unemployment also ticks up for a few years while workers retrain, the gain shrinks sharply. In the worst case, output briefly rises and then falls back.
+
+How it fits the evidence. This is a sketch of what might happen, built from past patterns in the British economy, rather than a measure of what AI has already done. Still, its takeaway matches what empirical studies find on the ground: the bottleneck is usually people and how work is organised, not the software itself. The authors do not guess how big the boost will actually be, and they assume AI arrives in Britain alone.
+
+Full entry · Paper
+
+How it fits together
+
+When companies adopt AI, two forces pull in opposite directions. Firms can either do the same work with fewer people, or produce more and hire extra staff. Today's paper adds a bigger question on top of both. Even when AI lets a business do more, can it actually find the people to do the work?
+
+Other findings in our review suggest this is a genuine risk. Across the United States, Sweden, Britain and France, young people starting out in the jobs most open to AI are being hired less than before, down by up to a quarter compared with other roles. Companies are not laying off many staff. Instead, they are taking on fewer beginners, the very people who would otherwise learn to use the new tools. Pay in those roles has also dipped by about a twentieth. Firms that stop training juniors today may soon lack the skilled staff the British model says they will need.
+
+Our review also shows that management decides the outcome. Two companies using the exact same tool get very different results depending on how they reorganise work and train staff. Today's paper scales that lesson up to the national level. Training people and helping them move between jobs may matter just as much as faster software. What remains unknown is how big the boost will be, how quickly it will spread, and who will pocket the gains.
+
+One idea, explained: why the slowest step decides how fast the economy can grow
+
+Imagine a bakery that buys an oven able to bake a hundred loaves in the time it used to take for ten. The shop does not suddenly sell ten times more bread. Someone still has to knead the dough, shape the loaves and serve the queue. If the shop only employs two bakers, the shiny new oven sits half empty. The slower tasks that still require human hands now set the pace.
+
+Philippe Aghion, Benjamin Jones and Charles Jones made this exact point for the wider economy back in 2019. When new technology makes certain tasks very cheap, the remaining tasks that cannot be automated become the brake on growth. Spending then shifts towards those human bottlenecks, such as care, building work and teaching. A recent study on how scientists use AI found the same pattern in research: fields where physical lab bench work is the slow step gain far less.
+
+Today's paper spots the exact same brake at the level of a whole country. If better machines still need human operators, the number of people trained to work alongside them limits how high national output can climb.
+
+For an employer, this means the payoff from AI hinges on training the staff who use it. For a student or a worker, it means demand will likely hold up best in skills that complement the software, and in tasks that still require a human touch.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies looking at jobs, hiring or pay: orange marks fewer jobs, fewer hires or lower pay, grey means no measurable effect, and blue marks gains. Experiments measuring how fast individuals finish tasks find clear gains. Studies comparing jobs AI could do against other roles find fewer hires and lower pay. Studies tracking overall employment find nothing so far. Today's paper gets no bar because it simulates the future instead of measuring the past. Yet it helps explain why the bars diverge: speedups on individual tasks only lift the whole economy as fast as workers can keep up.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

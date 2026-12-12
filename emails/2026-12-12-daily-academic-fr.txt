@@ -1,0 +1,31 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+Une nouvelle étude sur l'IA et le travail, vérifiée sur son texte intégral.
+
+Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM"
+NIESR Discussion Paper n° 590, 4 décembre 2026. Article. Simulations d'un choc d'IA de taille fixée dans NiGEM, le modèle macroéconomique semi-structurel du NIESR ; scénarios calibrés, pas une preuve causale.
+
+Ce que l'étude trouve. La main-d'œuvre est le facteur limitant. Les auteurs simulent un choc permanent qui relève la production potentielle britannique de 1% au bout de trois ans, sous forme de progrès augmentant soit le capital, soit le travail. L'élasticité de substitution entre capital et travail, qui mesure la facilité à remplacer des travailleurs par des machines, est fixée à 0,5, 1 ou 1,5. Le PIB et les salaires réels montent dans tous les scénarios de base, surtout quand le progrès augmente le travail. À l'inverse, quand le progrès augmente le capital et que capital et travail sont complémentaires (0,5), le manque de main-d'œuvre fait grimper les salaires et le taux directeur. Cela freine l'investissement et plafonne la production, tandis que le chômage augmente dans un premier temps. Si l'on ajoute une hausse de 0,5 point du taux de chômage naturel qui se résorbe en dix ans, les gains fondent. Avec des facteurs complémentaires, le PIB finit même par reculer après une hausse initiale.
+
+Pourquoi c'est important. Dans notre revue compagnon sur la croissance, à la section sur l'agrégation des gains par tâche à dix ans, cette étude prend le contrepied d'Acemoglu (2025) et de Korinek et al. (2026) : elle fixe l'ampleur du choc et en fait varier la nature. Ce mécanisme où la rareté d'un travail complémentaire plafonne la production fait écho aux goulets d'étranglement d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026). Enfin, le scénario sur le chômage naturel traduit à l'échelle macroéconomique l'inadéquation des compétences examinée dans la section « Dispositifs d’exposition : embauches et entrée ».
+
+Limite. L'ampleur du choc est posée par hypothèse et non estimée, et l'IA ne touche que le Royaume-Uni, à taux de change fixe. De plus, le modèle NiGEM s'appuie sur des relations macroéconomiques passées, qui risquent de passer à côté de la réorganisation des tâches.
+
+https://niesr.ac.uk/publications/ai-and-uk-macroeconomy
+https://ajoly35.github.io/gen-ai-living-review/fr/latest/#cornforth-millard-and-mortimer-lee-2026-ai-and-the-uk-macroeconomy-an-initial-exploration-through-the-lens-of-nigem
+
+——————————————————————————————
+
+IDÉES PRINCIPALES
+- De grands gains sur les tâches, aucun encore dans les agrégats. Dans les expériences de terrain, l'IA générative accroît la production sur des tâches étroites de 14 à 34%, surtout pour les travailleurs qui étaient les moins productifs auparavant. Dans les registres nordiques, l'emploi total, les heures et les revenus sont inchangés jusqu'ici.
+- L'ajustement passe par l'entrée, pas par les licenciements. Les embauches de jeunes dans les professions les plus exposées ont baissé aux États-Unis, en Suède, au Royaume-Uni et en France, jusqu'à un quart par rapport aux professions moins exposées, et les fins de contrat ont baissé aussi : les entreprises cessent d'embaucher des juniors plutôt que de licencier des salariés. Les embauches sont un petit flux, de sorte que le stock d'emplois évolue lentement et que les totaux paraissent stables.
+- Les professions exposées s'ajustent aussi par la rémunération. Les salaires des professions les plus exposées ont baissé d'environ 5% en 2026 sans changement des effectifs, et cela explique près d'un tiers de la baisse de la prime salariale des diplômés du supérieur.
+- Les résultats au niveau des entreprises divergent. Certaines entreprises adoptantes réduisent l'emploi junior d'environ 9% tandis que l'emploi senior est inchangé ; d'autres, surtout celles qui dépensent le plus en IA, ont crû et embauché davantage d'entrants. Qui compte comme entreprise adoptante explique une grande partie de l'écart, et savoir si la substitution ou l'échelle l'emporte est la grande question ouverte.
+- Les juniors perdent parce que leurs tâches sont les plus codifiables. L'IA accroît le plus la production des novices, mais l'embauche dépend de la demande pour la production de l'entreprise, pas de la production par travailleur. Si l'IA accomplit le travail routinier sur lequel les juniors se formaient, les entreprises ont moins de raisons de les embaucher et de les former.
+- L'organisation décide de la direction. La qualité du management, le coût de la réorganisation et la flexibilité du droit du travail déterminent la profondeur de l'adoption par les entreprises. Jusqu'ici, l'IA fait surtout gagner du temps au sein des emplois existants et fait descendre le savoir dans la hiérarchie ; de nouvelles tâches n'apparaissent que là où les employeurs se réorganisent.
+- Ce qui reste inconnu. La force de la réaction de la demande à une production moins chère, la part de la baisse de l'entrée qui revient à l'IA plutôt qu'au télétravail ou à un ralentissement amorcé en 2022, où s'arrête la baisse de l'entrée à mesure que les modèles s'améliorent, et qui capte les gains.
+
+Lire la revue complète: https://ajoly35.github.io/gen-ai-living-review/fr/
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.
