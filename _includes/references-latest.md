@@ -22,6 +22,8 @@ Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Ve
 
 Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the Age of AI*. Economic Commentary 2026-26. Federal Reserve Bank of Cleveland. [Link](https://doi.org/10.26509/frbc-ec-202626).
 
+Cornforth, Ed, Stephen Millard, and Paul Mortimer-Lee. 2026. *AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM*. NIESR Discussion Paper No. 590. National Institute of Economic and Social Research, 4 December. [Link](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy).
+
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).

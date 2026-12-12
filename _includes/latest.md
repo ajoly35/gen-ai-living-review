@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM"
+<!-- kind: paper -->
+<!-- topics: growth, labour -->
+
+NIESR Discussion Paper No. 590, 4 December 2026. [Paper](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy). Simulations of a fixed-size AI shock in NiGEM, NIESR's semi-structural macro model; calibrated scenarios, not causal evidence.
+
+**In brief.**
+What it explores: What a given boost from AI would do to British output, jobs, wages, prices and public debt over ten years.
+Why it matters: The gains depend less on how good AI is than on whether enough workers can work with it.
+How it fits the evidence: A model, not data; it agrees with studies where scarce skills and slow steps cap AI's gains.
+
+**What it finds.** Labour is the limiting factor. A shock raising UK potential output by 1% after three years, permanently, is run as capital-augmenting or labour-augmenting progress, with an elasticity of substitution between capital and labour (how easily machines replace workers) of 0.5, 1 or 1.5. GDP and real wages rise in every baseline, more with labour-augmenting gains. With capital-augmenting gains and complements (0.5), scarce labour bids up wages and Bank Rate, holds back investment and caps output. Unemployment rises at first. Adding a 0.5 point rise in the natural rate of unemployment, unwinding over ten years, cuts the gains sharply; with complements, GDP shrinks after an initial rise.
+
+**Where it fits.** Companion growth review, on aggregating task gains over the next decade: unlike Acemoglu (2025) and Korinek et al. (2026), it fixes the shock's size and varies its type. Scarce complementary labour capping output echoes the bottlenecks of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026). The natural-rate scenario is the macro face of the skill mismatch behind section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry).
+
+**Caveat.** The shock size is assumed, not estimated, and AI hits the UK alone, with a fixed exchange rate. NiGEM rests on past aggregate relationships that may miss task reorganisation.
+
 ### Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs"
 <!-- kind: paper -->
 <!-- topics: policy -->
@@ -322,20 +339,3 @@ How it fits the evidence: It agrees that tasks people still do hold growth back,
 **Where it fits.** Companion review, automating ideas and long-run growth: like Jones and Tonetti (2026), it turns the Aghion, Jones and Jones (2019) bottleneck into a dated path. The Davidson et al. explosion appears only with Moore's Law parameters, and energy caps it. Early speed-ups come from handing tasks to machines, not from AI capital, which qualifies the accumulation channel in Trammell and Korinek.
 
 **Caveat.** The frontier is fitted to automation in private business, not research, and timing hinges on parameters nobody has estimated for AI, above all how easily AI substitutes for researchers.
-
-### Wilmers, Massenkoff and McCrory (2026), "Working with AI"
-<!-- kind: paper -->
-<!-- topics: reorganisation, labour -->
-
-Anthropic Economics research report, 23 November 2026. [Report](https://www.anthropic.com/research/working-with-ai). Interviews at 58 US enterprise customers of Anthropic, coded by an AI model. Descriptive qualitative study, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: How 58 American companies using Anthropic's AI are changing jobs, hiring and team roles around it.
-Why it matters: Firms report hiring fewer people rather than firing, and say the biggest gains came where they redesigned jobs.
-How it fits the evidence: It matches the pattern of fewer new hires without layoffs, and the view that organisation decides what AI does to work.
-
-**What it finds.** Firms say AI mostly raises output rather than cutting costs, and their most valued uses required the most reorganisation. Wilmers, Massenkoff and McCrory (2026) held 66 video interviews in 58 US companies, and coded nearly 300 AI applications by reported value and depth of organisational change. Automation fully eliminated a job at only two companies; five pushed out workers who would not adopt AI; 10 hired more because of AI. People at two-thirds of the companies reported hiring less because of AI, mostly by forgoing hires needed to grow. Nine cut contractors, often offshore. Six startups said they would need four times as many staff without AI.
-
-**Where it fits.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): reported value rises with the depth of reorganisation, which extends Dillon et al. (2025), where saved time did not become new tasks without redesign. Fewer hires without layoffs match Hosseini and Lichtinger (2025) and the entry margin in [Main patterns](#main-patterns). Cuts to offshore contractors are a margin that national registers cannot see.
-
-**Caveat.** Interviewees are Anthropic customers chosen for variety, not at random, and the authors work at Anthropic. Value is reported by interviewees and coded by an AI model, not measured.

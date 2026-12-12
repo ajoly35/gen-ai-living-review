@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM" {#cornforth-millard-and-mortimer-lee-2026-ai-and-the-uk-macroeconomy-an-initial-exploration-through-the-lens-of-nigem}
+<!-- kind: paper -->
+
+NIESR Discussion Paper n° 590, 4 décembre 2026. [Article](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy). Simulations d'un choc d'IA de taille fixée dans NiGEM, le modèle macroéconomique semi-structurel du NIESR ; scénarios calibrés, pas une preuve causale.
+
+**En bref.**
+Ce qu'elle explore : ce qu'un gain donné apporté par l'IA ferait à la production, à l'emploi, aux salaires, aux prix et à la dette publique britanniques sur dix ans.
+Pourquoi c'est important : les gains dépendent moins de la qualité de l'IA que du nombre de travailleurs capables de s'en servir.
+Ce que cela change aux preuves : c'est un modèle, pas des données ; il rejoint les études où le manque de compétences et les étapes lentes plafonnent les gains de l'IA.
+
+**Ce que l'étude trouve.** Le travail est le facteur limitant. Un choc qui relève la production potentielle britannique de 1% au bout de trois ans, de façon permanente, est simulé comme un progrès augmentant le capital ou le travail. L'élasticité de substitution entre capital et travail (la facilité à remplacer des travailleurs par des machines) vaut 0,5, 1 ou 1,5. Le PIB et les salaires réels augmentent dans tous les scénarios de base, davantage quand le progrès augmente le travail. Quand il augmente le capital et que les facteurs sont complémentaires (0,5), la rareté du travail pousse à la hausse salaires et taux directeur, freine l'investissement et plafonne la production. Le chômage monte d'abord. Ajouter une hausse de 0,5 point du taux de chômage naturel, résorbée en dix ans, réduit fortement les gains ; avec des facteurs complémentaires, le PIB recule après une hausse initiale.
+
+**Où cela se place.** Revue compagnon sur la croissance, partie sur l'agrégation des gains par tâche sur la décennie : contrairement à Acemoglu (2025) et Korinek et al. (2026), l'étude fixe la taille du choc et en fait varier la nature. Un travail complémentaire rare qui plafonne la production rappelle les goulets d'étranglement d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026). Le scénario de chômage naturel est la face macroéconomique de l'inadéquation des compétences derrière la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry).
+
+**Limite.** La taille du choc est supposée, non estimée, et l'IA ne touche que le Royaume-Uni, à taux de change fixe. NiGEM repose sur des relations agrégées passées, qui peuvent manquer la réorganisation des tâches.
+
 ### Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs" {#sharp-et-al-2026-unlocking-ai-usage-data-for-labor-market-research-design-choices-and-tradeoffs}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : l'étude confirme que les tâches encore faite
 **Où cela se place.** Revue compagnon, automatisation des idées et croissance de long terme : comme Jones et Tonetti (2026), l'étude transforme le goulot d'étranglement d'Aghion, Jones et Jones (2019) en trajectoire datée. L'explosion de Davidson et al. n'apparaît qu'avec les paramètres de la loi de Moore, et l'énergie la plafonne. Les premières accélérations viennent du transfert de tâches aux machines, non du capital d'IA, ce qui nuance le canal d'accumulation de Trammell et Korinek.
 
 **Limite.** La frontière est ajustée sur l'automatisation du secteur privé, non de la recherche, et le calendrier dépend de paramètres jamais estimés pour l'IA, surtout la substituabilité entre IA et chercheurs.
-
-### Wilmers, Massenkoff and McCrory (2026), "Working with AI" {#wilmers-massenkoff-and-mccrory-2026-working-with-ai}
-<!-- kind: paper -->
-
-Rapport de recherche de l'équipe Economics d'Anthropic, 23 novembre 2026. [Rapport](https://www.anthropic.com/research/working-with-ai). Entretiens dans 58 entreprises clientes d'Anthropic aux États-Unis, codés par un modèle d'IA. Étude qualitative descriptive, hors du critère de preuve causale de la revue ; présentée comme contexte.
-
-**En bref.**
-Ce qu'elle explore : comment 58 entreprises américaines qui utilisent l'IA d'Anthropic transforment autour d'elle les emplois, les embauches et les rôles des équipes.
-Pourquoi c'est important : les entreprises disent embaucher moins plutôt que licencier, et tirer les plus grands gains là où elles ont redessiné les postes.
-Ce que cela change aux preuves : l'étude concorde avec moins d'embauches sans licenciements, et avec l'idée que l'organisation décide de ce que l'IA fait au travail.
-
-**Ce que l'étude trouve.** Les entreprises disent que l'IA accroît surtout la production plutôt qu'elle ne réduit les coûts, et que les usages les plus précieux ont exigé le plus de réorganisation. Wilmers, Massenkoff et McCrory (2026) ont mené 66 entretiens vidéo dans 58 entreprises américaines, et codé près de 300 applications de l'IA selon la valeur déclarée et l'ampleur du changement organisationnel. L'automatisation n'a supprimé entièrement un poste que dans deux entreprises ; cinq ont poussé au départ des salariés réticents à l'IA ; 10 ont embauché davantage grâce à l'IA. Dans deux tiers des entreprises, les personnes interrogées déclarent embaucher moins à cause de l'IA, surtout en renonçant à des recrutements nécessaires à la croissance. Neuf ont réduit leurs prestataires, souvent à l'étranger. Six start-up disent qu'il leur faudrait quatre fois plus de salariés sans l'IA.
-
-**Où cela se place.** Section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : la valeur déclarée croît avec l'ampleur de la réorganisation, ce qui prolonge Dillon et al. (2025), où le temps gagné ne devient pas de nouvelles tâches sans refonte. Moins d'embauches sans licenciements concorde avec Hosseini et Lichtinger (2025) et avec la marge d'entrée des [Principaux constats](#main-patterns). La baisse du recours aux prestataires étrangers est une marge invisible dans les registres nationaux.
-
-**Limite.** Les personnes interrogées sont des clients d'Anthropic choisis pour leur diversité, non au hasard, et les auteurs travaillent chez Anthropic. La valeur est déclarée et codée par un modèle d'IA, non mesurée.
