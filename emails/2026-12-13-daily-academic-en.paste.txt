@@ -1,0 +1,27 @@
+# New study: Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply
+
+*One new study on AI and work, checked against its full text.*
+
+## Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply"
+
+Federal Reserve Bank of Dallas Working Paper 2642, November 2026. [Paper](https://www.dallasfed.org/research/papers/2026/wp2642). Difference in differences across majors and graduation cohorts on Texas student-earnings records; exposure from observed Claude automation use.
+
+**What it finds.** Graduates from more exposed majors earn less in their first year. Comparing May 2024 with May 2021 graduates, a 10 percentage point higher share of automatable tasks in a major (mean 7.6%, standard deviation 7.1 points) cut first-year Texas earnings by over &#36;3,000, nearly 10% of the pre-ChatGPT mean. Both fewer quarters employed (2.8%) and lower pay when employed (5%) drive the drop. The data cover 320,301 May graduates of Texas public four-year universities from 2016 to 2024. Exposed graduates went to graduate school more often (6%) but stayed in their field, and exposed master's graduates lost ground too. Freshman enrollment in exposed majors fell 7% more from Fall 2022 to Fall 2025.
+
+**Why it matters.** In section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), it shows that the entry squeeze found by Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025) hits starting pay as well as job numbers, and holds up with the remote-work controls Emanuel et al. (2026) call for. Lower pay for employed entrants also extends Azar et al. (2026) to new graduates.
+
+*Caveat.* The exposure measure comes from Claude usage in late 2024, which could partly reflect already falling demand. Texas records also miss graduates who leave the state, though out-migration did not shift differently across exposure levels.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

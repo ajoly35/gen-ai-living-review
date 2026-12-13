@@ -1,0 +1,57 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- A study of every public university graduate in Texas finds that those whose degrees lead to jobs AI can do earned up to a tenth less in their first year after ChatGPT.
+- They found work less often, and earned less when they did. Doing a master's degree in the same subject did not help.
+- New students are already turning away from those degrees. Those who mixed in other subjects lost less.
+
+New research, in plain words
+
+Graduates from degrees that AI can partly do now start on lower pay
+
+What it explores. Three economists at the Federal Reserve Bank of Dallas track about 320,000 people who graduated from Texas public universities between 2016 and 2024. Official records link each graduate's degree to their later pay in Texas. The authors score each degree by the jobs it usually leads to, and by how much of those jobs' tasks people already hand over to an AI assistant. They then compare graduates from degrees more and less open to AI, before and after ChatGPT arrived in late 2022.
+
+Why it matters. Most studies of young workers count hires. This one tracks pay. Compare an average degree with one among the most open to AI. In 2024, graduates from the more open degree earned about a tenth less in their first year, or more than three thousand dollars, relative to the gap between the same two degrees before ChatGPT. Part of this drop came from working fewer months, and part from lower pay while in work. More of these graduates went on to a master's degree, almost always in the same subject, and master's graduates in those fields lost out too.
+
+How it fits the evidence. Using pay records, this confirms what job adverts and payroll data already suggested: AI is closing doors at the start of careers. Workers who graduated six or more years before ChatGPT show no clear loss. The findings hold even after the authors account for higher interest rates and working from home. One limit: the AI scores rely on how people used a single AI assistant in late 2024, which might partly reflect jobs that were already shrinking.
+
+Full entry · Paper
+
+How it fits together
+
+When firms use AI, two forces pull in opposite directions. A firm can do the same work with fewer people, or do more work and need more staff. For young graduates entering jobs most open to AI, the first force is winning so far. Across the United States, Sweden, Britain and France, firms have cut beginner hiring in these jobs by up to a quarter compared with other jobs. Today's study shows the same squeeze from the graduates' side, and brings pay into the picture.
+
+Pay matters. Our review already shows that pay in jobs most open to AI slipped by about a twentieth, even as total headcount held steady. Today's study finds a steeper drop of about a tenth for people just starting out, and that loss carries into their second year. Graduates who start out in a downturn often earn less for a decade.
+
+We still do not know how this ends. If firms keep finding new uses for cheaper work, demand for these graduates could bounce back. If not, the drop will stick. Our review also shows that how a firm organises its work decides the outcome. Firms that redesign jobs around AI create new tasks, whereas firms that just cut entry-level work do not.
+
+One idea, explained: students are already voting with their feet
+
+Imagine a town hears that a new machine can shape bread. Before a single baker loses a job, fewer teenagers sign up to train as bakers. They act on what they expect to happen.
+
+Domnisoru and Heikkinen (2026) saw this happen in Finland. Between 2022 and 2026, first-choice applications for computing fell by more than a third, while applications to other subjects rose by about a sixth. Degrees more open to AI lost applicants faster, and only after 2023. Yet the actual job outcomes for recent graduates from those degrees had barely shifted.
+
+Today's Texas study finds the same shift in America, with one difference: there, graduate pay had already dropped. Students halfway through a degree mostly stayed put, since switching costs a lot. Incoming students made different choices, and first-year enrolment in the degrees most open to AI fell by about one in fourteen compared with other degrees. Graduates who mixed classes from less affected subjects into their degree lost about a quarter less in pay.
+
+For students, the takeaway is not to abandon a subject you love, but to add classes that build different skills. For employers, fewer applicants today means a smaller pool of experienced staff in ten years.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange marks fewer jobs, fewer hires or lower pay. Grey means no measurable change, and blue marks gains. Experiments measuring how fast people work show gains. Studies comparing jobs AI can do against other jobs find fewer hires and lower pay. Studies looking at overall employment find nothing so far. Today's paper adds another orange bar to the row comparing AI-capable jobs with other jobs. It also explains why overall numbers look calm: the losses hit new graduates, a small group, while established workers appear untouched.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
