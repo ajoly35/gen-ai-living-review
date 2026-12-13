@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply"
+<!-- kind: paper -->
+<!-- topics: labour, policy -->
+
+Federal Reserve Bank of Dallas Working Paper 2642, November 2026. [Paper](https://www.dallasfed.org/research/papers/2026/wp2642). Difference in differences across majors and graduation cohorts on Texas student-earnings records; exposure from observed Claude automation use.
+
+**In brief.**
+What it explores: How Texas graduates from degrees feeding AI-exposed jobs fared after ChatGPT, and how students changed course.
+Why it matters: Linking each graduate's degree to later pay, it sees the entry squeeze in earnings, not only in hiring.
+How it fits the evidence: It adds lower starting pay to the fall in young hiring, and shows newer students already leaving exposed degrees.
+
+**What it finds.** Graduates of more exposed majors earn less in their first year. For May 2024 graduates, a 10 percentage point higher share of automatable tasks in the major (mean 7.6%, standard deviation 7.1 points) cut first-year Texas earnings by over &#36;3,000, nearly 10% of the pre-ChatGPT mean, relative to May 2021 graduates. Fewer quarters employed (2.8%) and lower pay when employed (5%) both contribute. Data: 320,301 May graduates of Texas public four-year universities 2016 to 2024. Exposed graduates enrolled more in graduate school (6%) but stayed in their field; exposed master's graduates lost too. Freshman enrollment in such majors fell 7% more, Fall 2022 to Fall 2025.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it shows the entry squeeze of Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025) in starting pay as well as jobs, and holds with remote-work controls, as Emanuel et al. (2026) ask. Lower pay for employed entrants extends Azar et al. (2026) to new graduates.
+
+**Caveat.** Exposure comes from Claude use in late 2024, which may partly reflect demand already falling. Texas records miss graduates who leave the state, though out-migration did not change differentially by exposure.
+
 ### Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM"
 <!-- kind: paper -->
 <!-- topics: growth, labour -->
@@ -322,20 +339,3 @@ How it fits the evidence: It matches today's leaner startups, flatter hierarchie
 **Where it fits.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): it extends Garicano (2000) and Ide and Talamàs (2025) to AI that can form its own firms, and makes coordination, not task skill, the margin that sets firm size. Wages falling before headcount matches Azar et al. (2026). For the companion review, coordination is a second bottleneck beside the weak links of Aghion, Jones and Jones (2019).
 
 **Caveat.** A stylised model with unestimated thresholds; its numbers illustrate mechanisms, not forecasts. The authors work at Google DeepMind, which builds such systems.
-
-### Naudé, Neves Sequeira and Almeida (2026), "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-IZA Discussion Paper 19110, November 2026. [Paper](https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth). Semi-endogenous growth model of AI in research, calibrated to US automation shares, four scenarios; theory, not a causal design.
-
-**In brief.**
-What it explores: Whether AI that takes over research tasks can make the economy grow ever faster, and when that would start and stop.
-Why it matters: Forecasts range from no change to explosive growth. The same economy can end up at either, depending on two unknowns.
-How it fits the evidence: It agrees that tasks people still do hold growth back, and adds that energy limits, not automation, end any boom.
-
-**What it finds.** Growth depends less on how much research is automated than on how easily AI replaces researchers and how fast ideas get harder to find. Naudé, Neves Sequeira and Almeida (2026) fit an automation frontier to US task shares (0.28 in 1950, 0.75 in 2023, from Jones and Tonetti 2026), set the AI–researcher substitution elasticity at 0.2, and simulate from 2023. With the idea parameters of Bloom et al. (2020), output growth peaks at 3.6% in 2090. With heavy duplication of research effort, it never exceeds 2.7%. With Moore's Law parameters, it peaks at 96% in 2066; an energy ceiling then cuts it to about 25% by 2123.
-
-**Where it fits.** Companion review, automating ideas and long-run growth: like Jones and Tonetti (2026), it turns the Aghion, Jones and Jones (2019) bottleneck into a dated path. The Davidson et al. explosion appears only with Moore's Law parameters, and energy caps it. Early speed-ups come from handing tasks to machines, not from AI capital, which qualifies the accumulation channel in Trammell and Korinek.
-
-**Caveat.** The frontier is fitted to automation in private business, not research, and timing hinges on parameters nobody has estimated for AI, above all how easily AI substitutes for researchers.

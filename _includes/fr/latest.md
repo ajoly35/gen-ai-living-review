@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply" {#dodini-smith-and-xu-2026-degrees-for-gpts-the-effects-of-generative-ai-on-skill-demand-and-supply}
+<!-- kind: paper -->
+
+Federal Reserve Bank of Dallas, Working Paper n° 2642, novembre 2026. [Article](https://www.dallasfed.org/research/papers/2026/wp2642). Doubles différences entre filières et promotions sur des données texanes reliant étudiants et revenus ; exposition mesurée par l'usage observé de Claude pour automatiser.
+
+**En bref.**
+Ce qu'elle explore : comment s'en sortent, depuis ChatGPT, les diplômés texans de filières menant à des métiers exposés à l'IA, et comment les étudiants s'adaptent.
+Pourquoi c'est important : en reliant le diplôme de chacun à ses revenus, elle voit le choc à l'entrée dans les salaires, pas seulement dans les embauches.
+Ce que cela change aux preuves : elle ajoute des salaires de départ plus bas à la baisse des embauches de jeunes, et montre que les nouveaux étudiants quittent déjà les filières exposées.
+
+**Ce que l'étude trouve.** Les diplômés des filières plus exposées gagnent moins la première année. Pour la promotion de mai 2024, une part de tâches automatisables plus élevée de 10 points dans la filière (moyenne 7,6%, écart type 7,1 points) réduit les revenus texans de première année de plus de &#36;3,000, près de 10% de la moyenne d'avant ChatGPT, par rapport à la promotion de mai 2021. Moins de trimestres en emploi (2,8%) et un salaire plus bas en emploi (5%) y contribuent. Données : 320 301 diplômés de mai des universités publiques texanes de premier cycle, 2016 à 2024. Les diplômés exposés s'inscrivent davantage en master (6%) mais restent dans leur domaine ; les titulaires de master exposés perdent aussi. Les inscriptions en première année dans ces filières baissent de 7% de plus entre l'automne 2022 et l'automne 2025.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude montre le resserrement à l'entrée de Brynjolfsson et al. (2025) et de Hosseini et Lichtinger (2025) dans les salaires de départ comme dans l'emploi. Le résultat tient avec des contrôles pour le télétravail, comme le demandent Emanuel et al. (2026). La baisse de salaire des entrants en emploi étend Azar et al. (2026) aux jeunes diplômés.
+
+**Limite.** L'exposition vient de l'usage de Claude fin 2024, qui peut refléter en partie une demande déjà en baisse. Les données texanes perdent les diplômés partis de l'État, mais l'émigration n'a pas évolué différemment selon l'exposition.
+
 ### Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM" {#cornforth-millard-and-mortimer-lee-2026-ai-and-the-uk-macroeconomy-an-initial-exploration-through-the-lens-of-nigem}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : elle colle aux start-up plus légères, aux hi
 **Où cela se place.** Section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : le modèle étend Garicano (2000) et Ide et Talamàs (2025) à une IA capable de former ses propres firmes, et fait de la coordination, non de la compétence, la marge qui fixe la taille des firmes. La baisse des salaires avant celle des effectifs rejoint Azar et al. (2026). Pour la revue compagnon, la coordination est un second goulot d'étranglement, à côté des maillons faibles d'Aghion, Jones et Jones (2019).
 
 **Limite.** Modèle stylisé aux seuils non estimés ; ses chiffres illustrent des mécanismes, pas des prévisions. Les auteurs travaillent chez Google DeepMind, qui conçoit de tels systèmes.
-
-### Naudé, Neves Sequeira and Almeida (2026), "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth" {#naud-neves-sequeira-and-almeida-2026-from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth}
-<!-- kind: paper -->
-
-IZA Discussion Paper 19110, novembre 2026. [Article](https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth). Modèle de croissance semi-endogène de l'IA dans la recherche, calibré sur les parts d'automatisation américaines, quatre scénarios ; théorie, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si une IA qui reprend des tâches de recherche peut faire croître l'économie toujours plus vite, et quand cela commencerait et s'arrêterait.
-Pourquoi c'est important : les prévisions vont du statu quo à une croissance explosive. La même économie peut aboutir à l'un ou l'autre, selon deux inconnues.
-Ce que cela change aux preuves : l'étude confirme que les tâches encore faites par des personnes freinent la croissance, et ajoute que l'énergie, non l'automatisation, met fin à tout emballement.
-
-**Ce que l'étude trouve.** La croissance dépend moins de la part de la recherche automatisée que de la facilité avec laquelle l'IA remplace les chercheurs et de la vitesse à laquelle les idées deviennent plus difficiles à trouver. Naudé, Neves Sequeira et Almeida (2026) ajustent une frontière d'automatisation aux parts de tâches américaines (0.28 en 1950, 0.75 en 2023, d'après Jones et Tonetti 2026), fixent l'élasticité de substitution entre IA et chercheurs à 0.2 et simulent à partir de 2023. Avec les paramètres d'idées de Bloom et al. (2020), la croissance de la production culmine à 3.6% en 2090. Avec une forte duplication de l'effort de recherche, elle ne dépasse jamais 2.7%. Avec les paramètres de la loi de Moore, elle culmine à 96% en 2066 ; un plafond énergétique la ramène ensuite à environ 25% en 2123.
-
-**Où cela se place.** Revue compagnon, automatisation des idées et croissance de long terme : comme Jones et Tonetti (2026), l'étude transforme le goulot d'étranglement d'Aghion, Jones et Jones (2019) en trajectoire datée. L'explosion de Davidson et al. n'apparaît qu'avec les paramètres de la loi de Moore, et l'énergie la plafonne. Les premières accélérations viennent du transfert de tâches aux machines, non du capital d'IA, ce qui nuance le canal d'accumulation de Trammell et Korinek.
-
-**Limite.** La frontière est ajustée sur l'automatisation du secteur privé, non de la recherche, et le calendrier dépend de paramètres jamais estimés pour l'IA, surtout la substituabilité entre IA et chercheurs.

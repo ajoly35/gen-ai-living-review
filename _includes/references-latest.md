@@ -24,6 +24,8 @@ Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the
 
 Cornforth, Ed, Stephen Millard, and Paul Mortimer-Lee. 2026. *AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM*. NIESR Discussion Paper No. 590. National Institute of Economic and Social Research, 4 December. [Link](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy).
 
+Dodini, Samuel, Tucker Smith, and Yaling Xu. 2026. *Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply*. Working Paper 2642. Federal Reserve Bank of Dallas, November. [Link](https://doi.org/10.24149/wp2642).
+
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
@@ -51,8 +53,6 @@ Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Str
 Major, Mike. 2026. *Monitoring Early Effects of AI on the Labour Market*. Insight 2026-09. Reserve Bank of Australia, 9 November. [Link](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
-
-Naudé, Wim, Tiago Neves Sequeira, and Derick Almeida. 2026. *From Automation to Acceleration: Transitional Regimes in AI-Driven Growth*. IZA Discussion Paper No. 19110. IZA@LISER Network, November. [Link](https://www.iza.org/publications/dp/19110/from-automation-to-acceleration-transitional-regimes-in-ai-driven-growth).
 
 OECD. 2026a. *Adopting Artificial Intelligence: From Technological Promise to Economic Gains*. Chapter 2 in *OECD Economic Outlook, Volume 2026 Issue 2*, preliminary version. OECD Publishing, Paris, December. [Link](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf).
 
