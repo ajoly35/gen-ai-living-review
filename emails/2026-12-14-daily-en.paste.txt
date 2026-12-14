@@ -1,0 +1,53 @@
+# AI and work, in brief: 14 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- Economists at Anthropic ask if AI that helps build better AI could make progress speed up sharply over the next two years.
+- In about two in three of the versions they test, AI by the end of 2028 sits as far ahead of today's best models as today's models sit ahead of a 2019 model that could barely write a paragraph.
+- The study forecasts what machines can do, not jobs or growth, and the authors work for the company whose models they measure.
+
+## New research, in plain words
+
+### AI may soon be speeding up its own progress
+
+**What it explores.** Charles Jones and five co-authors, all but one at Anthropic, start with a capability score that Anthropic builds from many AI tests. Since October 2025, that score has climbed about twice as fast per year as it did before. More computers and researchers explain part of the jump. The rest, the authors argue, comes from AI doing a growing share of the work to build the next AI. They project this trend forward under a few hundred sets of assumptions.
+
+**Why it matters.** The speed of AI progress shapes every question this review asks about jobs, pay and growth. If progress speeds up, current effects like fewer entry-level jobs could spread faster than they did with past technologies. The paper also tests ways to apply the brakes. Freezing the number of computers and researchers buys little time once AI drives its own progress. Waiting before using each new model to build the next one works better. A pause of one, two or three months delays the authors' benchmark by roughly three, six or nine months.
+
+**How it fits the evidence.** The paper tracks test scores rather than the economy, and its numbers are projections from assumptions, not probabilities. One potential brake stands out. If AI stays slow at certain parts of research, like judging which ideas are worth pursuing, those bottlenecks hold back the whole effort.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#jones-et-al-2026-recursive-self-improvement-and-the-pace-of-ai-progress) · [Paper](https://www.anthropic.com/research/working-papers/2026-04)
+
+## How it fits together
+
+So far, this review's main finding is a gap. On single tasks, AI makes people faster, often by a sixth to a third. Across whole economies, total jobs, hours and pay have barely budged. Two forces sit inside that gap. Firms can use AI to produce more, which requires more staff, or to produce the same output with fewer people. Hiring data shows the second force at work. In the United States, Sweden, Britain and France, young people entering occupations where AI can do more of the tasks are hired less than before, by up to a quarter compared with other jobs.
+
+Today's paper does not tell us which force wins, but it shortens the time we may have to find out. Labour studies lag behind their data by a year or two. If machines improve at an accelerating pace, workers will use far stronger tools by the time each study comes out. That makes this review's other lesson more urgent: management choices set the direction. The same tool cuts junior posts in one firm and helps another expand, depending on how managers redesign work and train staff.
+
+Much is still unknown: whether faster machine progress means faster growth, how much more people will buy when things get cheaper, and who keeps the gains. On the last question, the figures we usually watch may mislead us.
+
+## One idea, explained: what the growth figures cannot see
+
+Alex Imas and Benjamin Moll (2026) remind us what national growth figures actually count. They add up what people pay for things, not what those things are worth to the people who use them. When something gets cheaper, its weight in the statistics shrinks. When it becomes free, it vanishes from the count.
+
+Picture a hospital ward. A new tool helps the night nurse spot a worsening patient an hour earlier. Fewer patients end up in intensive care, so the hospital spends less money. In national statistics, health spending drops and the economy looks slightly smaller. On the ward, patients are healthier and go home sooner. The gain is real, yet it shows up as a cost saving rather than extra output.
+
+Today's authors make a related point: a leap in what machines can do is not a leap in national income. A machine that designs a cure still needs trials, approval and people to deliver it. Some gains will arrive slowly, and some will never be counted.
+
+For a worker, a student or an employer, the lesson is to read growth headlines carefully. "AI has not raised growth" might mean the benefits have not arrived yet. It might also mean the benefits went to people as consumers rather than as earners, in places the official figures do not measure.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Orange bars mark fewer jobs, fewer hires or lower pay. Grey means no effect, and blue marks gains. Experiments measuring how fast people work show gains. Studies comparing jobs AI could do against other jobs show fewer hires and lower pay. Studies of total employment show no change yet. Today's paper gets no bar because it forecasts what machines will do, not what happened to workers. Still, it gives us reason to expect these bars to keep shifting, and to check the data dates on every study we read.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

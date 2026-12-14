@@ -1,0 +1,31 @@
+GEN-AI, JOBS AND GROWTH
+One new study on AI and work, checked against its full text.
+
+Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress"
+The Anthropic Institute Working Paper 2026-04, 10 December 2026. Paper. Semi-endogenous model of AI research fitted to Anthropic's capabilities index, 2024 to 2026; calibrated scenarios, not causal evidence.
+
+What it finds. Without deliberate pacing, AI capabilities will probably keep speeding up. Anthropic's version of Epoch AI's capabilities index, the AECI, climbed 15.3 points a year before October 2025 and 32.3 points a year since, reaching about 186. The authors model AI automating research while new ideas grow harder to find. The index passes 300 by end-2028 in 69% of 216 parameter cases (44% if compute keeps a constant share of research, 94% if that share rises), though these shares are not probabilities. Weak links, meaning research tasks where AI improves slowly, hold the index between 260 and 335 by then. Waiting 1, 2 or 3 months before putting new models to work on research delays hitting 300 by a median of 3.5, 6.4 and 9.0 months.
+
+Why it matters. Companion growth review, on automating ideas and long-run growth: the paper takes the explosion condition of Davidson et al. (2026) and Trammell and Korinek (2026) to data, using the weak links of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) as a brake. The authors also stress that capability is not GDP, the point made by Imas and Moll (2026).
+
+Caveat. Five of the six authors work at Anthropic, and they use Anthropic's own index, built from chosen benchmarks. At the ends of the index's confidence interval, that 69% share swings to 39% or 96%.
+
+https://www.anthropic.com/research/working-papers/2026-04
+https://ajoly35.github.io/gen-ai-living-review/latest/#jones-et-al-2026-recursive-self-improvement-and-the-pace-of-ai-progress
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
