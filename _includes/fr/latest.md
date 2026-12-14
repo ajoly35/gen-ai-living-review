@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress" {#jones-et-al-2026-recursive-self-improvement-and-the-pace-of-ai-progress}
+<!-- kind: paper -->
+
+The Anthropic Institute, Working Paper n° 2026-04, 10 décembre 2026. [Article](https://www.anthropic.com/research/working-papers/2026-04). Modèle semi-endogène de la recherche en IA, calé sur l'indice de capacités d'Anthropic, 2024 à 2026 ; scénarios calibrés, pas une preuve causale.
+
+**En bref.**
+Ce qu'elle explore : si une IA qui aide à construire une IA meilleure pourrait faire accélérer fortement les progrès de l'IA dans les deux prochaines années.
+Pourquoi c'est important : la vitesse des progrès de l'IA fixe quand arrivent ses effets sur l'emploi et la croissance, et si les ralentir fonctionne.
+Ce que cela change aux preuves : un modèle calé sur la mesure des capacités de l'IA d'un seul laboratoire, pas sur la production ni l'emploi.
+
+**Ce que l'étude trouve.** Sans effort de ralentissement, les capacités de l'IA continuent probablement d'accélérer. L'AECI, la version par Anthropic de l'indice de capacités d'Epoch AI, progressait de 15,3 points par an avant octobre 2025 et de 32,3 depuis, pour atteindre environ 186. Dans un modèle où l'IA automatise la recherche et où les idées deviennent plus difficiles à trouver, l'indice dépasse 300 fin 2028 dans 69% des 216 jeux de paramètres (44% si la part du calcul dans la recherche est constante, 94% si elle augmente) ; ces parts ne sont pas des probabilités. Les maillons faibles, tâches de recherche où l'IA progresse lentement, le limitent alors à 260 à 335. Attendre 1, 2 ou 3 mois avant d'utiliser les nouveaux modèles pour la recherche retarde le seuil de 300 de 3,5, 6,4 et 9,0 mois en médiane.
+
+**Où cela se place.** Revue compagnon sur la croissance, partie sur l'automatisation des idées et la croissance de long terme : l'étude confronte aux données la condition d'explosion de Davidson et al. (2026) et de Trammell et Korinek (2026), avec les maillons faibles d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026) comme frein. Les auteurs soulignent que les capacités ne sont pas le PIB, le point d'Imas et Moll (2026).
+
+**Limite.** Cinq des six auteurs travaillent chez Anthropic, et l'indice est celui d'Anthropic, construit à partir de tests choisis. Aux bornes de son intervalle de confiance, les 69% deviennent 39% ou 96%.
+
 ### Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply" {#dodini-smith-and-xu-2026-degrees-for-gpts-the-effects-of-generative-ai-on-skill-demand-and-supply}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : elle confirme le recul de la rédaction en fre
 **Où cela se place.** Section [« Marchés du travail en ligne »](#online-labour-markets) : la perte de parts de la rédaction rejoint Hui et al. (2024). Des paquets de tâches plus larges à taux horaire inchangé appuient la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks), comme dans le modèle d'enchaînement des tâches de Demirer et al. (2026), et favorisent l'échelle sur la substitution dans les [Principaux constats](#main-patterns), par plus d'heures par contrat plutôt que par un meilleur salaire.
 
 **Limite.** Les jeux de données ne sont pas appariés, et les offres ne sont ni des embauches ni des revenus : rien ici n'est causal. Les auteurs travaillent chez OpenAI et Upwork, dont les produits sont étudiés.
-
-### Imas, Koh and Legg (2026), "Organizing Intelligence" {#imas-koh-and-legg-2026-organizing-intelligence}
-<!-- kind: paper -->
-
-Google DeepMind, prépublication arXiv (econ.TH), 31 octobre 2026. [Article](https://arxiv.org/abs/2611.05417). Modèle d'équilibre où agents humains et IA se répartissent entre firmes concurrentes, avec un exemple numérique ; théorie, pas de dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : comment les entreprises, les emplois et les salaires changent quand l'IA progresse dans les tâches, et séparément dans le travail avec d'autres IA.
-Pourquoi c'est important : l'étude explique pourquoi l'IA peut battre les humains aux tests sans changer grand-chose, et ce qui déclencherait un basculement soudain vers d'immenses firmes d'IA.
-Ce que cela change aux preuves : elle colle aux start-up plus légères, aux hiérarchies plus plates et à l'emploi stable d'aujourd'hui, et prévoit que les salaires baissent avant les emplois.
-
-**Ce que l'étude trouve.** La transformation dépend moins des compétences de l'IA dans les tâches que de la capacité des agents d'IA à se coordonner. Imas, Koh et Legg (2026) distinguent la compétence, qui élève le niveau de production, de la coordination, qui détermine comment la production évolue avec la taille de la firme. De meilleures compétences réduisent la taille des firmes d'IA et valorisent les coordinateurs humains. Dès que chaque copie d'IA supplémentaire apporte plus qu'elle ne coûte en frictions, un grand marché bascule vers une seule firme d'IA géante. Dans un exemple à 14 travailleurs, une IA au niveau humain moyen préserve tous les emplois mais fait passer le salaire des spécialistes de 4.15 à 2.90 et celui des coordinateurs de 2.41 à 1.30. Les pertes d'emplois sont graduelles dans les firmes mixtes, brutales quand des firmes purement IA évincent les firmes humaines.
-
-**Où cela se place.** Section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : le modèle étend Garicano (2000) et Ide et Talamàs (2025) à une IA capable de former ses propres firmes, et fait de la coordination, non de la compétence, la marge qui fixe la taille des firmes. La baisse des salaires avant celle des effectifs rejoint Azar et al. (2026). Pour la revue compagnon, la coordination est un second goulot d'étranglement, à côté des maillons faibles d'Aghion, Jones et Jones (2019).
-
-**Limite.** Modèle stylisé aux seuils non estimés ; ses chiffres illustrent des mécanismes, pas des prévisions. Les auteurs travaillent chez Google DeepMind, qui conçoit de tels systèmes.

@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress"
+<!-- kind: paper -->
+<!-- topics: growth -->
+
+The Anthropic Institute Working Paper 2026-04, 10 December 2026. [Paper](https://www.anthropic.com/research/working-papers/2026-04). Semi-endogenous model of AI research fitted to Anthropic's capabilities index, 2024 to 2026; calibrated scenarios, not causal evidence.
+
+**In brief.**
+What it explores: Whether AI that helps build better AI could make AI progress speed up sharply over the next two years.
+Why it matters: How fast AI improves sets how soon its effects on jobs and growth arrive, and whether slowing it down works.
+How it fits the evidence: A model fitted to one lab's measure of AI ability, not to output or jobs.
+
+**What it finds.** Absent pacing, AI capabilities probably keep accelerating. The AECI, Anthropic's version of Epoch AI's capabilities index, rose 15.3 points a year before October 2025 and 32.3 since, to about 186. In a model where AI automates research and ideas get harder to find, the index passes 300 by end-2028 in 69% of 216 parameter cases (44% with a constant compute share of research, 94% when it rises); these shares are not probabilities. Weak links, research tasks where AI improves slowly, hold it to 260 to 335 by then. Waiting 1, 2 or 3 months before using new models for research delays 300 by a median 3.5, 6.4 and 9.0 months.
+
+**Where it fits.** Companion growth review, on automating ideas and long-run growth: it takes the explosion condition of Davidson et al. (2026) and Trammell and Korinek (2026) to data, with the weak links of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) as the brake. The authors stress that capability is not GDP, the point of Imas and Moll (2026).
+
+**Caveat.** Five of the six authors work at Anthropic, and the index is Anthropic's own, built from chosen benchmarks. At the ends of its confidence interval, the 69% becomes 39% or 96%.
+
 ### Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply"
 <!-- kind: paper -->
 <!-- topics: labour, policy -->
@@ -322,20 +339,3 @@ How it fits the evidence: It agrees that freelance writing lost demand, and adds
 **Where it fits.** Section [“Online labour markets”](#online-labour-markets): the loss of share in writing matches Hui et al. (2024). Larger task bundles at unchanged hourly rates support section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks), as in the task-chaining model of Demirer et al. (2026), and favour scale over substitution in [Main patterns](#main-patterns), through more hours per contract rather than higher pay.
 
 **Caveat.** The datasets are not matched, and postings are not hires or earnings, so nothing here is causal. The authors work at OpenAI and Upwork, whose products are studied.
-
-### Imas, Koh and Legg (2026), "Organizing Intelligence"
-<!-- kind: paper -->
-<!-- topics: reorganisation, labour -->
-
-Google DeepMind, arXiv preprint (econ.TH), 31 October 2026. [Paper](https://arxiv.org/abs/2611.05417). Equilibrium model in which human and AI agents sort into competing firms, with a numerical example; theory, not a causal design.
-
-**In brief.**
-What it explores: How firms, jobs and pay change as AI gets better at tasks, and separately better at working with other AIs.
-Why it matters: It explains how AI can beat people on tests yet change little, and what could trigger a sudden shift to giant AI-run firms.
-How it fits the evidence: It matches today's leaner startups, flatter hierarchies and flat employment, and predicts that pay can fall before jobs do.
-
-**What it finds.** Transformation hinges less on AI's task skills than on how well AI agents coordinate. Imas, Koh and Legg (2026) separate competence, which raises output levels, from coordination, which sets how output scales with firm size. Better task skills shrink AI firms and favour human coordinators. Once each extra AI copy adds more than it costs in friction, a large market tips into one giant AI firm. In a 14-worker example, AI matching average human ability keeps everyone employed but cuts specialist wages from 4.15 to 2.90 and coordinator wages from 2.41 to 1.30. Job losses are gradual inside mixed firms, sudden when AI-only firms undercut human ones.
-
-**Where it fits.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): it extends Garicano (2000) and Ide and Talamàs (2025) to AI that can form its own firms, and makes coordination, not task skill, the margin that sets firm size. Wages falling before headcount matches Azar et al. (2026). For the companion review, coordination is a second bottleneck beside the weak links of Aghion, Jones and Jones (2019).
-
-**Caveat.** A stylised model with unestimated thresholds; its numbers illustrate mechanisms, not forecasts. The authors work at Google DeepMind, which builds such systems.

@@ -36,9 +36,9 @@ Galor, Oded. 2026. *The Third Great Transition: From Human-Bound to Autonomous A
 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
-Imas, Alex, Andrew Koh, and Shane Legg. 2026. *Organizing Intelligence*. arXiv:2611.05417. Google DeepMind, 31 October. [Link](https://arxiv.org/abs/2611.05417).
-
 Jones, Charles I., and Christopher Tonetti. 2026. *Past Automation and Future AI: How Weak Links Tame the Growth Explosion*. Working Paper No. 36050. NBER. [Link](https://www.nber.org/papers/w36050).
+
+Jones, Charles I., Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, and Peter McCrory. 2026. *Recursive Self-Improvement and the Pace of AI Progress*. Working Paper No. 2026-04. The Anthropic Institute, 10 December. [Link](https://www.anthropic.com/research/working-papers/2026-04).
 
 Korinek, Anton, and Donghyun Suh. 2024. *Scenarios for the Transition to AGI*. Working Paper No. 32255. NBER. [Link](https://www.nber.org/papers/w32255).
 
