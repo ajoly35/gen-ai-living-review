@@ -1,0 +1,45 @@
+GEN-AI, JOBS AND GROWTH
+One new study on AI and work, checked against its full text.
+
+Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences"
+The Anthropic Institute Working Paper 2026-03, 7 December 2026. Paper. Pre-registered randomised trial: 400 of 960 US and Canadian social scientists offered two months of Claude Max and a tutorial, followed for six months.
+
+What it finds. Free access to a coding agent led researchers to start more projects, not to finish more papers. Lyttelton, Massenkoff and Wilmers (2026) recruited 1,208 quantitative social scientists in February and March 2026. Out of 960 non-users, they randomly offered free access to 400. After six months, the treated group used Claude Code 0.9 hours a day more than the control group and started 14% more empirical projects. Finished papers edged up by 3.5% (95% CI −6.4% to +14.5%), while LLM-graded quality and effort stayed flat. Researchers used more AI for coding, not for getting data, finding ideas or writing. By contrast, the 248 early adopters, who were not randomised, finished 27% more papers than controls.
+
+Why it matters. Sections “Field experiments” and “Does reorganisation create new tasks?”: as in Dillon et al. (2025), tool access speeds up a single task without shifting the overall task mix, and unlike Cui et al. (2026), faster coding does not lift final output. We see the weak-link bottleneck of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) playing out inside a single job, in line with Hermle et al. (2026).
+
+Caveat. Two of the three authors work at Anthropic, which donated the accounts, and the outcomes are either self-reported or graded by an Anthropic model. Six months may also be too short for researchers to reshape how they work.
+
+https://www.anthropic.com/research/working-papers/2026-03
+https://ajoly35.github.io/gen-ai-living-review/latest/#lyttelton-massenkoff-and-wilmers-2026-coding-agents-in-the-social-sciences
+
+——————————————————————————————
+
+Smyth (2026), "Youth Employment in Ireland: Cyclical Slowdown or Structural Change"
+Expert Group on Future Skills Needs, Ireland, Skills Insights Note 2026-4, 9 December 2026. Paper. Official statistics by age and sector; descriptive, outside the review's causal evidence standard; reported as context.
+
+What it finds. Ireland's youth employment drop looks mostly cyclical, though a gap remains in knowledge-intensive sectors. Smyth (2026) examines Irish and Eurostat labour data. Since 2024, the employment rate for 15 to 24 year olds has fallen by 2 to 5 percentage points, driven mostly by 15 to 19 year olds, matching a wider euro area slowdown. Over 80% of graduates had a job or were about to start one nine months after graduating, matching earlier cohorts. Citing the Department of Finance, ICT employment fell by a fifth among 15 to 29 year olds between 2023 and 2025, while rising 12% among 30 to 59 year olds.
+
+Why it matters. Section “Exposure designs: hiring and entry” and the open question in Main patterns: how much of the drop in entry-level hiring comes from AI rather than a cooling economy. Without comparing jobs by AI exposure, the note cannot test Hosseini and Lichtinger (2025) or Tucker (2026). Its steady graduate outcomes contrast with what Dodini, Smith and Xu (2026) find in Texas.
+
+Caveat. The note does not compare occupations by AI exposure, so it tests neither AI nor the business cycle directly. Also, few young people work in ICT and finance: they make up only about 5% of employed 15 to 24 year olds.
+
+https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/
+https://ajoly35.github.io/gen-ai-living-review/latest/#smyth-2026-youth-employment-in-ireland-cyclical-slowdown-or-structural-change
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
