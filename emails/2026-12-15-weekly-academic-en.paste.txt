@@ -1,0 +1,107 @@
+# This week in AI and work: Recursive Self-Improvement and the Pace of AI Progress
+
+*The studies added to the living review this week.*
+
+## Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress"
+
+The Anthropic Institute Working Paper 2026-04, 10 December 2026. [Paper](https://www.anthropic.com/research/working-papers/2026-04). Semi-endogenous model of AI research fitted to Anthropic's capabilities index, 2024 to 2026; calibrated scenarios, not causal evidence.
+
+**What it finds.** Without deliberate pacing, AI capabilities will probably keep speeding up. The AECI, Anthropic's version of Epoch AI's capabilities index, rose 15.3 points a year before October 2025 and 32.3 since, reaching about 186. The authors model AI automating research while new ideas grow harder to find. Across 216 parameter cases, the index passes 300 by end-2028 in 69% of runs (44% when compute's share of research stays constant, 94% when it rises), though these shares are not probabilities. Weak links, meaning research tasks where AI improves slowly, keep the index between 260 and 335 by end-2028. Waiting 1, 2 or 3 months before putting new models to work on research delays hitting 300 by a median 3.5, 6.4 and 9.0 months.
+
+**Why it matters.** Companion growth review, on automating ideas and long-run growth: the paper brings the explosion condition of Davidson et al. (2026) and Trammell and Korinek (2026) to data, with the weak links of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) acting as the brake. Echoing Imas and Moll (2026), the authors stress that capability is not GDP.
+
+*Caveat.* Five of the six authors work at Anthropic, and the paper relies on Anthropic's own index, built from chosen benchmarks. At the bounds of its confidence interval, that 69% share shifts to 39% or 96%.
+
+## Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply"
+
+Federal Reserve Bank of Dallas Working Paper 2642, November 2026. [Paper](https://www.dallasfed.org/research/papers/2026/wp2642). Difference in differences across majors and graduation cohorts on Texas student-earnings records; exposure from observed Claude automation use.
+
+**What it finds.** Graduates from more exposed majors earn less in their first year out. Comparing May 2024 graduates with May 2021 graduates, a 10 percentage point higher share of automatable tasks in a major (mean 7.6%, standard deviation 7.1 points) cut first-year Texas earnings by over &#36;3,000, nearly 10% of the pre-ChatGPT mean. Both fewer quarters employed (2.8%) and lower pay while employed (5%) drove the drop. The data cover 320,301 May graduates from Texas public four-year universities from 2016 to 2024. Exposed graduates went to graduate school more often (6%) yet stayed in their field, and exposed master's graduates lost ground too. From Fall 2022 to Fall 2025, freshman enrollment fell 7% more in these majors.
+
+**Why it matters.** Under section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), it shows that the entry squeeze documented by Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025) hits starting pay as well as job finding. The results hold when controlling for remote work, addressing Emanuel et al. (2026). Lower pay among employed entrants also extends Azar et al. (2026) to new graduates.
+
+*Caveat.* The exposure score comes from Claude use in late 2024, so it may partly reflect demand that was already falling. Texas records also miss graduates who leave the state, though out-migration rates did not shift differently by exposure.
+
+## Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM"
+
+NIESR Discussion Paper No. 590, 4 December 2026. [Paper](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy). Simulations of a fixed-size AI shock in NiGEM, NIESR's semi-structural macro model; calibrated scenarios, not causal evidence.
+
+**What it finds.** Labour is the bottleneck. It runs a shock that permanently raises UK potential output by 1% after three years, comparing capital-augmenting and labour-augmenting progress. The elasticity of substitution between capital and labour (how easily machines replace workers) is set at 0.5, 1 or 1.5. GDP and real wages rise in every baseline, and rise more when gains augment labour. When gains augment capital and workers are complements (0.5), scarce labour drives up wages and Bank Rate, holds back investment and caps output. Unemployment climbs at first. Adding a 0.5 point rise in the natural rate of unemployment, unwinding over ten years, cuts the gains sharply. With complements, GDP shrinks after an initial rise.
+
+**Why it matters.** For the companion growth review on adding up task gains over the next decade: unlike Acemoglu (2025) and Korinek et al. (2026), this study fixes the shock's size and varies its type. Output capped by scarce complementary labour echoes the bottlenecks in Aghion, Jones and Jones (2019) and Jones and Tonetti (2026). The natural-rate scenario shows the macro side of the skill mismatch behind section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry).
+
+*Caveat.* The shock size is assumed rather than estimated, and AI hits the UK alone under a fixed exchange rate. NiGEM relies on past aggregate relationships, which may miss task reorganisation.
+
+## Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs"
+
+Oxford Martin AI Governance Initiative and Stanford Digital Economy Lab, arXiv, 9 December 2026. [Paper](https://arxiv.org/abs/2612.15240). Review of AI developers' usage-data studies with a reporting proposal; descriptive, outside the review's causal evidence standard; reported as context.
+
+**What it finds.** Usage studies from the four developers share eight limitations, above all that you cannot compare or sum their figures across platforms. Two involve reporting: mismatched taxonomies, units and release schedules, plus missing data on enterprise, cloud-hosted and Chinese platforms. Six involve measurement: representativeness, work versus non-work use, the user's occupation, new tasks, augmentation versus automation, and agentic use. Most releases report shares rather than levels. The authors propose a quarterly public core with shared definitions, user counts and work shares, alongside controlled access at statistical agencies to link usage with employer records. Among the findings they review, Anthropic's share of directive delegation rose from 27% to 39% between late 2024 and August 2025.
+
+**Why it matters.** In Section [“Key concepts and definitions”](#key-concepts-and-definitions), this qualifies observed exposure (Massenkoff and McCrory 2026). A transcript cannot show whether someone would otherwise have done the task unaided, delegated it or left it undone. Usage data therefore cannot yet separate labour saving from scale effects in Main patterns. Linking usage to firm records, as proposed, would do for usage data what Humlum and Vestergaard (2025) do with surveys and registers.
+
+*Caveat.* The paper offers no new estimates. Its value depends on developers reporting their data, which the New Delhi commitments only require by June 2027.
+
+## Frank et al. (2026), "Making AI exposure meaningful: understanding potential, not prediction"
+
+Perspective, Case Western Reserve University and Stanford Digital Economy Lab, arXiv, 7 December 2026 (listed as "Exposed does not mean hosed"). [Paper](https://arxiv.org/abs/2612.11288). Conceptual essay with a research agenda; no new data, reported as context.
+
+**What it finds.** Exposure scores measure where work could change, not whether, when or how it will, yet people routinely read them as forecasts. The authors point to four obstacles. First, it is unclear which AI system and which kind of disruption a score measures. Second, scores hide uncertainty, and different metrics disagree most on the occupations rated most exposed. Third, task lists like O\*NET are rigid and updated only about every five years. Fourth, scores ignore adoption context, even though equally exposed firms differ in their capital and willingness to invest. To fix this, the authors propose reporting sensitivity ranges and using embedding-based descriptions of work. They also call for testing each step from exposure to adoption, task change, restructuring and job loss, using staggered firm rollouts, within-firm occupation panels and unemployment insurance claims.
+
+**Why it matters.** Sections [“Key concepts and definitions”](#key-concepts-and-definitions) and [“Evaluation”](#evaluation): it formalises the gap between exposure and actual use documented in Massenkoff and McCrory (2026). It also agrees with Imas and Schaal (2026) that exposure cannot tell whether AI replaces workers or helps them. Finally, it supports treating the findings in [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) as relative effects that still need adoption data.
+
+*Caveat.* This is a conceptual argument, not new empirical evidence. Daniel Rock co-authored the exposure measure in Eloundou et al. (2024) and, as the paper discloses, directs Google's AI x Economy research programme.
+
+## Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area"
+
+ECB Research Bulletin, European Central Bank, 9 December 2026. [Paper](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Worker survey (ECB Consumer Expectations Survey, 2025 to 2026) with a randomised survey experiment; descriptive, reported as context.
+
+**What it finds.** About half of workplace AI users report gains, and workers expect smaller returns as AI takes over more tasks. In the June 2026 ECB Consumer Expectations Survey, 56% of employed AI users aged 18 to 64 say they complete more work, and 47% report better quality. Workers who see no gain mostly point to checking or correcting AI output, or say the tool has limited usefulness. In a September 2026 experiment, workers told AI would handle 30% or 50% of their tasks were about 4 and nearly 8 percentage points more likely to expect lower productivity than those told 10%. In August 2026, most expected sector wages to stay unchanged over five years, while roughly a third expected a fall.
+
+**Why it matters.** Section [“Worker surveys linked to registers”](#worker-surveys-linked-to-registers): as in Humlum and Vestergaard (2025), workers report gains on tasks but no rise in pay. The time spent checking output echoes the modest time savings in Dillon et al. (2025) and the review bottleneck in Demirer et al. (2026). The experiment also warns against scaling task gains, $$\pi_o$$, in proportion to the share of tasks AI performs, as Acemoglu (2025) does.
+
+*Caveat.* These figures track worker perceptions and hypothetical scenarios, not measured output. The bulletin gives neither sample sizes nor country breakdowns. A forthcoming ECB working paper will present the full analysis.
+
+## Ramani and Zhang (2026), "Adversarial Hiring"
+
+MIT job market paper, 7 December 2026. [Paper](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view). Event studies comparing occupations with few and many AI-proof signals (experience, credentials) before and after 2023, with a screening model.
+
+**What it finds.** AI-written applications blur signals of ability, so firms screen harder and hire fewer beginners. On US LinkedIn profiles, AI-written edits cut the extra power of profile text to predict a worker's next wage by 17.5%, whereas human edits do not. Drawing on 700,000 Glassdoor interview reports from nearly 10,000 firms alongside Revelio Labs profiles, the authors compare occupations across different levels of "legibility" (how much experience and credentials reveal) from 2024 to 2026 against 2019 to 2022. In entry-level roles, a one-standard-deviation drop in legibility pushes up a defensive screening index (referrals, recruiters, harder interviews) by 0.28 standard deviations, and cuts hiring of workers with under three years' experience by 4.7%. Hiring of experienced workers barely changes.
+
+**Why it matters.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): this adds a new explanation for the fall in young hiring documented by Brynjolfsson et al. (2025), Tucker (2026) and Bhardwaj (2026). The effect runs through firms' ability to screen, the eligibility term $$ps_o$$, rather than task substitution. It backs up the screening loss modelled by Leung (2026), and holds even when controlling for remote work, as Emanuel et al. (2026) recommend.
+
+*Caveat.* Legibility is not random. Occupations with clear career paths may simply have faced different demand since 2022. Also, the one-fifth estimate assumes the most legible fifth of occupations were completely untouched, which the authors view as a lower bound.
+
+## Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026"
+
+arXiv econ.GN working paper, Unified Open Intelligence, 16 November 2026. [Paper](https://arxiv.org/abs/2612.08082). Pre-registered exposure design: ages 22 to 25 against 35 to 49, most against least exposed occupations, with a 2015 to 2019 placebo; the author does not claim a causal effect.
+
+**What it finds.** Young workers left the most exposed occupations, though less and later than payroll data suggest. Across 141 monthly Current Population Survey files (2015 to 2026), with exposure quintiles fixed in the year before ChatGPT, the ratio of jobs in the top two quintiles versus the bottom three fell 9.0% for 22- to 25-year-olds compared with 35- to 49-year-olds, between December 2021 to November 2022 and December 2024 to October 2026. About 38% of this comes from the older group's ratio rising; compared with ages 50 to 64, the 5.0% drop is indistinguishable from zero. Most of the decline occurs in 2026. Over the payroll study's timeframe, the young ratio fell 9.2%, compared with a 19% gap in payroll records.
+
+**Why it matters.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms Brynjolfsson et al. (2025) in public data at roughly half the magnitude, and aligns with Dominski, Boes and Lee (2026). Like those studies, it cannot separate AI from remote work, as Emanuel et al. (2026) warn.
+
+*Caveat.* The survey tracks total employment rather than new hires, and the 2026 sample cells are the thinnest. Also, the base year was already lower than the 2015 to 2019 average, and the authors added the timing test after seeing the initial results.
+
+## Leung (2026), "Artificial Intelligence, Screening, and the Promotion Pipeline"
+
+arXiv econ.TH working paper, Hong Kong Baptist University, 1 December 2026. [Paper](https://arxiv.org/abs/2612.01082). Theory: overlapping-generations model of a two-tier firm that learns junior workers' ability from their output; no data.
+
+**What it finds.** AI raises a firm's value only when the extra output outweighs the cost of picking worse managers. A firm may therefore want AI to handle some junior work, but not all of it. Because AI helps weak workers most, it narrows performance gaps and blurs screening. In process-driven firms, where top results depend little on who holds the job, AI makes the hierarchy more bottom-heavy. In talent-driven firms, low AI use does the same, while high use makes the hierarchy more top-heavy and is more likely to hurt manager quality. Profits always rise at first, since poorly screened managers take one promotion cycle to arrive. Workers also invest less in skills.
+
+**Why it matters.** Under [“Why these patterns: theory”](#why-these-patterns-theory) and [“Who holds knowledge?”](#who-holds-knowledge), this paper adds a screening channel to the knowledge hierarchies of Ide and Talamàs (2025) and the training channel of Garicano and Rayo (2025). It reconciles flatter firms after adoption with the lower ratio of juniors to seniors in Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
+
+*Caveat.* The authors assume the loss of signal in reduced form rather than measuring it, and they model a single firm with a fixed number of positions. The predictions are qualitative and untested.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
