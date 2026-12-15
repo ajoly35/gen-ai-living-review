@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences" {#lyttelton-massenkoff-and-wilmers-2026-coding-agents-in-the-social-sciences}
+<!-- kind: paper -->
+
+The Anthropic Institute, Working Paper n° 2026-03, 7 décembre 2026. [Article](https://www.anthropic.com/research/working-papers/2026-03). Essai randomisé préenregistré : 400 des 960 chercheurs en sciences sociales américains et canadiens se voient offrir deux mois de Claude Max et un tutoriel, puis sont suivis six mois.
+
+**En bref.**
+Ce qu'elle explore : ce qui se passe quand des chercheurs reçoivent gratuitement un assistant de programmation : produisent-ils plus de recherche, ou une meilleure recherche ?
+Pourquoi c'est important : la recherche est un travail intellectuel fait d'étapes liées. L'essai teste si accélérer une étape accélère tout le travail.
+Ce que cela change aux preuves : comme les salariés de bureau équipés de Copilot, les chercheurs ont accéléré une tâche mais n'ont pas terminé plus de travaux en six mois.
+
+**Ce que l'étude trouve.** L'accès gratuit à un agent de programmation fait démarrer plus de projets, sans faire terminer plus d'articles. Lyttelton, Massenkoff et Wilmers (2026) recrutent 1 208 chercheurs quantitatifs en sciences sociales en février et mars 2026 ; parmi les 960 non-utilisateurs, 400 reçoivent l'accès par tirage au sort. À six mois, les traités utilisent Claude Code 0,9 heure de plus par jour que le groupe de contrôle et lancent 14% de projets empiriques en plus. Les articles terminés augmentent de 3,5% (IC à 95% : −6,4% à +14,5%), et la qualité et l'effort notés par un LLM ne changent pas. L'usage de l'IA progresse sur les étapes de code, pas sur l'accès aux données, les idées ou l'écriture. Les 248 premiers adoptants, non tirés au sort, terminent 27% d'articles de plus que le groupe de contrôle.
+
+**Où cela se place.** Sections [« Expériences de terrain »](#field-experiments) et [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : comme chez Dillon et al. (2025), l'accès accélère une tâche sans changer la composition des tâches et, contrairement à Cui et al. (2026), les gains en programmation n'atteignent pas la production finale. C'est le maillon faible d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026) à l'intérieur d'un seul métier, en accord avec Hermle et al. (2026).
+
+**Limite.** Deux des trois auteurs travaillent chez Anthropic, qui a offert les comptes, et les résultats sont déclarés par les chercheurs ou notés par un modèle d'Anthropic. Six mois peuvent être trop courts pour que les méthodes de travail s'ajustent.
+
+### Smyth (2026), "Youth Employment in Ireland: Cyclical Slowdown or Structural Change" {#smyth-2026-youth-employment-in-ireland-cyclical-slowdown-or-structural-change}
+<!-- kind: paper -->
+
+Expert Group on Future Skills Needs, Irlande, Skills Insights Note n° 2026-4, 9 décembre 2026. [Article](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/). Statistiques officielles par âge et par secteur ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : pourquoi les jeunes Irlandais trouvent plus difficilement du travail depuis 2024, et si l'IA en est responsable.
+Pourquoi c'est important : moins de premiers emplois pour les jeunes est le signe le plus net de l'IA à ce jour, mais un ralentissement économique laisse le même signe.
+Ce que cela change aux preuves : les diplômés s'en sortent bien ; les adolescents et les jeunes de la tech et de la finance, non. La note ne peut séparer l'IA du ralentissement.
+
+**Ce que l'étude trouve.** Le recul de l'emploi des jeunes en Irlande semble surtout conjoncturel, avec un reste inexpliqué dans les secteurs intensifs en connaissances. Smyth (2026) exploite des données d'emploi irlandaises et d'Eurostat. Le taux d'emploi des 15 à 24 ans a baissé de 2 à 5 points de pourcentage depuis 2024, surtout chez les 15 à 19 ans, et la zone euro connaît un ralentissement comparable. Plus de 80% des diplômés étaient en emploi ou sur le point de commencer neuf mois après leur diplôme, comme les promotions précédentes. Selon le ministère des Finances, l'emploi des 15 à 29 ans dans les TIC a baissé d'un cinquième de 2023 à 2025, contre une hausse de 12% pour les 30 à 59 ans.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) et la question ouverte des [Principaux constats](#main-patterns) : quelle part du recul de l'entrée tient à l'IA plutôt qu'à un ralentissement. Faute de comparaison par exposition, elle ne peut tester Hosseini et Lichtinger (2025) ni Tucker (2026) ; la stabilité des débouchés des diplômés contraste avec Dodini, Smith et Xu (2026) pour le Texas.
+
+**Limite.** Aucune comparaison entre métiers selon l'exposition à l'IA : ni l'IA ni le cycle ne sont testés. Les jeunes de la tech et de la finance sont peu nombreux, environ 5% des 15 à 24 ans en emploi.
+
 ### Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress" {#jones-et-al-2026-recursive-self-improvement-and-the-pace-of-ai-progress}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : il n'y a pas encore de licenciements massifs. 
 **Où cela se place.** Pour la section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le rythme de l'adoption, et pas seulement son étendue, fixe le coût des suppressions d'emplois. L'étude prolonge Beraja et Zorzi (2025) avec une file de reconversion congestionnée et des sorties d'activité, ancrées sur Hyman et al. (2025). L'ajustement passant jusqu'ici par l'entrée et non par les licenciements (Tucker 2026), la file reste prospective.
 
 **Limite.** La capacité de reconversion varie selon des scénarios, elle n'est pas estimée. Le gain d'équilibre va de 3.8% à 9.9% quand la part automatisée passe de 25% à 45%.
-
-### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence" {#carollo-et-al-2026-artificial-intelligence-and-the-us-economy-current-evidence}
-<!-- kind: paper -->
-
-Federal Reserve Board, Finance and Economics Discussion Series 2026-074, 12 novembre 2026. [Article](https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm). Revue par des économistes de la Fed des données d'investissement, d'adoption, de prix, d'emploi et de productivité ; synthèse descriptive, présentée comme contexte.
-
-**En bref.**
-Ce qu'elle explore : où l'IA apparaît déjà dans l'économie américaine : centres de données, revenus des entreprises d'IA, prix, emplois et productivité.
-Pourquoi c'est important : c'est la lecture des économistes de la Fed eux-mêmes. Les dépenses d'IA soutiennent l'investissement et certains prix, pas encore l'emploi ni la productivité d'ensemble.
-Ce que cela change aux preuves : elle confirme que les effets touchent surtout les jeunes de quelques métiers, et que les gains agrégés restent faibles.
-
-**Ce que l'étude trouve.** La marque la plus nette de l'IA sur l'économie américaine est pour l'instant l'investissement, pas la productivité. Dans un scénario médian, Carollo et al. (2026) projettent un investissement dans les centres de données passant d'environ &#36;100 milliards en 2024 à plus de &#36;880 milliards fin 2027, soit plus de 2% du PIB, dont environ la moitié importée. OpenAI, Anthropic et Google DeepMind réalisaient au moins &#36;107 milliards de revenus annualisés au troisième trimestre 2026, environ 19% de la production brute du logiciel en 2024. Plus de 40% des travailleurs utilisent l'IA au travail, 10% chaque jour. Les prix des équipements informatiques ont augmenté de près de 8% sur l'année jusqu'en mars 2026. Les effets sur l'emploi semblent faibles et concentrés sur les jeunes ; le regain de productivité après 2023 précède pour l'essentiel l'IA générative.
-
-**Où cela se place.** Pour la section de la revue compagnon sur ce que montrent les données : l'empreinte macroéconomique vient des dépenses d'IA, pas des gains de son usage. Les estimations de long terme vont de 0.7% de PGF cumulée sur une décennie (Acemoglu 2025) à 0.3 à 0.9 point par an. Sur l'emploi, l'étude lit Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026) comme la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry).
-
-**Limite.** Une synthèse, pas de nouvelles estimations. Les revenus reposent sur des déclarations d'entreprises non auditées, et l'essentiel de l'analyse date de juin 2026.
-
-### Chin et al. (2026), "The Rebundling of Freelance Work in the AI Age" {#chin-et-al-2026-the-rebundling-of-freelance-work-in-the-ai-age}
-<!-- kind: paper -->
-
-Rapport de recherche d'OpenAI et Upwork, prépublication arXiv (econ.GN), 10 novembre 2026. [Article](https://arxiv.org/abs/2611.14708). Compare les conversations ChatGPT aux offres de missions sur Upwork, de 2023 à 2026 ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
-
-**En bref.**
-Ce qu'elle explore : quelles missions de freelance reculent quand on peut demander à ChatGPT, et comment les clients assemblent désormais les tâches en projets.
-Pourquoi c'est important : l'IA retire du travail payé, comme la rédaction, mais les projets d'IA sont plus grands, plus variés et achètent plus d'heures.
-Ce que cela change aux preuves : elle confirme le recul de la rédaction en freelance et ajoute des premiers signes que l'IA crée de nouvelles combinaisons de tâches.
-
-**Ce que l'étude trouve.** Les missions que l'on fait souvent dans ChatGPT perdent des parts sur Upwork, tandis que les projets liés à l'IA deviennent plus grands et plus inédits. Chin et al. (2026) rattachent plus de 36,000 conversations ChatGPT à 63 sous-catégories d'Upwork. La rédaction de contenu pèse 14.5% des conversations mais 1.3% des offres, et ses offres ont baissé plus de deux fois plus vite que le total entre le S1 2023 et le S1 2025. Dans 43 sous-catégories, un usage de ChatGPT plus fort va avec une perte de parts, ou plus faible avec un gain. Face aux offres sans IA de même sous-catégorie et de même mois, les offres liées à l'IA proposent des budgets forfaitaires 52% plus élevés et 41% d'heures en plus sur 90 jours, mais des taux horaires à peine 1.5% plus hauts. Les paires de tâches rares forment 8.4% de leurs paires, contre 2.4%.
-
-**Où cela se place.** Section [« Marchés du travail en ligne »](#online-labour-markets) : la perte de parts de la rédaction rejoint Hui et al. (2024). Des paquets de tâches plus larges à taux horaire inchangé appuient la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks), comme dans le modèle d'enchaînement des tâches de Demirer et al. (2026), et favorisent l'échelle sur la substitution dans les [Principaux constats](#main-patterns), par plus d'heures par contrat plutôt que par un meilleur salaire.
-
-**Limite.** Les jeux de données ne sont pas appariés, et les offres ne sont ni des embauches ni des revenus : rien ici n'est causal. Les auteurs travaillent chez OpenAI et Upwork, dont les produits sont étudiés.

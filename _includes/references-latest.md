@@ -14,8 +14,6 @@ Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise
 
 Carollo, Nick, Leland D. Crane, Daniel Garcia Molina, and Joseph Nichols. 2026. *Artificial Intelligence and the U.S. Economy: Current Evidence*. Finance and Economics Discussion Series 2026-074. Board of Governors of the Federal Reserve System, 12 November. [Link](https://doi.org/10.17016/FEDS.2026.074).
 
-Chin, Caroline, Shagun Kala, Nadav Kunievsky, Teng Liu, Alex Martin Richmond, and Carl Shan. 2026. *The Rebundling of Freelance Work in the AI Age*. arXiv:2611.14708. [Link](https://arxiv.org/abs/2611.14708).
-
 Chopra, Sahiba. 2026. *Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work*. arXiv:2612.00544. [Link](https://arxiv.org/abs/2612.00544).
 
 Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Vedant Das Swain. 2026. *AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues*. arXiv:2611.25269. [Link](https://arxiv.org/abs/2611.25269).
@@ -50,6 +48,8 @@ Levy Yeyati, Eduardo. 2026. *Too Fast to Adjust: AI Adoption Speed and Finite Ad
 
 Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Stronger Artificial Intelligence Breakthroughs Hasten Their Own Exhaustion*. arXiv:2610.27296. [Link](https://arxiv.org/abs/2610.27296).
 
+Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. *Coding Agents in the Social Sciences*. Working Paper No. 2026-03. The Anthropic Institute, 7 December. [Link](https://www.anthropic.com/research/working-papers/2026-03).
+
 Major, Mike. 2026. *Monitoring Early Effects of AI on the Labour Market*. Insight 2026-09. Reserve Bank of Australia, 9 November. [Link](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
@@ -67,6 +67,8 @@ Riedl, Christoph, and Ben Weidmann. 2026. *Quantifying Human-AI Synergy*. arXiv:
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).
 
 Sharp, Matthew, Ole Teutloff, Bharat Chandar, Mateo Petel, and Rishi Bommasani. 2026. *Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs*. arXiv:2612.15240. [Link](https://arxiv.org/abs/2612.15240).
+
+Smyth, Diarmaid. 2026. *Youth Employment in Ireland: Cyclical Slowdown or Structural Change*. Skills Insights Note 2026-4. Expert Group on Future Skills Needs, Department of Enterprise, Tourism and Employment, Dublin, 9 December. [Link](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/).
 
 Soda, Giuseppe, Alessandro Iorio, and Leonardo Rizzo. 2026. *The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers*. arXiv:2610.32461. [Link](https://arxiv.org/abs/2610.32461).
 

@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences"
+<!-- kind: paper -->
+<!-- topics: tasks, productivity -->
+
+The Anthropic Institute Working Paper 2026-03, 7 December 2026. [Paper](https://www.anthropic.com/research/working-papers/2026-03). Pre-registered randomised trial: 400 of 960 US and Canadian social scientists offered two months of Claude Max and a tutorial, followed for six months.
+
+**In brief.**
+What it explores: What happens when researchers get a free AI coding assistant: do they produce more research, or better research?
+Why it matters: Research is knowledge work made of linked steps. The trial tests whether speeding up one step speeds up the whole job.
+How it fits the evidence: Like office workers given Copilot, researchers sped up one task but finished no more work within six months.
+
+**What it finds.** Free access to a coding agent made researchers start more projects but not finish more papers. Lyttelton, Massenkoff and Wilmers (2026) recruited 1,208 quantitative social scientists in February and March 2026; among 960 non-users, 400 were randomly offered access. At six months, the treated used Claude Code 0.9 hours a day more than controls and started 14% more empirical projects. Finished papers rose by 3.5% (95% CI −6.4% to +14.5%), and LLM-graded quality and effort did not change. AI use rose on coding steps, not on data access, ideas or writing. The 248 early adopters, not randomised, finished 27% more papers than controls.
+
+**Where it fits.** Sections [“Field experiments”](#field-experiments) and [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): as in Dillon et al. (2025), access speeds one task without changing the task mix, and unlike Cui et al. (2026), coding gains do not reach final output. It is the weak link of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) inside one job, consistent with Hermle et al. (2026).
+
+**Caveat.** Two of the three authors work at Anthropic, which donated the accounts, and outcomes are self-reported or scored by an Anthropic model. Six months may be too short for workflows to adjust.
+
+### Smyth (2026), "Youth Employment in Ireland: Cyclical Slowdown or Structural Change"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+Expert Group on Future Skills Needs, Ireland, Skills Insights Note 2026-4, 9 December 2026. [Paper](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/). Official statistics by age and sector; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Why young people in Ireland have found work harder to get since 2024, and whether AI is to blame.
+Why it matters: Fewer first jobs for the young is the clearest sign of AI so far, but a slowing economy leaves the same sign.
+How it fits the evidence: Graduates are doing fine; teenagers and young people in tech and finance are not. The note cannot separate AI from the slowdown.
+
+**What it finds.** Ireland's youth slowdown looks mostly cyclical, with a residual in knowledge-intensive sectors. Smyth (2026) reads Irish and Eurostat labour data. The employment rate of 15 to 24 year olds has fallen by 2 to 5 percentage points since 2024, mostly among 15 to 19 year olds, and the euro area shows a similar slowdown. Over 80% of graduates were in or about to start work nine months after graduating, in line with past cohorts. Citing the Department of Finance, ICT employment of 15 to 29 year olds fell by a fifth from 2023 to 2025, while it rose 12% for those aged 30 to 59.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) and the open question in [Main patterns](#main-patterns): how much of the fall in entry is AI rather than a slowdown. Without an exposure comparison it cannot test Hosseini and Lichtinger (2025) or Tucker (2026); its stable graduate outcomes contrast with Dodini, Smith and Xu (2026) for Texas.
+
+**Caveat.** There is no comparison across occupations by AI exposure, so neither AI nor the cycle is tested. Young workers in ICT and finance are few, about 5% of employed 15 to 24 year olds.
+
 ### Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress"
 <!-- kind: paper -->
 <!-- topics: growth -->
@@ -305,37 +339,3 @@ How it fits the evidence: There are no mass layoffs yet. The model says that if 
 **Where it fits.** For section [“Why these patterns: theory”](#why-these-patterns-theory): the pace of adoption, not only its extent, sets the cost of displacement. It extends Beraja and Zorzi (2025) with a congested retraining queue and labour-force exit, anchored on Hyman et al. (2025). Since adjustment so far runs through entry, not layoffs (Tucker 2026), the queue is prospective.
 
 **Caveat.** Retraining capacity is varied, not estimated. The break-even gain runs from 3.8% to 9.9% as the automated share goes from 25% to 45%.
-
-### Carollo et al. (2026), "Artificial Intelligence and the U.S. Economy: Current Evidence"
-<!-- kind: paper -->
-<!-- topics: growth, productivity, labour -->
-
-Federal Reserve Board, Finance and Economics Discussion Series 2026-074, 12 November 2026. [Paper](https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm). Staff review of investment, adoption, price, labour and productivity data; descriptive synthesis, reported as context.
-
-**In brief.**
-What it explores: Where AI already shows up in the US economy: data centres, AI company revenues, prices, jobs and productivity.
-Why it matters: It is Fed staff's own reading. AI spending is lifting investment and some prices, but not yet jobs or productivity overall.
-How it fits the evidence: It agrees that effects so far fall on young workers in a few occupations, and that aggregate gains are still small.
-
-**What it finds.** AI's clearest imprint on the US economy so far is investment, not productivity. In a middle scenario, Carollo et al. (2026) project data centre investment rising from about &#36;100 billion in 2024 to over &#36;880 billion by end-2027, above 2% of GDP, about half of it imported. OpenAI, Anthropic and Google DeepMind earned at least &#36;107 billion a year by 2026Q3, about 19% of 2024 software gross output. Over 40% of workers use AI at work, 10% daily. Information equipment prices rose almost 8% in the year to March 2026. Labour effects look small and fall on young workers; the post-2023 productivity pickup mostly predates generative AI.
-
-**Where it fits.** For the companion review's section on what the data show so far: the macro imprint is spending on AI, not gains from using it. Long-run estimates run from 0.7% cumulative TFP over a decade (Acemoglu 2025) to 0.3 to 0.9 points a year. On labour it reads Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026) as section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) does.
-
-**Caveat.** A synthesis, not new estimates. Revenue figures rest on unaudited company statements, and most of the analysis was completed in June 2026.
-
-### Chin et al. (2026), "The Rebundling of Freelance Work in the AI Age"
-<!-- kind: paper -->
-<!-- topics: labour, tasks -->
-
-OpenAI and Upwork research report, arXiv preprint (econ.GN), 10 November 2026. [Paper](https://arxiv.org/abs/2611.14708). Compares ChatGPT conversations with Upwork job postings, 2023 to 2026; descriptive, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: Which freelance jobs lose ground when people can ask ChatGPT instead, and how clients now combine tasks into projects.
-Why it matters: AI removes some paid work, like writing, but AI projects are larger, more mixed and buy more hours.
-How it fits the evidence: It agrees that freelance writing lost demand, and adds early signs that AI work creates new combinations of tasks.
-
-**What it finds.** Freelance work people often do in ChatGPT lost share on Upwork, while AI projects grew larger and more novel. Chin et al. (2026) map over 36,000 ChatGPT conversations to 63 Upwork subcategories. Content writing is 14.5% of conversations but 1.3% of posts, and its postings fell over twice as fast as the total, H1 2023 to H1 2025. In 43 subcategories, higher ChatGPT use meant lost share, or lower use gains. Against non-AI posts in the same subcategory and month, AI-related posts offer 52% higher fixed budgets and 41% more hours in 90 days, but hourly rates only 1.5% higher. Rare task pairs are 8.4% of their pairs, against 2.4%.
-
-**Where it fits.** Section [“Online labour markets”](#online-labour-markets): the loss of share in writing matches Hui et al. (2024). Larger task bundles at unchanged hourly rates support section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks), as in the task-chaining model of Demirer et al. (2026), and favour scale over substitution in [Main patterns](#main-patterns), through more hours per contract rather than higher pay.
-
-**Caveat.** The datasets are not matched, and postings are not hires or earnings, so nothing here is causal. The authors work at OpenAI and Upwork, whose products are studied.
