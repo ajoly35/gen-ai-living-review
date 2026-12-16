@@ -1,0 +1,67 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- Two economists show that as long as nobody knows whether workers or owners will gain most from AI, share prices have to outrun profits.
+- In American tech industries, owners have captured a growing slice of income since 2021, the reverse of the dot-com years.
+- In a trial at a large tech firm, an AI that asked probing questions before meetings left staff clearer and better prepared, yet the meetings went no better.
+
+New research, in plain words
+
+While nobody knows who will gain from AI, share prices carry a bubble
+
+What it explores. Tomohiro Hirano and Keiichi Kishi tackle a question on many investors' minds: are rising AI share prices a boom or a bubble? In their model, AI keeps getting better, yet nobody knows whether the gains will go mostly to workers as higher pay, or to firm owners.
+
+Why it matters. People save from wages as well as profits, and much of that money buys shares. If workers take a growing slice of income, total savings rise faster than corporate profits, pushing share prices past what firms will ever pay out. Even a slim chance of that outcome creates a bubble in today's stock prices. If owners keep winning instead, the bubble shifts into land.
+
+How it fits the evidence. Across four American tech industries, workers took home about seven dollars for every four going to owners in 2021. By 2025, that ratio was about seven to five. During the dot-com years, by contrast, workers expanded their slice. Still, this is pure theory: it predicts neither the size nor the timing of a bubble.
+
+Full entry · Paper
+
+An AI that asked good questions before meetings helped people prepare, but not meet better
+
+What it explores. Microsoft researchers randomly split 156 employees at a large tech firm into two groups. About half prepared for four real meetings using an AI that asked about the meeting's goal, what success looked like, and what might go wrong. The rest used an AI checklist covering practical details.
+
+Why it matters. As AI drafts more code and documents, human work shifts toward agreeing on what to do. Staff prompted by the deeper questions felt clearer and better prepared, even if it took harder thinking.
+
+How it fits the evidence. Once the meetings ended, both groups rated them roughly the same, though many participants skipped the final survey. Like other workplace trials, AI improved a single step, and the gain vanished before changing the final outcome.
+
+Full entry · Paper
+
+How it fits together
+
+Does AI help firms produce more, or produce the same with fewer people? Today's model shows that the answer also governs whether stock prices make sense. If AI mainly replaces staff, owners take a larger slice and share prices match profits. If it makes staff more productive, wages climb and share prices race ahead. Nobody knows which way it will break, and that uncertainty alone inflates a bubble.
+
+So far, the numbers pull in opposite directions. In the United States, wages have dropped by about a twentieth in jobs AI handles best, where young people also face up to a quarter fewer entry-level openings. Yet overall employment has scarcely budged. Who pockets the gains remains the widest open question.
+
+The meetings trial echoes another takeaway from our review: how firms organise work sets the path. A tool that sharpens people's thinking ahead of a meeting complements staff instead of replacing them. Still, much like the coding assistant in yesterday's brief, it helped with one task while everything around it stayed the same.
+
+One idea, explained: why people expect more job loss than the data show
+
+Picture a hospital ward buying software that reads medical scans. The salesperson promises it can handle half a radiologist's workload, making staff nervous. One year on, scans move slightly faster, nobody has lost their job, and the ward took on one fewer trainee.
+
+Sacher and colleagues at the Anthropic Institute (2026) surveyed roughly eleven thousand American adults on what AI will change by 2030. Workers estimated AI could handle more than a quarter of their hours by that date. People expecting AI to take over most of their own tasks also predicted much higher overall unemployment: roughly one in eight workers, compared with seven or eight in a hundred predicted by everyone else. Actual data so far show no AI-driven jump in unemployment, just fewer openings for newcomers.
+
+Today's model shows why the gap matters: expectations, not only facts, set share prices.
+
+For students, the danger sits on the bottom rung: landing a first job may prove harder than keeping one. For workers, anxiety is a poor forecast. For employers, freezing junior hiring on a hunch risks a shortage of seasoned staff down the line.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars mark fewer jobs, fewer hires, or lower pay; grey means no change; blue marks gains. Workplace speed trials mostly turn up blue, comparisons between tasks AI can do and other jobs turn up orange on hiring and pay, and economy-wide employment stays grey. The meetings trial belongs with the workplace studies, though it gets no bar because it tracked preparation rather than jobs or wages. The bubble model gets no bar either: it is theory on how income splits, not a headcount.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

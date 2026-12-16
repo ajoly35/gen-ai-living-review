@@ -1,0 +1,67 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La nouvelle recherche du jour sur l'IA et le travail, en mots simples.
+
+IA et travail, en bref
+
+
+
+Aujourd'hui en trois lignes
+
+- Deux économistes montrent que tant qu'on ignore à qui profitera surtout l'IA, salariés ou propriétaires, le prix des actions dépasse forcément les profits.
+- Dans la tech américaine, les propriétaires captent une part croissante des revenus depuis 2021.
+- Dans une grande entreprise de la tech, une IA qui posait de bonnes questions avant les réunions a aidé les salariés à se préparer, sans rendre les réunions meilleures.
+
+La nouvelle recherche, en mots simples
+
+Tant qu'on ignore qui gagnera à l'IA, les actions portent une bulle
+
+Ce qu'elle explore. Tomohiro Hirano et Keiichi Kishi cherchent à savoir si l'envolée des actions liées à l'IA est un vrai boom ou une bulle. Dans leur modèle, l'IA progresse, mais nul ne sait encore si les gains iront surtout aux salariés ou aux propriétaires des entreprises.
+
+Pourquoi c'est important. Une bonne part de l'épargne, issue des salaires comme des profits, va s'investir en Bourse. Si la part des salariés augmente, cette épargne grossit plus vite que les profits, et les cours grimpent au-delà de ce que les entreprises verseront jamais. Dès que ce scénario a la moindre chance d'advenir, une bulle se forme dans le prix des actions. Si les propriétaires l'emportent, la bulle bascule vers le foncier.
+
+Ce que cela change aux preuves. Dans quatre secteurs technologiques américains, les salariés touchaient environ sept dollars pour quatre versés aux propriétaires en 2021 ; en 2025, le rapport est passé à environ sept pour cinq. Le travail reste théorique et ne mesure pas l'ampleur de la bulle.
+
+Entrée complète · Article
+
+Une IA qui pose de bonnes questions avant les réunions aide à se préparer, pas à mieux se réunir
+
+Ce qu'elle explore. Des chercheurs de Microsoft ont réparti au hasard 156 salariés d'une grande entreprise de la tech. Environ la moitié a préparé quatre vraies réunions avec une IA qui les interrogeait sur leur but, sur ce à quoi ressemblerait un succès et sur ce qui pouvait mal tourner. Les autres ont rempli une simple liste de détails pratiques.
+
+Pourquoi c'est important. À mesure que l'IA rédige davantage de textes et de code, le travail humain sert surtout à se mettre d'accord sur ce qu'il faut faire. Guidés par ces questions, les salariés avaient les idées plus claires et se sentaient mieux préparés, même si cela leur demandait un effort.
+
+Ce que cela change aux preuves. Une fois les réunions terminées, les deux groupes les ont jugées à peu près de la même façon, et beaucoup de participants n'ont pas répondu au dernier questionnaire. Comme souvent, l'IA aide sur une étape, mais le gain se perd avant le résultat final.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA aide-t-elle les entreprises à faire plus, ou à faire autant avec moins de monde ? D'après le modèle du jour, la réponse dit aussi si les cours de Bourse restent sains. Si l'IA remplace surtout les salariés, le prix des actions suit les profits. Si elle rend les salariés plus précieux, les salaires grimpent et les cours s'emballent. Ce simple doute suffit à créer une bulle.
+
+Pour l'instant, les faits tirent dans les deux sens. Aux États-Unis, les salaires ont reculé d'environ un vingtième dans les métiers que l'IA accomplit le plus facilement, et les jeunes y décrochent jusqu'à un quart de premiers emplois en moins. Pourtant, l'emploi total a à peine bougé. Savoir qui capte les gains reste la question la plus ouverte.
+
+L'expérience sur les réunions rappelle l'autre leçon de la revue : tout dépend de l'organisation du travail. Un outil qui aide à réfléchir avant une réunion rend les salariés plus précieux sans prendre leur place. Mais, comme l'assistant de programmation présenté hier, il améliore une étape sans rien changer au reste du travail.
+
+Une idée expliquée : pourquoi on s'attend à plus de pertes d'emplois que ne le montrent les chiffres
+
+Imaginez un service hospitalier qui installe un système capable de lire les radios. Le vendeur promet qu'il fera la moitié du travail du radiologue, et l'équipe s'inquiète. Un an plus tard, la lecture des radios va un peu plus vite, personne n'a quitté le service, mais on a recruté un interne de moins.
+
+Sacher et ses collègues de l'Anthropic Institute (2026) ont demandé à environ onze mille adultes américains ce que fera l'IA d'ici 2030. Les salariés estimaient qu'elle pourrait prendre en charge plus d'un quart de leurs heures de travail. Ceux qui s'attendaient à la voir faire l'essentiel de leur propre métier prévoyaient aussi un chômage bien plus élevé : environ un actif sur huit, contre sept ou huit sur cent chez les autres. Pour l'heure, les chiffres ne montrent aucune hausse du chômage liée à l'IA, seulement moins de postes pour les débutants.
+
+Or la Bourse bouge selon les attentes, pas seulement selon les faits.
+
+Pour un étudiant, le risque se joue au premier échelon : entrer peut s'avérer plus dur que rester. Pour un salarié, une crainte n'est pas une prévision. Pour un employeur, freiner l'embauche de juniors sur un simple espoir risque de le priver plus tard de personnel expérimenté.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : baisse de l'emploi, des embauches ou des salaires ; gris : aucun effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail relèvent surtout des gains, les comparaisons entre métiers plus ou moins réalisables par l'IA montrent moins d'embauches et des salaires plus bas, et l'emploi total ne bouge pas encore. L'expérience sur les réunions mesure le sentiment d'être prêt, pas l'emploi ni les salaires : elle n'a donc pas de barre. Le modèle de la bulle non plus, car il reste théorique.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.

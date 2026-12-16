@@ -1,0 +1,37 @@
+# New study: AI Booms or AI Bubbles: Uncertainty about Who Gains from AI
+
+*One new study on AI and work, checked against its full text.*
+
+## Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI"
+
+arXiv preprint (econ.TH), 15 December 2026. [Paper](https://arxiv.org/abs/2612.24388). General-equilibrium model of innovation and asset prices, with US growth accounting for the technology industries; theory, not a causal design.
+
+**What it finds.** Uncertainty over who wins from AI forces a bubble into share prices. In the model by Hirano and Kishi (2026), technology capital grows faster than effective labour during an AI boom, pushing up either labour's or capital's share of income. Because savings grow alongside total income, a rising labour share pushes stock prices ahead of dividends. Even a small chance of that outcome creates a bubble in today's stock prices. Conversely, if AI replaces workers and capital keeps winning, the bubble shifts into land instead. Across four US technology industries, the ratio of labour income to capital income dropped from 1.74 in 2021 to 1.38 in 2025, reversing the rise seen during the dot-com era.
+
+**Why it matters.** In our companion review on what GDP misses and who captures the gains, this paper turns an open macro question from Restrepo (2025) and Imas and Moll (2026), whether labour or capital wins, into an asset-pricing result. Its growth accounting from 2021 to 2024 shows capital input rising by 8.4% a year against 2.0% for labour input. This points to capital replacing labour in tech industries and gives a financial angle to the scenarios in Korinek et al. (2026).
+
+*Caveat.* This is pure theory: the authors assume the economic regimes and their probabilities rather than estimating them. Their data cover only four US technology industries, and they note that the wider economy may not share the same elasticity.
+
+## Tankelevitch et al. (2026), "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality"
+
+Microsoft Research, arXiv preprint, 11 December 2026. [Paper](https://arxiv.org/abs/2612.18618). Randomised field experiment: 156 employees of a global technology company, 624 real meetings, AI-guided reflection versus an AI logistics checklist; outcomes self-reported.
+
+**What it finds.** AI-guided reflection made workers clearer about their upcoming meetings, without measurably improving the meetings themselves. Tankelevitch et al. (2026) randomised 156 employees into two groups: 74 prepared four meetings with an AI that asked about goals, success criteria and likely problems, while 82 completed an AI logistics checklist. Compared with the checklist group, workers using the reflection tool reported higher goal clarity (0.39 points on a six-point scale), better understanding of success criteria (0.30) and greater preparedness (0.39), though it required more mental effort. After the meetings, the two groups rated the tool's influence on meeting effectiveness similarly (a difference of 0.30, 95% CI −0.21 to 0.81). Preparatory actions were mixed, and attrition reached 34 to 43%.
+
+**Why it matters.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): it tests AI built for coordination, the work that expands as production gets automated. Like Dillon et al. (2025) and Lyttelton, Massenkoff and Wilmers (2026), it finds gains only at the task level. Still, it offers a small example of the augmenting tools that Acemoglu, Autor and Johnson (2026) call for.
+
+*Caveat.* Every outcome is self-reported, and the authors designed the tool they test. High attrition after the meetings also leaves the follow-up tests with little statistical power.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
