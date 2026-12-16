@@ -12,13 +12,13 @@
   },
   {
    "key": "uk",
-   "period": "2026 AUG",
-   "period_en": "July to September 2026",
-   "period_fr": "juillet à septembre 2026",
-   "all": 4.6,
-   "all_prev": 5.0,
-   "youth": 15.1,
-   "youth_prev": 15.3
+   "period": "2026 SEP",
+   "period_en": "August to October 2026",
+   "period_fr": "août à octobre 2026",
+   "all": 4.7,
+   "all_prev": 5.1,
+   "youth": 14.9,
+   "youth_prev": 15.9
   },
   {
    "key": "us",
@@ -51,5 +51,5 @@
   "quarter_en": "Q3 2025",
   "quarter_fr": "3e trimestre 2025"
  },
- "updated": "2026-12-05"
+ "updated": "2026-12-16"
 }
