@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI" {#hirano-and-kishi-2026-ai-booms-or-ai-bubbles-uncertainty-about-who-gains-from-ai}
+<!-- kind: paper -->
+
+Prépublication arXiv (econ.TH), 15 décembre 2026. [Article](https://arxiv.org/abs/2612.24388). Modèle d'équilibre général de l'innovation et des prix d'actifs, avec une comptabilité de la croissance pour les industries technologiques américaines ; théorie, pas un dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : si la flambée des actions liées à l'IA reflète des profits futurs ou une bulle, alors que personne ne sait qui, des salariés ou des propriétaires, gagnera.
+Pourquoi c'est important : des sommes immenses sont investies en pariant que les profits de l'IA iront aux entreprises. Si les gains vont aux salariés, les prix dépassent les profits.
+Ce que cela change aux preuves : depuis 2021, le revenu glisse des salariés vers le capital dans la tech américaine, mais la moindre chance d'inversion met une bulle dans les prix.
+
+**Ce que l'étude trouve.** Tant qu'on ignore qui gagnera à l'IA, le cours des actions contient forcément une bulle. Chez Hirano et Kishi (2026), le capital technologique croît plus vite que le travail efficace pendant une vague d'IA ; ensuite, la part du travail ou celle du capital continue de monter. L'épargne croît avec tous les revenus : si la part du travail monte, les cours croissent plus vite que les dividendes, et la moindre probabilité de ce scénario met une bulle dans le prix d'aujourd'hui. Si l'IA remplace le travail et que le capital continue de gagner, c'est le foncier qui porte la bulle. Dans quatre industries technologiques américaines, le rapport entre revenus du travail et du capital passe de 1,74 en 2021 à 1,38 en 2025, alors qu'il montait pendant la bulle internet.
+
+**Où cela se place.** Revue compagnon, ce que le PIB ne voit pas et qui capte les gains : l'article transforme la question ouverte de Restrepo (2025) et d'Imas et Moll (2026), travail ou capital, en un résultat de prix d'actifs. Sa comptabilité pour 2021 à 2024 (capital en hausse de 8,4% par an, travail de 2,0%) indique une substitution dans la tech, contrepartie financière des scénarios de Korinek et al. (2026).
+
+**Limite.** Théorie pure : régimes et probabilités sont supposés, non estimés. Les données couvrent quatre industries technologiques américaines, et les auteurs notent que l'économie entière n'a pas forcément la même élasticité.
+
+### Tankelevitch et al. (2026), "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality" {#tankelevitch-et-al-2026-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intentionality}
+<!-- kind: paper -->
+
+Microsoft Research, prépublication arXiv, 11 décembre 2026. [Article](https://arxiv.org/abs/2612.18618). Expérience de terrain randomisée : 156 salariés d'une grande entreprise technologique, 624 réunions réelles, réflexion guidée par une IA contre une liste de vérification logistique par IA ; résultats déclarés.
+
+**En bref.**
+Ce qu'elle explore : si un assistant d'IA qui pose les bonnes questions avant une réunion aide les salariés à savoir à quoi elle sert.
+Pourquoi c'est important : quand l'IA produit documents et code, le travail humain se concentre sur la coordination et le jugement, que peu d'outils d'IA cherchent à aider.
+Ce que cela change aux preuves : comme dans d'autres essais, l'IA aide sur la tâche elle-même, mais le gain ne se retrouve pas dans de meilleures réunions ensuite.
+
+**Ce que l'étude trouve.** La réflexion guidée par l'IA rend les salariés plus clairs sur leurs réunions, sans que les réunions s'améliorent de façon mesurable. Tankelevitch et al. (2026) tirent au sort 156 salariés : 74 préparent quatre réunions à venir avec une IA qui les interroge sur les objectifs, les critères de réussite et les obstacles probables ; 82 remplissent une liste de vérification logistique. Les traités déclarent une meilleure clarté des objectifs (0,39 point sur une échelle à six points), une meilleure compréhension des critères de réussite (0,30) et une meilleure préparation (0,39), au prix d'un effort mental accru. Après les réunions, l'influence perçue sur leur efficacité ne diffère pas (0,30, IC à 95% : −0,21 à 0,81), les actions préparatoires sont mitigées, et l'attrition atteint 34 à 43%.
+
+**Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : l'article teste une IA tournée vers la coordination, le travail qui grandit quand la production s'automatise, et ne trouve de gains qu'au niveau de la tâche, comme Dillon et al. (2025) et Lyttelton, Massenkoff et Wilmers (2026). C'est un petit exemple des outils d'augmentation que réclament Acemoglu, Autor et Johnson (2026).
+
+**Limite.** Tous les résultats sont déclarés, et les auteurs ont conçu l'outil qu'ils évaluent. L'attrition après les réunions laisse peu de puissance aux tests en aval.
+
 ### Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences" {#lyttelton-massenkoff-and-wilmers-2026-coding-agents-in-the-social-sciences}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : l'étude explique pourquoi les gains agrégés
 **Où cela se place.** Revue compagnon, automatisation des idées et croissance de long terme : chez Aghion, Jones et Jones (2019), Trammell et Korinek et Jones et Tonetti (2026), l'automatisation accélère la croissance graduellement, freinée par des goulots d'étranglement ; ici, l'accélération est une transition de phase. L'étude concilie les faibles gains mesurés (Acemoglu 2025) et les scénarios explosifs de Davidson et al.
 
 **Limite.** Théorie pure : le seuil, la force de l'auto-amélioration de l'IA et les dates sont supposés ; l'auteur qualifie les simulations d'illustratives, non de prévisions. Les goulots de calcul et de capital, qui pourraient retarder la transition, sont exclus.
-
-### Major (2026), "Monitoring Early Effects of AI on the Labour Market" {#major-2026-monitoring-early-effects-of-ai-on-the-labour-market}
-<!-- kind: paper -->
-
-Reserve Bank of Australia, Insight 2026-09, 9 novembre 2026. [Article](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html). Données d'emploi par exposition des métiers à l'IA et par âge autour de novembre 2022 ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
-
-**En bref.**
-Ce qu'elle explore : si l'IA a commencé à changer le travail en Australie, en regardant les métiers les plus ouverts à l'IA et les jeunes.
-Pourquoi c'est important : c'est le nouvel outil de la banque centrale pour voir tôt si l'IA change le niveau de chômage compatible avec une inflation stable.
-Ce que cela change aux preuves : même tableau qu'aux États-Unis, en Suède et au Royaume-Uni : pas de vague de pertes d'emploi, mais des jeunes en moins bonne posture.
-
-**Ce que l'étude trouve.** L'IA n'a pas encore bouleversé le marché du travail australien, mais les jeunes des métiers les plus exposés s'en sortent moins bien. Major (2026) classe les métiers en cinquièmes selon les scores d'exposition à l'automatisation de Jobs and Skills Australia et suit l'enquête emploi et les offres d'emploi de novembre 2022 à février 2026. Les nouvelles offres ont un peu plus ralenti dans le cinquième le plus exposé, surtout pour les employés de bureau, les programmeurs, les analystes informatiques, les centres d'appel et les réceptionnistes. Les taux de retour à l'emploi et de perte d'emploi ne diffèrent pas. L'emploi et les heures ont un peu moins progressé dans les métiers exposés, et là seulement les 15 à 24 ans ont fait moins bien que les 25 à 64 ans.
-
-**Où cela se place.** Pour la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'Australie rejoint les États-Unis, la Suède, le Royaume-Uni et la France, avec des jeunes en moins bonne posture dans les métiers exposés sans hausse des licenciements, comme chez Tucker (2026) et Lodefalk et al. (2026). Contrairement à Ahn et Carollo (2026) pour les États-Unis, elle ne trouve pas d'écart de retour à l'emploi.
-
-**Limite.** L'exposition mesure un potentiel, pas un usage, et la note prévient que le ralentissement conjoncturel depuis 2022 et le télétravail touchent les mêmes groupes. Elle montre des graphiques, sans estimations ni intervalles d'incertitude.
-
-### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity" {#levy-yeyati-2026-too-fast-to-adjust-ai-adoption-speed-and-finite-adjustment-capacity}
-<!-- kind: paper -->
-
-Universidad Torcuato Di Tella et Banque interaméricaine de développement, prépublication arXiv, 27 novembre 2026. [Article](https://arxiv.org/abs/2611.38254). Modèle calibré de suppressions d'emplois, d'une file d'attente de reconversion à capacité limitée et de sorties de la population active ; théorie, pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si la vitesse à laquelle l'IA se diffuse compte pour les travailleurs, même quand la part du travail qu'elle finit par prendre reste la même.
-Pourquoi c'est important : les places de formation sont limitées. Une vague rapide de pertes d'emploi crée des files d'attente, et davantage de personnes renoncent à travailler pour de bon.
-Ce que cela change aux preuves : il n'y a pas encore de licenciements massifs. Le modèle dit que, s'ils viennent, leur rythme pèsera autant que leur ampleur.
-
-**Ce que l'étude trouve.** La vitesse seule peut tripler la part des travailleurs déplacés qui quittent la population active. Levy Yeyati (2026) fixe à 35% la part des tâches finalement automatisées et compare une adoption qui met 14.6 ou 4.4 ans pour passer de 10 à 90% de ce point d'arrivée. Avec une capacité de reconversion de 2.625% de la population active par an, la sortie passe de 8.0% à 26.0% des travailleurs déplacés. L'adoption rapide doit relever la productivité de 7.2% à pleine adoption pour être neutre en bien-être, de 12.0% en production marchande. La calibration repose sur le Displaced Worker Supplement américain de janvier 2024 et sur les données de formation WIOA.
-
-**Où cela se place.** Pour la section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le rythme de l'adoption, et pas seulement son étendue, fixe le coût des suppressions d'emplois. L'étude prolonge Beraja et Zorzi (2025) avec une file de reconversion congestionnée et des sorties d'activité, ancrées sur Hyman et al. (2025). L'ajustement passant jusqu'ici par l'entrée et non par les licenciements (Tucker 2026), la file reste prospective.
-
-**Limite.** La capacité de reconversion varie selon des scénarios, elle n'est pas estimée. Le gain d'équilibre va de 3.8% à 9.9% quand la part automatisée passe de 25% à 45%.

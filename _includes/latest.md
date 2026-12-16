@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI"
+<!-- kind: paper -->
+<!-- topics: growth -->
+
+arXiv preprint (econ.TH), 15 December 2026. [Paper](https://arxiv.org/abs/2612.24388). General-equilibrium model of innovation and asset prices, with US growth accounting for the technology industries; theory, not a causal design.
+
+**In brief.**
+What it explores: Whether soaring AI share prices reflect future profits or a bubble, when nobody knows if workers or owners will gain from AI.
+Why it matters: Vast sums are invested on the bet that AI profits flow to firms. If gains go to workers, prices run ahead of profits.
+How it fits the evidence: US tech industries show income moving from workers to owners since 2021, but even a small chance of reversal puts a bubble in prices.
+
+**What it finds.** While it is uncertain who gains from AI, share prices must contain a bubble. In Hirano and Kishi (2026), technology capital outgrows effective labour during an AI surge; then either labour's or capital's share keeps rising. Savings grow with all income, so if the labour share rises, stock prices outgrow dividends; any chance of this puts a bubble in today's price. If AI replaces labour and capital keeps gaining, land carries the bubble instead. In four US technology industries, labour income relative to capital income fell from 1.74 in 2021 to 1.38 in 2025, whereas it rose in the dot-com era.
+
+**Where it fits.** Companion review, what GDP misses and who captures the gains: it turns the open question of Restrepo (2025) and Imas and Moll (2026), labour or capital, into an asset-pricing result. Its accounting for 2021 to 2024 (capital input up 8.4% a year, labour input 2.0%) points to substitution in tech industries, a financial counterpart to the scenarios of Korinek et al. (2026).
+
+**Caveat.** Pure theory: regimes and probabilities are assumed, not estimated. The evidence covers four US technology industries, and the authors note that the whole economy need not share their elasticity.
+
+### Tankelevitch et al. (2026), "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality"
+<!-- kind: paper -->
+<!-- topics: tasks -->
+
+Microsoft Research, arXiv preprint, 11 December 2026. [Paper](https://arxiv.org/abs/2612.18618). Randomised field experiment: 156 employees of a global technology company, 624 real meetings, AI-guided reflection versus an AI logistics checklist; outcomes self-reported.
+
+**In brief.**
+What it explores: Whether an AI assistant that asks good questions before a meeting helps workers know what the meeting is for.
+Why it matters: As AI takes over producing documents and code, more of the human job is coordination and judgment, which few AI tools try to support.
+How it fits the evidence: As in other trials, AI helped with the task itself, but the gain did not carry through to better meetings afterwards.
+
+**What it finds.** AI-guided reflection made workers clearer about their meetings, but the meetings did not measurably improve. Tankelevitch et al. (2026) randomised 156 employees: 74 prepared four upcoming meetings with an AI that asked about goals, success criteria and likely problems; 82 completed an AI checklist of logistics. Treated workers reported higher goal clarity (0.39 points on a six-point scale), understanding of success criteria (0.30) and preparedness (0.39), at the cost of more mental effort. After the meetings, the rated influence on effectiveness did not differ (0.30, 95% CI −0.21 to 0.81), preparatory actions were mixed, and attrition reached 34 to 43%.
+
+**Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): it tests AI aimed at coordination, the work that grows as production is automated, and finds gains at the task level only, as in Dillon et al. (2025) and Lyttelton, Massenkoff and Wilmers (2026). It is a small example of the augmenting tools Acemoglu, Autor and Johnson (2026) call for.
+
+**Caveat.** All outcomes are self-reported, and the authors designed the tool they evaluate. Attrition after the meetings leaves the downstream tests with little power.
+
 ### Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences"
 <!-- kind: paper -->
 <!-- topics: tasks, productivity -->
@@ -305,37 +339,3 @@ How it fits the evidence: It explains why aggregate gains are still small, but i
 **Where it fits.** Companion review, automating ideas and long-run growth: where Aghion, Jones and Jones (2019), Trammell and Korinek and Jones and Tonetti (2026) have automation speed growth up gradually, with bottlenecks, acceleration here is a phase transition. It reconciles small measured gains (Acemoglu 2025) with the explosive scenarios of Davidson et al.
 
 **Caveat.** Pure theory: the threshold, the strength of AI self-improvement and the dates are assumed; the author calls the simulations illustrative, not forecasts. Compute and capital bottlenecks, which could delay the transition, are left out.
-
-### Major (2026), "Monitoring Early Effects of AI on the Labour Market"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-Reserve Bank of Australia, Insight 2026-09, 9 November 2026. [Paper](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html). Labour data by occupational AI exposure and age around November 2022; descriptive, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: Whether AI has begun to change work in Australia, looking at the jobs most open to AI and at young workers.
-Why it matters: It is the central bank's new tool to tell early whether AI is changing how low unemployment can go without pushing up inflation.
-How it fits the evidence: The same pattern as in the US, Sweden and the UK: no wave of job losses, but softer outcomes for the young.
-
-**What it finds.** AI has not yet disrupted the Australian labour market, but young workers in the most exposed occupations are doing worse. Major (2026) sorts occupations into fifths by Jobs and Skills Australia automation exposure scores and tracks Labour Force Survey and job ad data from November 2022 to February 2026. New job ads slowed a little more in the most exposed fifth, led by clerks, programmers, ICT analysts, call centre workers and receptionists. Job-finding and job-loss rates show no gap. Employment and hours grew a little less in exposed occupations, and only there did 15 to 24 year olds fare worse than 25 to 64 year olds.
-
-**Where it fits.** For section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): Australia joins the US, Sweden, the UK and France in showing weaker youth outcomes in exposed occupations without more layoffs, as in Tucker (2026) and Lodefalk et al. (2026). Unlike Ahn and Carollo (2026) for the US, it finds no gap in job-finding rates.
-
-**Caveat.** Exposure measures potential, not use, and the note warns that the cyclical easing since 2022 and remote work hit the same groups. It shows charts, with no estimates or uncertainty bands.
-
-### Levy Yeyati (2026), "Too fast to adjust: AI adoption speed and finite adjustment capacity"
-<!-- kind: paper -->
-<!-- topics: labour, policy -->
-
-Universidad Torcuato Di Tella and Inter-American Development Bank, arXiv preprint, 27 November 2026. [Paper](https://arxiv.org/abs/2611.38254). Calibrated model of displacement, a retraining queue of limited capacity and exit from the labour force; theory, not a causal design.
-
-**In brief.**
-What it explores: Whether the speed at which AI spreads matters for workers, even when the amount of work it eventually takes over is the same.
-Why it matters: Retraining places are limited. A fast wave of job losses creates queues, and more of the workers who lose jobs give up on work for good.
-How it fits the evidence: There are no mass layoffs yet. The model says that if they come, their pace will weigh on the cost as much as their size.
-
-**What it finds.** Speed alone can triple the share of displaced workers who leave the labour force. Levy Yeyati (2026) fixes the automated share of tasks at 35% and compares adoption taking 14.6 or 4.4 years to go from 10 to 90% of that endpoint. With retraining capacity at 2.625% of the workforce a year, exit rises from 8.0% to 26.0% of displaced workers. Faster adoption must raise productivity by 7.2% at full adoption to break even in welfare, 12.0% in market output. The calibration uses the January 2024 US Displaced Worker Supplement and WIOA training records.
-
-**Where it fits.** For section [“Why these patterns: theory”](#why-these-patterns-theory): the pace of adoption, not only its extent, sets the cost of displacement. It extends Beraja and Zorzi (2025) with a congested retraining queue and labour-force exit, anchored on Hyman et al. (2025). Since adjustment so far runs through entry, not layoffs (Tucker 2026), the queue is prospective.
-
-**Caveat.** Retraining capacity is varied, not estimated. The break-even gain runs from 3.8% to 9.9% as the automated share goes from 25% to 45%.

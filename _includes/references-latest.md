@@ -34,6 +34,8 @@ Galor, Oded. 2026. *The Third Great Transition: From Human-Bound to Autonomous A
 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
+Hirano, Tomohiro, and Keiichi Kishi. 2026. *AI Booms or AI Bubbles: Uncertainty about Who Gains from AI*. arXiv:2612.24388. Royal Holloway, University of London, and Kansai University, December. [Link](https://arxiv.org/abs/2612.24388).
+
 Jones, Charles I., and Christopher Tonetti. 2026. *Past Automation and Future AI: How Weak Links Tame the Growth Explosion*. Working Paper No. 36050. NBER. [Link](https://www.nber.org/papers/w36050).
 
 Jones, Charles I., Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, and Peter McCrory. 2026. *Recursive Self-Improvement and the Pace of AI Progress*. Working Paper No. 2026-04. The Anthropic Institute, 10 December. [Link](https://www.anthropic.com/research/working-papers/2026-04).
@@ -44,13 +46,9 @@ Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory.
 
 Leung, Benson Tsz Kin. 2026. *Artificial Intelligence, Screening, and the Promotion Pipeline*. arXiv:2612.01082. Hong Kong Baptist University, November. [Link](https://arxiv.org/abs/2612.01082).
 
-Levy Yeyati, Eduardo. 2026. *Too Fast to Adjust: AI Adoption Speed and Finite Adjustment Capacity*. arXiv:2611.38254. [Link](https://arxiv.org/abs/2611.38254).
-
 Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Stronger Artificial Intelligence Breakthroughs Hasten Their Own Exhaustion*. arXiv:2610.27296. [Link](https://arxiv.org/abs/2610.27296).
 
 Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. *Coding Agents in the Social Sciences*. Working Paper No. 2026-03. The Anthropic Institute, 7 December. [Link](https://www.anthropic.com/research/working-papers/2026-03).
-
-Major, Mike. 2026. *Monitoring Early Effects of AI on the Labour Market*. Insight 2026-09. Reserve Bank of Australia, 9 November. [Link](https://www.rba.gov.au/publications/insights/australian-economy/2026/monitoring-early-effects-of-ai-on-the-labour-market.html).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
 
@@ -73,6 +71,8 @@ Smyth, Diarmaid. 2026. *Youth Employment in Ireland: Cyclical Slowdown or Struct
 Soda, Giuseppe, Alessandro Iorio, and Leonardo Rizzo. 2026. *The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers*. arXiv:2610.32461. [Link](https://arxiv.org/abs/2610.32461).
 
 Strauss, Delphine, Valentina Romei, and Sam Fleming. 2026. "What Is Behind the Surprising Resilience of the UK Economy?" *Financial Times*, 17 October.
+
+Tankelevitch, Lev, Emily Doherty, Martin Grayson, Britta Burlin, Payod Panda, Senja Filipi, and Sean Rintel. 2026. *AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality*. arXiv:2612.18618. Microsoft Research, December. [Link](https://arxiv.org/abs/2612.18618).
 
 Wilmers, Nathan, Maxim Massenkoff, and Peter McCrory. 2026. *Working with AI*. Research report. Anthropic, 23 November. [Link](https://www.anthropic.com/research/working-with-ai).
 
