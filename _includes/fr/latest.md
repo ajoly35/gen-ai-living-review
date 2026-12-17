@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents" {#legate-yang-et-al-2026-anthropic-economic-index-report-undercurrents}
+<!-- kind: paper -->
+
+Rapport de recherche d'Anthropic, 15 décembre 2026. [Rapport](https://www.anthropic.com/research/economic-index-december-2026-report). Compare 63 industries et des professions américaines selon l'usage de l'IA, avant et depuis 2025, plus une enquête en panel auprès d'utilisateurs de Claude ; résultats suggestifs, non causaux, selon les auteurs.
+
+**En bref.**
+Ce qu'elle explore : si l'IA a déjà changé la productivité, le chômage et les salaires aux États-Unis, en comparant le travail où l'IA sert beaucoup au reste.
+Pourquoi c'est important : c'est le premier signe large que l'IA pourrait accroître la production par heure, alors que l'emploi et les salaires semblent intacts.
+Ce que cela change aux preuves : cela confirme le schéma de la revue : gains sur les tâches, totaux stables, et changements discrets dans l'embauche des jeunes et leurs études.
+
+**Ce que l'étude trouve.** La productivité accélère là où l'IA sert le plus, mais le chômage et les salaires ne bougent pas. Legate-Yang et al. (2026) relient l'usage de Claude par tâche à la productivité trimestrielle de 63 industries américaines jusqu'au deuxième trimestre 2026. Depuis 2025, la croissance annuelle de la productivité du quart des industries utilisant le plus l'IA a accéléré de 6 points de plus qu'ailleurs ; 10 points d'usage en plus prédisent 2,4 points de croissance en plus (IC à 95% : 1,2 à 3,5). Au total, les auteurs retiennent 0,3 à 1 point par an dû à l'IA. Dans la CPS, les écarts de chômage et de salaire réel entre professions plus ou moins exposées sont stables depuis la pandémie.
+
+**Où cela se place.** [Principaux constats](#main-patterns), l'écart entre gains par tâche et agrégats stables : premier décrochage de productivité mesuré au niveau des industries, au-dessus des 0,4 point impliqués par les gains de temps déclarés. Les écarts de chômage stables rejoignent Humlum et Vestergaard (2025) ; les écarts de salaire stables contredisent les baisses de salaire d'Azar et al. (2026). Revue compagnon : agrégation des gains par tâche, entre Acemoglu (2025) et Korinek et al. (2026).
+
+**Limite.** La date de départ de 2025 a été choisie en partie après avoir vu les données, et les industries très utilisatrices croissaient déjà plus vite avant ChatGPT. Les auteurs vendent l'IA dont ils mesurent l'usage.
+
+### Filippucci et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI" {#filippucci-et-al-2026-ai-adoption-is-widespread-but-still-shallow-evidence-from-the-new-global-economic-survey-on-ai}
+<!-- kind: paper -->
+
+OECD Artificial Intelligence Papers n° 71, décembre 2026. [Article](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html). Enquête descriptive auprès de 1 000 à 2 000 adultes dans chacun de 62 pays, de février à juillet 2026 ; hors du standard de preuve causale de la revue ; présentée comme contexte.
+
+**En bref.**
+Ce qu'elle explore : combien de personnes, dans 62 pays, utilisent l'IA, à quelle fréquence au travail, et pour quelles tâches.
+Pourquoi c'est important : les gains dépendent de la profondeur de l'usage. La plupart des adultes des pays riches l'ont essayée, mais peu s'en servent chaque jour au travail.
+Ce que cela change aux preuves : cela aide à comprendre des totaux stables : l'IA touche beaucoup d'emplois, surtout pour des tâches annexes, donc les gains possibles restent modestes.
+
+**Ce que l'étude trouve.** L'usage de l'IA est large mais superficiel. Filippucci et al. (2026) montrent que 60 à 75% des adultes utilisent l'IA générative dans la plupart des pays de l'OCDE et 19 à 41% pour le travail, mais seulement 6% chaque jour au travail. L'usage au travail atteint 61% chez les diplômés du supérieur dans les emplois très exposés, contre 36% chez les non-diplômés dans les emplois peu exposés, mais dans chaque groupe seuls 18 à 24% disent que l'IA aide pour les tâches principales. En appliquant un gain de 30% par tâche à l'usage déclaré, les auteurs situent les gains possibles entre 0,2 et 0,6 point de croissance annuelle de la PGF.
+
+**Où cela se place.** Revue compagnon, agrégation des gains par tâche : l'article applique le cadre d'Acemoglu (2025) à l'adoption observée plutôt que projetée, sous Korinek et al. (2026) et près de Legate-Yang et al. (2026). Le faible usage pour les tâches principales rejoint les petits gains de temps de Humlum et Vestergaard (2025) et la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks).
+
+**Limite.** L'usage est déclaré, surtout dans des panels en ligne. La correspondance entre fréquence d'usage et tâches est supposée : la fourchette de productivité est une illustration, pas une mesure.
+
 ### Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI" {#hirano-and-kishi-2026-ai-booms-or-ai-bubbles-uncertainty-about-who-gains-from-ai}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : elle confirme que l'IA aide surtout les moins 
 **Où cela se place.** L'étude éclaire la section [« Expériences de terrain »](#field-experiments) et le gain de productivité $$\pi_o$$ : comme Brynjolfsson, Li et Raymond (2025) et Noy et Zhang (2023), elle trouve que l'IA aide surtout les moins performants. Elle ajoute qu'une compétence distincte, travailler avec l'IA, décide de qui gagne, en accord avec Deming (2017) sur les compétences sociales. Les gains sur les questions que l'IA ne résout pas seule n'apparaissent que par le dialogue, ce qui nuance Dell’Acqua et al. (2023).
 
 **Limite.** De courtes questions à choix multiples payées à la pièce ne sont pas un vrai travail. La phase avec IA suit toujours la phase seule, même si un contrôle ne trouve pas de biais d'ordre ; la capacité individuelle repose sur trois questions par personne.
-
-### Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work" {#chopra-2026-not-worth-the-effort-generative-ai-and-effort-opacity-in-collaborative-work}
-<!-- kind: paper -->
-
-UC Berkeley Haas, prépublication arXiv, 30 novembre 2026. [Article](https://arxiv.org/abs/2612.00544). Comparaison des contributions de code qui semblent écrites par l'IA et des autres, au sein d'un même projet et d'un même mois, plus une expérience préenregistrée sur 83 développeurs ; l'expérience porte la preuve causale.
-
-**En bref.**
-Ce qu'elle explore : si un travail fait avec l'IA reçoit moins d'attention des collègues qui doivent le vérifier, ici du code proposé à des logiciels libres.
-Pourquoi c'est important : les gains de l'IA n'atteignent l'équipe que si quelqu'un relit le travail et s'en sert. Une relecture plus mince peut les gaspiller.
-Ce que cela change aux preuves : les expériences par tâche montrent de forts gains individuels ; celle-ci montre un coût d'équipe qu'elles ignorent, chez des programmeurs seulement.
-
-**Ce que l'étude trouve.** Le code qui semble écrit par l'IA est relu moins souvent et moins attentivement. Chopra (2026) applique un classificateur entraîné à 13 614 pull requests (propositions de modification du code) soumises à 166 projets Python libres populaires depuis l'arrivée de l'IA, et relues par une autre personne que l'auteur. Au sein d'un même projet et d'un même mois, les contributions repérées comme IA ont 32.2 points de pourcentage de chances de plus d'être rejetées, pour une base de 17.3%, et reçoivent 25% de commentaires ligne à ligne en moins (0.25 de moins, contre 0.97), qualité du code contrôlée. Dans une expérience préenregistrée, 83 développeurs ont classé un code identique sous quatre descriptions : montrer l'effort du contributeur relève la priorité du code déclaré fait avec l'IA de 0.76 rang, ce qui comble l'écart.
-
-**Où cela se place.** L'étude éclaire la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : vérifier la production de l'IA devient une tâche à part entière, dont le coût retombe sur les collègues. Les expériences par tâche, comme Brynjolfsson, Li et Raymond (2025) et Dillon et al. (2025), ne le comptent pas. Avec Chow et al. (2026), elle suggère que l'IA peut appauvrir les échanges par lesquels les équipes partagent le savoir, l'étage d'aide de Garicano (2000).
-
-**Limite.** Le classificateur repère le code qui ressemble à celui de l'IA, pas un usage vérifié, et ces contributions peuvent différer de façon invisible. L'expérience mesure des classements de contributions simulées, pas un vrai temps de relecture.
-
-### Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation" {#galor-2026-the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation}
-<!-- kind: paper -->
-
-Brown University, NBER Working Paper 36083, novembre 2026, mis en ligne le 30 novembre. [Article](https://www.nber.org/papers/w36083). Théorie de la croissance avec un seuil cognitif pour la recherche autonome par l'IA, illustrée par des simulations ; théorie, pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : pourquoi l'IA n'a pas encore accéléré la croissance de la productivité, et si ce calme pourrait cesser quand les machines feront de la recherche seules.
-Pourquoi c'est important : des chiffres de croissance stables disent peu de la suite. Un tournant pourrait se préparer sans se voir.
-Ce que cela change aux preuves : l'étude explique pourquoi les gains agrégés restent faibles, mais le décollage qu'elle prévoit repose sur des grandeurs que personne n'a encore mesurées.
-
-**Ce que l'étude trouve.** Une croissance stable de la productivité peut cacher une rupture à venir. Chez Galor (2026), l'IA accroît la production selon sa capacité rapportée au stock de connaissances, qui reste constante sur le sentier équilibré : la croissance paraît stable. La capacité absolue progresse pourtant vers un seuil fixe : la recherche est une chaîne en O-ring, et les machines doivent en maîtriser la tâche la plus difficile. Au-delà, l'IA innove seule ; la croissance se stabilise plus haut ou s'accélère sans limite, selon la force avec laquelle la recherche autonome améliore l'IA. Une simulation partant de 2012 avec 1.5% de croissance franchit le seuil en 2027 par construction ; dans le cas accéléré, le revenu croît d'environ 30% par an en 2060, ou de 180% avec une croissance initiale de la capacité d'IA de 10%.
-
-**Où cela se place.** Revue compagnon, automatisation des idées et croissance de long terme : chez Aghion, Jones et Jones (2019), Trammell et Korinek et Jones et Tonetti (2026), l'automatisation accélère la croissance graduellement, freinée par des goulots d'étranglement ; ici, l'accélération est une transition de phase. L'étude concilie les faibles gains mesurés (Acemoglu 2025) et les scénarios explosifs de Davidson et al.
-
-**Limite.** Théorie pure : le seuil, la force de l'auto-amélioration de l'IA et les dates sont supposés ; l'auteur qualifie les simulations d'illustratives, non de prévisions. Les goulots de calcul et de capital, qui pourraient retarder la transition, sont exclus.

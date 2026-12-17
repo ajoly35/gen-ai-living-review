@@ -14,8 +14,6 @@ Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise
 
 Carollo, Nick, Leland D. Crane, Daniel Garcia Molina, and Joseph Nichols. 2026. *Artificial Intelligence and the U.S. Economy: Current Evidence*. Finance and Economics Discussion Series 2026-074. Board of Governors of the Federal Reserve System, 12 November. [Link](https://doi.org/10.17016/FEDS.2026.074).
 
-Chopra, Sahiba. 2026. *Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work*. arXiv:2612.00544. [Link](https://arxiv.org/abs/2612.00544).
-
 Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Vedant Das Swain. 2026. *AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues*. arXiv:2611.25269. [Link](https://arxiv.org/abs/2611.25269).
 
 Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the Age of AI*. Economic Commentary 2026-26. Federal Reserve Bank of Cleveland. [Link](https://doi.org/10.26509/frbc-ec-202626).
@@ -28,9 +26,9 @@ Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities 
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
 
-Frank, Morgan R., Daniel Rock, Matthew Beane, and Benjamin Labaschin. 2026. *Making AI Exposure Meaningful: Understanding Potential, Not Prediction*. Perspective. arXiv:2612.11288. [Link](https://arxiv.org/abs/2612.11288).
+Filippucci, Francesco, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, and Andrea Cancellieri. 2026. *AI Adoption Is Widespread but Still Shallow: Evidence from the New Global Economic Survey on AI*. OECD Artificial Intelligence Papers No. 71. OECD Publishing, Paris, December. [Link](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html).
 
-Galor, Oded. 2026. *The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation*. Working Paper No. 36083. NBER. [Link](https://www.nber.org/papers/w36083).
+Frank, Morgan R., Daniel Rock, Matthew Beane, and Benjamin Labaschin. 2026. *Making AI Exposure Meaningful: Understanding Potential, Not Prediction*. Perspective. arXiv:2612.11288. [Link](https://arxiv.org/abs/2612.11288).
 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
@@ -43,6 +41,8 @@ Jones, Charles I., Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christophe
 Korinek, Anton, and Donghyun Suh. 2024. *Scenarios for the Transition to AGI*. Working Paper No. 32255. NBER. [Link](https://www.nber.org/papers/w32255).
 
 Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory. 2026. *Economic Scenarios for Transformative AI*. Working Paper No. 2026-02. The Anthropic Institute.
+
+Legate-Yang, Russell, Eva Lyubich, Ryan Heller, Maxim Massenkoff, and Peter McCrory. 2026. *Anthropic Economic Index Report: Undercurrents*. Research report. Anthropic, 15 December. [Link](https://www.anthropic.com/research/economic-index-december-2026-report).
 
 Leung, Benson Tsz Kin. 2026. *Artificial Intelligence, Screening, and the Promotion Pipeline*. arXiv:2612.01082. Hong Kong Baptist University, November. [Link](https://arxiv.org/abs/2612.01082).
 

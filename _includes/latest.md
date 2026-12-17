@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents"
+<!-- kind: paper -->
+<!-- topics: productivity, labour -->
+
+Anthropic research report, 15 December 2026. [Report](https://www.anthropic.com/research/economic-index-december-2026-report). Compares 63 US industries and occupations by AI use, before and since 2025, plus a panel survey of Claude users; suggestive, not causal, by the authors' account.
+
+**In brief.**
+What it explores: Whether AI has yet changed productivity, unemployment and pay in the US, comparing work where AI is used a lot with other work.
+Why it matters: It is the first broad sign that AI may be raising output per hour, while jobs and pay look untouched so far.
+How it fits the evidence: It matches the review's pattern: gains on tasks, flat totals, and quieter shifts in young people's hiring and study choices.
+
+**What it finds.** Productivity has sped up where AI is used most, but unemployment and pay have not moved. Legate-Yang et al. (2026) link Claude usage by task to quarterly productivity in 63 US industries through Q2 2026. Since 2025, annual productivity growth in the quarter of industries using AI most rose 6 points more than elsewhere; 10 points more usage predicts 2.4 points faster growth (95% CI 1.2 to 3.5). Overall, they settle on 0.3 to 1 point a year from AI. In the CPS, unemployment and real pay gaps between more and less exposed occupations are flat since the pandemic.
+
+**Where it fits.** Section [“Main patterns”](#main-patterns), the gap between task gains and flat aggregates: it reports the first industry-level productivity break, above the 0.4 point implied by workers' time savings. Flat unemployment gaps agree with Humlum and Vestergaard (2025); flat pay gaps sit against the wage falls in Azar et al. (2026). Companion review: aggregating task gains, between Acemoglu (2025) and Korinek et al. (2026).
+
+**Caveat.** The 2025 start date was chosen partly after seeing the data, and AI-heavy industries grew faster before ChatGPT. The authors sell the AI whose use they measure.
+
+### Filippucci et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI"
+<!-- kind: paper -->
+<!-- topics: productivity, tasks -->
+
+OECD Artificial Intelligence Papers No. 71, December 2026. [Paper](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html). Descriptive survey of 1,000 to 2,000 adults in each of 62 countries, February to July 2026; outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: How many people in 62 countries use AI, how often at work, and for which tasks.
+Why it matters: Gains depend on how deeply AI is used. Most adults in rich countries have tried it, but few use it daily at work.
+How it fits the evidence: It helps explain flat totals: AI touches many jobs but mostly side tasks, so the gains it allows so far are modest.
+
+**What it finds.** AI use is broad but shallow. Filippucci et al. (2026) report that 60 to 75% of adults use generative AI in most OECD countries and 19 to 41% use it for work, yet only 6% use it daily for work. Work use reaches 61% among graduates in highly exposed jobs, against 36% among non-graduates in low-exposure jobs, but in every group only 18 to 24% say AI helps with core tasks. Applying a 30% task-level gain to reported usage, they put the scope for gains at 0.2 to 0.6 points of annual MFP growth.
+
+**Where it fits.** Companion review, aggregating task gains: it applies the Acemoglu (2025) framework to observed rather than projected adoption, landing below Korinek et al. (2026) and close to Legate-Yang et al. (2026). Low use for core tasks fits the small time savings in Humlum and Vestergaard (2025) and section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks).
+
+**Caveat.** Usage is self-reported, mostly in online panels. Mapping usage frequency to tasks is assumed, so the productivity range is an illustration, not a measurement.
+
 ### Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI"
 <!-- kind: paper -->
 <!-- topics: growth -->
@@ -305,37 +339,3 @@ How it fits the evidence: It agrees that AI helps weaker performers most, as in 
 **Where it fits.** It informs section [“Field experiments”](#field-experiments) and the productivity gain $$\pi_o$$: as in Brynjolfsson, Li and Raymond (2025) and Noy and Zhang (2023), AI helps weaker performers most. It adds that a distinct skill, working with the AI, decides who gains, in line with Deming (2017) on social skills. Gains on questions the AI cannot solve arise only through dialogue, which qualifies Dell’Acqua et al. (2023).
 
 **Caveat.** Short multiple-choice questions paid at a piece rate are not real work. The AI phase always followed the solo phase, though a check finds no order bias; solo ability rests on three questions per person.
-
-### Chopra (2026), "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work"
-<!-- kind: paper -->
-<!-- topics: tasks, reorganisation -->
-
-UC Berkeley Haas, arXiv preprint, 30 November 2026. [Paper](https://arxiv.org/abs/2612.00544). Comparison of AI-looking and other code submissions within project and month, plus a preregistered experiment on 83 developers; the experiment carries the causal evidence.
-
-**In brief.**
-What it explores: Whether work made with AI gets less attention from the colleagues who must check it, here code sent to open-source software projects.
-Why it matters: AI's gains reach a team only if someone reviews and builds on the work. Thinner review can waste those gains.
-How it fits the evidence: Task experiments show large gains for individuals; this shows a team-level cost they miss, among programmers only.
-
-**What it finds.** Code that looks AI-written gets less, and less careful, review. Chopra (2026) applies a trained classifier to 13,614 pull requests (proposed code changes) sent to 166 popular open-source Python projects in the AI era and reviewed by someone else. Within the same project and month, AI-predicted submissions are 32.2 percentage points more likely to be rejected, from a 17.3% baseline, and get 25% fewer line-by-line comments (0.25 fewer, from 0.97), with code-quality controls. In a preregistered experiment, 83 developers ranked identical code under four descriptions: showing the contributor's effort raised the priority of AI-disclosed code by 0.76 rank points, closing the gap.
-
-**Where it fits.** It informs section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): checking AI output becomes a task in itself, borne by colleagues and missed by task experiments such as Brynjolfsson, Li and Raymond (2025) and Dillon et al. (2025) miss. With Chow et al. (2026), it suggests AI can thin the exchanges through which teams share knowledge, the help layer of Garicano (2000).
-
-**Caveat.** The classifier flags code that looks AI-written, not verified use, and such submissions may differ in unseen ways. The experiment measures rankings of simulated submissions, not real review time.
-
-### Galor (2026), "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-Brown University, NBER Working Paper 36083, November 2026, posted 30 November. [Paper](https://www.nber.org/papers/w36083). Growth theory with a cognitive threshold for autonomous AI research, illustrated by simulations; theory, not a causal design.
-
-**In brief.**
-What it explores: Why AI has not yet sped up productivity growth, and whether that calm could end once machines can do research on their own.
-Why it matters: Steady growth figures may say little about what comes next. A turning point could be building up unseen behind them.
-How it fits the evidence: It explains why aggregate gains are still small, but its predicted take-off rests on quantities nobody has measured yet.
-
-**What it finds.** Stable productivity growth can hide a coming break. In Galor (2026), AI raises output through its capability relative to knowledge, which stays constant on the balanced path, so growth looks steady. Absolute capability keeps rising towards a fixed threshold: machines must master the hardest task in the O-ring chain of research. Past it, AI innovates alone; growth settles higher or accelerates without bound, depending on how strongly autonomous research improves AI. A simulation starting in 2012 at 1.5% growth crosses the threshold in 2027 by construction; in the accelerating case, income grows about 30% a year in 2060, or 180% with 10% initial AI capability growth.
-
-**Where it fits.** Companion review, automating ideas and long-run growth: where Aghion, Jones and Jones (2019), Trammell and Korinek and Jones and Tonetti (2026) have automation speed growth up gradually, with bottlenecks, acceleration here is a phase transition. It reconciles small measured gains (Acemoglu 2025) with the explosive scenarios of Davidson et al.
-
-**Caveat.** Pure theory: the threshold, the strength of AI self-improvement and the dates are assumed; the author calls the simulations illustrative, not forecasts. Compute and capital bottlenecks, which could delay the transition, are left out.
