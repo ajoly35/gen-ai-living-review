@@ -1,0 +1,37 @@
+# New study: Anthropic Economic Index report: Undercurrents
+
+*One new study on AI and work, checked against its full text.*
+
+## Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents"
+
+Anthropic research report, 15 December 2026. [Report](https://www.anthropic.com/research/economic-index-december-2026-report). Compares 63 US industries and occupations by AI use, before and since 2025, plus a panel survey of Claude users; suggestive, not causal, by the authors' account.
+
+**What it finds.** Productivity has picked up where AI is used most, while unemployment and pay have barely moved. Legate-Yang et al. (2026) match task-level Claude usage to quarterly productivity across 63 US industries through Q2 2026. Since 2025, annual productivity growth in the quarter of industries using AI most has outpaced the rest by 6 points, and 10 points more usage predicts 2.4 points faster growth (95% CI 1.2 to 3.5). All told, they put AI's contribution at 0.3 to 1 point a year. In the CPS, gaps in unemployment and real pay between more and less exposed occupations have stayed flat since the pandemic.
+
+**Why it matters.** Under [“Main patterns”](#main-patterns), on the gap between task gains and flat aggregates, this offers the first industry-level jump in productivity, topping the 0.4 point implied by workers' time savings. The flat unemployment gaps line up with Humlum and Vestergaard (2025), while the flat pay gaps run counter to the wage falls in Azar et al. (2026). In the companion review, it sits on aggregating task gains, between Acemoglu (2025) and Korinek et al. (2026).
+
+*Caveat.* The authors picked the 2025 start date partly after looking at the data, and AI-heavy industries were already growing faster before ChatGPT. They also sell the AI whose use they measure.
+
+## Filippucci et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI"
+
+OECD Artificial Intelligence Papers No. 71, December 2026. [Paper](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html). Descriptive survey of 1,000 to 2,000 adults in each of 62 countries, February to July 2026; outside the review's causal evidence standard; reported as context.
+
+**What it finds.** AI adoption is wide but shallow. Filippucci et al. (2026) find that 60 to 75% of adults in most OECD countries use generative AI and 19 to 41% use it at work, yet just 6% use it daily for work. Work use reaches 61% among graduates in highly exposed jobs, compared with 36% among non-graduates in low-exposure jobs. Even so, across every group, only 18 to 24% say AI helps with core tasks. Applying a 30% task-level gain to this reported usage puts potential gains at 0.2 to 0.6 points of annual MFP growth.
+
+**Why it matters.** For the companion review on aggregating task gains, this study plugs observed rather than projected adoption into the Acemoglu (2025) framework, landing below Korinek et al. (2026) and close to Legate-Yang et al. (2026). Limited use on core tasks matches the small time savings in Humlum and Vestergaard (2025) and connects to the section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks).
+
+*Caveat.* Workers report their own usage, mostly through online panels. Because the authors assume how usage frequency maps onto tasks, the productivity range is an illustration rather than a measurement.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

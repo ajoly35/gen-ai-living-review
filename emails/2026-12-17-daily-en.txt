@@ -1,0 +1,67 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- In the American industries using AI most, output per hour has grown faster since 2025, while unemployment and pay have stayed flat.
+- The researchers' cautious estimate: AI adds between a third of a point and one point a year to American productivity growth.
+- Across 62 countries, most adults have tried AI, yet only about one in sixteen uses it every day at work.
+
+New research, in plain words
+
+Where AI is used most, American workers now produce more per hour, but jobs and pay have not changed
+
+What it explores. Economists at Anthropic, the maker of the Claude assistant, ranked 63 American industries by how much of their work people do on Claude. They then tracked output per hour, unemployment and pay through mid 2026.
+
+Why it matters. This is the first wide sign that AI may be raising output per hour. Since 2025, productivity growth in the quarter of industries using AI most, like software, data processing and banking, has climbed by about six points a year more than in other industries. Even so, unemployment and pay in AI-heavy jobs have moved just like those in other jobs.
+
+How it fits the evidence. The authors state plainly that AI is not the only reason: these industries were already growing faster long before ChatGPT. So they land on a modest figure, at most one point a year. The company also sells the tool it is studying, so independent checks will matter.
+
+Full entry · Report
+
+Most adults have tried AI, but few lean on it for the core of their job
+
+What it explores. In 2026, OECD economists surveyed one to two thousand adults in each of 62 countries on whether and how they use AI at home and at work.
+
+Why it matters. Across most rich countries, six or seven adults in ten have tried AI, and between one in five and two in five use it for work. Yet only about one in sixteen uses it every day on the job. In every group, only about one in five says it helps with main tasks rather than side tasks.
+
+How it fits the evidence. Light use means modest gains so far. Combining how often people use AI with how much it speeds up a task, the authors reckon current use could add between a fifth of a point and just over half a point a year to productivity growth. That is close to the Anthropic figure, though it rests on assumptions. It is a sketch, not a measurement.
+
+Full entry · Paper
+
+How it fits together
+
+The review's first idea is that AI brings large gains on single tasks but, so far, nothing visible in the totals. The OECD survey explains why: most people use AI now and then, for side tasks. The Anthropic report finds the first hint that the totals are moving, in the industries where AI use is heaviest.
+
+Jobs make up the other half of the story. A business producing more per hour either sells more or needs fewer hours of work. The report finds no rise in unemployment and no drop in pay in AI-heavy jobs. Still, staff numbers in AI-heavy industries have edged down since 2023 while growing elsewhere, and workers' share of national income started falling again in 2025.
+
+This matches the review's finding that shifts show up first on the bottom rung. Young graduates make up about one in fifty American workers, so fewer entry-level jobs barely register in national unemployment. Students have caught on: enrolment in computing degrees has dropped by almost a fifth since 2024. Two things remain unclear: how much of the speed-up comes from AI, and whether cheaper output will find enough new buyers.
+
+One idea, explained: Does AI let a business do more, or the same with fewer people?
+
+Picture a bakery that buys a much better oven. The owner can bake the same number of loaves with one baker fewer, or keep the whole team and bake more, if the town will buy them. The oven does not make that call. The customers and the owner do.
+
+Economists call the first route substitution and the second scale. Studies of individual firms find both. In America, the third of firms spending the most on AI expanded their staff by about a tenth and their beginners by about an eighth (Kharazian and co-authors). Meanwhile, other American firms adopting AI cut junior staff by about a tenth while keeping their seniors (Hosseini and Lichtinger).
+
+Today's report zooms out to the whole economy. Output per hour climbed where AI is used most, while jobs and pay held steady. Yet if those industries keep producing more with slowly shrinking teams, the oven is starting to replace a baker.
+
+For a student choosing a career, the useful question is not "can AI do parts of this job?" It is "if AI makes this work cheaper, will people buy more of it?" For an employer, the real gains lie in deciding what the bakers do next.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Trials mostly show gains, hiring comparisons show drops, and total employment shows nothing yet. The Anthropic report would add grey: unemployment and pay have not moved, even with faster output per hour. The OECD survey counts how people use AI rather than jobs, so it gets no bar.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

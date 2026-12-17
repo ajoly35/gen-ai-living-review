@@ -1,0 +1,63 @@
+# IA et travail, en bref : 17 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Dans les secteurs américains où l'IA sert le plus, la production par heure accélère depuis 2025, sans hausse du chômage ni baisse des salaires.
+- Estimation prudente des chercheurs : l'IA ajoute entre un tiers de point et un point par an à la croissance de la productivité américaine.
+- Dans 62 pays, la majorité des adultes a essayé l'IA, mais seul environ un sur seize l'utilise chaque jour au travail.
+
+## La nouvelle recherche, en mots simples
+
+### Là où l'IA sert le plus, les Américains produisent plus par heure, sans effet visible sur l'emploi ni les salaires
+
+**Ce qu'elle explore.** Des économistes d'Anthropic, l'entreprise qui développe l'assistant Claude, ont classé 63 secteurs américains selon la part de leur travail confiée à Claude. Ils ont ensuite suivi l'évolution de la production par heure, du chômage et des salaires jusqu'à la mi-2026.
+
+**Pourquoi c'est important.** C'est le premier signe à l'échelle de l'économie que l'IA pourrait accroître la production par heure. Depuis 2025, dans le quart des secteurs qui utilisent le plus l'IA, comme le logiciel ou la banque, la croissance de la productivité dépasse celle des autres secteurs d'environ six points par an. Pourtant, dans les métiers qui recourent beaucoup à l'IA, le chômage et les salaires évoluent au même rythme qu'ailleurs.
+
+**Ce que cela change aux preuves.** Les auteurs le reconnaissent : l'IA n'explique pas tout, car ces secteurs progressaient déjà plus vite bien avant l'arrivée de ChatGPT. Ils s'en tiennent donc à une estimation modeste, d'au plus un point par an. Rappelons aussi que l'entreprise commercialise l'outil qu'elle étudie.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#legate-yang-et-al-2026-anthropic-economic-index-report-undercurrents) · [Rapport](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+### La plupart des adultes ont essayé l'IA, mais peu s'en servent pour le cœur de leur métier
+
+**Ce qu'elle explore.** En 2026, des économistes de l'OCDE ont interrogé mille à deux mille adultes dans chacun de 62 pays sur leur usage de l'IA, chez eux comme au travail.
+
+**Pourquoi c'est important.** Dans la plupart des pays riches, six ou sept adultes sur dix ont déjà essayé l'IA, et entre un sur cinq et deux sur cinq l'utilisent pour travailler. Mais seul environ un sur seize s'en sert chaque jour au travail. Quel que soit le groupe, à peine un sur cinq estime qu'elle l'aide dans ses tâches principales plutôt que sur des tâches secondaires.
+
+**Ce que cela change aux preuves.** À usage superficiel, gains modestes. En croisant la fréquence d'utilisation et le temps gagné par tâche, les auteurs calculent que l'usage actuel pourrait ajouter entre un cinquième de point et un peu plus d'un demi-point par an à la croissance de la productivité. Ce calcul repose sur plusieurs hypothèses, mais tombe près du chiffre d'Anthropic.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#filippucci-et-al-2026-ai-adoption-is-widespread-but-still-shallow-evidence-from-the-new-global-economic-survey-on-ai) · [Article](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html)
+
+## Comment les pièces s'assemblent
+
+Première idée de la revue : de gros gains sur des tâches précises, rien de visible encore dans les chiffres d'ensemble. L'enquête de l'OCDE explique pourquoi : la plupart des gens utilisent l'IA de temps en temps, pour des tâches annexes. Le rapport d'Anthropic trouve le premier indice que les chiffres d'ensemble bougent, dans les secteurs où l'IA sert le plus.
+
+Reste la question de l'emploi. Le rapport ne relève ni hausse du chômage ni baisse des salaires dans les métiers qui utilisent beaucoup l'IA. Pourtant, les effectifs de ces secteurs reculent lentement depuis 2023 alors qu'ils progressent ailleurs, et la part du revenu national versée aux salariés est repartie à la baisse en 2025.
+
+L'ajustement se voit d'abord en bas de l'échelle. Comme les jeunes diplômés ne représentent qu'environ un actif américain sur cinquante, une baisse des premiers emplois pèse à peine sur le chômage national. Les étudiants ont compris le message : les inscriptions en informatique ont reculé de près d'un cinquième depuis 2024. Deux inconnues demeurent : quelle part de l'accélération vient vraiment de l'IA, et une production moins coûteuse trouvera-t-elle assez de nouveaux acheteurs ?
+
+## Une idée expliquée : l'IA permet-elle à une entreprise de faire plus, ou de faire autant avec moins de monde ?
+
+Imaginez une boulangerie qui achète un four bien plus performant. Le patron peut cuire autant de pains avec un boulanger de moins, ou garder toute l'équipe et cuire davantage, si le quartier achète. Ce choix appartient aux clients et au patron, pas au four.
+
+Les économistes appellent la première voie la substitution et la seconde l'effet d'échelle. Les études sur les entreprises observent les deux. Aux États-Unis, le tiers des entreprises qui ont le plus dépensé en IA ont augmenté leurs effectifs d'environ un dixième et le nombre de leurs débutants d'environ un huitième (Kharazian et ses coauteurs). À l'inverse, d'autres entreprises américaines passées à l'IA ont réduit leurs équipes juniors d'environ un dixième tout en gardant leurs seniors (Hosseini et Lichtinger).
+
+Le rapport du jour élargit la vue à l'économie entière : la production par heure augmente, tandis que l'emploi et les salaires tiennent bon. Mais si ces secteurs continuent à produire davantage avec des équipes qui diminuent peu à peu, c'est que le four commence à remplacer un boulanger.
+
+Pour un étudiant qui choisit un métier, la bonne question n'est pas « l'IA peut-elle en faire une partie ? », mais « si l'IA rend ce travail moins cher, en achètera-t-on davantage ? ». Pour un employeur, le gain dépend de ce que font ensuite les boulangers.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Les essais montrent surtout des gains, les comparaisons d'embauches des baisses, et l'emploi total aucun mouvement pour l'instant. Le rapport d'Anthropic ajouterait du gris : ni le chômage ni les salaires ne bougent, malgré une production par heure qui accélère. L'enquête de l'OCDE mesure l'usage de l'IA, pas l'emploi : elle n'a donc pas de barre.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*
