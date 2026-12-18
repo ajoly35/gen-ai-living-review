@@ -20,6 +20,8 @@ Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the
 
 Cornforth, Ed, Stephen Millard, and Paul Mortimer-Lee. 2026. *AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM*. NIESR Discussion Paper No. 590. National Institute of Economic and Social Research, 4 December. [Link](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy).
 
+del Rio-Chanona, R. Maria, Pedro Aldighieri, Julian Jacobs, Mihai Codreanu, and Alex Imas. 2026. *How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions*. arXiv:2612.29231. Google DeepMind, November. [Link](https://arxiv.org/abs/2612.29231).
+
 Dodini, Samuel, Tucker Smith, and Yaling Xu. 2026. *Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply*. Working Paper 2642. Federal Reserve Bank of Dallas, November. [Link](https://doi.org/10.24149/wp2642).
 
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
@@ -59,8 +61,6 @@ OECD. 2026b. *The Employment Impact of AI: Evidence from the 2026 OECD AI Survey
 Ramani, Arjun, and Whitney Zhang. 2026. *Adversarial Hiring*. Job market paper, Department of Economics, MIT, 7 December. [Link](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view).
 
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
-
-Riedl, Christoph, and Ben Weidmann. 2026. *Quantifying Human-AI Synergy*. arXiv:2611.36154. [Link](https://arxiv.org/abs/2611.36154).
 
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).
 

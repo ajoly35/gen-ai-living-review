@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+arXiv:2612.29231, 17 December 2026; authors at Google DeepMind and universities. [Paper](https://arxiv.org/abs/2612.29231). Descriptive: PISA career expectations in 59 countries (2015 to 2025) and university applications in 20 countries (2019 to 2026), by occupational AI exposure; not causal, by the authors' account.
+
+**In brief.**
+What it explores: Whether teenagers and university applicants in dozens of countries have moved their career plans away from jobs that AI can do.
+Why it matters: If new workers avoid jobs AI is taking over, the labour market can adjust through training choices rather than layoffs.
+How it fits the evidence: It adds the student side to fewer first jobs: young people are already leaving computing, richer students and boys first.
+
+**What it finds.** Students are leaving AI-exposed careers, computing above all. In PISA surveys of 15-year-olds in 59 countries, the share expecting a computing career at 30 fell from 6.2% in 2022 to 4.7% in 2025, a 24% drop, seen in 51 countries. Across occupations, one standard deviation more AI exposure lowered the expected share by 6 to 9% over 2022 to 2025, with no such pattern before. Computing expectations fell 33% in the top socioeconomic quartile against 22% in the bottom, and 28% for boys against 14% for girls. In 12 early-reporting countries, 2026 computer science applications were about 20% below 2022.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), the supply side of entry: it extends Domnisoru and Heikkinen (2026) in Finland and Dodini, Smith and Xu (2026) in Texas to dozens of countries, and departs from the UK rise in Vossos et al. (2026). Fast supply responses could cushion the wage falls in Azar et al. (2026).
+
+**Caveat.** The 2022 break coincides with the post-pandemic tech hiring slump, and exposure does not significantly predict applications before 2026. The authors work for an AI vendor.
+
 ### Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents"
 <!-- kind: paper -->
 <!-- topics: productivity, labour -->
@@ -322,20 +339,3 @@ How it fits the evidence: It sides with the moderate forecasts: a real but modes
 **Where it fits.** For the companion review's sections on what the data show so far and on aggregating task gains: it applies Acemoglu (2025) to measured usage and lands between Acemoglu (2025) and Korinek et al. (2026). It reads the missing aggregate gain as a productivity J-curve, consistent with Carollo et al. (2026), and notes that US digital investment now exceeds its dot-com peak relative to GDP.
 
 **Caveat.** The gain is a scope, not a measurement: it assumes a 30% task gain and that saved time becomes output. The chapter is a preliminary version and may change.
-
-### Riedl and Weidmann (2026), "Quantifying Human-AI Synergy"
-<!-- kind: paper -->
-<!-- topics: tasks -->
-
-Northeastern University and UCL, arXiv preprint, 26 November 2026. [Paper](https://arxiv.org/abs/2611.36154). Reanalysis of an online experiment: 667 people answer quiz questions alone, then with a randomly assigned chatbot; a second randomised dataset is a check.
-
-**In brief.**
-What it explores: Whether people working with a chatbot just copy its answers or solve more together, and who does it best.
-Why it matters: If working well with AI is a separate skill, the best performers alone are not always the best performers with AI.
-How it fits the evidence: It agrees that AI helps weaker performers most, as in workplace experiments, but on quiz questions, not real jobs.
-
-**What it finds.** Working with a chatbot raises accuracy by more than copying would, through a skill distinct from solo skill. Riedl and Weidmann (2026) reanalyse ChatBench: 667 online participants answered three multiple-choice questions in maths, physics and moral reasoning alone, then nine with GPT-4o or Llama-3.1-8B, assigned at random. Alone they scored 55.5%; the chatbot added 16 points with Llama and 24 with GPT-4o, with gains even on questions the AI failed alone. The spread between users shrank by 59%. Solo and collaborative ability correlate at only 0.34, so rankings reshuffle. With one-way AI advice (1,621 people), gains came only where the AI was right.
-
-**Where it fits.** It informs section [“Field experiments”](#field-experiments) and the productivity gain $$\pi_o$$: as in Brynjolfsson, Li and Raymond (2025) and Noy and Zhang (2023), AI helps weaker performers most. It adds that a distinct skill, working with the AI, decides who gains, in line with Deming (2017) on social skills. Gains on questions the AI cannot solve arise only through dialogue, which qualifies Dell’Acqua et al. (2023).
-
-**Caveat.** Short multiple-choice questions paid at a piece rate are not real work. The AI phase always followed the solo phase, though a check finds no order bias; solo ability rests on three questions per person.

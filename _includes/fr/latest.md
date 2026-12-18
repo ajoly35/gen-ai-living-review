@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions" {#del-rio-chanona-et-al-2026-how-students-adapt-to-technological-change-career-expectations-and-human-capital-decisions}
+<!-- kind: paper -->
+
+arXiv:2612.29231, 17 décembre 2026 ; auteurs chez Google DeepMind et dans des universités. [Article](https://arxiv.org/abs/2612.29231). Étude descriptive : métiers envisagés dans PISA dans 59 pays (2015 à 2025) et candidatures universitaires dans 20 pays (2019 à 2026), selon l'exposition des professions à l'IA ; non causale, selon les auteurs.
+
+**En bref.**
+Ce qu'elle explore : si les adolescents et les candidats à l'université, dans des dizaines de pays, se détournent des métiers que l'IA sait faire.
+Pourquoi c'est important : si les nouveaux venus évitent les métiers que l'IA prend en charge, le marché du travail peut s'ajuster par les choix de formation plutôt que par des licenciements.
+Ce que cela change aux preuves : cela ajoute le côté des étudiants à la baisse des premiers emplois : les jeunes quittent déjà l'informatique, les plus aisés et les garçons d'abord.
+
+**Ce que l'étude trouve.** Les élèves quittent les métiers exposés à l'IA, surtout de l'informatique. Dans les enquêtes PISA auprès des jeunes de 15 ans de 59 pays, la part qui envisage un métier informatique à 30 ans passe de 6,2% en 2022 à 4,7% en 2025, soit une baisse de 24%, observée dans 51 pays. Entre professions, un écart-type d'exposition à l'IA en plus réduit la part envisagée de 6 à 9% entre 2022 et 2025, sans relation de ce type auparavant. Les projets informatiques reculent de 33% dans le quartile socio-économique le plus aisé contre 22% dans le plus modeste, et de 28% chez les garçons contre 14% chez les filles. Dans 12 pays publiant tôt, les candidatures en informatique de 2026 sont environ 20% sous leur niveau de 2022.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry), le côté de l'offre à l'entrée : l'étude étend Domnisoru et Heikkinen (2026) en Finlande et Dodini, Smith et Xu (2026) au Texas à des dizaines de pays, et s'écarte de la hausse britannique de Vossos et al. (2026). Un ajustement rapide de l'offre pourrait amortir les baisses de salaire d'Azar et al. (2026).
+
+**Limite.** La rupture de 2022 coïncide avec le recul de l'embauche dans la tech après la pandémie, et l'exposition ne prédit pas significativement les candidatures avant 2026. Les auteurs travaillent pour un vendeur d'IA.
+
 ### Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents" {#legate-yang-et-al-2026-anthropic-economic-index-report-undercurrents}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : elle se range du côté des prévisions modér
 **Où cela se place.** Pour les sections de la revue compagnon sur ce que montrent les données et sur l'agrégation des gains par tâche : le chapitre applique Acemoglu (2025) à l'usage mesuré et se situe entre Acemoglu (2025) et Korinek et al. (2026). Il lit l'absence de gain agrégé comme une courbe en J de la productivité, en accord avec Carollo et al. (2026), et note que l'investissement numérique américain dépasse désormais son pic de la bulle internet en part du PIB.
 
 **Limite.** Le gain est une marge, pas une mesure : il suppose un gain de 30% par tâche et que le temps gagné devient de la production. Le chapitre est une version préliminaire et peut changer.
-
-### Riedl and Weidmann (2026), "Quantifying Human-AI Synergy" {#riedl-and-weidmann-2026-quantifying-human-ai-synergy}
-<!-- kind: paper -->
-
-Northeastern University et UCL, prépublication arXiv, 26 novembre 2026. [Article](https://arxiv.org/abs/2611.36154). Nouvelle analyse d'une expérience en ligne : 667 personnes répondent à des questions de quiz seules, puis avec un chatbot attribué au hasard ; un second jeu de données randomisé sert de contrôle.
-
-**En bref.**
-Ce qu'elle explore : si les personnes qui travaillent avec un chatbot recopient ses réponses ou résolvent davantage ensemble, et qui s'y prend le mieux.
-Pourquoi c'est important : si bien travailler avec l'IA est une compétence à part, les meilleurs seuls ne sont pas toujours les meilleurs avec l'IA.
-Ce que cela change aux preuves : elle confirme que l'IA aide surtout les moins performants, comme au travail, mais sur des questions de quiz, pas sur de vrais emplois.
-
-**Ce que l'étude trouve.** Travailler avec un chatbot améliore la précision au-delà de ce que la simple copie permettrait, grâce à une compétence distincte de la compétence individuelle. Riedl et Weidmann (2026) réanalysent ChatBench : 667 participants en ligne ont répondu seuls à trois questions à choix multiples de mathématiques, de physique et de raisonnement moral, puis à neuf avec GPT-4o ou Llama-3.1-8B, attribué au hasard. Seuls, ils obtenaient 55.5% de bonnes réponses ; le chatbot ajoute 16 points avec Llama et 24 avec GPT-4o, avec des gains même sur les questions que l'IA rate seule. La dispersion entre participants se réduit de 59%. Capacité seul et capacité de collaboration ne sont corrélées qu'à 0.34 : les classements changent. Avec un conseil d'IA à sens unique (1 621 personnes), les gains n'apparaissent que là où l'IA a raison.
-
-**Où cela se place.** L'étude éclaire la section [« Expériences de terrain »](#field-experiments) et le gain de productivité $$\pi_o$$ : comme Brynjolfsson, Li et Raymond (2025) et Noy et Zhang (2023), elle trouve que l'IA aide surtout les moins performants. Elle ajoute qu'une compétence distincte, travailler avec l'IA, décide de qui gagne, en accord avec Deming (2017) sur les compétences sociales. Les gains sur les questions que l'IA ne résout pas seule n'apparaissent que par le dialogue, ce qui nuance Dell’Acqua et al. (2023).
-
-**Limite.** De courtes questions à choix multiples payées à la pièce ne sont pas un vrai travail. La phase avec IA suit toujours la phase seule, même si un contrôle ne trouve pas de biais d'ordre ; la capacité individuelle repose sur trois questions par personne.
