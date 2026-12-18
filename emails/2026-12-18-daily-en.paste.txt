@@ -1,0 +1,51 @@
+# AI and work, in brief: 18 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- Across 59 countries, the share of fifteen-year-olds expecting to work in computing at thirty fell by about a quarter between 2022 and 2025.
+- Applications to study computer science have dropped by about a fifth since 2022 across a dozen countries, while engineering, law, health and the trades have gained.
+- Boys and students from richer homes are shifting first, which could widen gaps if the job market follows.
+
+## New research, in plain words
+
+### Teenagers are turning away from computing careers, and the better-off are moving first
+
+**What it explores.** Every few years, the OECD asks hundreds of thousands of fifteen-year-olds what job they expect to hold at thirty. Researchers at Google DeepMind and several universities compare those answers across 59 countries from 2015 to 2025. They then check whether older students act on those plans by tracking university applications in 20 countries through 2026.
+
+**Why it matters.** Most worries about AI and jobs focus on people already at work. Yet economies usually adjust through the young: newcomers train for growing fields, while shrinking ones fade as older workers retire. This paper shows that shift is already under way. In 2022, about one teenager in sixteen expected a career in computing. By 2025, that share was closer to one in twenty. Across the board, teenagers turned away from jobs where AI can take on more tasks, while dentists, nurses and primary teachers gained ground.
+
+**How it fits the evidence.** The review already finds that firms are hiring fewer beginners in the jobs most open to AI. This paper shows the other side of that door: fewer young people are lining up outside it. Earlier studies in Finland and Texas spotted the same turn away from computer science. Still, the authors are cautious. This drop also follows the end of the pandemic hiring boom in tech, and they do not claim AI caused it on its own.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#del-rio-chanona-et-al-2026-how-students-adapt-to-technological-change-career-expectations-and-human-capital-decisions) · [Paper](https://arxiv.org/abs/2612.29231)
+
+## How it fits together
+
+Two forces sit at the heart of the review. AI can help a business produce more and hire more, or produce the same output with fewer staff. So far, the second force shows up mainly at the entry level. In the United States, Sweden, the United Kingdom and France, hiring of young workers in the jobs most open to AI has fallen by up to a quarter compared with other jobs, without a wave of layoffs. Today's study suggests young people are picking up that signal. The drop in computing applications, about a fifth, roughly matches the fall in jobs for young American software developers.
+
+That shift shapes what comes next. When fewer students train for shrinking roles, fewer graduates end up disappointed, and wages in those fields fall less than they otherwise would. The review finds pay in the jobs most open to AI is already down by about a twentieth. Still, the timing carries a risk. A computing degree takes three or four years. If tech hiring rebounds, as it did after the dot-com crash, firms could face a shortage of graduates right when they need them.
+
+The paper also raises a question of fairness. Students from better-off homes cut their plans to work in computing by about a third, compared with about a fifth among those from poorer homes. Better-off students appear to be switching toward engineering instead. If they are reading the job market right, the gap between rich and poor could widen. Nobody knows yet whether their bet will pay off, because we still do not know how many computing jobs AI will remove and how many new ones it will create.
+
+## One idea, explained: is a degree worth less in the age of AI?
+
+Picture a newsroom. For years, a journalism degree was the ticket in because it taught you to write a clean story fast. Today a machine drafts a clean story in seconds. Newsrooms still need reporters, yet they pay most for what software cannot do: knowing whom to call, spotting an untold story, and judging what is true.
+
+Two studies see this pattern in wages. Azar and co-authors find that by 2026, pay in the jobs most open to AI fell by about a twentieth compared with jobs much less open to it, even as headcount held steady. Because university graduates fill more of these roles, this drop accounts for about three tenths of the recent fall in the extra pay an American degree brings. Looking at those same jobs, Levy Yeyati and co-authors find that the extra pay from each year of schooling shrank by about a fourteenth after ChatGPT arrived, while the extra pay from early experience climbed.
+
+A degree still pays off, then, though its value rests more on which degree you pick and on what you learn by doing. Today's teenagers seem to sense that shift, moving out of fields where book skills are easiest to copy. For a student, pick a field where practice and judgement count, and build experience early. For an employer, keep hiring some beginners now, or you will run out of experienced staff later.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Trials mostly show gains, hiring comparisons show drops, and total employment shows no clear move yet. Today's paper does not count jobs, hires or pay, so it gets no bar of its own. Instead, it sits beside the orange bars on hiring: young people are shortening the queue for the very jobs where firms are taking on fewer beginners.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
