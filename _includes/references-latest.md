@@ -6,6 +6,8 @@ Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor 
 
 Bhardwaj, Manu. 2026. *Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026*. arXiv:2612.08082. Unified Open Intelligence, November. [Link](https://arxiv.org/abs/2612.08082).
 
+Bick, Alexander, Adam Blandin, David J. Deming, and Tyler Schumacher. 2026. *What Work Does Generative AI Do?* Working Paper 2026-017B. Federal Reserve Bank of St. Louis, December. [Link](https://doi.org/10.20955/wp.2026.017).
+
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
 
 Borlescu, Ana Maria, Dimitris Georgarakos, Geoff Kenny, Justus Meyer, and Trixi Pairan. 2026. *AI at Work: Perceived Productivity Gains and Expectations in the Euro Area*. Research Bulletin. European Central Bank, 9 December. [Link](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html).
@@ -27,6 +29,8 @@ Dodini, Samuel, Tucker Smith, and Yaling Xu. 2026. *Degrees for GPTs: The Effect
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
+
+Faria-e-Castro, Miguel, and Serdar Ozkan. 2026. *Monetary Policy During Technological Transformation*. Working Paper 2026-029B. Federal Reserve Bank of St. Louis, December. [Link](https://doi.org/10.20955/wp.2026.029).
 
 Filippucci, Francesco, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, and Andrea Cancellieri. 2026. *AI Adoption Is Widespread but Still Shallow: Evidence from the New Global Economic Survey on AI*. OECD Artificial Intelligence Papers No. 71. OECD Publishing, Paris, December. [Link](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html).
 
@@ -53,10 +57,6 @@ Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Str
 Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. *Coding Agents in the Social Sciences*. Working Paper No. 2026-03. The Anthropic Institute, 7 December. [Link](https://www.anthropic.com/research/working-papers/2026-03).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
-
-OECD. 2026a. *Adopting Artificial Intelligence: From Technological Promise to Economic Gains*. Chapter 2 in *OECD Economic Outlook, Volume 2026 Issue 2*, preliminary version. OECD Publishing, Paris, December. [Link](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf).
-
-OECD. 2026b. *The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers*. OECD Policy Brief, 1 December. OECD Publishing, Paris. [Link](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf).
 
 Ramani, Arjun, and Whitney Zhang. 2026. *Adversarial Hiring*. Job market paper, Department of Economics, MIT, 7 December. [Link](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view).
 

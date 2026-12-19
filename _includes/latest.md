@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Bick et al. (2026), "What Work Does Generative AI Do?"
+<!-- kind: paper -->
+<!-- topics: tasks -->
+
+Federal Reserve Bank of St. Louis Working Paper 2026-017B, 7 December 2026 (first version April 2026). [Paper](https://doi.org/10.20955/wp.2026.017). Descriptive survey of US workers, August 2025 to May 2026; outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Which tasks American workers use AI for, and whether the usual ratings of which jobs AI could do predict it.
+Why it matters: Most studies of AI and jobs rely on those ratings or on chatbot logs. This checks both against what workers say they do.
+How it fits the evidence: It confirms a gap between what AI could do and what it does: use is broad, rarely deep, and uneven among similar workers.
+
+**What it finds.** Generative AI use is broad but not deep, and exposure scores only partly predict it. In the Real-Time Population Survey, a quarterly online survey of US adults, workers say which of their occupation's ten main O\*NET tasks they do and which they use AI for, in four waves. In May 2026, 45% of workers used AI for work. Four in five occupations have adoption above 20%, one in six above 70%; no task exceeds 70%. Exposure scores explain 1% to 53% of adoption variation across occupations and 7% to 44% across tasks. Chat-log task measures correlate below 0.4 with the survey.
+
+**Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): measured use supports the gap between exposure and use in Massenkoff and McCrory (2026), with exposure overpredicting clerical use. It questions occupation proxies built from chat logs, as in Massenkoff and McCrory (2026) and Legate-Yang et al. (2026), and extends the task survey of Humlum and Vestergaard (2025) to all US occupations.
+
+**Caveat.** An opt-in online panel; self-reports may miss AI built into software, so the authors call their figures a lower bound. Only ten tasks per occupation are covered.
+
+### Faria-e-Castro and Ozkan (2026), "Monetary Policy During Technological Transformation"
+<!-- kind: paper -->
+<!-- topics: growth, policy, productivity -->
+
+Federal Reserve Bank of St. Louis Working Paper 2026-029B, 5 December 2026. [Paper](https://doi.org/10.20955/wp.2026.029). Estimated New Keynesian model of AI adoption through intangible capital, with suggestive loan-level evidence from large US banks; theory and calibration, not a causal design.
+
+**In brief.**
+What it explores: Whether a central bank can fight inflation during the AI investment boom without slowing how fast firms put AI to use.
+Why it matters: Firms spend heavily on training and reorganising before AI pays off. That spending lifts prices before it lifts output.
+How it fits the evidence: It explains why productivity figures can dip before they rise, and suggests higher interest rates barely slow adoption.
+
+**What it finds.** Tighter monetary policy curbs boom inflation while barely slowing AI adoption. Firms must first build intangible capital (training, organisation), so measured TFP dips at first. A permanent 1% rise in the technology frontier lifts intangible investment about 7%, cuts measured TFP 0.4% and raises hours 1.3%; aggressive inflation targeting trims the inflation rise by 0.14 points, with nearly the same capital built. With US data to 2026Q3, AI shocks explain 7% to 36% of core PCE inflation above 2% since 2023. Investment credit to AI-buildout suppliers grew about 6% more than to other borrowers at the same bank, though their rates rose 40 basis points more.
+
+**Where it fits.** Companion review, what the data show so far: a productivity J-curve, as in Brynjolfsson et al. (2021), explains why the scope for gains in Filippucci et al. (2026) is not yet measured. Its failed-news scenario echoes the bubble in Hirano and Kishi (2026); unlike Fornaro and Wolf (2026), automation first raises demand rather than causing a slump.
+
+**Caveat.** Near-zero substitution between the frontier and intangible capital is assumed, and drives the finding that adoption ignores rates. The bank evidence covers suppliers, not adopters, and is not causal.
+
 ### del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -305,37 +339,3 @@ How it fits the evidence: It matches the review: total jobs hold up, young entra
 **Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms the entry margin of Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), with flat totals as in Humlum and Vestergaard (2025). It moves the loss from coders to non-graduate clerical workers, unlike Raymond and Dillon (2026). Holding remote work fixed removes at most half, answering part of Emanuel et al. (2026).
 
 **Caveat.** Language models rated exposure in 2026, after the outcomes, and the survey is thin by occupation. Part of it reflects young jobs holding up in healthcare and in-person services, the comparison group.
-
-### OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers"
-<!-- kind: paper -->
-<!-- topics: labour, policy -->
-
-OECD policy brief, 1 December 2026. [Report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf). 2026 surveys of over 8,000 employers and 22,000 workers in 13 OECD countries, plus Japan; descriptive survey evidence, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: Whether employers in rich countries are cutting jobs because of AI, who loses out when they do, and how worried workers are.
-Why it matters: It asks firms directly, across 13 countries, rather than guessing from which jobs AI could do.
-How it fits the evidence: It matches the review: no wave of layoffs, and where AI does cost jobs, beginners bear it, often through hiring freezes.
-
-**What it finds.** AI has rarely driven job cuts so far, and when it has, early-career workers bore them. Among AI-adopting employers, 11% cut headcount in the past year and 9% of those say AI played a major role: about 1% of adopters. Adopters were more likely to raise headcount (39%) than cut it, and no more likely to cut than non-adopters (12%). Where AI played any role in cuts, 47% of employers say early-career staff were hit harder, 9% the opposite; 38% cut through hiring freezes, 28% through redundancies. Employers with 250 or more staff cite a major AI role three times as often as those under 50 (19% against 6%).
-
-**Where it fits.** For section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): employers' own reports confirm the entry margin in Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), with cuts falling on beginners through hiring freezes rather than layoffs. Adopters growing more often than shrinking fits the scale side of section [“Firm adoption studies”](#firm-adoption-studies).
-
-**Caveat.** Surviving employers report on themselves, and blaming AI for a cut is a judgement call. Only 1.7% of adopters report AI cuts that hit beginners harder, too few to split by country or industry.
-
-### OECD (2026), "Adopting Artificial Intelligence: From Technological Promise to Economic Gains"
-<!-- kind: paper -->
-<!-- topics: productivity, growth -->
-
-OECD Economic Outlook, Volume 2026 Issue 2, chapter 2, preliminary version, December 2026. [Report](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf). New survey of nearly 70,000 adults in 62 countries and calibrated growth accounting in the Acemoglu (2025) framework; not a causal design.
-
-**In brief.**
-What it explores: How widely people use AI at work across the world, and how much faster that could make economies grow.
-Why it matters: It is the OECD's official view. AI use is wide but shallow, and the growth it makes possible is not yet in the figures.
-How it fits the evidence: It sides with the moderate forecasts: a real but modest lift to growth, far from the explosive scenarios.
-
-**What it finds.** AI use to date already allows a modest productivity gain that the data do not yet show. In the new OECD Global Economic Survey on AI, 60 to 75% of adults in most OECD and G20 countries use generative AI, but under 10% use it daily for work. Combining usage intensity with a 30% task-level gain and Eloundou et al. (2024) exposure, the chapter finds scope for 0.2 to 0.6 percentage points a year of multifactor productivity growth since late 2022, close to the earlier OECD projection of 0.18 to 0.65 points a year over a decade. Sector and macro studies find small or no effects so far.
-
-**Where it fits.** For the companion review's sections on what the data show so far and on aggregating task gains: it applies Acemoglu (2025) to measured usage and lands between Acemoglu (2025) and Korinek et al. (2026). It reads the missing aggregate gain as a productivity J-curve, consistent with Carollo et al. (2026), and notes that US digital investment now exceeds its dot-com peak relative to GDP.
-
-**Caveat.** The gain is a scope, not a measurement: it assumes a 30% task gain and that saved time becomes output. The chapter is a preliminary version and may change.

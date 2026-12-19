@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Bick et al. (2026), "What Work Does Generative AI Do?" {#bick-et-al-2026-what-work-does-generative-ai-do}
+<!-- kind: paper -->
+
+Federal Reserve Bank of St. Louis Working Paper 2026-017B, 7 décembre 2026 (première version avril 2026). [Article](https://doi.org/10.20955/wp.2026.017). Enquête descriptive auprès de travailleurs américains, d'août 2025 à mai 2026 ; hors du standard de preuve causale de la revue ; présentée comme contexte.
+
+**En bref.**
+Ce qu'elle explore : pour quelles tâches les travailleurs américains utilisent l'IA, et si les notes habituelles des métiers que l'IA pourrait faire le prédisent.
+Pourquoi c'est important : la plupart des études sur l'IA et l'emploi reposent sur ces notes ou sur des conversations avec des chatbots. Celle-ci les confronte à ce que disent les travailleurs.
+Ce que cela change aux preuves : elle confirme un écart entre ce que l'IA pourrait faire et ce qu'elle fait : un usage large, rarement intensif, inégal entre travailleurs semblables.
+
+**Ce que l'étude trouve.** L'usage de l'IA générative est large mais peu profond, et les scores d'exposition ne le prédisent qu'en partie. Dans la Real-Time Population Survey, enquête trimestrielle en ligne auprès d'adultes américains, les travailleurs indiquent lesquelles des dix principales tâches O\*NET de leur profession ils exercent et pour lesquelles ils utilisent l'IA, sur quatre vagues. En mai 2026, 45% des travailleurs utilisent l'IA au travail. Quatre professions sur cinq ont un taux d'adoption supérieur à 20%, une sur six supérieur à 70% ; aucune tâche ne dépasse 70%. Les scores d'exposition expliquent de 1% à 53% de la variation de l'adoption entre professions et de 7% à 44% entre tâches. Les mesures par tâche issues des conversations avec les chatbots ont une corrélation inférieure à 0,4 avec l'enquête.
+
+**Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : l'usage mesuré confirme l'écart entre exposition et usage de Massenkoff et McCrory (2026), l'exposition surestimant l'usage dans les métiers administratifs. L'étude met en doute les indicateurs par profession tirés des conversations, comme chez Massenkoff et McCrory (2026) et Legate-Yang et al. (2026), et étend l'enquête par tâche de Humlum et Vestergaard (2025) à toutes les professions américaines.
+
+**Limite.** Panel en ligne sur inscription volontaire ; les déclarations peuvent omettre l'IA intégrée aux logiciels, et les auteurs y voient un minorant. Seules dix tâches par profession sont couvertes.
+
+### Faria-e-Castro and Ozkan (2026), "Monetary Policy During Technological Transformation" {#faria-e-castro-and-ozkan-2026-monetary-policy-during-technological-transformation}
+<!-- kind: paper -->
+
+Federal Reserve Bank of St. Louis Working Paper 2026-029B, 5 décembre 2026. [Article](https://doi.org/10.20955/wp.2026.029). Modèle néo-keynésien estimé de l'adoption de l'IA par le capital immatériel, avec des indices suggestifs tirés de prêts de grandes banques américaines ; théorie et calibration, pas un dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : si une banque centrale peut combattre l'inflation pendant le boom d'investissement dans l'IA sans ralentir sa mise en service par les entreprises.
+Pourquoi c'est important : les entreprises dépensent beaucoup en formation et en réorganisation avant que l'IA ne rapporte. Ces dépenses font monter les prix avant la production.
+Ce que cela change aux preuves : cela explique pourquoi la productivité mesurée peut baisser avant de monter, et suggère que des taux plus élevés freinent peu l'adoption.
+
+**Ce que l'étude trouve.** Une politique monétaire plus stricte contient l'inflation du boom tout en freinant à peine l'adoption de l'IA. Les entreprises doivent d'abord accumuler du capital immatériel (formation, organisation), si bien que la PGF mesurée baisse dans un premier temps. Une hausse permanente de 1% de la frontière technologique accroît l'investissement immatériel d'environ 7%, réduit la PGF mesurée de 0,4% et augmente les heures de 1,3% ; un ciblage strict de l'inflation réduit la hausse de l'inflation de 0,14 point, pour un stock de capital presque identique. Avec les données américaines jusqu'au troisième trimestre 2026, les chocs d'IA expliquent de 7% à 36% de l'inflation PCE sous-jacente au-delà de 2% depuis 2023. Le crédit d'investissement aux fournisseurs de l'équipement en IA a crû d'environ 6% de plus que celui des autres emprunteurs de la même banque, alors que leurs taux ont augmenté de 40 points de base de plus.
+
+**Où cela se place.** Revue compagnon, ce que montrent les données jusqu'ici : une courbe en J de la productivité, comme chez Brynjolfsson et al. (2021), explique pourquoi le potentiel de gains de Filippucci et al. (2026) n'est pas encore mesuré. Le scénario de nouvelles démenties rejoint la bulle de Hirano et Kishi (2026) ; contrairement à Fornaro et Wolf (2026), l'automatisation accroît d'abord la demande au lieu de provoquer un marasme.
+
+**Limite.** Le modèle suppose une substituabilité quasi nulle entre la frontière et le capital immatériel, ce qui commande le résultat selon lequel l'adoption ignore les taux. Les données bancaires portent sur les fournisseurs, non sur les adoptants, et ne sont pas causales.
+
 ### del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions" {#del-rio-chanona-et-al-2026-how-students-adapt-to-technological-change-career-expectations-and-human-capital-decisions}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : elle rejoint la revue : l'emploi total tient,
 **Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude confirme la marge d'entrée de Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026), avec un emploi total stable comme chez Humlum et Vestergaard (2025). Elle déplace la perte des développeurs vers les employés de bureau non diplômés, à la différence de Raymond et Dillon (2026). Tenir compte du télétravail en retire au plus la moitié, ce qui répond en partie à Emanuel et al. (2026).
 
 **Limite.** Des modèles de langage ont noté l'exposition en 2026, après les résultats observés, et l'enquête est mince par profession. Une partie vient de l'emploi des jeunes resté stable dans la santé et les services en présentiel, le groupe de comparaison.
-
-### OECD (2026), "The Employment Impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers" {#oecd-2026-the-employment-impact-of-ai-evidence-from-the-2026-oecd-ai-surveys-of-employers-and-workers}
-<!-- kind: paper -->
-
-Note de politique de l'OCDE, 1er décembre 2026. [Rapport](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf). Enquêtes 2026 auprès de plus de 8 000 employeurs et 22 000 travailleurs dans 13 pays de l'OCDE, plus le Japon ; enquête descriptive, hors du standard de preuve causale de la revue ; présentée comme contexte.
-
-**En bref.**
-Ce qu'elle explore : si les employeurs des pays riches suppriment des emplois à cause de l'IA, qui en pâtit quand ils le font, et à quel point les salariés s'inquiètent.
-Pourquoi c'est important : elle interroge directement les entreprises de 13 pays, au lieu de déduire l'effet des métiers que l'IA pourrait faire.
-Ce que cela change aux preuves : elle rejoint la revue : pas de vague de licenciements, et quand l'IA coûte des emplois, ce sont les débutants qui paient, souvent par un gel des embauches.
-
-**Ce que l'étude trouve.** L'IA a rarement causé des suppressions d'emplois jusqu'ici, et quand c'est le cas, les salariés en début de carrière en ont fait les frais. Parmi les employeurs qui utilisent l'IA, 11% ont réduit leurs effectifs sur l'année écoulée, et 9% d'entre eux disent que l'IA y a joué un rôle majeur : environ 1% des utilisateurs. Ces employeurs ont plus souvent augmenté leurs effectifs (39%) que réduit, et ne les réduisent pas plus que les non-utilisateurs (12%). Quand l'IA a joué un rôle, 47% des employeurs disent que les débutants ont été plus touchés, 9% l'inverse ; 38% ont réduit par gel des embauches, 28% par licenciements. Les employeurs de 250 salariés ou plus citent un rôle majeur de l'IA trois fois plus souvent que ceux de moins de 50 (19% contre 6%).
-
-**Où cela se place.** Pour la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : les déclarations des employeurs confirment la marge d'entrée de Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026), les réductions passant par le gel des embauches de débutants plutôt que par des licenciements. Que les utilisateurs embauchent plus souvent qu'ils ne réduisent rejoint l'effet d'échelle de la section [« Études d’adoption par les entreprises »](#firm-adoption-studies).
-
-**Limite.** Les employeurs survivants parlent d'eux-mêmes, et imputer une réduction à l'IA relève du jugement. Seuls 1.7% des utilisateurs déclarent des réductions liées à l'IA touchant davantage les débutants, trop peu pour ventiler par pays ou secteur.
-
-### OECD (2026), "Adopting Artificial Intelligence: From Technological Promise to Economic Gains" {#oecd-2026-adopting-artificial-intelligence-from-technological-promise-to-economic-gains}
-<!-- kind: paper -->
-
-Perspectives économiques de l'OCDE, volume 2026 numéro 2, chapitre 2, version préliminaire, décembre 2026. [Rapport](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf). Nouvelle enquête auprès de près de 70 000 adultes dans 62 pays et comptabilité de la croissance calibrée dans le cadre d'Acemoglu (2025) ; pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : à quel point on utilise l'IA au travail dans le monde, et de combien cela pourrait accélérer la croissance.
-Pourquoi c'est important : c'est la position officielle de l'OCDE. L'usage de l'IA est large mais superficiel, et la croissance qu'il permet n'apparaît pas encore dans les chiffres.
-Ce que cela change aux preuves : elle se range du côté des prévisions modérées : un gain de croissance réel mais modeste, loin des scénarios explosifs.
-
-**Ce que l'étude trouve.** L'usage actuel de l'IA permet déjà un gain de productivité modeste, que les données ne montrent pas encore. Dans la nouvelle enquête mondiale de l'OCDE sur l'IA, 60 à 75% des adultes de la plupart des pays de l'OCDE et du G20 utilisent l'IA générative, mais moins de 10% l'utilisent chaque jour au travail. En combinant l'intensité d'usage avec un gain de 30% par tâche et l'exposition d'Eloundou et al. (2024), le chapitre trouve une marge de 0.2 à 0.6 point de pourcentage par an de croissance de la productivité globale des facteurs depuis fin 2022, proche de la projection antérieure de l'OCDE de 0.18 à 0.65 point par an sur dix ans. Les études sectorielles et macroéconomiques ne trouvent encore que des effets faibles ou nuls.
-
-**Où cela se place.** Pour les sections de la revue compagnon sur ce que montrent les données et sur l'agrégation des gains par tâche : le chapitre applique Acemoglu (2025) à l'usage mesuré et se situe entre Acemoglu (2025) et Korinek et al. (2026). Il lit l'absence de gain agrégé comme une courbe en J de la productivité, en accord avec Carollo et al. (2026), et note que l'investissement numérique américain dépasse désormais son pic de la bulle internet en part du PIB.
-
-**Limite.** Le gain est une marge, pas une mesure : il suppose un gain de 30% par tâche et que le temps gagné devient de la production. Le chapitre est une version préliminaire et peut changer.
