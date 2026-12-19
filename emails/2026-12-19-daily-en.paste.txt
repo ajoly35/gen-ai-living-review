@@ -1,0 +1,61 @@
+# AI and work, in brief: 19 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- A large US survey finds just under half of workers use AI on the job, though inside most occupations fewer than half of the people doing the work use it.
+- Standard lists of "jobs AI could do" get only part of the picture right: they overrate clerks and underrate managers.
+- A St. Louis Fed study argues that preparing for AI pushes prices up before gains arrive, and higher interest rates barely slow the shift.
+
+## New research, in plain words
+
+### Four in five jobs now have some AI users, but almost no job has all of them
+
+**What it explores.** Alexander Bick and three co-authors survey American adults four times a year. Since August 2025, they have shown each worker the ten main tasks of their job, asked which ones they perform, and then asked which of those they use AI to do. Four rounds through May 2026 build a job-by-job picture of what AI actually does at work.
+
+**Why it matters.** Most of what we know about AI and work rests on two shortcuts: expert ratings of which tasks AI could speed up, and records of what people type into chatbots, which do not say what job the user holds. This survey tests both against actual workplaces. The ratings explain at most about half of the differences across jobs, while chatbot records lump conversations into a handful of vague tasks.
+
+**How it fits the evidence.** The paper measures the gap between what AI could do in a job and what workers actually use it for. Use is wide but thin: in four in five jobs, more than one worker in five uses AI, yet no single task reaches seven in ten. Receptionists use it less than the ratings predict, while bosses use it more.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#bick-et-al-2026-what-work-does-generative-ai-do) · [Paper](https://doi.org/10.20955/wp.2026.017)
+
+### Getting ready for AI pushes prices up first, and higher interest rates barely slow it
+
+**What it explores.** Miguel Faria-e-Castro and Serdar Ozkan build a model of the US economy where firms must train staff and reorganise before AI pays off. They then ask how a central bank should respond in the meantime.
+
+**Why it matters.** Training staff and reorganising pull workers away from producing goods, so the economy looks less productive for a while. That upfront spending also pushes up demand and prices: the authors estimate AI accounts for between under a tenth and about a third of extra US inflation since 2023. Even so, higher interest rates cool prices without much delaying the switch to AI. Bank records point the same way, showing that computer hardware suppliers kept borrowing more even as loans grew more expensive.
+
+**How it fits the evidence.** The paper offers one reason why AI's gains are still hard to spot in national figures: firms are still paying set-up costs. Keep in mind that this is a model, and its main finding rests on assuming AI is useless until that groundwork is finished.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#faria-e-castro-and-ozkan-2026-monetary-policy-during-technological-transformation) · [Paper](https://doi.org/10.20955/wp.2026.029)
+
+## How it fits together
+
+Does AI help firms produce more, or produce the same with fewer people? Both papers suggest it is too early to tell. AI touches most jobs, yet only some workers use it, and only for part of their work, while firms are still spending to get ready. That picture fits the flat total employment seen so far in the United States and the Nordic countries.
+
+At the same time, young people entering the jobs judged most open to AI are hired less, by up to a quarter, in the United States, Sweden, the United Kingdom and France. Today's survey sounds a warning on how researchers pick out those jobs: if standard lists overrate clerks and underrate managers, part of that drop in hiring may be assigned to the wrong occupations.
+
+People doing the exact same job also differ widely: one worker uses AI for a task while most colleagues do not. That backs up the review's point that workplace organisation sets the direction. The tool stays the same, while the employer, workplace rules and the worker's own freedom decide whether anyone uses it.
+
+## One idea, explained: A job that AI could do is not a job AI does
+
+Imagine a hospital ward brings in a machine able to write up patient notes. On paper, the machine could now handle all of the nurses' note-writing. On the ward, some nurses use it all day and others never touch it. A checklist of "tasks the machine could do" says the paperwork is gone. A walk down the ward shows otherwise.
+
+Economists run into the same gap. Eloundou and co-authors rated every US task on whether a chatbot could finish it twice as fast, measuring what is possible rather than what happens. Using records of Claude chatbot use, Massenkoff and McCrory found computer jobs look almost entirely open to AI on paper, yet reach only about a third in practice. Today's survey shows those paper ratings explain at most half of the real differences across jobs.
+
+For a student, the question is not "could AI do this job?" but "do people in this role actually hand work to AI, and who decides?" For a worker, a high rating on paper is not a verdict. And for an employer, gains depend on whether staff actually use the tool, not simply on whether it exists.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay. Orange marks fewer jobs, fewer hires or lower pay; grey marks no measurable effect; blue marks gains. Experiments find gains, hiring studies find falls, and studies of total employment find very little. Neither of today's papers adds a bar, since one tracks who uses AI and the other is a model, yet both help read the chart. Past studies may have sorted jobs imperfectly into "open to AI" and "not", and the grey bars across whole economies may partly reflect firms still getting ready.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
