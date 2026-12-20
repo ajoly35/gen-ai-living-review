@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+NBER Working Paper 36136, December 2026 (dated 5 December). [Paper](https://www.nber.org/papers/w36136). Theory, with long-difference regressions across 306 US occupations, 1980 to 2019, on task exposure rated by language models; associations, not causal.
+
+**In brief.**
+What it explores: Whether AI that takes over part of a job helps that job's best workers or its weakest, depending on which part it takes.
+Why it matters: Counting how many tasks AI can do says little about pay. Which tasks it takes decides who wins.
+How it fits the evidence: It explains why AI helps novices most in experiments, and predicts pay that narrows and falls where AI does a job's core.
+
+**What it finds.** Who gains depends on which parts of a job are automated, not how many. Automating core components, where skill pays most, compresses wages and hurts top incumbents; automating the periphery widens wages and helps them. Using language-model ratings of O\*NET tasks and Census and ACS data for 1980 to 2017–2019, full core exposure to past automation cut the variance of log wages by 0.099 (30% of its 1980 mean) and mean wages by 19%, against unexposed occupations; full peripheral exposure raised variance by 0.158 and mean wages by 17%. Current AI can perform 11.5% of tasks; core-tilted occupations hold 41.6% of employment, 69.6% under prospective AI.
+
+**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory): it nests Autor and Thompson (2025) and qualifies Gans and Goldfarb (2026), since incumbents can lose when AI hits the core. The core tilt matches novice gains in Brynjolfsson, Li and Raymond (2025). It offers a mechanism for the pay adjustment in Azar et al. (2026a), section [“Exposure designs: wages”](#exposure-designs-wages).
+
+**Caveat.** Coreness and exposure are coded by language models, including Claude; the historical results are cross-occupation associations, and the AI forecasts are untested. Restrepo sits on Anthropic's Economic Advisory Council.
+
+### Acharya, Shao and Xu (2026), "AI and Productivity: The Role of Innovation"
+<!-- kind: paper -->
+<!-- topics: productivity, growth -->
+
+NYU Stern working paper, version of 7 December 2026. [Paper](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf). Stacked difference in differences: listed US firms that installed AI products in 2016 to 2021 against not yet and never adopters, with an instrument check; machine learning before chatbots.
+
+**In brief.**
+What it explores: Whether US firms that installed AI software went on to invent more and become more productive than similar firms.
+Why it matters: Most estimates of AI's payoff count time saved on tasks. This looks at another route: better and faster invention.
+How it fits the evidence: It finds sizeable gains for adopting firms and a small push to national productivity, but from tools that predate chatbots.
+
+**What it finds.** AI adopters patent more and better, and their measured productivity rises. Dating first installation of an AI product (machine learning platforms such as TensorFlow) from Spiceworks Ziff Davis records, the authors follow 2,600 listed US firms with patents over 2011 to 2021, comparing 518 adopters with not yet and never adopters. Three years on, adopters file about 19% more patents, with 17% more claims, 18% more per inventor and 19% more per R&D dollar. Value-added TFP rises about 8.9% relative to non-adopters. Weighting by adopters' 8.72% GDP share and netting non-adopters' 0.7% decline, aggregate value-added TFP is about 0.61% higher in a typical post-adoption year.
+
+**Where it fits.** Companion review, aggregating task gains over the next decade: it adds an innovation channel missing from the task-based sum of Acemoglu (2025), and builds on realised firm gains rather than task estimates. It also bears on automating ideas (Trammell and Korinek). Firm growth after adoption confirms Babina et al. (2024) and Barwick et al. (2026).
+
+**Caveat.** Firms choose to adopt, and a one-off TFP gain across adopters is not a growth rate. The data end in 2021, before ChatGPT, and patents capture only part of innovation.
+
 ### Bick et al. (2026), "What Work Does Generative AI Do?"
 <!-- kind: paper -->
 <!-- topics: tasks -->
@@ -305,37 +339,3 @@ How it fits the evidence: It offers a reason, beyond output, why firms differ in
 **Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and [“Who holds knowledge?”](#who-holds-knowledge): it adds a screening channel to the knowledge hierarchies of Ide and Talamàs (2025) and the training channel of Garicano and Rayo (2025). It reconciles flatter firms after adoption with fewer juniors per senior in Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
 
 **Caveat.** The loss of signal is assumed in reduced form, not measured, and the model has one firm with a fixed number of positions. Predictions are qualitative and untested.
-
-### Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation"
-<!-- kind: paper -->
-<!-- topics: reorganisation, tasks -->
-
-OECD Artificial Intelligence Papers No. 68, with Eurofound, November 2026. [Paper](https://doi.org/10.1787/5a208f6b-en). Worker surveys (PIAAC, EWCS): changes in tasks and autonomy across occupations compared by AI exposure; descriptive, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: Whether jobs that AI can do more of changed in how work is organised, from about 2011 to 2024.
-Why it matters: Fears that AI makes work more rigid and machine-paced can be checked against what workers themselves report.
-How it fits the evidence: It matches the review: so far AI changes little in how work is organised unless firms redesign jobs around it.
-
-**What it finds.** Work changed only slightly more in AI-exposed occupations, and not towards tighter control. The authors compare changes between survey waves across occupation-country cells: PIAAC (2011 to 2018 against 2022 to 2023; 881 cells) and EWCS (2015 against 2024, EU members; 558 cells), holding education, sex, age and country fixed. One standard deviation more exposure goes with a yearly change smaller by 0.0017 in the share doing monotonous tasks, and larger by 0.0011 in reading memos and e-mails and by 0.0012 in job satisfaction. Exposure is unrelated to complex problem solving and to most measures of discretion and teamwork. Rising education tracks more of the changes.
-
-**Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): worker reports confirm Dillon et al. (2025), where AI saved time but left the mix of tasks unchanged. Shifts go to routine information work, not complex tasks. No sign of tighter pacing or lost autonomy, and the absence of change without redesign fits Wilmers, Massenkoff and McCrory (2026), where value rises with the depth of reorganisation.
-
-**Caveat.** Exposure is not use, and the second PIAAC cycle ended by mid-2023, months after ChatGPT. Two-digit occupations are coarse, and the small correlations are not causal.
-
-### Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-arXiv econ.GN working paper, version 5, 2 December 2026. [Paper](https://arxiv.org/abs/2507.08244). Exposure design: US occupations compared by how much AI exposure rose from chatbots to agents, with a 2017 to 2022 placebo; the authors do not claim a causal effect.
-
-**In brief.**
-What it explores: Whether US jobs that AI grew better at from 2023 to mid-2026 lost workers, and which ones.
-Why it matters: It uses the main US household survey to mid-2026 and tracks AI from chatbots to agents.
-How it fits the evidence: It matches the review: total jobs hold up, young entrants fall, here mostly non-graduates in clerical and customer service work.
-
-**What it finds.** Workers under 30 fell in occupations whose AI exposure rose most, while total employment did not. Using the Current Population Survey for 451 occupations, the authors compare the first halves of 2023 and 2026 across occupations with similar workforces. One standard deviation more exposure growth means about 8% fewer workers under 30, about 10% fewer without a degree; windows ending in 2025 give 3 to 5%. Their unemployment did not rise. Total employment moved by −1.89 log points, not distinguishable from zero. Office and customer service jobs drive the decline; 2017 to 2022 shows none.
-
-**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms the entry margin of Brynjolfsson et al. (2025), Hosseini and Lichtinger (2025) and Tucker (2026), with flat totals as in Humlum and Vestergaard (2025). It moves the loss from coders to non-graduate clerical workers, unlike Raymond and Dillon (2026). Holding remote work fixed removes at most half, answering part of Emanuel et al. (2026).
-
-**Caveat.** Language models rated exposure in 2026, after the outcomes, and the survey is thin by occupation. Part of it reflects young jobs holding up in healthcare and in-person services, the comparison group.

@@ -1,4 +1,4 @@
-Adascalitei, Dragos, Stijn Broecke, and Anne Saint-Martin. 2026. *Artificial Intelligence and Work Organisation*. OECD Artificial Intelligence Papers No. 68. OECD Publishing, Paris, November. [Link](https://doi.org/10.1787/5a208f6b-en).
+Acharya, Viral V., Xuehua Shao, and Zhaoxia Xu. 2026. *AI and Productivity: The Role of Innovation*. Working paper. NYU Stern School of Business, 7 December. [Link](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf).
 
 Aghion, Philippe, Benjamin F. Jones, and Charles I. Jones. 2019. “Artificial Intelligence and Economic Growth.” In *The Economics of Artificial Intelligence: An Agenda*, edited by Ajay Agrawal, Joshua Gans, and Avi Goldfarb, 237–82. University of Chicago Press.
 
@@ -29,6 +29,8 @@ Dodini, Samuel, Tucker Smith, and Yaling Xu. 2026. *Degrees for GPTs: The Effect
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
+
+Fan, Tianyu, and Pascual Restrepo. 2026. *A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?* Working Paper No. 36136. NBER, December. [Link](https://www.nber.org/papers/w36136).
 
 Faria-e-Castro, Miguel, and Serdar Ozkan. 2026. *Monetary Policy During Technological Transformation*. Working Paper 2026-029B. Federal Reserve Bank of St. Louis, December. [Link](https://doi.org/10.20955/wp.2026.029).
 

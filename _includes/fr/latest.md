@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?" {#fan-and-restrepo-2026-a-theory-of-partial-automation-will-jobs-be-commoditized-or-winner-take-all}
+<!-- kind: paper -->
+
+NBER Working Paper 36136, décembre 2026 (daté du 5 décembre). [Article](https://www.nber.org/papers/w36136). Théorie, avec des régressions en différences longues sur 306 professions américaines, de 1980 à 2019, à partir d'une exposition des tâches notée par des modèles de langage ; des corrélations, pas un dispositif causal.
+
+**En bref.**
+Ce qu'elle explore : si une IA qui reprend une partie d'un métier aide les meilleurs de ce métier ou les plus faibles, selon la partie reprise.
+Pourquoi c'est important : compter les tâches que l'IA sait faire dit peu de chose des salaires. C'est la nature des tâches reprises qui désigne les gagnants.
+Ce que cela change aux preuves : elle explique pourquoi l'IA aide surtout les débutants dans les expériences, et prédit des salaires resserrés et en baisse là où l'IA fait le cœur du métier.
+
+**Ce que l'étude trouve.** Les gagnants dépendent des parties du métier automatisées, non de leur nombre. Automatiser les composantes centrales, où la compétence rapporte le plus, resserre les salaires et pénalise les meilleurs titulaires ; automatiser la périphérie les écarte et profite à ces derniers. Avec des notes de tâches O\*NET attribuées par des modèles de langage et les données du recensement et de l'ACS de 1980 à 2017–2019, une exposition complète du cœur aux automatisations passées a réduit la variance des log-salaires de 0,099 (30% de sa moyenne de 1980) et le salaire moyen de 19%, par rapport aux professions non exposées ; une exposition complète de la périphérie a accru la variance de 0,158 et le salaire moyen de 17%. L'IA actuelle peut accomplir 11,5% des tâches ; les professions exposées surtout par le cœur réunissent 41,6% de l'emploi, 69,6% avec l'IA prospective.
+
+**Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le modèle englobe celui d'Autor et Thompson (2025) et nuance Gans et Goldfarb (2026), car les titulaires peuvent perdre quand l'IA touche le cœur. Ce biais vers le cœur concorde avec les gains des débutants chez Brynjolfsson, Li et Raymond (2025). Il fournit un mécanisme à l'ajustement des salaires d'Azar et al. (2026a), section [« Dispositifs d’exposition : salaires »](#exposure-designs-wages).
+
+**Limite.** Le caractère central et l'exposition sont notés par des modèles de langage, dont Claude ; les résultats historiques sont des corrélations entre professions, et les prévisions pour l'IA ne sont pas testées. Restrepo siège au conseil consultatif économique d'Anthropic.
+
+### Acharya, Shao and Xu (2026), "AI and Productivity: The Role of Innovation" {#acharya-shao-and-xu-2026-ai-and-productivity-the-role-of-innovation}
+<!-- kind: paper -->
+
+Document de travail de NYU Stern, version du 7 décembre 2026. [Article](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf). Doubles différences empilées : entreprises américaines cotées ayant installé des produits d'IA entre 2016 et 2021, comparées aux entreprises qui n'ont pas encore adopté ou n'adoptent jamais, avec un contrôle par instrument ; apprentissage automatique antérieur aux chatbots.
+
+**En bref.**
+Ce qu'elle explore : si les entreprises américaines qui ont installé des logiciels d'IA ont ensuite davantage innové et gagné en productivité que des entreprises semblables.
+Pourquoi c'est important : la plupart des estimations du rendement de l'IA comptent le temps gagné sur les tâches. Celle-ci examine une autre voie : inventer mieux et plus vite.
+Ce que cela change aux preuves : elle trouve des gains nets pour les entreprises qui adoptent et un léger effet sur la productivité nationale, mais avec des outils antérieurs aux chatbots.
+
+**Ce que l'étude trouve.** Les entreprises qui adoptent l'IA déposent plus de brevets, de meilleure qualité, et leur productivité mesurée progresse. Datant la première installation d'un produit d'IA (plateformes d'apprentissage automatique comme TensorFlow) à partir des registres de Spiceworks Ziff Davis, les auteurs suivent 2 600 entreprises américaines cotées titulaires de brevets de 2011 à 2021 et comparent 518 adoptantes aux autres. Trois ans après, les adoptantes déposent environ 19% de brevets en plus, avec 17% de revendications en plus, 18% de plus par inventeur et 19% de plus par dollar de R&D. Leur PGF en valeur ajoutée progresse d'environ 8,9% par rapport aux non-adoptantes. Pondérée par leur part de 8,72% du PIB et nette du recul de 0,7% des non-adoptantes, la PGF agrégée en valeur ajoutée est supérieure d'environ 0,61% une année type après l'adoption.
+
+**Où cela se place.** Revue compagnon, agréger les gains par tâche sur la prochaine décennie : l'article ajoute un canal d'innovation absent de la somme par tâches d'Acemoglu (2025) et s'appuie sur des gains réalisés par les entreprises plutôt que sur des estimations par tâche. Il touche aussi l'automatisation des idées (Trammell et Korinek). La croissance des entreprises après l'adoption confirme Babina et al. (2024) et Barwick et al. (2026).
+
+**Limite.** Les entreprises choisissent d'adopter, et un gain ponctuel de PGF chez les adoptantes n'est pas un taux de croissance. Les données s'arrêtent en 2021, avant ChatGPT, et les brevets ne saisissent qu'une partie de l'innovation.
+
 ### Bick et al. (2026), "What Work Does Generative AI Do?" {#bick-et-al-2026-what-work-does-generative-ai-do}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : elle donne une raison, au-delà de la producti
 **Où cela se place.** Sections [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et [« Qui détient le savoir ? »](#who-holds-knowledge) : elle ajoute un canal de sélection aux hiérarchies de connaissance d'Ide et Talamàs (2025) et au canal de formation de Garicano et Rayo (2025). Elle concilie des entreprises plus plates après adoption et moins de juniors par senior chez Brynjolfsson et al. (2025) et Hosseini et Lichtinger (2025).
 
 **Limite.** La perte d'information est supposée sous forme réduite, non mesurée, et le modèle porte sur une seule entreprise au nombre de postes fixe. Les prédictions sont qualitatives et non testées.
-
-### Adascalitei, Broecke and Saint-Martin (2026), "Artificial Intelligence and Work Organisation" {#adascalitei-broecke-and-saint-martin-2026-artificial-intelligence-and-work-organisation}
-<!-- kind: paper -->
-
-OECD Artificial Intelligence Papers n° 68, avec Eurofound, novembre 2026. [Article](https://doi.org/10.1787/5a208f6b-en). Enquêtes auprès des travailleurs (PIAAC, EWCS) : évolution des tâches et de l'autonomie selon l'exposition des professions à l'IA ; étude descriptive, hors du standard de preuve causale de la revue ; présentée comme contexte.
-
-**En bref.**
-Ce qu'elle explore : si les métiers où l'IA peut faire davantage ont vu changer l'organisation du travail, d'environ 2011 à 2024.
-Pourquoi c'est important : la crainte d'un travail plus rigide, rythmé par la machine, peut être confrontée à ce que disent les salariés eux-mêmes.
-Ce que cela change aux preuves : elle rejoint la revue : l'IA change encore peu l'organisation du travail, sauf si l'entreprise repense les postes.
-
-**Ce que l'étude trouve.** Le travail n'a changé qu'un peu plus dans les professions exposées à l'IA, et pas vers davantage de contrôle. Les auteurs comparent l'évolution entre vagues d'enquête par cellule profession-pays : PIAAC (2011 à 2018 contre 2022 à 2023 ; 881 cellules) et EWCS (2015 contre 2024, États membres de l'UE ; 558 cellules), à éducation, sexe, âge et pays donnés. Un écart-type d'exposition en plus va avec une variation annuelle plus faible de 0.0017 de la part des salariés aux tâches monotones, et plus forte de 0.0011 pour la lecture de notes et de courriels et de 0.0012 pour la satisfaction au travail. L'exposition est sans lien avec la résolution de problèmes complexes et avec la plupart des mesures d'autonomie et de travail en équipe. La hausse du niveau d'éducation suit davantage ces changements.
-
-**Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : les déclarations des salariés confirment Dillon et al. (2025), où l'IA faisait gagner du temps sans changer la composition des tâches. Les changements touchent le traitement routinier de l'information, non les tâches complexes. Aucun signe de cadence plus serrée ni de perte d'autonomie, et l'absence de changement sans réorganisation rejoint Wilmers, Massenkoff et McCrory (2026), où la valeur croît avec la profondeur de la réorganisation.
-
-**Limite.** L'exposition n'est pas l'usage, et le second cycle PIAAC s'achève mi-2023, quelques mois après ChatGPT. Les professions à deux chiffres sont grossières, et ces faibles corrélations ne sont pas causales.
-
-### Dominski, Boes and Lee (2026), "Advancing AI Capabilities and Evolving Labor Outcomes" {#dominski-boes-and-lee-2026-advancing-ai-capabilities-and-evolving-labor-outcomes}
-<!-- kind: paper -->
-
-Document de travail arXiv econ.GN, version 5, 2 décembre 2026. [Article](https://arxiv.org/abs/2507.08244). Dispositif d'exposition : professions américaines comparées selon la hausse de leur exposition à l'IA, des chatbots aux agents, avec un placebo 2017 à 2022 ; les auteurs ne revendiquent pas d'effet causal.
-
-**En bref.**
-Ce qu'elle explore : si les métiers américains que l'IA sait mieux faire depuis 2023 ont perdu des salariés jusqu'à mi-2026, et lesquels.
-Pourquoi c'est important : elle utilise la grande enquête américaine auprès des ménages jusqu'à mi-2026 et suit l'IA des chatbots aux agents.
-Ce que cela change aux preuves : elle rejoint la revue : l'emploi total tient, les jeunes entrants reculent, ici surtout les non-diplômés des métiers de bureau et de relation client.
-
-**Ce que l'étude trouve.** Le nombre de salariés de moins de 30 ans a baissé dans les professions dont l'exposition à l'IA a le plus augmenté, sans baisse de l'emploi total. À partir de la Current Population Survey sur 451 professions, les auteurs comparent les premiers semestres 2023 et 2026 entre professions à main-d'œuvre comparable. Un écart type de hausse d'exposition en plus correspond à environ 8% de moins de 30 ans en moins, environ 10% chez les non-diplômés ; les fenêtres finissant en 2025 donnent 3 à 5%. Leur chômage n'a pas augmenté. L'emploi total varie de −1.89 point de log, non distinguable de zéro. Les métiers de bureau et de relation client portent la baisse ; 2017 à 2022 n'en montre aucune.
-
-**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude confirme la marge d'entrée de Brynjolfsson et al. (2025), Hosseini et Lichtinger (2025) et Tucker (2026), avec un emploi total stable comme chez Humlum et Vestergaard (2025). Elle déplace la perte des développeurs vers les employés de bureau non diplômés, à la différence de Raymond et Dillon (2026). Tenir compte du télétravail en retire au plus la moitié, ce qui répond en partie à Emanuel et al. (2026).
-
-**Limite.** Des modèles de langage ont noté l'exposition en 2026, après les résultats observés, et l'enquête est mince par profession. Une partie vient de l'emploi des jeunes resté stable dans la santé et les services en présentiel, le groupe de comparaison.
