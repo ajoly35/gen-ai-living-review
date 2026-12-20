@@ -1,0 +1,67 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- Two economists argue that wages depend on which tasks AI takes over, not how many.
+- When machines automated the heart of a job, pay flattened out and fell; when they handled the routine chores, top earners pulled ahead.
+- US companies that installed AI software invented more and grew nearly a tenth more productive.
+
+New research, in plain words
+
+When AI takes the heart of a job, pay evens out and falls; when it takes the chores, the best pull ahead
+
+What it explores. Tianyu Fan of Princeton and Pascual Restrepo of Yale ask who gains when AI takes over part of a job. They divide every role into its core, where skill matters most, and its edges, which almost anyone can handle just as well. They then test this split against US pay data from 1980 to 2019.
+
+Why it matters. Compared with untouched jobs, roles where machines took over the core saw pay gaps shrink by about a third and average pay drop by about a fifth. Where machines took the edges instead, top performers pulled ahead and average pay climbed by about a sixth. Modern AI reaches the core far more often: jobs where it does employ two in five US workers today, and seven in ten if AI keeps improving.
+
+How it fits the evidence. This solves a puzzle: lab experiments show AI helps beginners the most, yet real-world pay has slipped in the jobs most open to AI. Both facts make sense if AI now handles the work that once set top performers apart. Still, these are broad patterns across occupations rather than hard proof, and one author advises Anthropic, the maker of Claude.
+
+Full entry · Paper
+
+US firms that installed AI software invented more and got more productive
+
+What it explores. Viral Acharya of NYU and two colleagues track 2,600 listed US companies with patents from 2011 to 2021. About one in five installed AI software, such as tools to build prediction models, and the study compares them against similar firms that did not.
+
+Why it matters. Most estimates of AI's value just add up minutes saved on daily tasks. This study looks at invention instead. Three years after installing AI, firms filed about a fifth more patents, and produced about a fifth more patents per research dollar. Their productivity rose by nearly a tenth, enough to lift national productivity by a little over half a per cent.
+
+How it fits the evidence. It lines up with other studies showing that firms grow after adopting AI. Keep in mind, though, that these companies chose to install the software themselves, and the data stop in 2021, before ChatGPT arrived.
+
+Full entry · Paper
+
+How it fits together
+
+The review tracks two forces: AI can help a business do more, or do the same with fewer people. The invention study sits on the "do more" side, though it does not count staff.
+
+The pay study asks who gains inside the jobs that survive. By 2026, pay in the roles most open to AI had fallen by about a twentieth, with no drop in headcount. Fan and Restrepo offer a clear reason: when AI handles the skilled part, a good-enough worker using AI can match an expert. More people qualify for the role, pushing wages down, most of all at the top. Fewer first jobs for young workers in the United States, Sweden, the United Kingdom and France fit the same story: firms hire fewer beginners where AI can do beginners' work.
+
+Still unknown: whether chatbots will lift national productivity as older AI software seems to have done, and whether the pay forecast holds once a few more years of data arrive.
+
+One idea, explained: Three kinds of AI: replace, speed up, or spread expertise
+
+Picture a hospital ward. One machine writes up patient notes. Another reads scans as accurately as a senior doctor. Both save time, yet they affect the staff in very different ways.
+
+Daron Acemoglu, David Autor and Simon Johnson group new technologies into distinct types. Some simply replace a task. Some speed up work people already do. Some spread expertise, letting a less trained worker handle what once required a specialist, much like a finger clip lets a nurse check blood oxygen without a lab test. And some create new tasks that demand new skills. Only that last type is clearly good for wages; the middle two help or hurt depending on whether cheaper care brings in enough extra patients.
+
+Today's pay study shows why this distinction matters. The note-writer takes over the chores, freeing the best doctors to spend more time where they shine and pull ahead. The scan-reader takes over the heart of the job, closing the gap between the best and the rest, and likely pulling pay down too.
+
+If you are a student, ask which part of a job AI is learning to do. If you are a worker, ask whether your personal edge lies in that part. And if you are an employer, remember that choosing a tool also chooses whose skills become more valuable.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay. Orange marks fewer jobs, fewer hires or lower pay; grey marks no measurable effect; blue marks gains. Experiments find gains, hiring and pay studies find falls, and studies of total employment find very little. Neither of today's papers adds a bar. If the pay forecast holds, expect more orange for pay in skilled jobs where AI takes over the core.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

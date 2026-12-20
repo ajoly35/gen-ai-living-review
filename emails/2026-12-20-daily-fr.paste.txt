@@ -1,0 +1,63 @@
+# IA et travail, en bref : 20 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Deux économistes montrent que les salaires dépendent davantage de la nature des tâches reprises par l'IA que de leur volume.
+- Là où les machines ont repris le cœur d'un métier, les salaires se sont resserrés et ont baissé ; là où elles ont repris les corvées, les meilleurs ont creusé l'écart.
+- Aux États-Unis, les entreprises équipées de logiciels d'IA ont inventé davantage et ont gagné près d'un dixième de productivité.
+
+## La nouvelle recherche, en mots simples
+
+### Quand l'IA prend le cœur d'un métier, les salaires se rapprochent et baissent ; quand elle prend les corvées, les meilleurs creusent l'écart
+
+**Ce qu'elle explore.** Tianyu Fan, à Princeton, et Pascual Restrepo, à Yale, cherchent à savoir qui y gagne quand l'IA reprend une partie d'un métier. Ils distinguent dans chaque profession un cœur, où l'expertise fait la différence, et des tâches annexes que tout le monde accomplit à peu près aussi bien. Ils mettent cette idée à l'épreuve des salaires américains entre 1980 et 2019.
+
+**Pourquoi c'est important.** Quand les machines ont repris le cœur d'un métier, les écarts de salaire s'y sont réduits d'environ un tiers et le salaire moyen a reculé d'environ un cinquième par rapport aux métiers épargnés. Quand elles ont repris les tâches annexes, les meilleurs se sont détachés et le salaire moyen a grimpé d'environ un sixième. Or l'IA actuelle touche plus souvent au cœur du métier : cela concerne deux salariés américains sur cinq aujourd'hui, et sept sur dix si l'IA continue d'avancer.
+
+**Ce que cela change aux preuves.** L'étude éclaire un paradoxe : lors des essais, l'IA aide surtout les débutants, alors même que les salaires reculent dans les métiers les plus ouverts à l'IA. Tout s'explique si l'IA accomplit justement ce qui distinguait les meilleurs. Il s'agit toutefois de comparaisons entre métiers, pas d'une preuve directe, et l'un des auteurs conseille Anthropic, qui conçoit Claude.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#fan-and-restrepo-2026-a-theory-of-partial-automation-will-jobs-be-commoditized-or-winner-take-all) · [Article](https://www.nber.org/papers/w36136)
+
+### Les entreprises américaines qui ont installé des logiciels d'IA ont davantage inventé et gagné en productivité
+
+**Ce qu'elle explore.** Viral Acharya, de NYU, et deux collègues suivent 2 600 entreprises américaines cotées en Bourse qui ont déposé des brevets entre 2011 et 2021. Environ une sur cinq s'est équipée de logiciels d'IA, par exemple pour bâtir des modèles de prévision. Les auteurs les comparent à des entreprises similaires qui ne s'en sont pas équipées.
+
+**Pourquoi c'est important.** Pour chiffrer l'apport de l'IA, on additionne souvent des minutes gagnées sur différentes tâches. Cette étude regarde plutôt la capacité à inventer. Trois ans après avoir installé ces outils, les entreprises déposent environ un cinquième de brevets en plus, et environ un cinquième de plus par dollar dépensé en recherche, par rapport aux entreprises non équipées. Leur productivité augmente de près d'un dixième, ce qui relève la productivité nationale d'un peu plus d'un demi pour cent.
+
+**Ce que cela change aux preuves.** Ce résultat rejoint d'autres travaux où les entreprises qui adoptent l'IA grandissent plus vite. Mais ces entreprises ont elles-mêmes choisi de s'équiper, et les données s'arrêtent en 2021, avant l'arrivée de ChatGPT.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#acharya-shao-and-xu-2026-ai-and-productivity-the-role-of-innovation) · [Article](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf)
+
+## Comment les pièces s'assemblent
+
+La revue suit deux forces : l'IA peut aider une entreprise à faire plus, ou à faire autant avec moins de monde. L'étude sur l'invention penche du côté « faire plus », même si elle ne mesure pas les effectifs.
+
+L'étude sur les salaires cherche qui tire son épingle du jeu dans un métier qui se maintient. En 2026, dans les métiers les plus ouverts à l'IA, les salaires ont reculé d'environ un vingtième sans baisse de l'emploi. Fan et Restrepo avancent une explication : si l'IA prend en charge la partie qualifiée, un salarié moyen équipé d'IA vaut un expert. Le métier s'ouvre et les salaires baissent, surtout au sommet. Le repli des embauches de jeunes aux États-Unis, en Suède, au Royaume-Uni et en France va dans le même sens : les entreprises recrutent moins de débutants là où l'IA fait déjà leur travail.
+
+Restent inconnus : si les chatbots relèveront la productivité nationale comme les anciens logiciels d'IA semblent l'avoir fait, et si la prévision sur les salaires tiendra quand quelques années de données de plus seront disponibles.
+
+## Une idée expliquée : trois sortes d'IA : remplacer, accélérer ou diffuser l'expertise
+
+Imaginez un service hospitalier. Une machine rédige les comptes rendus. Une autre lit les radios aussi bien qu'un médecin expérimenté. Les deux font gagner du temps, mais elles transforment le quotidien de l'équipe de façon bien différente.
+
+Daron Acemoglu, David Autor et Simon Johnson classent les technologies en plusieurs familles. Certaines remplacent une tâche. D'autres accélèrent un travail existant. D'autres encore partagent l'expertise en permettant à une personne moins formée d'accomplir le geste d'un spécialiste, comme le capteur au doigt avec lequel une infirmière mesure l'oxygène du sang sans prise de sang. D'autres, enfin, créent de nouvelles tâches qui exigent de nouvelles compétences. Seule cette dernière famille tire clairement les salaires vers le haut ; les deux du milieu aident ou pèsent sur les salaires selon que des soins moins chers attirent ou non davantage de patients.
+
+L'étude du jour montre pourquoi cette distinction compte. L'outil qui rédige les comptes rendus absorbe les corvées : les meilleurs médecins passent plus de temps là où ils excellent et creusent l'écart. L'outil qui lit les radios touche au cœur du métier : l'écart entre les meilleurs et les autres se referme, et les salaires peuvent suivre à la baisse.
+
+Si vous êtes étudiant, demandez-vous quelle part du métier l'IA est en train d'apprendre. Si vous êtes salarié, demandez-vous si votre avantage repose sur cette part-là. Si vous êtes employeur, gardez en tête que choisir un outil revient à choisir quelles compétences vous valorisez.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre compte les études portant sur l'emploi, les embauches ou les salaires. En orange, moins d'emplois, moins d'embauches ou des salaires plus bas ; en gris, aucun effet mesurable ; en bleu, des gains. Les essais montrent des gains, les études sur les embauches et les salaires relèvent des baisses, et celles sur l'emploi total ne décèlent presque rien. Aucune des études du jour n'ajoute de barre. Si la prévision sur les salaires se confirme, attendez-vous à davantage d'orange pour les salaires des métiers qualifiés dont l'IA reprend le cœur.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

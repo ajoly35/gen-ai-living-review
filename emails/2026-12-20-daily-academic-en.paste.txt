@@ -1,0 +1,37 @@
+# New study: A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?
+
+*One new study on AI and work, checked against its full text.*
+
+## Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?"
+
+NBER Working Paper 36136, December 2026 (dated 5 December). [Paper](https://www.nber.org/papers/w36136). Theory, with long-difference regressions across 306 US occupations, 1980 to 2019, on task exposure rated by language models; associations, not causal.
+
+**What it finds.** Who gains depends on which tasks get automated, not how many. Automating core tasks, where skill pays off most, compresses wages and hurts top incumbents. Automating peripheral tasks widens wages and helps them. Combining language-model ratings of O\*NET tasks with Census and ACS data from 1980 to 2017–2019, the study compares exposed occupations against unexposed ones. Full core exposure to past automation cut the variance of log wages by 0.099 (30% of its 1980 mean) and mean wages by 19%. Full peripheral exposure raised variance by 0.158 and mean wages by 17%. Current AI can perform 11.5% of tasks. Core-tilted occupations account for 41.6% of employment today, rising to 69.6% under prospective AI.
+
+**Why it matters.** In section [“Why these patterns: theory”](#why-these-patterns-theory), the paper nests Autor and Thompson (2025) and qualifies Gans and Goldfarb (2026), showing that incumbents can lose when AI hits core work. That core tilt matches the novice gains in Brynjolfsson, Li and Raymond (2025). It also supplies a mechanism for the pay adjustment in Azar et al. (2026a), in section [“Exposure designs: wages”](#exposure-designs-wages).
+
+*Caveat.* Language models, including Claude, code both coreness and exposure. The historical findings are cross-occupation associations, and the AI forecasts remain untested. Restrepo sits on Anthropic's Economic Advisory Council.
+
+## Acharya, Shao and Xu (2026), "AI and Productivity: The Role of Innovation"
+
+NYU Stern working paper, version of 7 December 2026. [Paper](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf). Stacked difference in differences: listed US firms that installed AI products in 2016 to 2021 against not yet and never adopters, with an instrument check; machine learning before chatbots.
+
+**What it finds.** Firms that adopt AI file more and stronger patents, and their measured productivity climbs. Using Spiceworks Ziff Davis records to date first installation of an AI product (machine learning platforms such as TensorFlow), the authors track 2,600 listed US patenting firms from 2011 to 2021, comparing 518 adopters against firms that adopted later or never did. Three years after adoption, adopters file about 19% more patents, with 17% more claims, 18% more per inventor and 19% more per R&D dollar. Their value-added TFP rises by about 8.9% compared with non-adopters. Weighting by adopters' 8.72% GDP share and subtracting a 0.7% drop among non-adopters leaves aggregate value-added TFP about 0.61% higher in a typical post-adoption year.
+
+**Why it matters.** Companion review, summing task gains over the next decade: this paper adds an innovation channel left out of the task-based total in Acemoglu (2025), drawing on realised firm gains rather than task estimates. It also speaks to work on automating ideas (Trammell and Korinek). The firm growth after adoption matches Babina et al. (2024) and Barwick et al. (2026).
+
+*Caveat.* Firms choose whether to adopt, and a one-off TFP gain among adopters is not an ongoing growth rate. The data also stop in 2021, before ChatGPT, and patents capture only part of innovation.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
