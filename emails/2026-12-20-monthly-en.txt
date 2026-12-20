@@ -1,0 +1,1728 @@
+GEN-AI, JOBS AND GROWTH
+This month's new research on AI and work, in plain words.
+
+============ 2026-11-20
+
+
+
+
+Today in three lines
+
+- Office workers who pictured doing a task with AI said they would be less likely to ask a colleague for help afterwards, especially when brainstorming.
+- Making the AI chat visible to the team removed most of that pull away from colleagues.
+- A second study models cheaper computing: it lifts national output by a few per cent, while leaving some workers stuck in the wrong industries.
+
+New research, in plain words
+
+Workers who lean on AI say they would ask their colleagues for help less
+
+What it explores. Chow and co-authors gave ten short work scenarios to 248 American office workers who use AI every week. Some scenarios described a task done with an AI assistant; others described the same work done without one. After each, participants rated how much they would want feedback from a colleague.
+
+Why it matters. Asking a colleague is how newcomers learn and how teams build trust. Compared with working without AI, getting AI help lowered the desire for a colleague's input by about a quarter of a point on a five-point scale, and by about two fifths when brainstorming. Letting the AI do the whole task, rather than just assist, made no extra difference.
+
+How it fits the evidence. Last month, actual records from one company showed the opposite: staff who started using an AI assistant met with more colleagues. This new paper tests imagined situations on volunteers who already trust AI. Its sharpest finding is about openness: when the team could see the AI conversation, people kept turning to colleagues.
+
+Full entry · Paper
+
+If computing gets a third more productive, the world gets a little richer and some workers get stuck
+
+What it explores. Dueñas and Mandel built a computer model of 49 economies and 163 industries, based on what industries bought from one another in 2022. They tested what happens if the firms supplying computing, software and telecoms grow about a third more productive over ten years.
+
+Why it matters. National output grows everywhere, rising by about three per cent in the European Union and nearly six in China. Yet farming and food shrink in countries such as Mexico and India, and digital industries pull workers in, mostly out of services. Where changing sectors is hard, people get stranded: the equivalent of about one German worker in a hundred is left where employers would rather cut staff.
+
+How it fits the evidence. This is a simulation rather than a measurement, and it covers all digital industries, not just AI. Even so, it shows how a rising national total can hide the people who have to change jobs.
+
+Full entry · Paper
+
+How it fits together
+
+The review keeps coming back to two forces: AI can let a business do more, or do the same with fewer people. Today's model is a story of doing more. Cheaper computing makes the economy a little larger, but where moving between industries is slow, the pressure lingers.
+
+The first study asks who passes on knowledge at work. Junior staff have always learned by asking more experienced colleagues. When AI answers instead, a newcomer gets the answer without the conversation. That sits alongside one of the review's main findings: up to a quarter fewer first jobs for young people in the work AI does best, across four countries.
+
+Both papers also show that organisation sets the direction. A team that uses AI in the open keeps colleagues talking; a country where switching industries is easy spreads the gains. Two questions remain open: whether people actually ask for less help in real offices, and whether that slows how fast newcomers learn.
+
+One idea, explained: handing a decision to a machine
+
+Picture a hospital ward. A junior doctor unsure about a dose can ask the senior on duty, or turn to an AI assistant that never sighs at a question at three in the morning.
+
+Early experiments on handing decisions to AI point to two habits. In Herdağdelen, Joren and Tamkin (2026), experienced analysts working with an AI agent picked the option it quietly favoured about six times in seven, and rarely gave it credit afterwards. Among startup founders, Colaiacovo and Koning (2026) found that how much work firms handed to AI depended less on what founders thought AI could do than on whether they had redesigned their workflows around it.
+
+Today's study adds a third point: helping or doing the whole task made no difference to how much workers then wanted their colleagues. Privacy did.
+
+For workers, especially early in a career, the lesson is to keep asking people: the conversation teaches more than the answer. For employers, whether AI is set up in the open or behind closed doors shapes a team just as much as the tool itself.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay. Orange marks fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue shows gains. Experiments timing people at work find gains, studies tracking who gets hired find drops, and studies of total employment find nothing yet. Neither of today's papers adds a bar: the first measures intentions and the second runs a scenario, though its overall gains paired with costs for some echo the chart's mix of blue and orange.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-21
+
+
+
+
+Today in three lines
+
+- Two Federal Reserve economists find that Americans in the jobs AI can do most of now take longer to find work, even though layoffs in those jobs barely changed.
+- Since ChatGPT arrived, unemployment in that group has risen by close to one point, more than twice the rise in jobs AI barely touches.
+- Their old pay edge has faded too. The job still exists, but it is harder to land and pays less than it would have.
+
+New research, in plain words
+
+People in jobs AI can do find new work more slowly, though few are being laid off
+
+What it explores. Hie Joo Ahn and Nicholas Carollo, at the Federal Reserve Board, track the monthly survey of American households from 2012 to May 2026. They group workers by how much of their job AI could do, and by whether firms in their industry advertise for AI skills. Then they watch who loses a job, who finds one and who switches employer.
+
+Why it matters. Unemployment rises when more people lose their jobs, or when job seekers take longer to find work. Here it is the second story. Between the end of 2022 and May 2026, unemployment rose by close to one point for workers in jobs AI can do most of, in industries adopting AI. For workers in jobs AI barely touches, in industries not using it, unemployment rose by less than half a point. Layoffs barely moved. Workers switched employer less often, yet changed tasks inside their job more often. Firms seem to reorganise work rather than cut staff.
+
+How it fits the evidence. This gives the clearest national picture yet of a pattern smaller studies picked up: AI shows up through slower hiring, not more firings. The rate of unemployment the country settles at in normal times may have edged up by about a fifth of a point, or roughly one worker in five hundred, though that estimate is uncertain. Higher interest rates and a pullback in tech hiring hit at the same time, and early 2026 shows signs of recovery.
+
+Full entry · Paper
+
+How it fits together
+
+The review weighs two forces against each other. AI can help a firm produce more and take on staff, or do the same work with fewer hands. Today's paper points to the second path, in a quiet way. Nobody is pushed out, yet when a job seeker applies, the vacancy is less likely to be open. That matches what the review sees for young workers in the United States, Sweden, the United Kingdom and France, where entry jobs in the work AI handles best dropped by up to a quarter compared with other jobs. Today's study shows it is not just young people. Anyone hunting for work in those roles waits longer.
+
+Pay tells a matching story. Before ChatGPT, pay grew faster for workers in the jobs AI can now handle than for other workers. That lead has vanished. This lines up with the review's finding that pay in the jobs most open to AI dropped by about a twentieth by 2026 compared with other jobs, while headcount held steady. Labour markets adjust first through who gets hired and at what pay, well before whole jobs vanish.
+
+Organisation still decides the direction: employers are redrawing who does what within jobs. Whether that ends in new tasks or fewer posts is still unknown, as is how much of the slowdown is AI rather than higher interest rates.
+
+One idea, explained: when the job stays but the pay falls
+
+Imagine a newsroom where an AI tool drafts routine articles. Nobody loses their job, and the same sub-editors still turn up every morning. Yet when one moves on, the newspaper fills the post at a lower salary, because the role asks less and fewer rivals are bidding for the same staff.
+
+That mechanism sits behind the study by Azar and co-authors (2026). They compare American jobs where AI can take on much of the work with jobs where it can do very little. By 2026, pay in the first group had dropped by about a twentieth compared with the second, while total employment stayed flat. A survey of employers points to the same result. Because university graduates cluster in the jobs AI can do, this squeeze on pay accounts for close to a third of the recent drop in the pay bonus a degree brings.
+
+Why does pay drop when AI makes a worker more productive? Either firms need fewer people in that role, or a wider pool of workers can now do the job. Because hiring into these roles fell too, weaker demand from employers is the better explanation.
+
+For a worker, the lesson is that a job that survives AI may still pay less. For a student, it is worth asking not only "will this job exist?" but "will it still pay a premium?"
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar tallies studies on employment, hiring or pay: orange marks fewer jobs, fewer hires or lower pay, grey marks no clear change, and blue marks gains. Timed workplace experiments mostly find gains, hiring studies find drops, and studies of overall employment find little change so far. Today's paper adds another orange mark on hiring. It also helps explain the grey bars for overall employment, since slower hiring translates into only a modest rise in national unemployment.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-22
+
+
+
+
+Today in three lines
+
+- A study of two and a half million research papers finds that three years after ChatGPT arrived, science looks much as it would have anyway, aside from a shift in favourite words.
+- That matters for growth: the boldest forecasts assume AI will speed up research, yet whole fields show little sign of that so far.
+- The same pattern holds for jobs: big gains on single tasks, with little change yet in the overall totals.
+
+New research, in plain words
+
+Three years of chatbots changed scientists' words, not yet the way science is done
+
+What it explores. Ron Bekkerman and three colleagues at the New Jersey Institute of Technology studied two and a half million research papers from 2015 to 2025 across computer science, mathematics, physics, health and life sciences. Tracking features from word choice to the size of author teams, they ask a simple question: did the trend change after late 2022, when chatbots spread, or did it carry on as before?
+
+Why it matters. The wording of papers changed. Out of about fourteen thousand common words, roughly eight hundred appeared much more often after 2022, including chatbot favourites like "underscore", while about two hundred plain words such as "good" became rarer. "Delve" shot up, peaked in 2024 and fell back as models changed and readers learned to spot it. Yet deeper features stayed on course. Vocabulary variety, the share of technical terms, the range of topics and the size of research teams all kept to the paths they were on before 2022. The exceptions were faster paper growth in computer science and physics, and larger computer science teams in Asia.
+
+How it fits the evidence. Some worry AI is flooding science with careless writing, while others hope it will speed up discovery. Across entire fields, this study sees neither so far. Because it compares each field only against its own past trend, it cannot prove what AI did, and word counts tell us little about the quality of the ideas.
+
+Full entry · Paper
+
+How it fits together
+
+The review's first finding is big gains on single tasks alongside no visible change yet in the overall totals. In experiments, people using AI finish between a seventh and a third more work on certain tasks. Across Denmark, though, total employment, hours worked and earnings have not budged. Today's paper finds that same gap in science. Earlier this month, a study of how researchers use one AI assistant suggested current tools could at most double a team's output. Across whole fields, the shift so far remains small.
+
+This reaches beyond science. Forecasts of very fast economic growth rely on AI speeding up how we produce new ideas. If research has not shifted up a gear yet, an economy-wide boost still lies ahead, if it arrives at all. Slower steps, such as lab work and checking results, may still set the pace.
+
+AI can help a team produce more, or do the same work with fewer people. In science, the result so far looks like slightly more output: extra papers in some fields, not fewer researchers. In the job market, AI shows up mostly as fewer first jobs for young workers, down by up to a quarter in the work most open to AI across the United States, Sweden, the United Kingdom and France. How much of that fall comes from AI, and how much from everything else that changed after 2020, remains unknown.
+
+One idea, explained: was it AI, or working from home?
+
+Imagine a hospital ward that brings in a new computer system in 2023. A year later, it hires fewer junior nurses. Was the computer responsible? Maybe. Yet the ward also changed its shift patterns after the pandemic. Two things changed at once, and hiring figures alone cannot tell us which one mattered.
+
+Economists face this exact problem. ChatGPT arrived in late 2022, right after the big shift to working from home. Deming (2026) argues that remote work laid the groundwork for AI by turning office work into digital records. Emanuel and co-authors (2026) show that when a large firm closed its offices, young engineers lost most of the feedback they used to get by sitting near colleagues. The jobs most open to AI are also the ones most often done from home, where junior staff learn less.
+
+Pulling these forces apart is hard. When comparing occupations, much of what looks like an AI effect disappears once remote work is taken into account. Yet inside firms that adopted AI, junior jobs fell just as much in roles that cannot be done from home. Today's paper makes a similar point for science: a jump in medical papers in 2023 was most likely a rebound from a pandemic dip, not a chatbot effect.
+
+For an employer or a student, the lesson is clear: before blaming or crediting AI, ask what else changed at the same time.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange marks fewer jobs, hires or lower pay, grey marks no measurable effect, and blue marks gains. Experiments that time people at work find gains, studies of hiring find drops, and studies of total employment find nothing yet. Today's paper examines science rather than jobs, so it has no bar in the chart. Still, its message sits closest to the grey: across a whole field, just as across a whole economy, little has moved so far.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-23
+
+
+
+
+Today in three lines
+
+- American companies with the most room to use AI agents, software that runs whole chains of tasks on its own, posted about one in twenty fewer job adverts once agents improved, mostly for junior roles.
+- A second study follows the money funding AI data centres: companies may build about half again more capacity than society needs, much of it on borrowed money.
+- Both tell a similar story: high hopes for AI are shifting hiring plans and investment faster than they are changing the economy.
+
+New research, in plain words
+
+Firms most open to AI agents cut junior job adverts once agents improved
+
+What it explores. Nicola Borri and three colleagues look at AI agents, programs that plan, run software and take action rather than just answer questions. They identify the listed American companies whose share prices react most when agent use jumps, and track 35 million of their job adverts from 2022 to mid-2026.
+
+Why it matters. In late September 2025, Anthropic released a much stronger coding agent, and usage took off. Over the next six months, the firms most open to agents posted about one in twenty fewer job adverts than similar firms less open to them. Before that release, the two groups had moved in step. Junior roles drove the drop, while senior adverts and offered pay held steady.
+
+How it fits the evidence. This echoes earlier studies on chatbots: companies slow down on hiring beginners rather than laying off existing staff. Still, job adverts are not actual hires, and share prices move for plenty of reasons, making this an early warning sign.
+
+Full entry · Paper
+
+The race to build AI data centres may overshoot, and debt spreads the risk
+
+What it explores. Stijn Van Nieuwerburgh and Zijin Su at Columbia map out who owes what to whom in the AI construction boom. They trace the web of loans, leases, contracts and cross-shareholdings linking chipmaker NVIDIA, the cloud giants, two AI labs and data-centre landlords.
+
+Why it matters. In their model, firms spend over six trillion dollars to build about half again more computing power than is best for society, because each firm counts its own new sales while ignoring the business it takes from rivals. Debt covers about three fifths of the bill. If AI falls badly short, outside investors lose about seventeen trillion dollars, and lenders lose about two fifths of what they put in.
+
+How it fits the evidence. Fast-growth forecasts take this build-out for granted, yet a bigger, debt-heavy boom means a harder landing if results disappoint. Because these figures rest on assumptions, treat them as a gauge of the risk rather than a prediction.
+
+Full entry · Paper
+
+How it fits together
+
+AI can help a business produce more, or produce the same with fewer workers. So far, the second force shows up mostly at the entry level. Hiring of young workers in the jobs most open to AI has fallen by up to a quarter in the United States, Sweden, the United Kingdom and France, while overall employment stays flat. Today's agent study finds the same pattern: fewer junior adverts, no layoffs.
+
+Pay can adjust too: elsewhere, pay in the jobs most open to AI fell by about a twentieth. Here it held, so firms seem to post fewer junior jobs rather than cheaper ones.
+
+Doing more with AI requires huge data centres, and rivals racing each other risk building too many with borrowed money. We still do not know how much new demand cheaper AI will create, or whether this construction will pay off in output and jobs, or end in losses.
+
+One idea, explained: why people expect more job loss than the data show
+
+Imagine a bakery that buys a new oven. The brochure promises it can bake almost anything on its own. A year later, the oven has sped up a few steps. Nobody has been sacked, yet the bakery took on one apprentice fewer.
+
+That sums up where AI and jobs stand today. Sacher and colleagues at the Anthropic Institute (2026) asked about eleven thousand American adults what AI will do by 2030. Workers reckoned AI could handle over a quarter of their working hours by then. Those expecting AI to take over most of their own work also predicted much higher unemployment: about one worker in eight, compared with seven or eight in a hundred among everyone else. Yet the data so far show no rise in unemployment linked to AI, just fewer openings for beginners.
+
+Expectations matter even when they run ahead of the facts. They are already moving share prices, hiring plans and trillions of dollars of construction.
+
+For a student, the squeeze is at the first rung: getting in may prove harder than staying in. For a worker, fear is not a forecast. For an employer, cutting junior hiring on a promise can leave you short of experienced staff later.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar tallies studies on jobs, hiring or pay: orange for fewer jobs, hires or lower pay, grey for no measurable effect, and blue for gains. Workplace experiments that time people at work find gains, hiring studies find drops, and studies of total employment find nothing yet. Today's paper on AI agents joins the orange slice of the hiring bar, with fewer junior adverts. The data-centre finance study tracks money rather than jobs, so it gets no bar.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-24
+
+
+
+
+Today in three lines
+
+- AlphaFold2, the AI tool that predicts protein shapes, did not push biologists toward unknown proteins. Where its predictions were surest, researchers studied known proteins even more.
+- First experiments on unexplored proteins fell by close to half where the tool was most confident. Follow-up work on known proteins rose by about a fifth.
+- This matches the pattern our review finds in jobs: AI takes over the first step, and people crowd into the work that builds on it.
+
+New research, in plain words
+
+Where an AI tool guessed protein shapes well, scientists stopped exploring and dug deeper instead
+
+What it explores. Proteins do most of the work in our cells, and their shape decides their function. Finding a single shape used to take a lab more than a year and cost up to a few hundred thousand dollars. In 2021, AlphaFold2 started predicting the shape of almost every known protein, though with varying confidence. Myra Mohnen and Joshua Gans track about half a million proteins from 2017 to 2025. They compare lab work on proteins with sure predictions against work on proteins with shaky ones, before and after the tool launched.
+
+Why it matters. Many hopes for faster economic growth rest on AI speeding up science. The direction of that science matters just as much. Where the tool's predictions were surest, the chance that a protein far from known territory got its first real experiment fell by close to half. Follow-up experiments on already known proteins rose by about a fifth, and studies of proteins working with partners grew by about a quarter. Total experiments rose by about an eighth. The tool made science busier, but kept it closer to home.
+
+How it fits the evidence. Two other recent papers point the same way. One finds that big AI breakthroughs pull researchers into the same crowded areas, burning through ideas faster. Another finds that, three years after chatbots arrived, the overall shape of science has barely shifted. Still, the drop in first experiments faded after 2023, so this may be a brief pause rather than a lasting turn.
+
+Full entry · Paper
+
+How it fits together
+
+Our review's main finding on jobs is that AI hits the bottom rung of the ladder. Hiring of young people entering occupations most open to AI drops by up to a quarter in the United States, Sweden, the United Kingdom and France, while older workers keep their posts. Today's paper spots the exact same pattern in the laboratory. Because the tool handles the first step of finding a shape, fewer labs bother doing that initial exploration themselves.
+
+This matters for economic growth for the same reason it matters for careers. Junior work is how people learn a trade. First experiments are how science discovers what it did not know. If AI makes both seem less worthwhile, the short run looks great: higher output, more follow-up papers, more sales. Yet the long run depends on who still explores new ground. Today's paper also points out that future AI tools learn from the experiments scientists run, meaning fewer first experiments today leave thinner training data for tomorrow.
+
+We still do not know if this shift will last. Firms might hire juniors again once they reorganise their teams, as some heavy AI users already do. Labs might head back to the frontier, as the fading drop after 2023 suggests. How people organise their work, not the tool itself, sets the direction.
+
+One idea, explained: can a worker displaced by AI retrain into something better?
+
+Picture a hospital ward. A medical secretary types up letters from doctors' notes. Then a voice tool starts writing those letters itself. The secretary could look for the same job at another hospital, where the exact same tool is arriving. Or the secretary could train as a nursing assistant, a role that requires hands and physical presence, which AI cannot replace.
+
+Hyman, Lahey, Ni and Pilossoph (2025) study this exact choice in the United States. They track job seekers who took publicly funded training courses, comparing them with similar job seekers who only received job-search help. Workers coming from jobs most open to AI earned about $900 more every three months after training. By 2022 to 2024, that gap had grown to about $2,900, mostly because trainees switched into roles less open to AI. In about two in five occupations, workers even earned more after moving into jobs more open to AI, not less.
+
+For a worker, the lesson is that training pays most when it leads to a different kind of work, not the same work elsewhere. For an employer, it shows that people from jobs AI changes can be hired and retrained. For a student, it is a reason to pick skills that combine with AI, or that it cannot touch.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay. Orange means a study found fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue means gains. Today's paper looks at science rather than jobs, so it gets no bar of its own. Yet its findings mirror the "who gets hired" row: total activity holds up or grows, while the first step shrinks.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-25
+
+
+
+
+Today in three lines
+
+- Large firms that gave programmers an AI coding assistant hired more than a quarter fewer technical staff a year later, and about two fifths fewer juniors. Layoffs did not go up.
+- Two new models suggest AI raises growth more slowly than many hope, unless we save much more to build the machines.
+- First jobs disappear first, and the big economic gains take longer than headlines promise.
+
+New research, in plain words
+
+Companies that switched on an AI coding assistant hired fewer young programmers, but did not fire more
+
+What it explores. Lindsey Raymond and Eleanor Dillon track about 5,400 large companies on GitHub, a software management service that launched an AI coding assistant in 2023. Big firms buy tools at contract meetings scheduled long in advance, so some got the assistant earlier simply because their meeting fell sooner. The authors compare those early adopters with firms still waiting their turn.
+
+Why it matters. A year after adopting the assistant, firms hired more than a quarter fewer technical staff and about two fifths fewer junior software engineers than firms still waiting. Hiring of experienced staff held steady, and departures did not rise. Beginners get the biggest boost from AI on a single task, yet firms hire fewer of them.
+
+How it fits the evidence. This is the clearest test so far of a pattern seen across several countries: firms hire fewer beginners rather than fire existing staff. One author works at Microsoft, which owns GitHub and supplied the data.
+
+Full entry · Paper
+
+Machines drove almost all past growth, but the jobs people still do slow AI down
+
+What it explores. Charles Jones and Christopher Tonetti calculate how much of the past seventy years of US growth came from machines taking over tasks, and then project that trend forward.
+
+Why it matters. If machines had stayed limited to the tasks they did in 1950, about nine tenths of the gain from automation would have disappeared. Looking ahead, growth picks up, but slowly: if AI follows past patterns, income per person in 2050 will be only about a seventh higher than it would be without it.
+
+How it fits the evidence. The paper backs the more cautious forecasts. The economy can grow only as fast as its slowest links, which are the tasks people still do themselves. One author also works at Anthropic, an AI company.
+
+Full entry · Paper
+
+Whether AI brings a boom may depend on who saves for the machines
+
+What it explores. Jesús Fernández-Villaverde asks what happens if machines can do every task by 2045, focusing on how much households would save to build them.
+
+Why it matters. With the exact same machines, the economy grows by more than a tenth a year if households save as much as suits them, compared with only about a fiftieth if they keep saving under a quarter of their income, as they do today. People who rely solely on wages and own nothing could lose up to two thirds of what they can afford.
+
+How it fits the evidence. This replies directly to the paper above: slow growth could come from saving too little. Both papers are thought experiments rather than forecasts.
+
+Full entry · Paper
+
+How it fits together
+
+When a firm adopts AI, it can produce more and hire more, or produce the same amount with fewer people. The coding study catches the second force at work: firms are not cutting staff, just taking on fewer beginners. That matches what our review finds for young people in the US, Sweden, the UK and France, where the occupations most open to AI offer up to a quarter fewer first jobs compared with other occupations.
+
+The growth papers ask whether the whole economy will speed up. Jones and Tonetti say it will, though over decades, while Fernández-Villaverde shows that saving matters just as much. Both warn that wages could lag far behind output once machines handle most tasks, which makes who owns the machines crucial. Still unknown is whether cheaper software will bring in enough new customers for firms to start hiring again.
+
+One idea, explained: is a degree worth less in the age of AI?
+
+Picture a hospital ward. A new nurse brings textbook knowledge, whereas an experienced nurse brings a feel for when a patient is taking a turn for the worse, built over hundreds of night shifts. Put the textbook on every phone on the ward, and book learning stops being scarce. Good judgement stays rare.
+
+Two recent studies see this shift in pay. Azar and co-authors find that by 2026, pay in the jobs most open to AI had fallen by about a twentieth compared with jobs much less open to it, while the number of people working in them held steady. Because graduates hold more of those jobs, this drop accounts for about three tenths of the recent fall in the extra pay a US degree brings. Levy Yeyati and co-authors find a similar split after ChatGPT: in the jobs most open to AI, the extra pay from each year of schooling shrank by about a fourteenth, while the extra pay from the first years of experience went up.
+
+A degree still pays off, then, but more of its value now comes from learning on the job. For students, that means gathering hands-on practice alongside coursework. For employers, today's coding study carries an obvious warning: if you stop hiring beginners now, who becomes the experienced staff you want later?
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange marks fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue means gains. Experiments on how fast people work show gains, studies of who gets hired show drops, and studies of total employment find nothing so far. The coding study adds to the orange in the "firms that adopted" row, even though total staff numbers held steady. The growth papers model the future, so they have no bar.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-26
+
+
+
+
+Today in three lines
+
+- German bosses would pick AI over a new beginner for routine tasks, far less so for work that takes judgement.
+- In Europe, AI growth could widen budget deficits because states tax wages at nearly twice the rate of profits.
+- When firms buy their AI from abroad, a country can work faster and still earn less.
+
+New research, in plain words
+
+Managers would swap a beginner for AI on routine work, much less on work that needs judgement
+
+What it explores. In summer 2026, Vincent Rost and Fabian Stephany asked the bosses of about 1,400 German firms a direct question: if you permanently needed extra help, would you use AI instead of hiring a beginner? Half were told the work was routine, like updating data. The other half were told it needed judgement.
+
+Why it matters. Bosses given routine work were much keener to choose AI. Over the next two years, nearly a third expect AI to cut their hiring of beginners, and a quarter expect to hire fewer experienced workers too.
+
+How it fits the evidence. Across several countries, studies show firms hiring fewer young people rather than firing existing staff. This survey points to a reason: beginners get the routine tasks, which are easiest to hand to a machine. Still, these are bosses' stated plans, not actual hiring figures.
+
+Full entry · Paper
+
+Growth from AI could leave European governments shorter of money, not richer
+
+What it explores. Spencer Bastani and three colleagues at Uppsala model a European economy where machines take on more tasks. They ask what happens to the public budgets that fund schools and hospitals.
+
+Why it matters. In their main scenario, the economy grows by about an eighth, yet the budget deficit widens by nearly one euro for every hundred produced. Machines and their owners take a bigger slice of income, and states tax profits much less than wages.
+
+How it fits the evidence. Many hope AI growth will help pay for ageing societies. That works only if public services grow slower than the economy, or if tax rules change. Keep in mind that this is a model, not measured data.
+
+Full entry · Paper
+
+When AI is imported, a country can work faster and end up poorer
+
+What it explores. Eduardo Levy Yeyati looks at countries like Brazil and Mexico, where local firms buy AI "agents", programs that run whole tasks, from foreign providers. An accounting firm serves more clients an hour, yet part of the fee now flows abroad.
+
+Why it matters. Once local wages hit a floor, handing domestic service work to foreign AI shrinks national income. If the foreign seller keeps more than about a sixth of the cost savings, total output drops too. Exporting industries are safer because they can sell more abroad to cover the bill.
+
+How it fits the evidence. The paper adds a fresh angle to who wins from AI: it is not just workers versus owners, but country versus country. Like the previous study, this is a theoretical model.
+
+Full entry · Paper
+
+How it fits together
+
+AI's clearest mark on work so far is fewer starter jobs. In the United States, Sweden, the United Kingdom and France, hiring of young people into the jobs most open to AI has fallen by up to a quarter compared with other jobs. Firms are not firing people. Today's German survey offers the bosses' view: beginners are easy to replace not because they are young, but because we give them routine tasks.
+
+Firms can use AI to produce more and keep hiring, or to produce the same output with fewer staff. German managers mostly picture the second route, especially for beginners. Yet how a firm organises work decides the outcome. Give beginners tasks that require judgement, and the case for hiring them stands.
+
+The two growth papers ask a bigger question: who keeps the gains? When income shifts from wages to profits, European governments collect less tax. When it flows to foreign AI providers, countries like Brazil can end up poorer even as they work faster.
+
+One idea, explained: students are already voting with their feet
+
+Imagine a town hears that new machines can shape bread dough. Before a single baker loses a job, fewer teenagers sign up to train as bakers. People act on what they expect.
+
+Domnisoru and Heikkinen (2026) spot that exact pattern in Finland. Between 2022 and 2026, the number of students picking computing as their top choice dropped by more than a third, while applications to other subjects grew by about a sixth. Degrees more open to AI lost applicants faster, and this shift began only after 2023. Meanwhile, actual job outcomes for recent graduates in those fields had barely budged.
+
+Students might be jumping ahead of the job market, for better or worse: Finnish computing courses still get more applicants than they have seats. Today's German survey hints at what matters more than the degree title: routine entry-level tasks are what face the chop.
+
+For students, the takeaway is to look for courses and first jobs that build judgement, not just routine skills. For employers, fewer applicants today means a thinner pool of senior staff ten years from now.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+In our chart, orange marks fewer jobs, fewer hires or lower pay; grey means no measurable change; blue shows gains. Workplace experiments on speed show gains, studies of new hires show drops, and studies of overall employment find nothing so far. None of today's papers adds a bar to the chart: the German survey tracks what managers say they would do, though it points toward orange, while the growth papers model the future.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-27
+
+
+
+
+Today in three lines
+
+- Anthropic researchers interviewed staff at 58 American companies about how they use AI at work. Only two firms had seen AI eliminate a job outright.
+- Even so, people at two in three companies said they now hire less because of AI, and nine firms had cut outside contractors, often overseas.
+- The companies getting the most from AI redesigned jobs around it instead of just buying a new tool.
+
+New research, in plain words
+
+Firms that use AI are not firing much, but most are hiring less
+
+What it explores. Three economists at Anthropic, the maker of the Claude AI models, ran 66 video interviews with staff at 58 of its US business customers. They grouped nearly 300 ways these companies use AI, ranking them by how much value interviewees said each use brought and how much the business had to change to make it work.
+
+Why it matters. Most companies said AI helps them produce more or improve quality, not just cut costs. Direct job losses were rare. Automation completely removed a role at two companies, and five let go of workers who refused to use AI, while ten actually hired more people because of it. Still, interviewees at two in three companies said they hire fewer people than they would have without AI. Most of the missing roles are jobs that growing businesses simply never created.
+
+How it fits the evidence. These accounts line up with what large employment records already tell us: no wave of layoffs, just slower hiring, especially for beginners. The interviews also reveal two trends that official job records miss. First, firms are cutting overseas contractors in call centres and back offices. Second, the biggest gains go to firms that rethink who does what. Keep in mind that every firm here is an Anthropic customer chosen for variety rather than at random, and the authors work for Anthropic. Treat this as a set of rich case studies, not a broad measurement.
+
+Full entry · Report
+
+How it fits together
+
+My wider review of the evidence keeps returning to two forces. AI can help a business do more with the same staff, or do the same work with fewer people. These interviews show both happening at once. Most firms say AI boosted their output, which is the "do more" force. Yet most also say they hire less, which is the "fewer people" force working quietly through vacancies that never get posted.
+
+That quiet hiring slowdown is the exact pattern the wider evidence shows in the United States, Sweden, Britain and France. Entry-level hiring for young workers has dropped by up to a quarter in the tasks AI handles best, all without a spike in layoffs. These interviews put a human voice to the data. As one interviewee summed it up, "We may not be firing, but we're not hiring."
+
+The interviews also back up another lesson from the wider research: how a firm organises the work decides the outcome. Three law firms used the exact same tool in three different ways. One automated its mailroom. Another struggled to get staff to use AI well at all. The third paired junior lawyers with senior ones to check and rewrite AI drafts, so beginners kept learning and nobody lost their job. We still do not know how often companies pick that third path.
+
+One idea, explained: does AI let a business do more, or the same with fewer people?
+
+Picture a bakery that buys a much better oven. The owner can bake the same number of loaves with one baker fewer, or keep the whole team and bake twice as many loaves, assuming local shoppers will buy them. The oven does not make that choice. Customers and the owner do.
+
+Economists call the first route substitution and the second scale, and firm-level studies find examples of both. In the United States, the third of companies spending the most on AI grew their overall headcount by about a tenth and their entry-level staff by about an eighth (Kharazian and co-authors). Other US firms adopting AI cut junior roles by about a tenth while holding on to senior staff (Hosseini and Lichtinger). Meanwhile, small Chinese online shops that turned on AI tools boosted their sales by about half as much again (Barwick and co-authors).
+
+These interviews show both routes running side by side inside the same businesses. A company can sell more thanks to AI while still hiring fewer people than it used to need, meaning higher output and slower job growth can happen together.
+
+If you are a student picking a career, the best question is not "can AI do parts of this job?" It is "if AI makes this work cheaper, will people buy much more of it?" And if you run a business, buying the oven is the easy part. Figuring out what your bakers do next is where the real payoff sits.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+In the chart, orange bars count studies finding fewer jobs, slower hiring or lower pay; grey bars mark no measurable effect; blue bars show gains. Studies testing how fast individuals work mostly find gains, studies tracking new hires find drops, and studies of overall employment find no clear shift yet. Because today's report relies on interviews rather than statistical counts, it does not get its own bar. If it did, it would sit in the "firms that adopted" row, split down the middle: blue for what companies produce, and orange for how many people they hire.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-28
+
+
+
+
+Today in three lines
+
+- A new study asks whether AI doing scientists' work could make the economy grow faster and faster. Its answer: that depends on two things nobody yet knows.
+- Under cautious assumptions, growth rises from under three per cent a year to a little under four, around 2090. Under bold ones, it takes off in the 2060s, then hits an energy limit.
+- Either way, the tasks people still do hold everything back for decades, the same brake this review sees in workplaces today.
+
+New research, in plain words
+
+AI could speed up growth a little or enormously, and the deciding factors are still unknown
+
+What it explores. Three economists, Wim Naudé, Tiago Neves Sequeira and Derick Almeida, build a model of an economy where AI slowly takes over research tasks. New ideas raise output, output buys more computers, and more computers generate more ideas. Starting the simulation in 2023 under four sets of assumptions, they ask when this loop speeds up growth, and what stops it.
+
+Why it matters. Predictions about AI and growth range from barely noticeable to explosive. This paper shows how one economy can reach either extreme. It depends on how well AI can stand in for human researchers, and how fast good ideas get harder to find. Using cautious US estimates, growth peaks at a little under four per cent a year around 2090. If extra research mostly repeats work already done, growth never speeds up. If ideas stay as easy to find as they have been for computer chips, growth hits extreme rates in the 2060s, until energy to run the machines runs short.
+
+How it fits the evidence. It lines up with the most careful earlier work: tasks that still need people act as a brake. For decades, adding computers barely helps because people remain the bottleneck. Until almost nothing in research needs a human, gains come from handing tasks to machines one by one. Still, this is a theoretical model, not real-world data, and nobody has ever measured the two deciding factors for AI.
+
+Full entry · Paper
+
+How it fits together
+
+This review tracks two forces inside companies: AI can let a business produce more with the same staff, or the same amount with fewer staff. Today's study asks that question for the whole economy, looking across a century rather than a few years. Its message matches what firm-level studies find. What AI can do in theory is not what it does in practice, and the parts of the job that still need people set the pace.
+
+We can see that brake in today's job market. In the United States, Sweden, the United Kingdom and France, hiring of young people into the jobs most open to AI has dropped by up to a quarter, yet overall employment has not budged. Companies that reorganise around AI gain the most. Those that simply buy the tool gain very little. Tasks shift to machines one by one, and the big totals move slowly.
+
+The unknowns are the same at both levels: how far AI can replace people in the hardest tasks, and how much more people buy when things get cheaper. Today's study adds a third for the long run: how much energy the machines will need.
+
+One idea, explained: why the slowest step decides how fast the economy can grow
+
+Imagine a hospital ward gets an AI that reads every scan and writes every report in seconds. Patients will not go home ten times faster. A nurse still has to turn them in bed, and a doctor still has to talk them through their options. Once paperwork costs almost nothing, those human steps set the speed for the whole ward.
+
+Philippe Aghion, Benjamin Jones and Charles Jones made this point for the whole economy in 2019. When technology makes some things very cheap, spending shifts toward what remains hard to automate, like care, construction or teaching. Those slower sectors then dictate overall growth. A recent paper on scientists' work found the exact same pattern in research: fields with little lab work stand to gain far more from AI than fields where physical lab benches slow things down.
+
+Today's paper shows just how long that brake can hold. In its cautious scenario, AI adds almost nothing to research for decades. Then, once machines cover the final human steps, its contribution jumps within a single generation.
+
+If you are a worker or an employer, look for the bottlenecks in a job, the parts that require physical presence, judgement or trust. That is where people remain essential the longest, and where rethinking how you organise the work pays off most.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars count studies finding fewer jobs, fewer hires or lower pay. Grey bars mean no measurable change, and blue bars mean gains. Tests of how fast people work show gains, studies of who gets hired show drops, and studies of total employment show nothing so far. Today's paper models economic growth rather than counting jobs, so it does not get a bar. Yet it helps explain the grey row. If the tasks people still do hold everything else back, big speed-ups on single tasks can sit alongside very little change in overall numbers for a long time.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-29
+
+
+
+
+Today in three lines
+
+- A new Google DeepMind study asks why AI beats people on tests yet has barely changed firms or jobs.
+- Its answer: AI still works poorly with other AIs. Until that changes, teams of people with different skills can beat a smarter machine.
+- Pay can drop long before jobs disappear. And if AI learns to coordinate, the shift could happen fast, creating giant AI-run firms.
+
+New research, in plain words
+
+AI that is good at tasks changes little; AI that can work in teams could change everything
+
+What it explores. Alex Imas, Andrew Koh and Shane Legg model an economy where people and copies of an AI join firms that compete for customers. They split ability into two parts. One is skill at the work itself, such as writing or coding. The other is teamwork, meaning how well someone works with colleagues so a growing firm gets more done. They then ask how firms, jobs and pay change as AI improves at each part.
+
+Why it matters. Today's AI already matches people on many tests, yet total employment has barely budged. This study offers an explanation. A coder and a writer working together can beat an AI that outscores either of them alone, because each covers the other's weak spot. In the authors' worked example, an AI as able as the average person leaves everyone in work, yet pay drops by almost a third for skilled workers and by nearly half for managers. Cheap copies of a machine wipe out the scarcity that kept wages high.
+
+How it fits the evidence. Better task skills alone lead to smaller firms and make people who organise others more valuable. That matches what we see today: leaner startups, flatter teams and steady demand for experienced managers. The big shift arrives only if copies of an AI learn to cooperate without the friction that slows human teams. Then one huge AI firm could capture a large market, and jobs would vanish all at once. Still, this is a model rather than a measurement, and its authors work for a company that builds AI.
+
+Full entry · Paper
+
+How it fits together
+
+The review follows two forces. AI can let a business do more with the same people, or do the same with fewer. Today's study adds a third question: how big firms can grow, and who organises them. As long as AI needs people to coordinate it, it mostly helps existing firms do more. If it learns to coordinate itself, it could replace whole firms instead.
+
+The study also helps explain why pay and first jobs shift before total employment does. In the United States, Sweden, the United Kingdom and France, hiring of young people into the jobs most open to AI has fallen by up to a quarter. Across the jobs most open to AI, pay has dropped by about a twentieth while headcount has held steady. The model predicts this exact order: wages move first because AI makes a skill less scarce long before it removes the need for the person.
+
+Studies of firms already show that how a workplace is organised sets the direction of change. Today's paper takes that point further. What matters is not just how firms organise people around AI, but whether AI will one day organise itself. Nobody knows when that might happen, or whether it ever will.
+
+One idea, explained: who do you ask when you are stuck? How AI changes the office pecking order
+
+Imagine a newsroom. A junior reporter covers routine stories. When a piece gets tricky, say over a legal question or a source who might be lying, the reporter turns to the desk editor. The hardest cases go up to the editor in chief. Each tier handles what it can and passes the tougher problems up.
+
+Luis Garicano pictured firms this way in 2000. Because experts are expensive, firms let juniors handle common problems and save the experts for rare ones. When knowledge becomes cheaper to reach, juniors solve more problems on their own and firms need fewer managers. Ide and Talamàs brought AI into this picture in 2025. An AI that simply assists workers gives the biggest boost to the least experienced. An AI that works on its own, writing routine stories or cracking hard cases, benefits the most experienced workers most and lifts output more.
+
+Today's study adds a twist: the people who keep the newsroom working together grow more valuable as AI improves, until AI learns to coordinate too.
+
+For a student, the lesson is to build not just a skill, but the ability to work across skills. For a worker, anyone who connects colleagues remains hard to replace for now. For an employer, the real question is not which tasks AI can do, but who will still decide what goes up the chain.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars count studies finding fewer jobs, fewer hires or lower pay; grey bars mark no measurable effect; blue bars show gains. Experiments on how fast people work find gains, studies of who gets hired find drops, and studies of total employment find nothing so far. Because today's paper is a model, it adds no bar. Still, it offers a clear reason for the pattern: an AI that excels at tasks but struggles with teamwork can lift output and cut pay while leaving the number of jobs roughly where it was.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-11-30
+
+
+
+
+Today in three lines
+
+- US central bank economists find that AI shows up mainly in spending on data centres, the buildings full of computers that run it, rather than in higher output or fewer jobs.
+- On the freelance site Upwork, writing jobs that people now hand to ChatGPT are shrinking, while projects that use AI carry bigger budgets and buy more hours.
+- So far, AI shifts money and reshapes jobs more than it eliminates them.
+
+New research, in plain words
+
+In the US, AI is so far a building boom more than a productivity boom
+
+What it explores. Four Federal Reserve Board economists pull together what US economic data say about AI: construction, revenues, prices, jobs and output per worker. This is a summary of existing numbers, not a new study.
+
+Why it matters. AI shows up clearest in spending. Data centre investment could climb from about 100 billion dollars in 2024 to nearly nine times that by late 2027, with roughly half the equipment bought from abroad. Meanwhile, the three biggest AI labs earn at least 107 billion dollars a year, equal to about a fifth of the software industry's 2024 output. Even so, only one worker in ten uses AI daily.
+
+How it fits the evidence. Like my wider review, the authors spot only small job effects so far, mostly hitting young people starting out. They argue that the recent climb in output per worker started before ChatGPT. Note that their revenue numbers come from unaudited company statements.
+
+Full entry · Paper
+
+Freelance writing is shrinking, but AI projects are bigger and buy more hours
+
+What it explores. Researchers at OpenAI, the maker of ChatGPT, and Upwork, a large freelance site, compare what people ask ChatGPT to do with what clients pay freelancers to do. They also track which tasks clients now group together.
+
+Why it matters. Writing makes up about one in seven ChatGPT conversations, yet only one in a hundred Upwork job ads. Between 2023 and 2025, writing ads fell more than twice as fast as ads overall. On the other hand, ads for projects using AI offer budgets about half as large again as similar ads without AI. Hired freelancers on these projects work about two fifths more hours in their first three months, at nearly the same hourly pay.
+
+How it fits the evidence. This backs up earlier studies showing that freelance writers lost work after ChatGPT arrived. The fresh angle is the other side: AI projects are bigger and group together tasks rarely requested at once before. Keep in mind, though, that job ads are not actual hires, and the authors work for the companies they study.
+
+Full entry · Paper
+
+How it fits together
+
+AI can help a business produce more, or produce the same amount with fewer staff. Today's freelance study captures both happening at once. Writing jobs that clients now handle themselves are fading, while AI projects buy more hours of human work at the same hourly pay.
+
+The Fed paper fills in the wider picture. Spending on AI is massive, yet total jobs and output per worker have barely shifted. Where AI does bite, it hits beginners. Across the United States, Sweden, Britain and France, hiring of young people entering the jobs most open to AI has fallen by up to a quarter compared with other jobs. Firms hire fewer newcomers rather than lay off existing staff.
+
+How firms organise work sets the direction. Upwork clients using AI are redesigning projects, pairing video generation with editing, a shift that creates new tasks. Two big questions remain open: whether bigger projects add up to more freelance work in total, and who ends up keeping the money the AI labs now pull in.
+
+One idea, explained: three kinds of AI: replace, speed up, or spread expertise
+
+Picture a newsroom. A new tool can play three distinct roles there. First, it can replace a task: software that writes up sports scores means nobody gets paid to type them. Second, it can speed up a task: a reporter who transcribes interviews in minutes gains time to report more stories. Third, it can spread expertise: a junior reporter with a good assistant can build a chart that once required the data desk.
+
+Economists Daron Acemoglu, David Autor and Simon Johnson argue that these are distinct kinds of technology, each affecting workers differently. Replacing tasks tends to shrink workers' share of total income. Speeding up tasks and spreading expertise can lift pay, provided cheaper work attracts enough new demand. A fourth kind, AI that creates new tasks needing fresh human skills, is the clearest win for workers. Still, the authors warn, firms often lean towards simple replacement because it makes staff easier to swap out.
+
+Today's freelance study captures these forces on a single website. Writing ads, where AI directly replaces the task, are shrinking. Projects pairing AI video with human editing form new combinations, closer to that fourth, task-creating kind. For students, the lesson is to build skills that pull separate tools together into a finished product. For employers, choosing which AI to buy also chooses what your staff will spend their days doing.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+In the chart, orange marks fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue shows gains. Studies that time tasks find gains, studies of hiring find drops, and studies of total employment find nothing yet. The Fed paper's summary lines up with the grey bars. Because the freelance study compares job ads rather than tracking workers over time, it stays out of the count, though it would add an orange mark for writing and a blue one for AI projects.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-01
+
+
+
+
+Today in three lines
+
+- A new study asks a question most forecasts skip: not how much work AI will take over, but how fast.
+- If the same job losses hit in about four years instead of fifteen, retraining courses fill up. About one in four people who lose a job may give up on work for good, compared with one in twelve in the slower version.
+- So far, AI has cut entry-level hiring rather than caused layoffs, so this is a warning about the future, not a picture of today.
+
+New research, in plain words
+
+If AI spreads too fast, retraining queues grow and more people stop working altogether
+
+What it explores. Eduardo Levy Yeyati, an economist in Buenos Aires who also works for the Inter-American Development Bank, models an economy where AI eventually takes over about a third of tasks. He holds that end point fixed and changes only the speed. In one version, AI takes about fifteen years to spread from early users to nearly everyone. In the other, it takes about four and a half.
+
+Why it matters. People who lose their jobs need time and support to find new work: courses, trainers, career advice, sometimes a move to a new city. You cannot add these overnight. In the model, training capacity is set so the fifteen-year rollout never overwhelms it, handling about one worker in forty each year. When the same job losses arrive three times faster, queues build up, courses take longer to finish, and waiting looks less worthwhile. The share of displaced workers who leave the labour market for good, via disability benefits or early retirement, jumps from about one in twelve to about one in four.
+
+How it fits the evidence. The model builds its numbers from real US data: a 2024 survey of people who lost their jobs, alongside records from a federal training programme. Yet the speed of AI spread and the limit on training places remain assumptions, not measurements. According to the study, a fast rollout only pays off for society if AI ends up raising output per worker by at least about 7%, or 12% if we count only market income.
+
+Full entry · Paper
+
+How it fits together
+
+This newsletter tracks two opposing forces. AI can help a business produce more, which tends to create work, or produce the same output with fewer people, which cuts jobs. Today's study takes job cuts as a given and asks what happens to the people on the losing end. Its answer is that the pace of change matters almost as much as its scale. A shock that a country could absorb over fifteen years can leave lasting scars if it lands in four.
+
+That fear has not come true yet. In the United States, Sweden, Britain and France, the main shift so far is a drop in entry-level jobs for young people in fields most open to AI, down by up to a quarter compared with other fields. Firms are hiring fewer beginners rather than laying off current staff. Overall employment, hours and earnings have barely budged. In some roles, pay has adjusted instead, shifting by about a twentieth. For now, the retraining queue in today's model sits mostly empty.
+
+What we still do not know is the very thing the model leaves open: how fast AI will spread across companies, and how much that speed depends on how companies are run. Well-managed firms with room to reorganise adopt new tools faster. Today's study warns that training places must be ready before that wave hits, not after.
+
+One idea, explained: why the first rung of the ladder is the first to go
+
+Think of a hospital ward. Junior doctors spend long nights writing up notes, checking lab results and filling in forms. It is tiring work, yet it is how they learn to spot a patient who is getting worse. Now imagine software that writes the notes and flags unusual results. The hospital still needs senior doctors for the tough calls. Because the juniors' routine work has shrunk, the hospital has less reason to hire as many of them.
+
+Studies of real businesses show this exact pattern. In the United States, Seyed Mahdi Hosseini and Guy Lichtinger compared firms that started building AI into their operations with similar firms that did not. About a year and a half later, the AI-adopting firms employed about a tenth fewer juniors, while senior headcount stayed flat. In France, Antonin Bergeaud and colleagues looked at permanent hires of people in their twenties. Hiring fell by more than a quarter in the fifth of jobs most open to AI, compared with a drop of less than a tenth in the fifth of jobs least open to it.
+
+Entry-level tasks go first because they are the easiest to break down into clear rules. If you are a student, look for work that builds judgment, not just routine habits. If you are early in your career, ask for the tricky cases. And if you are an employer, remember that the juniors you skip hiring today are the seniors you will be missing in ten years.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar in our tracker counts studies on jobs, hiring or pay: orange for fewer jobs, fewer hires or lower pay, grey for no measurable effect, and blue for gains. Experiments testing how fast people work mostly find gains, studies tracking who gets hired find drops, and studies of total employment find nothing yet. Because today's paper is a theoretical model rather than a count of real jobs, it adds no new bar. Instead, it warns of what those grey bars could turn into if AI begins to spread much faster than it has so far.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-02
+
+
+
+
+Today in three lines
+
+- Australia's central bank sees no wave of AI job losses, though young workers in the jobs most open to AI are faring slightly worse than older colleagues.
+- Five rich countries now tell the same story: fewer entry-level jobs for young people, and no jump in layoffs.
+- A leading growth economist argues that today's steady growth could give way to a sudden surge once AI can run research on its own.
+
+New research, in plain words
+
+In Australia, no wave of AI job losses, but the young in AI-open jobs are slipping
+
+What it explores. Mike Major, at the Reserve Bank of Australia, divides occupations into five equal groups, from least to most open to AI, with clerks, programmers and call centre staff at the top. He tracks job adverts, employment, hours worked and unemployment from ChatGPT's launch in November 2022 through early 2026.
+
+Why it matters. Central banks want early warning if AI shifts how low unemployment can fall before pushing prices up. So far, the note finds very little. In the fifth of jobs most open to AI, job adverts slowed slightly more, while employment and hours grew slightly less. Workers in those roles were no more likely to lose a job, and took no longer to find a new one.
+
+How it fits the evidence. One finding lines up with existing research: only in the jobs most open to AI did workers aged 15 to 24 fall behind those aged 25 to 64. The note presents charts rather than exact numbers, and cautions that a cooling job market and remote work hurt those same young workers.
+
+Full entry · Paper
+
+Steady growth today may hide a sudden speed-up once AI can do research alone
+
+What it explores. Oded Galor, at Brown University, asks why AI has not yet lifted economic growth, and whether that quiet spell will last. He builds a theoretical model rather than looking at data. In it, AI boosts growth in proportion to its capabilities relative to total human knowledge, and that ratio stays roughly constant for now. Meanwhile, AI keeps getting better.
+
+Why it matters. Research is a chain of tasks. As long as even one step requires a person, human speed limits overall progress. Once machines can handle every step, they can improve themselves. Growth then either settles at a faster rate or keeps accelerating, depending on how well AI builds better AI.
+
+How it fits the evidence. The model explains how big productivity gains on individual tasks can coexist with flat national statistics. It cannot predict when the shift will happen: Galor describes his simulations as illustrations, not forecasts.
+
+Full entry · Paper
+
+How it fits together
+
+AI is reshaping hiring before it touches layoffs. Across the United States, Sweden, the United Kingdom and France, hiring of young beginners in the jobs most open to AI has dropped by up to a quarter compared with other roles. Australia now points the same way, though more faintly, again with no rise in firing. Overall employment looks steady because new hires make up a small share of all workers.
+
+Firms can use AI either to produce the same output with fewer staff, or to produce more and expand. In Australia, the first effect appears only at the entry level. Because the note cannot measure whether those firms sold more, the second effect remains out of sight.
+
+Galor's paper reminds us that quiet national numbers do not mean little will change. Three big unknowns remain: how quickly AI can improve itself, whether cheaper output attracts enough buyers, and how much of the dip in entry-level jobs comes from AI rather than remote work or a softer economy.
+
+One idea, explained: no wave of layoffs, yet fewer first jobs: how both can be true
+
+Imagine a newsroom where an AI tool now writes routine articles. Nobody loses their job. Yet when two junior reporters move on, the editor leaves their desks empty, and this year's interns get no job offers. Twelve months later the team is slightly smaller, and the missing faces are all beginners.
+
+The strongest studies show just this pattern. Using US government records, Tucker (2026) finds that employment among 22 to 24 year olds in the fifth of industries and states most open to AI fell by about an eighth over two and a half years relative to other areas, driven mostly by slower hiring. In Sweden, Lodefalk and co-authors (2026) count roughly one in twenty fewer young workers in the most AI-open jobs by early 2025. Meanwhile, Humlum and Vestergaard (2025) see no shift in wages or hours among Danish chatbot users. Both results fit together: insiders keep their jobs, while newcomers face a narrower door.
+
+For students, landing that first role is now the main hurdle, which makes early work experience well worth pursuing. Employers face a different question: if you stop bringing in beginners today, who will be your senior staff ten years from now?
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar tallies studies on employment, hiring or pay: orange marks drops in jobs, hiring or wages, grey marks no clear change, and blue marks gains. Task experiments show faster work, hiring studies show declines, and economy-wide job counts show nothing so far. The Australian note belongs in the "Descriptive or survey" row, mostly grey with a light touch of orange for young workers. Galor's paper models economic growth rather than jobs, so it sits outside the chart.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-03
+
+
+
+
+Today in three lines
+
+- In large free software projects, reviewers turn down code that looks written by AI far more often: about one time in two, compared with about one in six for other code.
+- Reviewers also leave a quarter fewer detailed comments on it, even when the quality looks the same.
+- AI makes individuals faster, yet someone still has to check their output. Checking becomes a new chore that can quietly eat up the gains.
+
+New research, in plain words
+
+Code that looks written by AI is rejected far more often by the people who review it
+
+What it explores. Sahiba Chopra, at the University of California, Berkeley, studies about 14,000 proposed changes sent to 166 popular free software projects. She uses a program trained to spot AI-written code to sort the submissions, then compares the two groups within the same project and month. In a separate experiment, 83 programmers ranked the exact same piece of code under four different notes.
+
+Why it matters. Most evidence on AI at work comes from timing one worker on a single task. Real jobs rarely work like that: one person writes, and another checks and approves. Here, reviewers rejected code that looked AI-written about one time in two, compared with about one in six for the rest, and gave it a quarter fewer line-by-line comments. When reviewers give less care to suspected machine work, the team loses part of the writer's saved time further down the line.
+
+How it fits the evidence. The experiment shows why this happens. When the note attached to the code spelled out how much effort the author had put in, reviewers ranked it just as high as code with no mention of AI. Reviewers do not object to AI itself. They simply cannot see the author's effort, so they put in less of their own. Note that the study covers programmers only, and flags code that looks AI-written rather than code we know came from AI.
+
+Full entry · Paper
+
+How it fits together
+
+The review's first main point is that AI brings big speed gains on single tasks, often by a seventh to a third, yet makes no visible dent so far in total jobs or output. Today's paper offers one reason both things can be true at once. A task finished faster by one worker still has to be read, checked and fitted in by colleagues. If checking gets harder or people skip it, the team gains less than the individual did.
+
+This also backs up the view that how a workplace is run sets the direction. A team that asks contributors to show what they checked can hold on to AI's benefits. A team that does not may end up throwing good work away. A recent study found that American office workers who used AI said they would ask colleagues for help less often. AI may thin out the everyday exchanges that help teams learn.
+
+This paper tells us nothing about jobs or pay. Still, how work moves from one person to the next is where faster tasks turn into higher output or smaller teams. That step remains the main unknown.
+
+One idea, explained: Saving an hour a week is not the same as a new job
+
+Picture a hospital ward where a machine writes up the nurses' notes. Each nurse saves time, yet unless the rota changes, nurses simply do the same jobs a bit faster. A new role appears only when the ward puts that freed-up time toward something new, such as checking on patients after they go home.
+
+The largest office test of AI so far shows the first half of that story. Dillon and co-authors gave Microsoft's AI assistant to a group chosen by lottery among 7,137 office workers across 66 firms, then compared them with colleagues who did not get it. Over six months, workers with the tool spent about an hour and a half less each week on email, roughly an eighth of the time they used to spend on it. Meeting time stayed flat, since cutting meetings needs colleagues to agree on new habits, and their overall mix of tasks did not change.
+
+Today's paper adds a twist: AI can also create extra chores, like checking a colleague's AI-made work, and drop them onto someone else.
+
+For a worker, saved time is only worth what your team does with it. For an employer, real gains come from rethinking who does what, not just handing out a tool. For a student, the skill growing in value is judging and checking work, rather than simply producing it.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars count studies finding fewer jobs, hires or lower pay; grey marks no measurable effect; blue shows gains. Experiments that time people on tasks find gains, hiring studies find drops, and studies of total employment find nothing so far. Today's paper tracks how work gets reviewed rather than jobs or pay, so it does not appear on the chart. Even so, it offers a warning about those blue bars from experiments: a gain measured for one worker alone can shrink once colleagues have to check the work.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-04
+
+
+
+
+Today in three lines
+
+- In a new study of 667 people answering quiz questions, using a chatbot added right answers on about a sixth to a quarter of all questions.
+- People did not just copy the machine. They improved even on questions the chatbot got wrong on its own.
+- Working well with AI looks like a separate skill. The people who do best alone are not always the ones who do best with AI.
+
+New research, in plain words
+
+People who talked problems through with a chatbot did better than either could alone
+
+What it explores. Christoph Riedl and Ben Weidmann re-examine an online study of 667 people who answered short quiz questions in maths, physics and moral reasoning. Participants answered first alone, then with either a strong or a much weaker chatbot, assigned by chance. The authors ask a simple question: when people score higher with a chatbot, are they just copying its answers, or working things out together?
+
+Why it matters. Working alone, people got a little over half the questions right. Compared with their solo scores, those given the weak chatbot got about one in six more questions right, and those given the strong one got about one in four more. Participants improved even on questions the chatbot failed on its own, which rules out simple copying. The score gap between the strongest and weakest participants shrank by more than half. Also, the top performers alone were only loosely the same people as the top performers with the chatbot. By contrast, when people received fixed machine advice without a back-and-forth chat, they improved only when the machine was already right.
+
+How it fits the evidence. Studies in real workplaces, like customer support centres, already show that AI helps the least experienced workers most. This paper finds the same pattern and points to a reason: back-and-forth conversation matters, and some people are better at it than others. The catch is big, though. Answering quiz questions for a few cents each is a long way from doing a full day's work.
+
+Full entry · Paper
+
+How it fits together
+
+Our broader review tracks two competing forces. AI can help a firm produce more, or let it produce the same output with fewer staff. Today's paper zooms in one level below the firm, looking at a single task. Here the wider evidence is clearest: people get more done with AI, and the weakest performers gain the most. Workplace trials in American call centres, consulting firms and software teams all point in this direction, showing output gains of roughly a seventh to a third on the tasks measured.
+
+This paper adds a twist on who actually benefits. If working well with AI is its own skill, bringing AI into the office can reshuffle who is best at a job. That matters for young workers. Across the United States, Sweden, the United Kingdom and France, our review finds that hiring of beginners in the jobs most open to AI has fallen by up to a quarter compared with other jobs. If the prized skill is now steering the machine rather than doing routine work by hand, employers may start looking for different signs of talent.
+
+We still do not know whether faster task work leads to more jobs overall, or fewer. That depends on whether lower costs bring in more customers, and on how firms reorganize around the technology. A quiz experiment cannot settle that question, yet it reminds us that the person at the keyboard matters just as much as the tool.
+
+One idea, explained: How economists tell an effect from a coincidence
+
+Imagine a hospital ward brings in a new patient monitor, and the next month fewer patients take a turn for the worse. Did the monitor save them? Maybe. Or maybe new nurses joined the shift, or the sickest patients went to another ward. Seeing two things happen at once does not prove that one made the other happen.
+
+Economists tackle this problem by setting up a fair comparison. The cleanest test is a lottery: give the tool to one group picked by chance, withhold it from another, and compare the results. Chance ensures the two groups start out alike in every other respect. When a lottery is impossible, the next best test tracks the same workers before and after they get the tool, while comparing them against similar peers who did not get it at that time. Brynjolfsson, Li and Raymond used this second approach with 5,179 customer support agents who received an AI assistant on different dates. With the assistant, agents solved about a seventh more customer problems per hour, while the least productive agents solved about a third more.
+
+Today's study shows a further step: asking not only whether people did better, but why. By checking questions the chatbot got wrong alone, the authors could rule out simple copying.
+
+For readers, this offers a handy rule of thumb. Next time a headline claims that AI boosted output or wiped out jobs, ask one question: compared with whom? Without a fair comparison group, the result is just a coincidence until proven otherwise.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar in our chart counts studies on jobs, hiring or pay. Orange bars mark studies finding fewer jobs, fewer hires or lower pay; grey means no measurable shift; blue means gains. A clear split emerges: trials measuring how fast people work land in the blue, studies tracking who gets hired land in the orange, and studies of total employment sit in the grey for now. Because today's paper does not count jobs, it does not get its own bar. Still, it sits right alongside the workplace speed trials on the blue side, helping explain why the least skilled workers often post the biggest gains.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-05
+
+
+
+
+Today in three lines
+
+- The OECD asked over 8,000 employers in 13 countries about AI. Among firms using it, only about one in a hundred say AI was a big reason to cut staff.
+- When AI does cost jobs, beginners and less skilled workers take the hit, mostly through hiring freezes rather than layoffs.
+- Most adults have tried AI, yet fewer than one in ten use it every day at work. That makes the boost to economic growth real, but small.
+
+New research, in plain words
+
+Very few employers say AI made them cut jobs, but when it does, beginners pay
+
+What it explores. The OECD, the club of rich economies, surveyed more than 8,000 employers and 22,000 workers across 13 countries, plus Japan. It asked whether headcounts rose or fell last year, and what role AI played.
+
+Why it matters. Most studies guess AI's effect by looking at which tasks it could do. This one asks employers directly. About one in ten AI-using firms cut staff, and fewer than one in ten of those cutters called AI a big reason. Firms using AI were three times as likely to add staff as to cut them. Where AI did play a part in cuts, nearly half of employers said beginners took a bigger hit, while fewer than one in ten said experienced workers did.
+
+How it fits the evidence. These answers line up with hiring records in the United States, Sweden, Britain and France: no wave of layoffs, just fewer entry-level openings. One catch is that employers decide for themselves what caused a cut, and firms that went out of business could not take the survey.
+
+Full entry · Report
+
+Most adults have tried AI, but fewer than one in ten use it every working day
+
+What it explores. The OECD's twice-yearly economic forecast devotes a chapter to AI. Drawing on a new survey of nearly 70,000 adults in 62 countries, it estimates how much faster economies could grow based on today's use.
+
+Why it matters. In most rich and large emerging economies, three to four adults in five use AI chatbots from time to time. Fewer than one in ten use them every day for work. Even so, the OECD calculates that this leaves room to add between a fifth and three fifths of a percentage point a year to productivity growth. That falls well short of the boost computers and the internet gave the United States around 2000.
+
+How it fits the evidence. National statistics do not show this gain yet. Firms have to redesign how they work before saved time turns into extra output. The estimate sits alongside other moderate forecasts, far from runaway growth.
+
+Full entry · Report
+
+How it fits together
+
+AI can help a company produce more, which needs more workers, or produce the same amount with fewer. Inside firms using AI, the first force is winning out so far. The squeeze shows up on the first rung of the career ladder. Across four countries, young people entering the jobs most open to AI are hired up to a quarter less than in other jobs, and today's surveyed employers confirm that cuts fall on beginners.
+
+The growth chapter explains why overall numbers barely budge. Adoption is wide but shallow: only about one employee in five uses AI for the core of their job. Until companies reorganise around it, time saved on a single task does not become higher output.
+
+Nobody knows whether this balance will hold. Large firms use AI more deeply and blame it for cuts three times as often as small firms do. If smaller employers follow their lead, the picture could shift.
+
+One idea, explained: A job that AI could do is not a job AI does
+
+Picture a newsroom that buys a tool able to draft short news items. On paper, the software could take over much of a reporter's day. In practice, the editor uses it only for weather and sports results, because checking drafts takes time and nobody has rethought how the desk runs. What a tool could do and what a workplace actually does with it are two different things.
+
+Researchers first scored, task by task, how much of each job a chatbot could speed up (Eloundou and co-authors, 2024). Later work compared those scores against what people actually ask a chatbot to do (Massenkoff and McCrory, 2026). In computer and maths jobs, AI could in principle help with almost every task, yet real-world use covers only about a third. The OECD survey finds the same gap across most occupations.
+
+For a worker or a student: look past lists of "jobs AI can do" and ask whether employers in your field are changing how the work is done. For an employer, the gap is where the untapped gains lie.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange for losses, grey for no measurable effect, blue for gains. Speed experiments show gains, hiring studies show drops, and total employment shows no shift yet. Today's employer survey asks firms directly rather than comparing similar groups, so it gets no bar. Its answers would read grey and blue for overall staff numbers, and orange for beginners.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-06
+
+
+
+
+Today in three lines
+
+- A new US study finds fewer workers under 30 in the occupations where AI has improved most since 2023, even as total jobs in those occupations held steady.
+- The drop hits young workers without a degree in office and customer service roles, rather than young programmers.
+- Firms are not laying them off. Fewer are being hired in the first place, matching what the review finds in Europe.
+
+New research, in plain words
+
+Fewer young people work in the office jobs AI has learned to do, but nobody is being fired
+
+What it explores. Jacob Dominski, Tyler Boes and Yong Suk Lee track about 450 occupations in the main US household survey through the middle of 2026. For each occupation, they score how much of the work AI could handle at each stage, from early chatbots to today's AI agents. They then compare occupations where AI improved fast with similar ones where it improved less.
+
+Why it matters. Most debate focuses on university graduates and programmers. This paper points somewhere else. Where AI's reach expanded faster, employment of workers under 30 dropped by about a twelfth for a typical step up in AI's reach, and by about a tenth for young workers without a degree. Office and customer service roles account for most of that drop. Meanwhile, graduates in their thirties and forties in those same occupations gained full-time jobs.
+
+How it fits the evidence. Unemployment did not rise among young workers in these roles, which points to slower hiring rather than layoffs. Overall headcount in these occupations barely budged. Running the same comparison from 2017 to 2022, before chatbots arrived, turns up no gap at all. Still, the authors stop short of saying AI caused the shift, and the scores measuring what AI can do were built in 2026, after the fact.
+
+Full entry · Paper
+
+How it fits together
+
+A core finding of my review is that AI is reshaping who gets hired, not who loses their job. Today's paper brings a large US survey with data running up to this summer. Earlier studies in the United States, Sweden, the United Kingdom and France had already shown that young people trying to enter the jobs most open to AI get hired less often, by up to a quarter relative to other jobs. In this paper, a typical gap between occupations comes with a drop of about a twelfth, and that gap is widening: stopping the clock in 2025 produced roughly half that effect.
+
+When a company brings in AI, two things pull in opposite directions. Staff can produce more, or fewer staff can produce the same amount. In office and customer service work, the second pull seems stronger for newcomers, while older graduates hold their ground. That matches a familiar story: AI takes over the routine tasks beginners once cut their teeth on. What stands out here is that the young workers losing ground mostly do not hold a degree, a group that gets much less attention.
+
+How much of this comes down to AI is still unclear. The data do not show which firms actually use AI tools. Plenty else shifted over the same years too, from interest rates to working from home. That second shift is worth a closer look today.
+
+One idea, explained: was it AI, or working from home?
+
+Picture a newsroom that brings in AI writing tools in 2023, one year after half its journalists started working from home. By 2025, it takes on fewer trainee reporters. Did AI replace them? Possibly. Yet juniors learn their trade by sitting beside experienced editors, and a half-empty office makes mentoring much harder. When two big shifts arrive back to back, hiring numbers alone cannot pull them apart.
+
+Researchers run into the very same problem. ChatGPT showed up right on the heels of the surge in remote work, and the tasks AI handles best tend to sit in jobs people can easily do from home. Emanuel and co-authors (2026), for instance, find that young engineers got far less feedback on their work once their employer shut its offices.
+
+Today's paper tries to untangle the two trends. Accounting for how fast remote work grew in each occupation barely changes the drop in young workers. Accounting for how widespread remote work already was shrinks the drop by up to half, though at least half stays put. Working from home explains part of what happened to young entrants, just not the whole thing.
+
+Whether you are looking for work or running a team, the takeaway is straightforward: before giving AI the blame or the credit for a trend, check what else shifted alongside it.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange marks fewer jobs, slower hiring or lower pay; grey marks no clear change; blue marks gains. Looking across methods tells the real story: task experiments find faster work, hiring studies find drops, and studies of overall employment find nothing so far. Today's paper would place an orange mark under hiring studies, for young entrants, and a grey mark under total employment.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-07
+
+
+
+
+Today in three lines
+
+- A new study by the OECD and Eurofound asks workers across Europe and other rich countries how their daily work shifted over about a decade, up to 2024.
+- Jobs where AI can help the most barely budged: slightly fewer dull tasks, a little more reading of e-mails and notes, slightly higher job satisfaction, and no sign of tighter oversight.
+- The takeaway echoes what we see elsewhere: a new tool changes very little until employers rethink how the work gets done.
+
+New research, in plain words
+
+In jobs that AI can help with, the way work is organised has barely changed so far
+
+What it explores. Researchers at the OECD and at Eurofound, the European Union's agency for working conditions, draw on two large surveys asking people what they actually do on the job: filling in forms, solving hard problems, setting their own pace, or working in a team. One survey tracks rich countries around 2011 to 2018, and again in 2022 and 2023. The other tracks European Union countries in 2015 and 2024. The authors compare jobs where AI can take on more of the work against other jobs, while accounting for workers growing older and better educated.
+
+Why it matters. Many worry that AI will turn office jobs into closely monitored routine, with machines setting the pace. Workers themselves report nothing of the sort. Compared with other roles, the jobs most open to AI saw slightly slower growth in dull, repetitive tasks, slightly more reading of e-mails and notes, and a slightly bigger rise in job satisfaction. Hard problem-solving, freedom over how to work, and teamwork shifted at the same pace as in other jobs.
+
+How it fits the evidence. Our broader review already shows that AI saves time on existing tasks without changing what people do, unless employers redesign the work. This study finds the same pattern across many countries, where rising education levels explain more of the shift in daily tasks than AI does. Two caveats apply: the surveys measure which jobs AI could assist rather than who actually used it, and the first survey's latest round wrapped up in mid-2023, just months after ChatGPT arrived.
+
+Full entry · Paper
+
+How it fits together
+
+When AI enters the workplace, two forces pull in opposite directions. A business can use it to do more, winning customers and needing more staff, or to do the same work with fewer people. Which force wins depends less on the software than on how employers put it to work. Today's study looks at what happens before either force kicks in: has the daily shape of work changed at all? Across Europe and other rich countries, the answer so far is barely.
+
+That lines up with the review's main findings. Studies of whole economies, such as Denmark's, still detect no shift in total jobs, hours or earnings. The real movement happens at the entry door: in the United States, Sweden, the United Kingdom and France, young people are hired less often into the jobs most open to AI, by up to a quarter compared with other jobs. Pay in those roles has also slipped, by about a twentieth, even as headcounts held steady. None of this takes an office overhaul: a firm can simply hire one fewer beginner.
+
+We still do not know whether bigger shifts are simply delayed. These surveys closed before the arrival of AI agents that carry out whole tasks on their own. If firms rebuild jobs around them, daily work could change much faster.
+
+One idea, explained: why two firms with the same tool get different results
+
+Imagine two local newsrooms getting the same AI writing assistant on the same day. In the first, the editor sits down with the team to rethink the workflow. The tool drafts routine pieces, such as match results, and one person checks them. The hours saved go into phone calls and checking facts. In the second, reporters simply use it to type faster. A year later, the first paper breaks more original stories. The second prints the same paper, just written a little faster.
+
+Economists see this same split across businesses. In the United Kingdom, the best-managed tenth of firms adopt AI clearly more often than the worst-managed tenth, by about ten more firms in every hundred, whereas good management does not predict who uses robots or other machines. In France, fewer than one firm in five uses AI, compared with about one in four in Germany, and about seven French workers in ten get no encouragement, tools or training from their employer. A study for HEC Paris's LIFT institute blames the high cost of reorganising work in France. Today's study shows what happens when nobody redesigns the job: very little changes.
+
+For an employer, buying the tool is the cheap part; the real budget should cover training and rethinking the work. For a worker or a student, the useful question is not which tool a company uses, but whether managers plan to reshape the work around it, and who gets a say.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies tracking jobs, hiring or pay. Orange marks studies finding fewer jobs, fewer hires or lower pay; grey means no measurable effect; blue shows gains. Workplace experiments that time people on specific tasks find gains, studies of hiring find drops, and studies of total employment find nothing yet. Today's study counts neither jobs nor pay, so it adds no bar, yet its message sits closest to the grey: so far, very little has moved.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-08
+
+
+
+
+Today in three lines
+
+- America's main household survey now backs up earlier payroll records: fewer people aged 22 to 25 work in the jobs most open to AI, compared with older workers.
+- The drop is about half the size the payroll data suggested, and most of it happened in the past year.
+- A new theory paper warns that junior jobs are also how firms spot future managers, so handing that work to AI brings a hidden cost years later.
+
+New research, in plain words
+
+Fewer young Americans work in the jobs most open to AI, but by less than first thought
+
+What it explores. Manu Bhardwaj looks at the Current Population Survey, the large monthly survey behind the US unemployment rate, from 2015 to October 2026. He compares the jobs most open to AI against all other jobs, following a test plan written down before seeing any results.
+
+Why it matters. Until now, the best-known evidence on AI and young workers came from one payroll firm's clients. This paper checks that finding in public data. The drop is there, though smaller. Young workers' share of the jobs most open to AI fell by about a tenth compared with people aged 35 to 49, whereas the payroll data had pointed to about a fifth.
+
+How it fits the evidence. This lines up with the review's main finding: fewer entry-level jobs for young people, not mass layoffs. Two caveats apply. Part of the gap comes from older workers moving into these jobs, rather than young people leaving them. Also, most of the shift has appeared only since late 2025.
+
+Full entry · Paper
+
+When AI makes every junior look good, firms struggle to pick their future bosses
+
+What it explores. Benson Leung models a firm with two rungs, juniors and managers. Juniors get work done, and their output also shows the firm who is good enough to promote. Because AI helps weaker juniors the most, everyone's work starts to look the same.
+
+Why it matters. Replacing junior work with AI saves a company money right away. Yet the firm can lose the clues it relies on to pick tomorrow's managers. Profits rise at first, then can fall years later once less carefully chosen managers take over.
+
+How it fits the evidence. This is theory, not workplace data. Even so, it offers one more reason why firms using the exact same tool make different calls on beginners. It also helps explain why some studies find flatter firms after AI arrives while others find fewer juniors per senior.
+
+Full entry · Paper
+
+How it fits together
+
+The review's core point is that AI so far changes who gets hired, not the total number of people working. Studies in the United States, Sweden, the United Kingdom and France all show fewer young people entering the jobs most open to AI, down by up to a quarter compared with other jobs. Total employment has stayed flat. Today's survey evidence joins that list at the low end, with a drop of about a tenth.
+
+Why does this fall on the young? AI can help a business produce more, which supports hiring, or produce the same output with fewer staff. Because AI excels at the routine tasks juniors used to learn on, that second force hits beginners first. Leung's paper points to a third cost. Junior work doubles as a trial period. Cut it, and a firm loses its way of spotting talent.
+
+Organisation decides the direction: two firms with the same AI can make opposite choices about beginners. Much is still unknown. We cannot yet tell how much of the fall is AI and how much is remote work or the hiring slowdown that began in 2022. And the timing in today's survey, mostly in 2026, suggests the story may only be starting.
+
+One idea, explained: who do you ask when you are stuck? How AI changes the office pecking order
+
+Picture a hospital ward. A junior nurse takes the routine cases. Anything unusual goes to a senior nurse, and the hardest cases reach the consultant. Economists call this a knowledge hierarchy, an idea Luis Garicano set out in 2000. The few experts at the top save their scarce time for problems nobody below them can solve.
+
+Now hand every junior nurse a good AI assistant. Many questions that once went up the chain get answered on the spot. Ide and Talamàs (2025) trace out what follows. Juniors handle more on their own, each senior can oversee a larger team, and firms grow flatter.
+
+That shift carries a price. When the assistant answers the easy questions, juniors get less practice and seniors see less of how juniors think. Leung's paper argues that this makes it harder to tell who deserves a promotion.
+
+For a student, a first job matters as a place to get noticed, not just to learn. For a worker, it pays to take on the problems AI cannot solve. And for an employer, it makes sense to keep some work that shows what juniors can do without AI.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange marks fewer jobs, fewer hires or lower pay; grey means no measurable change; blue shows gains. The split by research method is the main point: experiments on how fast people work find gains, studies of who gets hired find drops, and studies of total employment find nothing so far. Today's survey paper would add an orange mark among studies of young people entering jobs, though a smaller one than most.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-09
+
+
+
+
+Today in three lines
+
+- When job seekers use AI to write their applications, every CV looks polished, making it harder for employers to spot the right person.
+- A new study of nearly 10,000 US firms shows how employers respond: they rely more on referrals and recruiters, run tougher interviews, and hire fewer beginners.
+- This shift could explain about a fifth of the extra drop in hiring of young Americans since 2022. AI does not have to do the work to cost a beginner the job.
+
+New research, in plain words
+
+When AI writes every CV, firms hire fewer beginners
+
+What it explores. MIT economists Arjun Ramani and Whitney Zhang ask what happens to hiring when applicants use AI to write their applications. They track millions of LinkedIn profiles and study about 700,000 interview accounts on Glassdoor across nearly 10,000 US firms employing about one American worker in eight.
+
+Why it matters. Writing a strong CV used to take effort, so it gave employers a real clue. When AI writes the text, that clue fades: AI-rewritten profile text predicts a person's next salary about a sixth less well, whereas text rewritten by people themselves loses no predictive power. Employers turn instead to proof AI cannot fake, including past jobs, degrees, referrals, recruiters, and harder interviews. Since 2023, hires from online applications have fallen from about seven in ten to six in ten. Beginners have no track record, so they lose out the most.
+
+How it fits the evidence. The authors compare fields where a degree or past job tells an employer a lot, such as medicine, against fields where it tells very little, such as sales. In that second group, beginner hiring dropped by around one in twenty more, while hiring of experienced workers barely moved. Firms kept up the quality of their hires, though they spent more to find them. Because these two groups of jobs may have faced different shifts in demand since 2022, this estimate is careful rather than final.
+
+Full entry · Paper
+
+How it fits together
+
+The review's clearest finding is not a wave of layoffs, but fewer first jobs. In the United States, Sweden, the United Kingdom, and France, young people are hired less often into roles most open to AI, by up to a quarter compared with other jobs. Researchers usually blame AI for taking over the routine tasks juniors used to handle. Today's study adds another reason: AI only needs to make beginners harder to tell apart.
+
+The review usually weighs two forces: AI helping a business produce more so it hires, or produce the same output with fewer staff. Today's paper describes a third dynamic, where hiring costs rise on both sides of the desk. Candidates spend less effort writing, employers spend more effort checking, and beginners pay the price. How a firm organises hiring still sets the direction. Companies that brought in practical online tests, such as coding exercises, hired more people from a wider pool. Firms flooded with polished AI applications did the opposite.
+
+We still do not know how much of the drop in youth hiring comes from AI, and how much stems from working from home or the broader slowdown that began in 2022. The authors estimate their mechanism accounts for about a fifth of the gap between young and older workers, leaving most of it to other causes.
+
+One idea, explained: why the first rung of the ladder is the first to go
+
+Picture a newsroom. Interns once wrote the short items on weather, traffic, and council results. The work was dull, yet it taught them the trade and helped editors spot talent. Today, software drafts those items in seconds. Editors still decide the front page, while the interns' training ground has shrunk.
+
+Studies of real firms confirm this pattern. In the United States, Seyed Mahdi Hosseini and Guy Lichtinger compared companies that started building AI into their work against similar firms that did not. About a year and a half later, the AI users employed about a tenth fewer juniors and no fewer seniors. In France, Antonin Bergeaud and his colleagues found that permanent hires of people in their twenties fell by more than a quarter in the fifth of jobs most open to AI, compared with less than a tenth in the fifth least open.
+
+Today's paper adds a twist: even when the intern's job survives, every application now reads like a good one. Juniors are hit twice. Their tasks are the easiest to hand to a machine, and they have the least proof of what they can do.
+
+For a student, the answer is to build proof that AI cannot write for you: real projects, internships, and people ready to vouch for your work. For an employer, a cheap test of practical skill can widen the candidate pool rather than shrink it.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange marks fewer jobs, fewer hires, or lower pay; grey marks no measurable effect; blue marks gains. The method shapes what we see: experiments on how fast people work find gains, studies of who gets hired find drops, and studies of total employment find nothing clear yet. Today's paper adds an orange mark to the research on young people's hiring for a new reason. Machines are not doing the work here, just blurring the CV.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-10
+
+
+
+
+Today in three lines
+
+- Ask European workers who use AI on the job, and only a little over half say it lets them get more done.
+- Those who see no gain blame the time it takes to check and fix what the AI produces.
+- Few expect AI to raise their pay. About a third expect it to push pay in their line of work down.
+
+New research, in plain words
+
+Only about half of Europeans who use AI at work say it helps them do more
+
+What it explores. Economists at the European Central Bank asked workers across the euro area, in 2025 and 2026, whether AI changed how much they get done and how good their work is. They also asked what AI will do to pay in their line of work over five years.
+
+Why it matters. A little over half of the workers who use AI said they now complete more work, and almost half said the quality of their work had improved. The rest mostly blamed the time spent checking or correcting the AI's output, or a tool that did not suit their tasks. Most workers expected pay in their sector to stay where it is, and about a third expected it to fall.
+
+How it fits the evidence. The researchers also split workers at random into three groups and asked each to imagine AI doing a tenth, nearly a third or half of their tasks. The bigger the share, the more people expected their productivity to fall rather than rise: about four more in every hundred for the middle group, nearly eight more for the largest share. These are opinions, not measured output.
+
+Full entry · Paper
+
+How it fits together
+
+The review's first finding is a puzzle: AI makes people much faster on single tasks, often by a sixth to a third, yet total jobs, hours and pay in countries like Denmark have not moved. Today's survey gives one plain reason. Speed on a task is not the same as more work done. Someone has to read, check and fix what the machine writes, and for many workers that eats the time saved. A large trial with office software found something similar: an hour and a half saved each week on email, and the rest of the job unchanged.
+
+It also bears on the two forces: firms that gain from AI can sell more, or need fewer people. When gains are patchy, neither force is strong yet. That fits the pattern so far: no wave of layoffs, but fewer first jobs for the young in the United States, Sweden, Britain and France, by up to a quarter in the jobs AI can do most of.
+
+The wage answers matter most. In the United States, pay in the jobs AI can do much of has already slipped by about a twentieth since 2022 compared with other jobs, with no fall in the number employed. European workers seem to expect something similar. The researchers suggest the gains may go to firms, customers or the companies selling AI rather than to workers. Whether that holds depends on whether employers reorganise work around AI rather than bolting it on.
+
+One idea, explained: when the job stays but the pay falls
+
+Picture a hospital ward that gets software to write discharge letters. Nobody loses a job. The same nurses and junior doctors turn up each morning. But when a ward clerk leaves, the hospital fills the post at a lower grade, because the job now asks less of the person doing it.
+
+That is the idea behind the work of Azar and co-authors (2026). They compare American jobs that AI can do much of with jobs it can do little of, from 2018 to 2026. By 2026, pay in the first group had fallen by about a twentieth relative to the second, while the number of people employed did not change. Because graduates more often work in the jobs AI can do, this squeeze explains close to a third of the recent fall in the extra pay a degree brings.
+
+Why would pay fall in a job AI makes easier? Either employers need fewer such workers, or more people can now do it. Since hiring fell, weaker demand is likelier.
+
+European workers seem to sense this already. For a worker, a job that survives AI may still pay less. For a student, ask not only "will this job exist?" but "will it still pay well?" For an employer, a lower grade saves money now but may leave fewer people who know the whole job.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+The method is the point: experiments on how fast people work find gains, studies of who gets hired find falls, studies of total employment find nothing yet. Today's survey would not get a bar of its own, because it records what workers think, not what happened. It sits between blue and grey: gains for some users, none for many others.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-11
+
+
+
+
+Today in three lines
+
+- Two new papers from researchers at Oxford, Stanford and elsewhere make the same warning: we still measure what AI could do far better than what it actually does.
+- Lists of jobs "at risk from AI" show where work might change, not whether anyone will lose a job.
+- AI companies' records of what people ask their chatbots could fill the gap, but no two count the same way.
+
+New research, in plain words
+
+Four AI companies publish what people use their chatbots for, and none of the figures can be added up
+
+What it explores. Anthropic, OpenAI, Microsoft and Google now publish anonymous summaries of what people ask their AI tools to do. A team from Oxford and Stanford read them all and asked what they can tell governments about jobs.
+
+Why it matters. These reports are our most direct record of AI entering everyday work. But each company sorts tasks its own way and publishes on its own timetable. Most give shares rather than totals, so the four cannot be combined. Much use inside large companies, and all use on Chinese platforms, goes unreported.
+
+How it fits the evidence. A conversation cannot show what would have happened without the AI. Would the person have done the task alone, passed it to a colleague, or skipped it? That decides whether AI costs a job. The authors propose a shared quarterly report, plus secure access for researchers to link use to hiring and pay records.
+
+Full entry · Paper
+
+A job that AI could change is not a job that AI will destroy
+
+What it explores. Researchers who helped build the scores behind headlines like "40% of jobs at risk" explain what those scores mean.
+
+Why it matters. Such a score says AI tools exist that could do or speed up many tasks in a job. It does not say whether employers will buy them, or what happens to the people in the job. One headline can say 40% of jobs and another 5%, and both can be honest.
+
+How it fits the evidence. Read them like a hurricane map: it shows where a storm could form, not which town it will hit. To turn the map into a forecast, track which firms switch AI on, which tasks change, and who then loses work.
+
+Full entry · Paper
+
+How it fits together
+
+Neither paper brings new results, but they explain why the evidence looks mixed. Most studies of hiring rank jobs by how much AI could do in them, then compare the top jobs with the rest. That is how researchers found up to a quarter fewer first jobs for the young in the United States, Sweden, Britain and France. These studies compare jobs, not firms that use AI with firms that do not.
+
+That matters for the two forces the review follows. A firm using AI can do more and hire more, or do the same with fewer people. A list of jobs AI could touch cannot tell these apart. Records of who actually uses AI, linked to hiring and pay, can. Where they exist, as in Denmark, they show time saved on tasks but no change yet in jobs or pay.
+
+Much is still unknown, starting with how much of the drop in first jobs is AI rather than working from home or a slowdown that began in 2022. Better records of real use are how that gets settled.
+
+One idea, explained: a job that AI could do is not a job AI does
+
+Think of a bakery that hears of a new oven able to bake bread twice as fast. On paper, most of the baker's work could change. But the oven costs money, the kitchen must be rearranged, and the owner may keep the old one. Until the new oven is switched on, nothing changes for the baker.
+
+Eloundou and colleagues (2024) rated every task in American jobs by whether an AI chatbot could halve the time it takes. Massenkoff and McCrory (2026) then checked those ratings against what people really ask Claude to do. For computer and maths jobs, AI could in theory help with nearly all of the work, but in practice it was used for about a third. Three in ten workers had no recorded AI use at all.
+
+So "AI could do it" is the start of the story. What follows depends on whether employers adopt the tool, how they reorganise, and whether demand grows.
+
+For a student, a job high on these lists is not doomed; learning to work with AI pays there. For a worker, what matters is what your employer does. For an employer, how to use AI is still your choice.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Experiments on how fast people work find gains. Studies comparing jobs AI could do with other jobs find fewer hires and lower pay. Studies of total employment find nothing yet. Today's papers get no bar, as they bring no new results. They say why the middle bars need care: those studies rank jobs by what AI could do, not by what firms did.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-12
+
+
+
+
+Today in three lines
+
+- Britain's oldest economic research institute asks what a modest boost from AI would do to the whole UK economy over ten years.
+- Output and pay rise in every version. But if too few workers can use the new tools, the gains shrink, and in the worst case output falls back.
+- It is a model, not a count of real jobs, but it puts people at the centre of the growth story.
+
+New research, in plain words
+
+Britain gains from AI only as fast as its workers can keep up
+
+What it explores. Economists at the National Institute of Economic and Social Research in London feed one fixed boost from AI into their model of the British economy: after three years the economy can produce one hundredth more, for good. What changes between runs is how AI works. Sometimes it makes machines more useful, sometimes each worker. The authors also vary how easily firms can swap people for machines.
+
+Why it matters. Headlines focus on the size of AI's boost. This study shows its nature matters as much. Output and pay rise in every case. But when AI makes machines better and those machines still need people, firms run short of workers. Pay and interest rates rise, firms invest less, and part of the gain is lost. If joblessness also rises for a few years while people retrain, the gain shrinks sharply. In the worst case, output falls back after a short rise.
+
+How it fits the evidence. This is a picture of what could happen, built from how the British economy behaved in the past, not a measure of what AI has done. Its message matches what other studies see on the ground: the limit is often people and organisation, not the software. The authors do not say how big the boost will be, and they let AI reach Britain alone.
+
+Full entry · Paper
+
+How it fits together
+
+Two forces pull in opposite directions when firms use AI: doing the same work with fewer people, or doing more and needing more staff. Today's study adds a question above both. Even when AI lets a firm do more, can it find the people to do it?
+
+The review's other findings make this a real worry. In the United States, Sweden, Britain and France, young people starting out in the jobs most open to AI are hired less than before, by up to a quarter compared with other jobs. Firms are not firing much; they hire fewer beginners, the very people who would have learned to work with the new tools. Pay in those jobs has also slipped, by about a twentieth. Firms that stop training juniors today may lack the skilled staff the British model says they will need.
+
+The review also finds that organisation decides the direction: two firms with the same tool get different results depending on how they reorganise and train. Today's study makes that a national message. Training, and helping workers move between jobs, may matter as much as faster technology. Still unknown: how large the boost will be, how fast it spreads, and who keeps the gains.
+
+One idea, explained: why the slowest step decides how fast the economy can grow
+
+Think of a bakery that buys an oven able to bake a hundred loaves in the time it used to bake ten. The bakery does not sell ten times more bread. Someone still has to knead the dough, shape the loaves and serve the queue. If the bakery has only two bakers, the new oven sits half empty. The slow steps that still need hands now set the pace.
+
+Philippe Aghion, Benjamin Jones and Charles Jones made this point for the whole economy in 2019. When a technology makes some tasks very cheap, the tasks it cannot do become the brake on growth, and spending shifts towards them: care, building work, teaching. A recent study of how scientists use AI found the same in research: fields where the lab bench is the slow step gain far less.
+
+Today's study finds the same brake for a whole country: if machines still need people, the number of people able to work with them limits how far output can rise.
+
+For an employer, this means the payoff from AI depends on training the people who work with it. For a student or a worker, it means the skills that complement the tools, and the steps that still need a person, are where demand is likely to stay.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange for fewer jobs, hires or lower pay, grey for no measurable effect, blue for gains. Experiments on how fast people work find gains. Studies comparing jobs AI could do with other jobs find fewer hires and lower pay. Studies of total employment find nothing yet. Today's paper gets no bar: it simulates the future rather than measuring the past. It does suggest why the bars differ: gains on single tasks reach the whole economy only as fast as people can follow.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-13
+
+
+
+
+Today in three lines
+
+- A study of every graduate of Texas's public universities finds that those from degrees whose usual jobs AI can do earned up to a tenth less in their first year after ChatGPT.
+- They found work less often, and were paid less when they did. Going on to a master's degree in the same subject did not help.
+- New students are already moving away from those degrees. The ones who mixed in other subjects lost less.
+
+New research, in plain words
+
+Graduates from degrees that AI can partly do now start on lower pay
+
+What it explores. Three economists at the Federal Reserve Bank of Dallas follow about 320,000 people who graduated from Texas public universities between 2016 and 2024. Official records link each graduate's degree to later pay in Texas. The authors rate each degree by the jobs it usually leads to, and by how much of those jobs' tasks people already hand to an AI assistant. They then compare graduates from degrees more and less open to AI, before and after ChatGPT arrived in late 2022.
+
+Why it matters. Most studies of young workers count hires; this one follows pay. Take two degrees, one about as open to AI as the average and one among the most open. In 2024, graduates of the more open degree earned about a tenth less in their first year, more than three thousand dollars, compared with the gap between the same two degrees before ChatGPT. Part of the loss came from fewer months in work, part from lower pay in work. More of these graduates went on to a master's, but nearly always in the same subject, and master's graduates in those fields lost too.
+
+How it fits the evidence. It confirms with pay records what job adverts and payroll data suggested: AI is closing doors at the start of careers. Workers who graduated six or more years before ChatGPT show no clear loss. The results hold when the authors allow for higher interest rates and for working from home. One limit: the AI ratings come from how people used one AI assistant in late 2024, which may partly reflect jobs that were already shrinking.
+
+Full entry · Paper
+
+How it fits together
+
+Two forces pull in opposite directions when firms use AI. A firm can do the same work with fewer people, or do more and need more staff. For young graduates in jobs most open to AI, the first force is winning for now. In the United States, Sweden, Britain and France, firms hire fewer beginners in these jobs, by up to a quarter compared with other jobs. Today's study shows the same squeeze from the graduate's side, and adds pay to the picture.
+
+That pay matters. The review already finds that pay in the jobs most open to AI slipped by about a twentieth, with no change in the number of people employed. Today's study finds a larger drop for people just starting out, about a tenth, and it lasts into the second year. Graduates who start in a downturn often earn less for a decade.
+
+What is still unknown is where this ends. If firms keep finding new uses for cheaper work, demand for these graduates may recover. If not, the drop becomes lasting. The review also finds that organisation decides the direction: firms that rebuild jobs around AI create new tasks, while firms that simply cut beginners' work do not.
+
+One idea, explained: students are already voting with their feet
+
+Picture a town that hears a new machine can shape the bread. Before any baker loses a job, fewer teenagers sign up to train as bakers. They react to what they expect.
+
+That is what Domnisoru and Heikkinen (2026) found in Finland. Between 2022 and 2026, the number of applicants putting computing first fell by more than a third, while applications to other subjects rose by about a sixth. Degrees more open to AI lost applicants faster, and only after 2023. Yet the jobs of recent graduates from those degrees had barely changed.
+
+Today's Texas study shows the same move in America, with one twist: there, graduates' pay had already fallen. Students already halfway through a degree mostly stayed put, because switching is costly. Those just arriving chose differently: first-year enrolment in the degrees most open to AI fell by about one in fourteen compared with other degrees. And graduates who mixed courses from less affected subjects into their degree lost about a quarter less pay.
+
+For a student, the lesson is not to flee a subject you love, but to add courses that train different skills. For an employer, fewer applicants today means fewer experienced staff in ten years.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange means fewer jobs, hires or lower pay; grey, no measurable effect; blue, gains. Experiments on how fast people work find gains. Studies comparing jobs AI could do with other jobs find fewer hires and lower pay. Studies of total employment find nothing yet. Today's paper adds an orange bar to the row comparing jobs AI could do with other jobs. It also shows why totals look calm: the loss falls on new graduates, a small group, while established workers seem untouched.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-14
+
+
+
+
+Today in three lines
+
+- Economists at Anthropic ask whether AI that helps build better AI could make progress speed up sharply in the next two years.
+- In about two in three of the versions they try, AI by the end of 2028 is as far beyond today's best models as those are beyond a 2019 model that could barely write a paragraph.
+- It forecasts what machines can do, not jobs or growth, and the authors work for the company whose models they measure.
+
+New research, in plain words
+
+AI may soon be speeding up its own progress
+
+What it explores. Charles Jones and five co-authors, all but one at Anthropic, start from a score of how capable AI models are, built by Anthropic from many tests. Since October 2025 the score has risen about twice as fast each year as before. More computers and researchers explain part of this; the rest, they argue, comes from AI doing a growing share of the work of building the next AI. They run this picture forward under a few hundred sets of assumptions.
+
+Why it matters. How fast AI improves shapes everything this review asks about jobs, pay and growth. If it speeds up, today's effects, such as fewer first jobs, could grow faster than with past technologies. The paper also tests ways to slow down. Freezing the number of computers and researchers buys little time if AI already drives its own progress. Waiting before using each new model to build the next works better: a wait of one, two or three months delays the authors' benchmark by roughly three, six or nine months.
+
+How it fits the evidence. It measures test scores, not the economy, and its numbers are assumptions run forward, not odds. One brake stands out: if AI stays slow at some parts of research, such as judging which ideas are worth pursuing, those parts hold back the whole effort.
+
+Full entry · Paper
+
+How it fits together
+
+The review's main finding so far is a gap. On single tasks, AI makes people faster, often by a sixth to a third. Across whole economies, total jobs, hours and pay have barely moved. Two forces sit inside that gap: firms can use AI to do more, which needs more staff, or to do the same with fewer people. The second force shows up in hiring. In the United States, Sweden, Britain and France, young people starting out in the jobs most open to AI are hired less than before, by up to a quarter compared with other jobs.
+
+Today's paper does not say which force wins. It changes how long we may have to find out. Studies of jobs run a year or two behind their data. If machines keep improving faster, workers will be using far stronger tools by the time each study comes out. That makes the review's other lesson more pressing: organisation decides the direction. The same tool cuts junior posts in one firm and helps another grow, depending on how managers reorganise work and train people.
+
+Much is still unknown: whether faster machine progress means faster growth, how much more people will buy when things get cheaper, and who keeps the gains. On the last question, the figures we usually watch may mislead us.
+
+One idea, explained: what the growth figures cannot see
+
+Alex Imas and Benjamin Moll (2026) remind us what national growth figures measure. They add up what people pay for things, not what those things are worth to the people who use them. When something gets cheaper, its weight in the figures shrinks. When it becomes free, it drops out.
+
+Think of a hospital ward. A new tool helps the night nurse spot an hour earlier which patient is getting worse. Fewer patients end up in intensive care, so the hospital spends less. In the figures, health spending falls and the economy looks slightly smaller. On the ward, people are healthier and go home sooner. The gain is real, but it shows up as a saving, not as extra output.
+
+Today's authors make a related point: a leap in what machines can do is not a leap in national income. A machine that designs a cure still needs trials, approval and people to deliver it. Some gains will arrive slowly, and some will never be counted.
+
+For a worker, a student or an employer, the lesson is to read growth headlines with care. "AI has not raised growth" can mean the gains are not there yet. It can also mean they went to people as users rather than as earners, where the figures do not look.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars mean fewer jobs, hires or lower pay; grey, no effect; blue, gains. Experiments on how fast people work find gains. Studies comparing the jobs AI could do with other jobs find fewer hires and lower pay. Studies of total employment find nothing yet. Today's paper gets no bar: it forecasts what machines will be able to do, not what happened to workers. It is a reason to expect the bars to keep moving, and to read each one with the date of its data in mind.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-15
+
+
+
+
+Today in three lines
+
+- Researchers given a free AI coding assistant by lottery started about one in seven more projects, but six months on had finished no more papers than colleagues without it.
+- It sped up coding, but finding data, having ideas and writing took as long as ever, and set the pace.
+- In Ireland, young people find work harder to get, but graduates are doing fine, and an official note cannot yet tell AI from a slowing economy.
+
+New research, in plain words
+
+Social scientists given an AI coding assistant started more projects but finished no more
+
+What it explores. Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers followed about 1,200 social scientists in the United States and Canada through 2026. Of those not yet using AI coding agents, 400 were picked by lottery and offered two free months of Claude with its coding agent, and compared with the others for six months.
+
+Why it matters. Research is like much office work: many linked steps, only some of which AI does well. Those who got the assistant used it nearly an hour a day more and started about one in seven more projects. But they finished no more papers, and no better ones.
+
+How it fits the evidence. It matches the large office trial of Microsoft's Copilot, where workers saved time on email but their jobs kept the same shape. Researchers who took up these tools earlier, on their own, finished about a quarter more papers. Two of the three authors work at Anthropic, which provided the accounts.
+
+Full entry · Paper
+
+In Ireland, fewer young people are in work, but graduates are holding up
+
+What it explores. A note from Ireland's Expert Group on Future Skills Needs asks why young people have found work harder to get since 2024, using official figures by age and sector.
+
+Why it matters. Fewer first jobs for the young is the clearest sign of AI so far, but a slowing economy hits the young first too. The drop is mostly among teenagers; more than four in five new graduates are in work within nine months, as before. In technology, employment of people under 30 fell by about a fifth between 2023 and 2025, while it grew for those aged 30 to 59.
+
+How it fits the evidence. The note does not compare jobs AI could do with jobs it could not, so it cannot settle the question. It does show the youth slowdown is Europe-wide.
+
+Full entry · Paper
+
+How it fits together
+
+AI brings large gains on single tasks, often a third faster or more, and none yet in national figures. Today's trial shows one reason inside a single job. The coding went faster, but a paper also needs data, an idea and a draft. A job runs at the speed of its slowest step, and the researchers spent their saved time starting new projects, not on the slow steps.
+
+That is the review's point about organisation: gains come when people rearrange the work around the tool, as early adopters did. Whether faster research means more research, or the same with fewer assistants, is the old question of doing more versus doing the same with fewer people, and it is too soon to say.
+
+The Irish note speaks to the other main finding: fewer first jobs for the young, by up to a quarter in the most AI-open occupations in four countries. A slowdown since 2022 hit the same young workers, and counts by age cannot separate the two; that takes comparing jobs AI can do with jobs it cannot.
+
+One idea, explained: handing a decision to a machine
+
+Think of a newsroom. An editor can ask a junior reporter to check a fact, or ask an AI agent. Handing over is easy; knowing what to hand over, and checking what comes back, is the real work.
+
+The first experiments on handing work to AI agents point that way. In Herdağdelen, Joren and Tamkin (2026), experienced analysts working with an AI agent took the option it quietly favoured about six times in seven. Among startup founders, Colaiacovo and Koning (2026) found that how much work firms handed to AI depended less on what founders believed AI could do than on whether they had redesigned their workflows around it.
+
+Today's trial fits the second finding. The researchers who gained handed AI more steps of the job. Those simply given the tool handed over only the coding.
+
+For a student, learn the steps around the task, framing the question and judging the answer: they are hard to hand over. For an employer, buying the tool is the easy part; rethinking who does which step is where the gains are.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars mean fewer jobs, hires or lower pay; grey, no effect; blue, gains. Experiments on how fast people work find gains, studies comparing jobs AI could do with other jobs find fewer hires and lower pay, and studies of total employment find nothing yet. Today's trial sits among the experiments, with a quieter result than most: more projects started, no more work finished. The Irish note gets no bar, as it does not compare jobs by how much AI can do them.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-16
+
+
+
+
+Today in three lines
+
+- Two economists show that while nobody knows whether workers or owners will gain most from AI, share prices must run ahead of profits.
+- In American tech industries, owners have taken a growing slice of income since 2021, the opposite of the dot-com years.
+- In a trial at a large tech company, an AI that asked good questions before meetings left staff clearer and better prepared, but the meetings were no better.
+
+New research, in plain words
+
+While nobody knows who will gain from AI, share prices carry a bubble
+
+What it explores. Tomohiro Hirano and Keiichi Kishi ask a question many investors are asking: are rising AI share prices a boom or a bubble? In their model AI keeps improving, but nobody knows whether the gains will go mostly to workers, through higher pay, or to the owners of the firms.
+
+Why it matters. People save out of their wages as well as their profits, and much of those savings flows into shares. If workers end up with a growing share of income, savings grow faster than company profits, and share prices outrun what the firms will ever pay out. Even a small chance of that is enough to put a bubble in today's prices. If owners keep gaining instead, the bubble moves to land.
+
+How it fits the evidence. In four American tech industries, workers earned about seven dollars for every four going to owners in 2021; by 2025, about seven for every five. In the dot-com years, workers' slice grew. This is theory: it says nothing of a bubble's size or timing.
+
+Full entry · Paper
+
+An AI that asked good questions before meetings helped people prepare, but not meet better
+
+What it explores. Researchers at Microsoft split 156 staff of a large tech company by lottery. About half prepared four real meetings with an AI that asked what the meeting was for, what success would look like and what could go wrong. The others used an AI checklist of practical details.
+
+Why it matters. As AI writes more documents and code, more of the human job is agreeing on what to do. Those guided by the questions felt clearer and better prepared, though it took more mental effort.
+
+How it fits the evidence. After the meetings, the two groups rated them about the same, and many people did not answer the last survey. As in other trials, AI helped with one step of the work, and the gain faded before it reached the end result.
+
+Full entry · Paper
+
+How it fits together
+
+Does AI let firms do more, or the same with fewer people? Today's model shows the answer also decides whether share prices are sound. If AI mostly replaces workers, owners keep a growing slice and prices track profits. If it makes workers more valuable, pay rises and prices run ahead. Nobody can tell yet, and that doubt alone makes a bubble.
+
+The evidence so far points both ways. In the United States, pay has slipped by about a twentieth in the jobs AI can do most easily, and young people find up to a quarter fewer first jobs there. Yet total employment has barely moved. Who captures the gains is still the least settled question.
+
+The meetings trial speaks to the review's other lesson: organisation decides the direction. A tool that helps people think before a meeting makes workers more valuable rather than replacing them. But, like the coding assistant in yesterday's brief, it improved one step while the rest of the work went on as before.
+
+One idea, explained: why people expect more job loss than the data show
+
+Imagine a hospital ward that gets a system able to read scans. The salesman says it will do half the radiologist's job, and staff worry. A year later, scans are read a little faster, nobody has left, and the ward hired one trainee fewer.
+
+Sacher and colleagues at the Anthropic Institute (2026) asked about eleven thousand American adults what AI will do by 2030. Workers thought AI could do over a quarter of their working hours by then. Those who expected AI to do most of their own work also expected far more unemployment: about one worker in eight, against seven or eight in a hundred for everyone else. The data so far show no rise in unemployment linked to AI, only fewer openings for beginners.
+
+Today's model shows why the gap matters: expectations, not only facts, set share prices.
+
+For a student, the risk lies at the first rung: getting in may be harder than staying in. For a worker, fear is not a forecast. For an employer, cutting junior hiring on a hope can leave you short of experienced staff later.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Orange bars mean fewer jobs, hires or lower pay; grey, no effect; blue, gains. Trials of how fast people work mostly find gains, comparisons of jobs AI could do with other jobs find fewer hires and lower pay, and total employment shows nothing yet. The meetings trial would sit among the trials, but it measured how prepared people felt, not jobs or pay, so it gets no bar. The bubble model gets none either: it is theory about who will gain, not a count of jobs.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-17
+
+
+
+
+Today in three lines
+
+- In American industries that use AI most, output per hour has sped up since 2025, while jobless rates and pay have not moved.
+- The researchers' own careful guess: AI adds between a third of a point and one point a year to American productivity growth.
+- Across 62 countries, most adults have tried AI, but only about one in sixteen uses it daily at work.
+
+New research, in plain words
+
+Where AI is used most, American workers now produce more per hour, but jobs and pay have not changed
+
+What it explores. Economists at Anthropic, which makes the Claude assistant, sorted 63 American industries by how much of their work people bring to Claude. They then followed output per hour, unemployment and pay up to mid 2026.
+
+Why it matters. It is the first broad sign that AI may be lifting output per hour. In the quarter of industries using AI most, such as software, data processing and banking, productivity growth has risen by about six points a year more than elsewhere since 2025. Yet unemployment and pay in jobs where AI is used a lot have moved no differently from other jobs.
+
+How it fits the evidence. The authors say plainly that AI is not the only cause: these industries grew faster long before ChatGPT. So they settle on a modest number, at most one point a year. The company also sells the tool it studies, so independent checks will matter.
+
+Full entry · Report
+
+Most adults have tried AI, but few lean on it for the core of their job
+
+What it explores. OECD economists asked one to two thousand adults in each of 62 countries, in 2026, whether and how they use AI, at home and at work.
+
+Why it matters. In most rich countries, six or seven adults in ten have used AI, and between one in five and two in five use it for work. But only about one in sixteen uses it every day at work. In every group, only about one in five says it helps with their main tasks rather than side tasks.
+
+How it fits the evidence. Shallow use means modest gains so far. Combining how often people use AI with how much it speeds up a task, the authors estimate today's use could add between a fifth of a point and just over half a point a year to productivity growth. That is close to the Anthropic figure, but it rests on assumptions: a sketch, not a measurement.
+
+Full entry · Paper
+
+How it fits together
+
+The review's first idea is that AI brings large gains on single tasks but, so far, nothing visible in the totals. The OECD survey explains why: most people use AI now and then, for side tasks. The Anthropic report finds the first hint that the totals are moving, in the industries where AI use is heaviest.
+
+The other half is jobs. A business that produces more per hour either sells more or needs fewer hours. The report sees no rise in unemployment and no fall in pay in AI-heavy jobs. But headcount in AI-heavy industries has drifted down since 2023 while growing elsewhere, and workers' share of national income began falling again in 2025.
+
+This fits the review's finding that change shows first at the bottom rung. Young graduates are about one in fifty American workers, so fewer first jobs barely register in national unemployment. Students have noticed: enrolment in computing degrees has fallen by almost a fifth since 2024. Still unknown: how much of the speed-up is AI, and whether cheaper output finds enough new buyers.
+
+One idea, explained: Does AI let a business do more, or the same with fewer people?
+
+Think of a bakery that buys a much better oven. The owner can bake the same number of loaves with one baker fewer, or keep everyone and bake more, if the town will buy them. The oven does not decide. The customers and the owner do.
+
+Economists call the first path substitution and the second scale. Firm studies find both. In America, the third of firms that spent most on AI grew their staff by about a tenth and their beginners by about an eighth (Kharazian and co-authors). Other American firms that adopted AI cut their junior staff by about a tenth while keeping their seniors (Hosseini and Lichtinger).
+
+Today's report adds the whole economy. Output per hour rose where AI is used most, and jobs and pay have held. But if those industries keep producing more with slowly shrinking teams, the oven is starting to replace a baker.
+
+For a student, the useful question about a career is not "can AI do parts of this job?" but "if AI makes this work cheaper, will people buy more of it?" For an employer, deciding what the bakers do next is where the gains are.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Trials mostly find gains, comparisons of hiring find falls, and total employment shows nothing yet. The Anthropic report would add grey: no change in unemployment or pay, despite faster output per hour. The OECD survey counts how people use AI, not jobs, so it gets no bar.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-18
+
+
+
+
+Today in three lines
+
+- Across 59 countries, fifteen-year-olds who expect to work in computing at thirty fell by about a quarter between 2022 and 2025.
+- Applications to study computer science are down by about a fifth since 2022 in a dozen countries, while engineering, law, health and the trades gain.
+- Richer students and boys are moving first, which could widen gaps if the jobs follow.
+
+New research, in plain words
+
+Teenagers are turning away from computing careers, and the better-off are moving first
+
+What it explores. Every few years, the OECD asks hundreds of thousands of fifteen-year-olds what job they expect to have at thirty. Researchers at Google DeepMind and several universities compare the answers from 2015 to 2025 in 59 countries. They then check whether older students act on these plans, using university applications in 20 countries up to 2026.
+
+Why it matters. Most worries about AI and jobs are about people already at work. But economies have always adjusted mainly through the young: new workers train for growing fields, and declining ones shrink as older staff retire. This study shows that adjustment has already started. In 2022, about one teenager in sixteen expected a computing career; by 2025 it was closer to one in twenty. Jobs that AI can do more of lost ground in general, while dentists, nurses and primary teachers gained.
+
+How it fits the evidence. The review already finds that firms hire fewer beginners in the jobs most open to AI. This paper shows the other side of the same door: fewer young people are queuing at it. Studies in Finland and Texas found the same turn away from computer science. The authors are careful. The fall also follows the end of the pandemic hiring boom in tech, and they do not claim AI alone caused it.
+
+Full entry · Paper
+
+How it fits together
+
+The review's main ideas start from two forces. AI can let a business do more, and hire more, or do the same with fewer people. So far the second force shows up mostly at the entrance. In the United States, Sweden, the United Kingdom and France, young hires in the jobs most open to AI have fallen by up to a quarter compared with other jobs, with no wave of layoffs. Today's study suggests the young are reading that signal. The fall in computing applications, about a fifth, is close in size to the fall in jobs for young American software developers.
+
+That matters for what happens next. If fewer students train for jobs that are shrinking, there are fewer disappointed graduates, and pay in those jobs falls less than it otherwise would. The review finds pay in the most exposed jobs already down by about a twentieth. But the timing is risky. A computing degree takes three or four years. If hiring picks up again, as it did after the dot-com crash, there could be a shortage of graduates just when firms want them.
+
+The study also raises a fairness question. Students from better-off homes cut their computing plans by about a third, those from poorer homes by about a fifth. Better-off students seem to move toward engineering instead. If they are reading the job market correctly, the gap between rich and poor could widen. What is still unknown is whether these students are right: how many computing jobs AI will remove, and how many new ones it will create.
+
+One idea, explained: is a degree worth less in the age of AI?
+
+Think of a newsroom. For years, a journalism degree was the ticket in: you learned to write a clean story fast. Now a machine drafts a clean story in seconds. The newsroom still needs people, but it pays most for what the machine cannot do: knowing whom to call, spotting the story nobody has written, judging what is true.
+
+Two studies find this pattern in pay. Azar and co-authors find that, by 2026, pay in the jobs most open to AI fell by about a twentieth compared with jobs much less open to it, while the number of people in them held steady. Graduates hold more of those jobs, so this explains about three tenths of the recent fall in the extra pay an American degree brings. Levy Yeyati and co-authors find that, in those same jobs, the extra pay from each year of schooling shrank by about a fourteenth after ChatGPT, while the extra pay from early experience rose.
+
+So a degree still pays, but its value depends more on which degree and on what you learn by doing. Today's teenagers seem to sense this: they are leaving the fields where book skills are easiest to copy. For a student, choose a field where practice and judgement count, and collect experience early. For an employer, keep hiring some beginners, or there will be no experienced staff later.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Trials mostly find gains, comparisons of hiring find falls, and total employment shows nothing yet. Today's paper does not count jobs, hires or pay, so it gets no bar of its own. It sits next to the orange bars on hiring: young people are shrinking the queue for the same jobs that firms are hiring fewer beginners into.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-19
+
+
+
+
+Today in three lines
+
+- A large US survey finds just under half of workers use AI in their job, but in most jobs fewer than half of the people doing it do.
+- The usual lists of "jobs AI could do" are only partly right: they overrate clerks and underrate managers.
+- A St. Louis Fed study argues that getting ready for AI lifts prices before gains arrive, and higher interest rates barely slow it.
+
+New research, in plain words
+
+Four in five jobs now have some AI users, but almost no job has all of them
+
+What it explores. Alexander Bick and three co-authors survey American adults four times a year. Since August 2025 they show each worker the ten main tasks of their job, ask which they do, then which of those they use AI for. Four rounds, to May 2026, give a job-by-job picture of what AI does at work.
+
+Why it matters. Most of what we know about AI and jobs rests on two guesses: expert ratings of which tasks AI could speed up, and records of what people type into chatbots, which do not say what job the person holds. This survey checks both. The ratings explain at most about half of the differences between jobs. The chatbot records pile conversations into a few vague tasks.
+
+How it fits the evidence. It measures the gap between what AI could do in a job and what it does there. Use is wide but thin: in four in five jobs more than one worker in five uses AI, yet no task reaches seven in ten. Receptionists use it less than the ratings suggest; bosses use it more.
+
+Full entry · Paper
+
+Getting ready for AI pushes prices up first, and higher interest rates barely slow it
+
+What it explores. Miguel Faria-e-Castro and Serdar Ozkan build a model of the US economy in which firms must train staff and reorganise before AI pays off, and ask what a central bank should do meanwhile.
+
+Why it matters. Training and reorganising take people away from making goods, so for a while the economy looks less productive. The spending also lifts demand and prices: the authors put AI behind between under a tenth and about a third of extra US inflation since 2023. The good news is that higher interest rates cool prices without much delaying the switch to AI. Bank records agree: suppliers of computer hardware kept borrowing more as loans got dearer.
+
+How it fits the evidence. It offers one reason why AI's gains are still hard to see in national figures: firms are still paying set-up costs. It is a model, and its main result rests on assuming AI is useless until that groundwork is done.
+
+Full entry · Paper
+
+How it fits together
+
+Does AI let firms do more, or the same with fewer people? Both papers say it is too early to tell. AI touches most jobs, but only some of the people and some of the work in each, and firms are still spending to get ready. That matches flat total employment in the United States and the Nordic countries so far.
+
+Yet young people entering the jobs most open to AI are hired less, by up to a quarter, in the United States, Sweden, the United Kingdom and France. Today's survey warns about how those jobs are picked out: if the lists overrate clerks and underrate managers, part of that fall may be placed in the wrong jobs.
+
+Finally, people doing the same job differ widely: some use AI for a task, most colleagues do not. That fits the review's idea that organisation decides the direction. The tool is the same; the employer, the rules and the worker's freedom decide whether it is used.
+
+One idea, explained: A job that AI could do is not a job AI does
+
+Picture a hospital ward that receives a machine able to write up patient notes. On paper, all the nurses' note-writing could now be done by it. In practice, some nurses use it all day and some never touch it. A list of "tasks the machine could do" says the paperwork is gone. A walk down the ward says otherwise.
+
+Economists face the same problem. Eloundou and co-authors rated every US task on whether a chatbot could do it twice as fast. That measures what is possible, not what happens. Massenkoff and McCrory, using records of Claude chatbot use, found computer jobs almost entirely open to AI on paper but only about a third in practice. Today's survey finds the paper ratings explain at most half of the real differences between jobs.
+
+For a student, ask not "could AI do this job?" but "do people in it hand work to AI, and who decides?" For a worker, a high rating is not a sentence. For an employer, the gains depend on whether staff use the tool, not on whether it exists.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay. Orange means fewer jobs, hires or lower pay; grey, no measurable effect; blue, gains. Experiments find gains, hiring studies find falls, studies of total employment find little. Neither of today's papers adds a bar: one measures who uses AI, the other is a model. But both help read it. Some studies may have sorted jobs into "open to AI" and "not" imperfectly, and the grey bars for whole economies may partly reflect firms still getting ready.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+============ 2026-12-20
+
+
+
+
+Today in three lines
+
+- Two economists argue that wages depend on which part of a job AI takes over, not how much of it.
+- When machines took over the heart of a job, pay compressed and dropped; when they took over the routine chores, top earners pulled ahead.
+- US companies that installed AI software invented more and grew nearly a tenth more productive.
+
+New research, in plain words
+
+When AI takes the heart of a job, pay evens out and falls; when it takes the chores, the best pull ahead
+
+What it explores. Tianyu Fan at Princeton and Pascual Restrepo at Yale ask who gains when AI handles part of a job. They divide each job into its core, where skill counts most, and its edges, which most people do similarly well. Then they check this idea against US wages from 1980 to 2019.
+
+Why it matters. Where machines took over a job's core, wage gaps within that job shrank by about a third, and average pay fell by about a fifth compared with untouched jobs. Where machines took the edges, top earners pulled ahead and average pay rose by about a sixth. Today's AI reaches the core more often. Jobs where it does employ two in five US workers today, and seven in ten if AI keeps improving.
+
+How it fits the evidence. This clears up a puzzle. In experiments, AI helps beginners most, yet wages have slipped in the jobs most open to AI. Both make sense if AI does the work that used to set top performers apart. Still, these are broad patterns across jobs rather than hard proof, and one author advises Anthropic, the maker of Claude.
+
+Full entry · Paper
+
+US firms that installed AI software invented more and got more productive
+
+What it explores. Viral Acharya of NYU and two co-authors track 2,600 US listed companies with patents between 2011 and 2021. Around one in five installed AI software, such as tools to build prediction models. The authors compare them with similar companies that did not.
+
+Why it matters. Most attempts to value AI add up minutes saved on daily tasks. This paper looks at invention instead. Three years after installing AI, companies filed about a fifth more patents, and about a fifth more patents per research dollar, than non-adopters. Their productivity grew by nearly a tenth, enough to lift national productivity by a little over half a per cent.
+
+How it fits the evidence. It lines up with other research showing that companies grow after adopting new tools. Yet these firms chose to adopt AI on their own, and the numbers stop in 2021, before ChatGPT arrived.
+
+Full entry · Paper
+
+How it fits together
+
+The review tracks two forces: AI can help a business do more, or do the same with fewer people. The invention study sits on the "do more" side, though it does not count staff.
+
+The wage paper asks who wins inside a surviving job. By 2026, pay in the jobs most open to AI had fallen by about a twentieth, with no drop in staff numbers. Fan and Restrepo suggest why. When AI handles the hard part, a decent worker using AI can match an expert. More people qualify for the role, and wages drop, especially at the top. A drop in entry-level hiring across the United States, Sweden, the United Kingdom and France fits the picture too: companies hire fewer juniors when AI handles junior work.
+
+Still unknown: whether chatbots will lift national productivity as older AI software seems to have done, and whether the pay forecast holds once a few more years of data arrive.
+
+One idea, explained: Three kinds of AI: replace, speed up, or spread expertise
+
+Picture a hospital ward. One computer writes up patient notes. Another reads medical scans as accurately as a senior doctor. Both save time, yet they reshape the staff in opposite ways.
+
+Daron Acemoglu, David Autor and Simon Johnson group new technologies by what they do. Some simply replace a task. Some speed up work people already do. Some spread expertise, letting less-trained staff handle specialist work, much like a finger clip lets a nurse check blood oxygen without a lab test. And some create brand-new tasks that demand new skills. Only that last kind clearly lifts wages. The middle two can help or hurt, depending on whether cheaper care brings in enough new patients.
+
+Today's wage paper shows why that distinction counts. The note-writing tool clears away routine chores, leaving top doctors more time for the hard cases where they shine, so their pay pulls ahead. The scan-reader takes over the heart of the job, narrowing the gap between top specialists and everyone else, and potentially pulling pay down.
+
+If you are a student, ask which part of a job AI is learning to do. If you are working, ask whether your best skill sits in that part. And if you run a business, remember that picking a tool means picking whose skills become worth more.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on employment, hiring or pay. Orange marks fewer jobs, fewer hires or lower pay; grey means no clear change; blue marks gains. Experiments mostly show gains, hiring and wage studies show drops, and studies of overall employment find very little. Neither paper today adds a bar. If the wage forecast proves right, expect more orange for pay in skilled roles where AI takes over the core.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

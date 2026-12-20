@@ -1,0 +1,1728 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La recherche du mois sur l'IA et le travail, en mots simples.
+
+============ 2026-11-20
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Des employés de bureau qui imaginent faire une tâche avec l'IA disent qu'ils demanderaient ensuite moins d'aide à un collègue, surtout pour trouver des idées.
+- Quand la conversation avec l'IA est visible de l'équipe, cet éloignement des collègues disparaît presque.
+- Une seconde étude trouve qu'une informatique moins chère relèverait la production nationale de quelques pour cent, mais laisserait certains travailleurs coincés dans les mauvais secteurs.
+
+La nouvelle recherche, en mots simples
+
+Les salariés qui s'appuient sur l'IA disent qu'ils demanderaient moins d'aide à leurs collègues
+
+Ce qu'elle explore. Chow et ses coauteurs ont demandé à 248 employés de bureau américains, qui utilisent l'IA chaque semaine, de lire dix courtes scènes de travail. Dans certaines, la tâche avait été faite avec un assistant d'IA ; dans d'autres, sans. Après chacune, ils disaient à quel point ils voudraient l'avis d'un collègue.
+
+Pourquoi c'est important. C'est en demandant à un collègue que les nouveaux apprennent. Après une aide de l'IA, cette envie baisse d'environ un quart de point sur une échelle de cinq, et d'environ deux cinquièmes de point pour trouver des idées. Confier toute la tâche à l'IA, plutôt que s'en faire aider, ne change rien de plus.
+
+Ce que cela change aux preuves. Le mois dernier, les données réelles d'une entreprise montraient l'inverse : les salariés qui adoptaient un assistant d'IA voyaient davantage de collègues. Celle-ci porte sur des situations imaginées, auprès de volontaires qui font déjà confiance à l'IA. Son résultat le plus utile : une conversation avec l'IA visible de l'équipe préserve les échanges.
+
+Entrée complète · Article
+
+Si l'informatique devient un tiers plus productive, le monde s'enrichit un peu et certains travailleurs restent coincés
+
+Ce qu'elle explore. Dueñas et Mandel simulent 49 économies et 163 secteurs, à partir de leurs échanges de 2022, et se demandent ce qui se passe si les entreprises qui fournissent informatique, logiciels et télécoms deviennent environ un tiers plus productives en dix ans.
+
+Pourquoi c'est important. La production augmente partout, d'environ trois pour cent dans l'Union européenne et de près de six en Chine. Mais l'agriculture et l'alimentation reculent dans certains pays, comme le Mexique et l'Inde, et les travailleurs sont attirés vers le numérique, surtout depuis les services. Si changer de secteur est difficile, l'équivalent d'environ un salarié allemand sur cent reste là où les employeurs voudraient réduire leurs effectifs.
+
+Ce que cela change aux preuves. C'est un scénario, pas une mesure, et il porte sur tout le numérique, pas sur l'IA seule. Sa leçon : le total national cache les personnes qui doivent changer d'emploi.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue revient toujours à deux forces : l'IA peut permettre à une entreprise de faire plus, ou de faire la même chose avec moins de monde. Le modèle du jour est du premier type, mais là où l'on change difficilement de secteur, la pression dure.
+
+La première étude touche à la question de qui détient le savoir au travail. Si l'IA répond à la place des collègues expérimentés, le débutant obtient la réponse mais manque la conversation. Cela rejoint l'un des grands constats de la revue : moins de premiers emplois pour les jeunes dans les métiers que l'IA fait le mieux, jusqu'à un quart de moins dans quatre pays.
+
+Les deux études disent aussi que l'organisation décide de la direction. Une équipe qui utilise l'IA à découvert continue de se parler ; un pays où l'on change facilement de secteur partage mieux les gains. Reste inconnu : si la baisse des demandes d'aide se voit dans de vrais bureaux, et si elle ralentit l'apprentissage des nouveaux.
+
+Une idée expliquée : confier une décision à une machine
+
+Prenons un service hospitalier. Un jeune médecin qui hésite sur une dose peut demander au senior de garde, ou désormais à un assistant d'IA qui ne soupire jamais devant une question à trois heures du matin.
+
+Les premières expériences sur la délégation de décisions à l'IA montrent deux choses. Chez Herdağdelen, Joren et Tamkin (2026), des analystes expérimentés travaillant avec un agent d'IA retiennent l'option qu'il favorise discrètement environ six fois sur sept, et peu lui en attribuent le mérite ensuite. Chez des fondateurs de jeunes entreprises, Colaiacovo et Koning (2026) trouvent que la part du travail confiée à l'IA dépend moins de ce que les fondateurs croient l'IA capable de faire que de la réorganisation de leur travail autour d'elle.
+
+L'étude du jour ajoute un troisième point : se faire aider ou tout déléguer ne change rien à l'envie de solliciter ses collègues ensuite. Le caractère privé ou partagé de la conversation, si.
+
+Pour un salarié, la leçon est de continuer à interroger des personnes, surtout en début de carrière : la conversation apprend plus que la réponse. Pour un employeur, la façon d'installer l'IA, à découvert ou à huis clos, façonne l'équipe autant que l'outil.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études : orange pour des pertes, gris pour pas d'effet, bleu pour des gains. Les expériences qui chronomètrent le travail trouvent des gains, les études sur les embauches trouvent des baisses, et celles sur l'emploi total ne trouvent encore rien. Aucune des études du jour n'ajouterait de barre : la première mesure des intentions, la seconde est un scénario.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-21
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Selon deux économistes de la Réserve fédérale, les Américains dont l'IA peut faire l'essentiel du métier mettent plus longtemps à retrouver un emploi, sans hausse des licenciements.
+- Dans ce groupe, le chômage a augmenté de près d'un point depuis l'arrivée de ChatGPT, plus de deux fois plus que dans les métiers que l'IA touche à peine.
+- Leur avance salariale s'est aussi effacée : l'emploi reste, mais il est plus dur à obtenir et paie moins qu'il ne l'aurait fait.
+
+La nouvelle recherche, en mots simples
+
+Dans les métiers que l'IA sait faire, on retrouve du travail plus lentement, sans vague de licenciements
+
+Ce qu'elle explore. Hie Joo Ahn et Nicholas Carollo, de la Réserve fédérale, utilisent l'enquête mensuelle auprès des ménages américains de 2012 à mai 2026. Ils classent les travailleurs selon la part de leur métier que l'IA pourrait faire et selon que leur secteur recrute des compétences en IA, puis suivent qui perd, trouve ou change d'emploi.
+
+Pourquoi c'est important. Le chômage peut monter de deux façons : plus de gens perdent leur emploi, ou ceux qui cherchent mettent plus longtemps à en trouver. Ici, c'est la seconde. Pour les travailleurs dont l'IA peut faire l'essentiel du métier, dans les secteurs qui l'adoptent, le chômage a augmenté de près d'un point entre fin 2022 et mai 2026. Pour ceux dont l'IA touche à peine le métier, dans des secteurs qui ne l'utilisent pas, moins d'un demi-point. Les pertes d'emploi ont peu bougé. On change moins d'employeur, mais plus souvent de tâches : les entreprises réorganisent le travail plutôt que de licencier.
+
+Ce que cela change aux preuves. C'est l'image nationale la plus nette de ce que montraient des études plus petites : moins d'embauches, pas plus de licenciements. Le chômage « normal » du pays aurait augmenté d'environ un cinquième de point, un travailleur sur cinq cents, une estimation incertaine. La hausse des taux et le coup de frein des embauches dans la tech sont arrivés en même temps.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue garde deux forces en vue. L'IA peut permettre à une entreprise de faire plus et d'embaucher plus, ou de faire le même travail avec moins de monde. L'étude du jour se place du second côté, en douceur : personne n'est renvoyé, mais le poste a moins de chances d'être ouvert. C'est ce que la revue observe pour les jeunes aux États-Unis, en Suède, au Royaume-Uni et en France, où les premiers emplois dans les métiers que l'IA fait le mieux ont baissé jusqu'à un quart par rapport aux autres. Cela ne touche pas que les jeunes : tous ceux qui cherchent dans ces métiers attendent plus longtemps.
+
+Côté salaires, avant ChatGPT, les travailleurs des métiers que l'IA sait désormais faire voyaient leur salaire progresser plus vite que les autres ; cette avance s'est effacée. Cela rejoint un constat de la revue : le salaire dans les métiers les plus ouverts à l'IA a baissé d'environ un vingtième d'ici 2026 par rapport aux autres, sans changement du nombre d'emplois. Les métiers s'ajustent par les embauches et la paie bien avant de disparaître.
+
+L'organisation décide toujours de la direction : les employeurs redessinent qui fait quoi au sein des postes. On ignore encore si cela mènera à de nouvelles tâches ou à moins de postes, et quelle part du ralentissement tient à l'IA plutôt qu'à la hausse des taux.
+
+Une idée expliquée : quand l'emploi reste mais que le salaire baisse
+
+Imaginez une rédaction où l'IA écrit les premières versions des articles de routine. Personne n'est licencié ; les mêmes secrétaires de rédaction arrivent chaque matin. Mais quand l'un d'eux part, le journal recrute un remplaçant moins bien payé, parce que le poste demande moins et que moins de journaux se disputent ce profil.
+
+Azar et ses coauteurs (2026) comparent les métiers américains dont l'IA peut faire une grande part avec ceux dont elle peut faire peu. En 2026, le salaire du premier groupe avait baissé d'environ un vingtième par rapport au second. L'emploi, lui, n'a pas changé. Une enquête auprès des employeurs le confirme. Comme les diplômés travaillent plus souvent dans les métiers que l'IA sait faire, cette pression sur les salaires explique près d'un tiers de la baisse récente du supplément de salaire qu'apporte un diplôme.
+
+Pourquoi le salaire baisserait-il dans un métier que l'IA rend plus productif ? Soit les employeurs ont besoin de moins de ces travailleurs, soit plus de gens peuvent le faire. Les embauches ayant baissé, la première explication est la plus probable.
+
+Pour un salarié, un emploi qui survit à l'IA peut quand même payer moins. Pour un étudiant, mieux vaut se demander non seulement « ce métier existera-t-il ? » mais aussi « paiera-t-il encore mieux que les autres ? ».
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études : orange pour moins d'emplois, d'embauches ou de salaire, gris pour aucun effet mesurable, bleu pour des gains. Les expériences au travail trouvent des gains, les études des embauches des baisses, celles de l'emploi total rien encore. L'étude du jour ajouterait de l'orange à la ligne des embauches. Elle explique aussi le gris de la ligne de l'emploi total : des embauches plus lentes ne se traduisent que par une petite hausse du chômage national.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-22
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une étude de deux millions et demi d'articles scientifiques montre que, trois ans après ChatGPT, la science ressemble à ce qu'elle aurait été sans lui, à quelques mots favoris près.
+- C'est important pour la croissance : les prévisions les plus audacieuses supposent que l'IA accélère la recherche, et des disciplines entières n'en montrent pas encore de signe.
+- On retrouve le même schéma pour l'emploi : de gros gains sur des tâches précises, peu de changement dans les grands totaux.
+
+La nouvelle recherche, en mots simples
+
+Trois ans de chatbots ont changé les mots des chercheurs, pas encore la façon de faire de la science
+
+Ce qu'elle explore. Ron Bekkerman et trois collègues du New Jersey Institute of Technology lisent deux millions et demi d'articles de recherche parus entre 2015 et 2025, en informatique, mathématiques, physique, sciences de la santé et de la vie. Pour chaque trait, des mots employés à la taille des équipes d'auteurs, ils posent une question : sa trajectoire a-t-elle changé après fin 2022, quand les chatbots se sont répandus, ou a-t-elle continué ?
+
+Pourquoi c'est important. L'écriture a changé. Sur environ quatorze mille mots courants de l'anglais, quelque huit cents sont devenus bien plus fréquents après 2022, des mots comme « underscore » que les chatbots affectionnent, et environ deux cents mots simples comme « good » se sont raréfiés. « Delve » a bondi, culminé en 2024, puis reculé à mesure que les modèles changeaient et que les lecteurs apprenaient à le repérer. Mais le fond n'a pas rompu. La variété du vocabulaire, la part des termes techniques, l'éventail des sujets et la taille des équipes ont gardé leur trajectoire d'avant 2022. Les exceptions : plus d'articles en informatique et en physique, et des équipes plus grandes en informatique en Asie.
+
+Ce que cela change aux preuves. Certains craignent que l'IA noie la science sous une écriture bâclée ; d'autres espèrent qu'elle accélère la découverte. À l'échelle des disciplines, l'étude ne trouve encore ni l'un ni l'autre. Elle compare chaque discipline seulement à son propre passé, elle ne peut donc pas prouver ce qu'a fait l'IA, et compter des mots dit peu de chose de la qualité des idées.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Premier constat de la revue : de gros gains sur des tâches précises, aucun changement visible dans les totaux. Dans les expériences, les personnes aidées de l'IA abattent entre un septième et un tiers de travail en plus sur certaines tâches. Au Danemark, l'emploi total, les heures et les revenus n'ont pas bougé. L'étude du jour trouve le même écart dans la science. Plus tôt ce mois-ci, une étude de l'usage d'un assistant d'IA par des chercheurs suggérait que les outils actuels pourraient au plus doubler la production d'une équipe. À l'échelle des disciplines, le changement reste faible.
+
+Cela dépasse la science. Les prévisions de croissance très rapide reposent sur une IA qui accélère la production d'idées nouvelles. Si la recherche n'a pas encore changé de vitesse, le gain pour toute l'économie reste à venir, s'il vient. Les étapes lentes, comme le travail de laboratoire et les vérifications, pourraient donner le rythme.
+
+L'IA peut permettre à une équipe de faire plus, ou de faire autant avec moins de monde. Dans la science, c'est pour l'instant un peu plus : davantage d'articles dans certaines disciplines, pas moins de chercheurs. Dans l'emploi, l'IA se voit surtout par moins de premiers emplois pour les jeunes, jusqu'à un quart de moins dans les métiers les plus ouverts à l'IA aux États-Unis, en Suède, au Royaume-Uni et en France. Quelle part revient à l'IA, et quelle part à tout ce qui a changé après 2020 ? On l'ignore encore.
+
+Une idée expliquée : est-ce l'IA, ou le télétravail ?
+
+Imaginez un service hospitalier qui installe un nouveau système informatique en 2023. Un an plus tard, il embauche moins d'infirmières débutantes. Est-ce l'ordinateur ? Peut-être. Mais le service a aussi changé ses horaires après la pandémie. Deux choses ont changé en même temps, et les chiffres d'embauche ne disent pas, à eux seuls, laquelle a compté.
+
+Les économistes sont exactement dans ce cas. ChatGPT est arrivé fin 2022, juste après le grand passage au télétravail. Deming (2026) soutient que le télétravail a préparé le terrain à l'IA en transformant le travail de bureau en traces numériques. Emanuel et ses coauteurs (2026) montrent que, lorsqu'une grande entreprise a fermé ses bureaux, les jeunes ingénieurs ont perdu l'essentiel des retours qu'ils recevaient en travaillant près de leurs collègues. Les métiers les plus ouverts à l'IA sont aussi ceux qu'on exerce le plus souvent à domicile, où les débutants apprennent moins.
+
+Démêler les deux est difficile. Quand on compare les métiers, une bonne part de ce qui ressemble à un effet de l'IA disparaît une fois le télétravail pris en compte. Mais dans les entreprises qui ont adopté l'IA, les postes de débutants ont baissé tout autant dans les métiers impossibles à exercer à domicile. L'étude du jour fait la même remarque pour la science : le bond des articles médicaux en 2023 est sans doute un rattrapage après le creux de la pandémie, pas un effet des chatbots.
+
+Pour un employeur comme pour un étudiant, la leçon est simple : avant d'accuser l'IA, ou de la remercier, demandez-vous ce qui a changé en même temps.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour moins d'emplois, d'embauches ou de salaire, gris pour aucun effet mesurable, bleu pour des gains. Les expériences au travail trouvent des gains, les études des embauches des baisses, celles de l'emploi total rien encore. L'étude du jour porte sur la science, pas sur l'emploi : elle n'a pas de barre. Son message est proche du gris : à l'échelle d'une discipline entière, comme d'une économie entière, peu de choses ont bougé jusqu'ici.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-23
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Les entreprises américaines les plus ouvertes aux agents d'IA, des programmes qui enchaînent seuls plusieurs tâches, ont publié environ une offre d'emploi sur vingt de moins une fois les agents améliorés, surtout pour des postes de débutants.
+- Une deuxième étude suit l'argent des centres de données de l'IA : les entreprises pourraient en bâtir environ moitié plus que ce dont la société a besoin, en bonne partie à crédit.
+- Les deux vont dans le même sens : les espoirs placés dans l'IA font bouger les embauches et l'investissement plus vite que l'économie elle-même.
+
+La nouvelle recherche, en mots simples
+
+Les entreprises les plus ouvertes aux agents d'IA ont réduit leurs offres pour débutants
+
+Ce qu'elle explore. Nicola Borri et trois collègues étudient les agents d'IA, des programmes qui planifient, utilisent des logiciels et agissent, au lieu de seulement répondre. Ils repèrent les entreprises américaines cotées dont le cours de bourse bouge le plus quand l'usage des agents bondit, puis comptent leurs offres d'emploi, 35 millions, de 2022 à mi-2026.
+
+Pourquoi c'est important. Fin septembre 2025, Anthropic a sorti un agent de programmation bien plus puissant, et l'usage des agents a décollé. Dans les six mois suivants, les entreprises les plus ouvertes aux agents ont publié environ une offre sur vingt de moins que des entreprises comparables qui l'étaient moins. Avant, les deux groupes évoluaient ensemble. La baisse porte sur les postes de débutants ; les offres pour postes confirmés et les salaires proposés ont tenu.
+
+Ce que cela change aux preuves. On retrouve ce que montraient les études sur les chatbots : les entreprises embauchent moins de débutants plutôt que de licencier. Mais une offre n'est pas une embauche, et un cours de bourse bouge pour bien des raisons : c'est un premier signal d'alerte.
+
+Entrée complète · Article
+
+La course aux centres de données de l'IA pourrait aller trop loin, et la dette répand le risque
+
+Ce qu'elle explore. Stijn Van Nieuwerburgh et Zijin Su, à Columbia, dressent la carte de qui doit quoi à qui dans le boom de l'IA : le fabricant de puces NVIDIA, les géants du cloud, deux laboratoires d'IA et les propriétaires de centres de données, liés par des prêts, des baux, des contrats et des participations croisées.
+
+Pourquoi c'est important. Dans leur modèle, les entreprises bâtissent environ moitié plus de puissance de calcul que ce qui serait bon pour la société, pour plus de six mille milliards de dollars, car chacune compte ses propres ventes nouvelles mais pas celles qu'elle prend à ses rivales. Environ trois cinquièmes sont payés à crédit. Si l'IA déçoit fortement, les investisseurs extérieurs perdent environ dix-sept mille milliards de dollars, et les prêteurs environ deux cinquièmes de leur mise.
+
+Ce que cela change aux preuves. Les prévisions de croissance rapide supposent que ces investissements ont lieu ; plus le boom est gros et endetté, plus une déception frappe fort. Les chiffres reposent sur des hypothèses : ils donnent l'ordre de grandeur du risque, pas une prévision.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA peut permettre à une entreprise de faire plus, ou de faire autant avec moins de monde. La seconde force se voit surtout à l'entrée. Les embauches de jeunes dans les métiers les plus ouverts à l'IA ont baissé jusqu'à un quart aux États-Unis, en Suède, au Royaume-Uni et en France, les totaux restant stables. L'étude du jour sur les agents trouve la même chose : moins d'offres pour débutants, pas de licenciements.
+
+Les salaires peuvent aussi s'ajuster : ailleurs, la paie dans les métiers les plus ouverts à l'IA a baissé d'environ un vingtième. Ici, elle a tenu : les entreprises semblent publier moins de postes de débutants plutôt que des postes moins payés.
+
+Faire plus avec l'IA demande d'immenses centres de données, et des entreprises en course les unes contre les autres pourraient en bâtir trop, avec de l'argent emprunté. Ce qu'on ignore encore : combien de demande nouvelle une IA moins chère va créer, et donc si ces investissements paieront en production et en emplois, ou en pertes.
+
+Une idée expliquée : pourquoi on s'attend à plus de pertes d'emplois que ce que montrent les données
+
+Imaginez une boulangerie qui achète un nouveau four. La brochure promet qu'il cuit presque tout tout seul. Un an plus tard, le four a accéléré quelques étapes. Personne n'a été licencié, mais la boulangerie a pris un apprenti de moins.
+
+L'IA et l'emploi en sont à peu près là. Sacher et ses collègues de l'Anthropic Institute (2026) ont demandé à environ onze mille adultes américains ce que l'IA fera d'ici 2030. Les travailleurs pensent qu'elle pourra faire plus d'un quart de leurs heures de travail. Ceux qui s'attendent à ce qu'elle fasse l'essentiel de leur propre travail prévoient aussi bien plus de chômage : environ un actif sur huit, contre sept ou huit sur cent pour les autres. Les données ne montrent pour l'instant aucune hausse du chômage liée à l'IA, seulement moins de places pour les débutants.
+
+Les attentes comptent même quand elles devancent les faits : elles font bouger les cours de bourse, les plans d'embauche et des milliers de milliards de dollars d'investissement.
+
+Pour un étudiant, le risque est au premier échelon : entrer pourrait être plus dur que rester. Pour un salarié, la peur n'est pas une prévision. Pour un employeur, couper les embauches de débutants sur un simple espoir peut vous priver plus tard de personnel expérimenté.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour moins d'emplois, d'embauches ou de salaire, gris pour aucun effet mesurable, bleu pour des gains. Les expériences au travail trouvent des gains, les études des embauches des baisses, celles de l'emploi total rien encore. L'étude du jour sur les agents d'IA rejoindrait la partie orange de la barre des embauches : moins d'offres pour débutants. L'étude sur le financement des centres de données porte sur l'argent, pas sur l'emploi : elle n'a pas de barre.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-24
+
+
+
+
+Aujourd'hui en trois lignes
+
+- AlphaFold2, l'outil d'IA qui prédit la forme des protéines, n'a pas poussé les biologistes vers les protéines inconnues. Là où ses prédictions étaient les plus sûres, ils ont surtout étudié davantage les protéines déjà connues.
+- Les premières expériences sur des protéines inexplorées ont baissé de près de moitié là où l'outil était le plus sûr. Les travaux de suite sur les protéines connues ont augmenté d'environ un cinquième.
+- C'est le même schéma que la revue observe pour l'emploi : l'IA prend en charge la première étape, et l'effort se concentre sur ce qui vient après.
+
+La nouvelle recherche, en mots simples
+
+Là où une IA devinait bien la forme des protéines, les chercheurs ont moins exploré et creusé davantage
+
+Ce qu'elle explore. Les protéines font l'essentiel du travail dans nos cellules, et leur forme décide de ce qu'elles font. Trouver une seule forme prenait souvent plus d'un an à un laboratoire et pouvait coûter jusqu'à quelques centaines de milliers de dollars. Depuis 2021, AlphaFold2 prédit la forme de presque toutes les protéines connues, mais il est plus sûr pour certaines que pour d'autres. Myra Mohnen et Joshua Gans suivent environ un demi-million de protéines de 2017 à 2025. Ils comparent les protéines aux prédictions sûres et fragiles, avant et après la sortie de l'outil.
+
+Pourquoi c'est important. L'espoir d'une croissance plus rapide repose en partie sur une IA qui accélère la science, mais la direction compte aussi. Là où les prédictions étaient les plus sûres, la probabilité qu'une protéine éloignée de tout ce qui est connu reçoive sa première vraie expérience a baissé de près de moitié. Les expériences de suite sur des protéines déjà connues ont augmenté d'environ un cinquième. L'outil a donc rendu la science plus active, mais plus proche de ce qu'elle connaissait déjà.
+
+Ce que cela change aux preuves. Une autre étude récente va dans le même sens. Elle montre que les grandes percées de l'IA attirent les chercheurs dans les mêmes zones encombrées, qui s'épuisent plus vite. La baisse des premières expériences s'estompe après 2023 : il peut s'agir d'une pause plutôt que d'un tournant durable.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Le principal constat de la revue sur l'emploi est que l'IA frappe le premier échelon. Les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins aux États-Unis, en Suède, au Royaume-Uni et en France, alors que les salariés plus âgés gardent leur poste. L'étude du jour trouve la même forme dans un laboratoire. L'outil fait la première étape, trouver une forme, donc moins de laboratoires la font eux-mêmes.
+
+Cela compte pour la croissance pour la même raison que pour les carrières. Les débutants apprennent en faisant le premier travail ; la science découvre ce qu'elle ignorait par les premières expériences. Si l'IA rend les deux moins intéressants, le court terme semble bon : plus de production, plus d'articles de suite, plus de ventes. Le long terme dépend de qui continue d'explorer. L'étude note aussi que les futurs outils d'IA apprennent des expériences que les chercheurs choisissent de mener : moins de premières expériences aujourd'hui, ce sont des données d'apprentissage plus maigres demain.
+
+Ce qu'on ignore encore, c'est si cela va durer. Entreprises et laboratoires peuvent revenir vers les débutants et vers l'inconnu une fois réorganisés. C'est la façon dont on s'organise, pas l'outil, qui décide de la direction.
+
+Une idée expliquée : un salarié remplacé par l'IA peut-il se reconvertir vers mieux ?
+
+Imaginez un service hospitalier. Une secrétaire médicale tape les courriers des médecins, puis un outil vocal les rédige tout seul. Elle peut chercher le même poste dans un autre hôpital, où le même outil arrive. Ou elle peut se former comme aide-soignante, un métier qui demande des mains et une présence, et que l'IA ne sait pas faire.
+
+Hyman, Lahey, Ni et Pilossoph (2025) étudient exactement ce choix aux États-Unis. Ils suivent des demandeurs d'emploi qui ont suivi une formation financée sur fonds publics, et les comparent à des demandeurs d'emploi semblables qui ont seulement reçu une aide à la recherche d'emploi. Ceux qui venaient des métiers les plus ouverts à l'IA gagnaient ensuite environ $900 de plus tous les trois mois. En 2022 à 2024, l'écart était monté à environ $2,900, surtout parce que les personnes formées partaient vers des métiers moins ouverts à l'IA. Dans environ deux métiers sur cinq, les salariés gagnaient même davantage en allant vers un travail plus ouvert à l'IA, pas moins.
+
+Pour un salarié, la leçon est qu'une formation rapporte le plus quand elle mène à un autre type de travail, pas au même travail ailleurs. Pour un étudiant, c'est une raison de choisir des compétences qui se combinent avec l'IA, ou qu'elle ne peut pas toucher.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires. Orange : l'étude trouve moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. L'étude du jour porte sur la science, pas sur l'emploi : elle n'a donc pas de barre à elle. Son schéma ressemble à la ligne « qui est embauché » : l'activité totale tient ou augmente, pendant que la première étape se réduit.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-25
+
+
+
+
+Aujourd'hui en trois lignes
+
+- De grandes entreprises dotées d'un assistant de code par IA ont embauché, un an plus tard, plus d'un quart de techniciens en moins, et environ deux cinquièmes de juniors en moins. Les licenciements n'ont pas augmenté.
+- Deux nouveaux modèles disent que l'IA accélère la croissance moins vite qu'on ne l'espère, sauf si l'on épargne bien plus pour construire les machines.
+- Les premiers emplois partent en premier, et les grands gains tardent.
+
+La nouvelle recherche, en mots simples
+
+Les entreprises qui ont activé un assistant de code par IA ont embauché moins de jeunes programmeurs, sans licencier davantage
+
+Ce qu'elle explore. Lindsey Raymond et Eleanor Dillon suivent environ 5 400 grandes entreprises clientes de GitHub, un service de gestion de logiciels qui a lancé un assistant de code par IA en 2023. Ces entreprises achètent leurs outils lors de réunions de contrat fixées longtemps à l'avance : certaines l'ont eu plus tôt parce que leur réunion tombait plus tôt. L'étude les compare à celles qui attendaient encore.
+
+Pourquoi c'est important. Les entreprises qui ont pris l'assistant ont embauché, un an plus tard, plus d'un quart de techniciens en moins, et environ deux cinquièmes d'ingénieurs logiciels juniors en moins. Les embauches de profils expérimentés ont tenu, et les départs n'ont pas augmenté. L'IA aide surtout les débutants sur une tâche donnée, et pourtant on les embauche moins.
+
+Ce que cela change aux preuves. C'est le test le plus propre d'un constat fait dans plusieurs pays : les entreprises embauchent moins de débutants plutôt que de licencier. Eleanor Dillon travaille chez Microsoft, propriétaire de GitHub, qui a fourni les données.
+
+Entrée complète · Article
+
+Les machines ont fait presque toute la croissance passée, mais les tâches encore faites par des personnes freinent l'IA
+
+Ce qu'elle explore. Charles Jones et Christopher Tonetti mesurent quelle part de soixante-dix ans de croissance américaine vient des machines qui reprennent des tâches, puis regardent vers l'avenir.
+
+Pourquoi c'est important. Si les machines s'en étaient tenues à leurs tâches de 1950, environ neuf dixièmes du gain de l'automatisation auraient disparu. Pour la suite, la croissance accélère lentement : si l'IA suit les tendances passées, le revenu par habitant en 2050 ne dépasse que d'environ un septième son niveau sans accélération.
+
+Ce que cela change aux preuves. L'étude rejoint les prévisions prudentes : l'économie avance à la vitesse de ses maillons les plus lents, les tâches encore faites par des personnes. Charles Jones travaille aussi chez Anthropic, une entreprise d'IA.
+
+Entrée complète · Article
+
+Qu'un boom arrive ou non pourrait dépendre de qui épargne pour payer les machines
+
+Ce qu'elle explore. Jesús Fernández-Villaverde imagine des machines capables de tout faire d'ici 2045, et se demande combien les ménages épargneraient pour les construire.
+
+Pourquoi c'est important. Avec les mêmes machines, l'économie croît de plus d'un dixième par an si les ménages épargnent autant qu'il leur convient, mais seulement d'environ un cinquantième s'ils continuent d'épargner moins d'un quart de leur revenu, comme aujourd'hui. Qui vit de son seul salaire sans rien posséder pourrait perdre jusqu'aux deux tiers de ce qu'il peut s'offrir.
+
+Ce que cela change aux preuves. L'étude répond à la précédente : une croissance lente peut venir d'une épargne trop faible. Les deux sont des expériences de pensée, pas des prévisions.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Avec l'IA, une entreprise peut produire et embaucher plus, ou faire autant avec moins de monde. L'étude sur le code montre la seconde force : pas de suppressions de postes, mais moins de débutants recrutés. Cela rejoint la revue pour les jeunes aux États-Unis, en Suède, au Royaume-Uni et en France : jusqu'à un quart de premiers emplois en moins dans les métiers les plus ouverts à l'IA, par rapport aux autres métiers.
+
+L'économie entière va-t-elle accélérer ? Jones et Tonetti répondent oui, mais sur des décennies ; Fernández-Villaverde, que l'épargne compte tout autant. Tous deux préviennent que les salaires pourraient rester loin derrière la production quand les machines feront la plupart des tâches : qui possède les machines comptera beaucoup. On ignore encore si des logiciels moins chers attireront assez de clients pour relancer l'embauche.
+
+Une idée expliquée : un diplôme vaut-il moins à l'ère de l'IA ?
+
+Pensez à un service hospitalier. Une jeune infirmière apporte le savoir des manuels ; une infirmière expérimentée, le sens du moment où un patient va plus mal, appris en des centaines de nuits de garde. Mettez le manuel dans chaque téléphone du service : le savoir livresque n'est plus rare. Le jugement, si.
+
+Deux études récentes le retrouvent dans les salaires. Selon Azar et ses coauteurs, la paie des métiers les plus ouverts à l'IA a baissé d'environ un vingtième d'ici 2026 par rapport aux métiers bien moins ouverts, à effectifs inchangés. Comme les diplômés occupent davantage ces métiers, cela explique environ trois dixièmes de la baisse récente de la prime au diplôme aux États-Unis. Selon Levy Yeyati et ses coauteurs, dans ces mêmes métiers, le gain de salaire de chaque année d'études a reculé d'environ un quatorzième après ChatGPT, et celui des premières années d'expérience a augmenté.
+
+Un diplôme paie toujours, mais sa valeur tient davantage à ce que l'on apprend en faisant. Pour un étudiant : accumulez la pratique autant que les cours. Pour un employeur, l'étude du jour sur le code est un avertissement : si vous cessez d'embaucher des débutants, qui deviendra le personnel expérimenté que vous préférez ?
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail trouvent des gains, les études sur les embauches des baisses, celles sur l'emploi total rien encore. L'étude sur le code s'ajoute à l'orange de la ligne « entreprises qui ont adopté », même si l'effectif total n'a pas bougé. Les articles sur la croissance modélisent l'avenir : ils n'ont donc pas de barre.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-26
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Des patrons allemands prendraient l'IA plutôt qu'un débutant pour du travail routinier, bien moins pour un travail de jugement.
+- En Europe, la croissance due à l'IA pourrait creuser les déficits : les salaires sont taxés presque deux fois plus que les profits.
+- Quand l'IA est achetée à l'étranger, un pays peut travailler plus vite et gagner moins.
+
+La nouvelle recherche, en mots simples
+
+Les patrons remplaceraient un débutant par l'IA pour du travail routinier, bien moins pour un travail de jugement
+
+Ce qu'elle explore. Vincent Rost et Fabian Stephany ont posé une question aux dirigeants d'environ 1 400 entreprises allemandes, à l'été 2026 : si vous aviez besoin de bras en plus pour de bon, utiliseriez-vous l'IA plutôt que d'embaucher un débutant ? À la moitié, on décrivait un travail routinier, comme tenir des données à jour. À l'autre, un travail de jugement.
+
+Pourquoi c'est important. Face au travail routinier, les patrons étaient nettement plus prêts à choisir l'IA. À deux ans, près d'un tiers prévoient que l'IA réduira leurs embauches de débutants, et un quart en prévoient aussi moins pour les profils expérimentés.
+
+Ce que cela change aux preuves. Ailleurs, les entreprises embauchent moins de jeunes sans licencier. Pourquoi ? Les débutants reçoivent les tâches routinières, les plus faciles à confier à une machine. Ce sont des intentions, pas des embauches réelles.
+
+Entrée complète · Article
+
+La croissance due à l'IA pourrait laisser les États européens plus à court d'argent, pas plus riches
+
+Ce qu'elle explore. Spencer Bastani et trois collègues d'Uppsala modélisent une économie européenne où les machines reprennent plus de tâches, et regardent les budgets qui paient l'école et l'hôpital.
+
+Pourquoi c'est important. Dans leur scénario principal, l'économie grossit d'environ un huitième, mais le trou budgétaire s'élargit de près d'un euro pour cent euros produits. Le revenu glisse vers les propriétaires des machines, et les profits sont moins taxés que les salaires.
+
+Ce que cela change aux preuves. L'IA ne paiera le vieillissement que si les services publics grandissent moins vite que l'économie, ou si les impôts changent. C'est un modèle, pas une mesure.
+
+Entrée complète · Article
+
+Quand l'IA est importée, un pays peut travailler plus vite et finir plus pauvre
+
+Ce qu'elle explore. Eduardo Levy Yeyati étudie des pays comme le Brésil et le Mexique, dont les entreprises achètent des « agents » d'IA, des programmes qui exécutent des tâches entières, à des sociétés étrangères. Un cabinet comptable sert plus de clients par heure, mais une partie de leurs paiements part à l'étranger.
+
+Pourquoi c'est important. Quand les salaires ne peuvent plus baisser, confier les services locaux à une IA étrangère réduit le revenu du pays. Si le vendeur garde plus d'environ un sixième des économies, la production baisse aussi. Les exportateurs, eux, peuvent vendre plus à l'étranger pour payer.
+
+Ce que cela change aux preuves. Qui gagne avec l'IA ? Pas seulement salariés ou propriétaires, mais aussi quel pays. C'est aussi un modèle.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La première trace de l'IA sur l'emploi, ce sont des premiers emplois en moins. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins que dans les autres métiers. Sans licenciements. L'étude allemande donne le point de vue des patrons : ce n'est pas la jeunesse qui rend les débutants remplaçables, mais le travail routinier qu'on leur confie.
+
+Avec l'IA, une entreprise peut produire plus et embaucher, ou faire autant avec moins de monde. Les patrons allemands imaginent surtout la seconde voie, d'abord pour les débutants. L'organisation décide de la direction : confiez aux débutants un travail de jugement, et l'intérêt de les embaucher demeure.
+
+Les articles sur la croissance posent une question ouverte : qui capte les gains ? Si le revenu passe des salaires aux profits, les États encaissent moins. S'il part vers des vendeurs d'IA étrangers, le Brésil peut s'appauvrir alors même que le travail s'accélère.
+
+Une idée expliquée : les étudiants votent déjà avec leurs pieds
+
+Imaginez une ville qui apprend que des machines savent façonner le pain. Avant qu'un boulanger perde son emploi, moins d'adolescents apprennent le métier. Ils réagissent à ce qu'ils anticipent.
+
+C'est ce que Domnisoru et Heikkinen (2026) observent en Finlande. Entre 2022 et 2026, les candidats qui placent l'informatique en premier choix ont baissé de plus d'un tiers, tandis que les candidatures aux autres filières ont augmenté d'environ un sixième. Les diplômes les plus ouverts à l'IA ont perdu des candidats plus vite, et seulement après 2023. L'emploi de leurs jeunes diplômés, lui, a peu bougé.
+
+Les étudiants ont peut-être un temps d'avance, à raison ou non : l'informatique attire encore plus de candidats que de places. L'étude allemande suggère ce qui compte plus que la filière : les tâches routinières de début de carrière sont les plus menacées.
+
+Pour un étudiant, la leçon est de chercher des cours et des emplois qui forment le jugement. Pour un employeur, moins de candidats aujourd'hui, c'est moins de salariés expérimentés dans dix ans.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail trouvent des gains, les études sur les embauches des baisses, celles sur l'emploi total rien encore. Aucun article du jour n'ajoute de barre : l'étude allemande recueille des intentions, même si elle penche vers l'orange, et les articles sur la croissance modélisent l'avenir.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-27
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Des chercheurs d'Anthropic ont interrogé des salariés de 58 entreprises américaines sur leur usage de l'IA au travail. Seules deux avaient vu l'IA supprimer un poste pour de bon.
+- Pourtant, dans deux entreprises sur trois, on dit embaucher moins à cause de l'IA, et neuf ont réduit leurs prestataires extérieurs, souvent à l'étranger.
+- Les entreprises qui tirent le plus de l'IA sont celles qui ont redessiné les postes autour d'elle, pas celles qui ont seulement acheté un outil.
+
+La nouvelle recherche, en mots simples
+
+Les entreprises qui utilisent l'IA licencient peu, mais la plupart embauchent moins
+
+Ce qu'elle explore. Trois économistes d'Anthropic, l'entreprise qui conçoit les modèles d'IA Claude, ont mené 66 entretiens vidéo avec des personnes de 58 de ses entreprises clientes aux États-Unis. Ils ont ensuite classé près de 300 usages de l'IA selon la valeur que les personnes leur attribuent, et selon ce que l'entreprise a dû changer pour l'obtenir.
+
+Pourquoi c'est important. La plupart des entreprises disent que l'IA les aide à produire plus, ou mieux, plutôt qu'à réduire leurs coûts. Peu d'emplois ont disparu pour de bon : l'automatisation a supprimé un poste entier dans deux entreprises, cinq ont poussé au départ des salariés qui refusaient l'IA, et dix ont embauché davantage grâce à elle. Mais dans deux entreprises sur trois, on dit embaucher moins qu'on ne l'aurait fait. Il s'agit surtout de postes jamais créés pendant que l'activité grandissait.
+
+Ce que cela change aux preuves. Cela correspond à ce que montrent déjà les grands fichiers d'emploi : pas de vague de licenciements, mais moins d'embauches, surtout de débutants. L'étude ajoute deux choses que ces fichiers ne voient pas. D'abord, la baisse du recours aux prestataires à l'étranger, dans les centres d'appels et les fonctions administratives. Ensuite, les plus grands gains viennent des entreprises qui ont changé qui fait quoi. Toutes sont clientes d'Anthropic, choisies pour leur diversité et non au hasard, et les auteurs travaillent chez Anthropic. Ce sont des récits bien choisis, pas une mesure.
+
+Entrée complète · Rapport
+
+Comment les pièces s'assemblent
+
+La revue revient sans cesse à deux forces. L'IA peut permettre à une entreprise de faire plus avec les mêmes personnes, ou la même chose avec moins de monde. Les entretiens du jour montrent les deux à la fois. La plupart des entreprises disent que l'IA a accru leur production : c'est la force « faire plus ». Mais la plupart disent aussi embaucher moins : c'est la force « moins de monde », qui agit en silence par des postes jamais publiés.
+
+Ce chemin silencieux est celui que la revue observe aux États-Unis, en Suède, au Royaume-Uni et en France : moins de premiers emplois pour les jeunes dans les métiers où l'IA est la plus utile, jusqu'à un quart de moins, sans hausse des licenciements. Les entretiens mettent un visage sur ces chiffres. Comme le dit une personne interrogée : « On ne licencie peut-être pas, mais on n'embauche pas. »
+
+Les entretiens confirment aussi un point central de la revue : c'est l'organisation qui décide de la direction. Trois cabinets d'avocats ont utilisé le même outil de trois façons. Le premier a automatisé son service courrier. Le deuxième n'a pas réussi à faire bien utiliser l'IA. Le troisième a associé ses jeunes avocats à des seniors pour vérifier et reprendre les brouillons de l'IA : les débutants continuent d'apprendre et personne n'a perdu son poste. On ignore encore à quelle fréquence les entreprises choisissent cette troisième voie.
+
+Une idée expliquée : l'IA permet-elle de faire plus, ou la même chose avec moins de monde ?
+
+Pensez à une boulangerie qui achète un bien meilleur four. Le patron peut cuire le même nombre de pains avec un boulanger de moins, ou garder tout le monde et cuire deux fois plus de pains, si la ville les achète. Ce n'est pas le four qui décide. Ce sont les clients, et le patron.
+
+Les économistes appellent le premier chemin la substitution et le second l'effet d'échelle, et les études sur des entreprises entières trouvent les deux. Aux États-Unis, le tiers des entreprises qui dépensent le plus en IA a augmenté ses effectifs d'environ un dixième et ses débutants d'environ un huitième (Kharazian et ses coauteurs). D'autres entreprises américaines qui ont adopté l'IA ont réduit leurs effectifs juniors d'environ un dixième en gardant leurs seniors (Hosseini et Lichtinger). De petites boutiques en ligne chinoises qui ont activé l'IA ont vendu moitié plus (Barwick et ses coauteurs).
+
+Les entretiens du jour montrent les deux chemins côte à côte. Une entreprise peut vendre plus grâce à l'IA tout en embauchant moins qu'elle ne l'aurait fait : croissance et moins d'emplois peuvent aller ensemble.
+
+Pour un étudiant, la bonne question sur un métier n'est pas « l'IA peut-elle en faire une partie ? » mais « si l'IA rend ce travail moins cher, les gens en achèteront-ils davantage ? ». Pour un employeur, le four est la partie facile. Décider de ce que font ensuite les boulangers, c'est là que se trouvent les gains.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les barres orange comptent les études qui trouvent moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les expériences qui mesurent la vitesse de travail trouvent des gains, les études sur qui est embauché trouvent des baisses, les études sur l'emploi total ne trouvent rien encore. Le rapport du jour repose sur des entretiens, pas sur un comptage : il n'a donc pas de barre à lui. S'il en avait une, elle serait dans la ligne « entreprises qui ont adopté », et partagée : bleue pour ce que les entreprises produisent, orange pour le nombre de personnes qu'elles embauchent.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-28
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une IA qui fait le travail des chercheurs pourrait-elle faire croître l'économie de plus en plus vite ? Selon une nouvelle étude, cela dépend de deux choses encore inconnues.
+- Avec des hypothèses prudentes, la croissance passe de moins de trois pour cent par an à un peu moins de quatre, vers 2090. Avec des hypothèses audacieuses, elle explose dans les années 2060, puis bute sur une limite d'énergie.
+- Dans tous les cas, les tâches encore faites par des personnes freinent tout pendant des décennies, comme aujourd'hui dans les entreprises.
+
+La nouvelle recherche, en mots simples
+
+L'IA pourrait accélérer la croissance un peu ou énormément, et ce qui en décide reste inconnu
+
+Ce qu'elle explore. Trois économistes, Wim Naudé, Tiago Neves Sequeira et Derick Almeida, imaginent une économie où l'IA reprend peu à peu les tâches de la recherche. Les nouvelles idées augmentent la production, la production paie davantage d'ordinateurs, et ces ordinateurs produisent davantage d'idées. Ils cherchent quand cette boucle accélérerait la croissance et ce qui l'arrêterait, de 2023 à la fin du siècle et au-delà, avec quatre jeux d'hypothèses.
+
+Pourquoi c'est important. Les prévisions sur l'IA et la croissance vont de l'imperceptible à l'explosif. La même économie peut aboutir à l'un ou l'autre, selon que l'IA remplace bien ou mal les chercheurs, et selon la vitesse à laquelle les bonnes idées se raréfient. Avec des estimations américaines prudentes, la croissance culmine à un peu moins de quatre pour cent par an vers 2090. Si la recherche supplémentaire refait surtout un travail déjà fait, la croissance n'accélère jamais. Si les idées restent aussi faciles à trouver que pour les puces électroniques, la croissance atteint des rythmes extrêmes dans les années 2060, jusqu'à ce que l'énergie vienne à manquer.
+
+Ce que cela change aux preuves. L'étude rejoint les travaux antérieurs les plus solides : les tâches qui demandent encore des personnes agissent comme un frein. Pendant des décennies, ajouter des ordinateurs aide à peine. Tant que la recherche a encore besoin d'humains, les gains viennent du transfert des tâches aux machines, une par une. C'est un modèle, pas une mesure : les deux facteurs décisifs n'ont jamais été mesurés pour l'IA.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue suit deux forces dans les entreprises : l'IA peut permettre de faire plus avec les mêmes personnes, ou la même chose avec moins de monde. L'étude du jour pose la question pour toute l'économie, sur un siècle. Son message rejoint les études d'entreprises : ce que l'IA pourrait faire n'est pas ce qu'elle fait, et les parties du travail qui demandent encore des personnes donnent le rythme.
+
+Ce frein se voit déjà sur le marché du travail. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins embauchés dans les métiers où l'IA est la plus utile, jusqu'à un quart de moins, mais l'emploi total n'a pas bougé. Les tâches passent aux machines une par une, et les totaux changent lentement.
+
+Les inconnues sont les mêmes aux deux niveaux : jusqu'où l'IA peut remplacer les personnes dans les tâches difficiles, et combien on achète de plus quand les prix baissent. L'étude du jour en ajoute une troisième pour le long terme : combien d'énergie les machines demanderont.
+
+Une idée expliquée : pourquoi l'étape la plus lente décide de la vitesse de croissance de l'économie
+
+Pensez à un service hospitalier doté d'une IA qui lit chaque radio et rédige chaque compte rendu en quelques secondes. Les patients ne sortent pas dix fois plus vite. Une infirmière doit toujours les retourner, un médecin doit toujours leur expliquer le choix à faire. Une fois la paperasse presque gratuite, ces étapes lentes fixent le rythme de tout le service.
+
+Philippe Aghion, Benjamin Jones et Charles Jones ont fait ce constat pour toute l'économie en 2019. Quand une technologie rend certaines choses très bon marché, les dépenses se déplacent vers ce qui reste difficile à faire, comme les soins, le bâtiment ou l'enseignement. Une étude récente trouve la même chose dans la recherche : les disciplines avec peu de travail de laboratoire pourraient gagner bien plus avec l'IA que celles où la paillasse est l'étape lente.
+
+L'étude du jour montre combien de temps un tel frein peut durer. Dans sa version prudente, l'IA n'apporte presque rien à la recherche pendant des décennies, puis sa contribution bondit en une génération, une fois couvertes les dernières étapes humaines.
+
+Pour un salarié ou un employeur, cherchez les étapes lentes d'un métier, celles qui demandent présence, jugement ou confiance. C'est là que les personnes restent nécessaires le plus longtemps, et là qu'une meilleure organisation rapporte le plus.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les barres orange comptent les études qui trouvent moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. L'étude du jour est un modèle de croissance, pas un comptage d'emplois : elle n'a donc pas de barre. Elle éclaire pourtant la ligne grise : si les tâches encore faites par des personnes freinent tout, de grands gains sur des tâches isolées peuvent longtemps coexister avec peu de changement dans les totaux.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-29
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une nouvelle étude de Google DeepMind se demande pourquoi l'IA bat les humains aux tests sans avoir encore changé les entreprises ni les emplois.
+- Sa réponse : l'IA travaille encore mal avec d'autres IA. Tant que cela dure, des équipes de personnes aux talents différents peuvent battre une machine plus douée.
+- Les salaires peuvent baisser bien avant les emplois. Et si l'IA apprend à se coordonner, le changement pourrait être brutal, avec des entreprises géantes tenues par l'IA.
+
+La nouvelle recherche, en mots simples
+
+L'IA douée pour les tâches change peu de choses ; l'IA capable de travailler en équipe pourrait tout changer
+
+Ce qu'elle explore. Alex Imas, Andrew Koh et Shane Legg imaginent une économie où des personnes et des copies d'une IA rejoignent des entreprises qui se disputent les clients. Ils coupent les capacités en deux. D'un côté, le talent pour le travail lui-même, écrire ou programmer. De l'autre, la capacité à travailler avec ses collègues, pour qu'une entreprise produise davantage en grandissant. Ils regardent ensuite ce que deviennent les entreprises, les emplois et les salaires quand l'IA progresse sur l'un ou l'autre.
+
+Pourquoi c'est important. L'IA égale déjà les humains à de nombreux tests, et pourtant l'emploi n'a presque pas bougé. L'étude propose une explication. Un programmeur et un rédacteur qui font équipe peuvent battre une IA meilleure que chacun d'eux pris seul, car chacun comble le point faible de l'autre. Dans l'exemple chiffré des auteurs, une IA aussi capable qu'une personne moyenne laisse tout le monde au travail, mais le salaire des spécialistes baisse de près d'un tiers et celui des managers de près de moitié. Des copies bon marché d'une machine effacent la rareté qui maintenait les salaires élevés.
+
+Ce que cela change aux preuves. De meilleurs talents pour les tâches, à eux seuls, rendent les entreprises plus petites et valorisent ceux qui organisent le travail des autres. C'est ce que l'on observe : des start-up plus légères, des équipes plus plates, une demande stable de managers expérimentés. Le grand basculement ne vient que si les copies d'une IA apprennent à coopérer sans les frictions des équipes humaines. Une seule immense entreprise d'IA pourrait alors prendre un grand marché, et les emplois disparaîtraient d'un coup. C'est un modèle, pas une mesure, et les auteurs travaillent pour une entreprise qui conçoit des IA.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue suit deux forces. L'IA peut permettre à une entreprise de faire plus avec les mêmes personnes, ou autant avec moins de monde. L'étude du jour ajoute une troisième question : jusqu'où une entreprise peut grandir, et qui l'organise. Tant que l'IA a besoin de personnes pour la coordonner, elle aide surtout les entreprises existantes à faire plus. Si elle apprend à se coordonner seule, elle pourrait remplacer des entreprises entières.
+
+L'étude aide aussi à comprendre pourquoi les salaires et les premiers emplois changent avant l'emploi total. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins embauchés dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins. Dans ces métiers, les salaires ont baissé d'environ un vingtième, sans baisse des effectifs. Le modèle prévoit exactement cet ordre : les salaires s'ajustent d'abord, car l'IA supprime la rareté d'un talent bien avant de supprimer le besoin de la personne.
+
+Les études d'entreprises montrent déjà que l'organisation décide de la direction. L'étude du jour pousse cette idée plus loin. Ce qui compte n'est pas seulement la façon dont les entreprises organisent les personnes autour de l'IA, mais la possibilité que l'IA s'organise un jour elle-même. Personne ne sait quand, ni si, cela arrivera.
+
+Une idée expliquée : à qui demander quand on bloque ? Comment l'IA change la hiérarchie au bureau
+
+Prenez une rédaction. Un jeune journaliste écrit les articles courants. Quand un sujet se complique, une question juridique ou une source qui pourrait mentir, il demande au chef de service. Les cas vraiment difficiles montent jusqu'au rédacteur en chef. Chaque niveau traite ce qu'il peut et fait remonter le reste.
+
+Luis Garicano a décrit les entreprises ainsi en 2000. Les experts coûtent cher : les entreprises confient donc les problèmes courants aux débutants et gardent les experts pour les cas rares. Quand le savoir devient plus facile d'accès, les débutants règlent plus de problèmes eux-mêmes, et il faut moins de managers. Ide et Talamàs ont ajouté l'IA à ce tableau en 2025. Une IA qui aide seulement les salariés profite surtout aux moins expérimentés. Une IA qui travaille seule, en écrivant les articles courants ou en démêlant les cas difficiles, profite surtout aux plus expérimentés et fait davantage monter la production.
+
+L'étude du jour ajoute une nuance : ceux qui font travailler la rédaction ensemble prennent de la valeur à mesure que l'IA progresse, jusqu'à ce que l'IA apprenne à coordonner elle aussi.
+
+Pour un étudiant, la leçon est d'apprendre un métier, mais aussi à travailler entre métiers. Pour un salarié, celui qui relie les collègues reste difficile à remplacer, pour l'instant. Pour un employeur, la question n'est pas seulement ce que l'IA sait faire, mais qui décidera encore de ce qui remonte.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les barres orange comptent les études qui trouvent moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail trouvent des gains, les études sur les embauches trouvent des baisses, et celles sur l'emploi total ne trouvent encore rien. L'étude du jour est un modèle : elle n'ajoute donc pas de barre. Elle offre pourtant une explication : une IA douée pour les tâches mais faible en travail d'équipe peut augmenter la production et faire baisser les salaires sans beaucoup changer le nombre d'emplois.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-11-30
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Selon des économistes de la banque centrale américaine, l'IA se voit surtout dans les dépenses en centres de données, ces bâtiments d'ordinateurs qui la font tourner, pas encore dans l'emploi.
+- Sur le site de freelance Upwork, la rédaction confiée à ChatGPT recule, tandis que les projets avec IA achètent plus d'heures.
+- L'IA transforme les métiers plus qu'elle ne les supprime.
+
+La nouvelle recherche, en mots simples
+
+Aux États-Unis, l'IA est pour l'instant un boom du bâtiment plus qu'un boom de la productivité
+
+Ce qu'elle explore. Quatre économistes de la Réserve fédérale rassemblent ce que disent les données sur l'IA aux États-Unis : construction, revenus, prix, emploi, productivité. C'est une synthèse, pas une nouvelle étude.
+
+Pourquoi c'est important. Le signe le plus net, ce sont les dépenses. L'investissement dans les centres de données pourrait passer d'environ 100 milliards de dollars en 2024 à près de neuf fois plus fin 2027, dont la moitié du matériel importée. Les trois plus grands laboratoires d'IA gagnent au moins 107 milliards de dollars par an, environ un cinquième de la production du logiciel en 2024. Pourtant, un travailleur sur dix seulement s'en sert chaque jour.
+
+Ce que cela change aux preuves. Comme la revue, les auteurs voient de petits effets sur l'emploi, surtout chez les jeunes qui débutent. La hausse récente de la productivité aurait commencé avant ChatGPT. Les revenus cités ne sont pas vérifiés.
+
+Entrée complète · Article
+
+La rédaction en freelance recule, mais les projets d'IA sont plus gros et achètent plus d'heures
+
+Ce qu'elle explore. Des chercheurs d'OpenAI, qui fait ChatGPT, et d'Upwork, grande place de marché du freelance, comparent les demandes faites à ChatGPT et les missions confiées aux freelances, et les tâches que les clients regroupent.
+
+Pourquoi c'est important. La rédaction représente environ une conversation ChatGPT sur sept, mais une annonce Upwork sur cent, et les annonces de rédaction ont baissé plus de deux fois plus vite que l'ensemble entre 2023 et 2025. Les annonces avec IA offrent des budgets environ une fois et demie plus élevés que des annonces comparables sans IA, et les freelances recrutés travaillent environ deux cinquièmes d'heures en plus sur trois mois, pour un tarif horaire presque identique.
+
+Ce que cela change aux preuves. Elle confirme que les rédacteurs freelances ont perdu du travail après ChatGPT. La nouveauté, c'est l'autre face : les projets d'IA associent des tâches rarement demandées ensemble auparavant. Mais une annonce n'est pas une embauche, et les auteurs sont salariés des entreprises étudiées.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA permet de faire plus, ou la même chose avec moins de monde. L'étude sur le freelance montre les deux : la rédaction que les clients font désormais eux-mêmes disparaît, tandis que les projets d'IA achètent plus d'heures humaines, à tarif inchangé.
+
+La Fed donne la vue d'ensemble. Les dépenses d'IA sont énormes, mais l'emploi et la productivité ont à peine bougé. L'IA mord à l'entrée. Aux États-Unis, en Suède, au Royaume-Uni et en France, les débutants des métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins qu'ailleurs. Les entreprises recrutent moins de débutants plutôt que de licencier.
+
+L'organisation décide de la direction. Les clients d'Upwork qui utilisent l'IA redessinent leurs projets, en associant vidéo et montage, ce qui crée de nouvelles tâches. Reste inconnu : ces projets donnent-ils plus de travail au total, et qui garde l'argent des laboratoires d'IA ?
+
+Une idée expliquée : trois sortes d'IA : remplacer, accélérer ou diffuser le savoir-faire
+
+Pensez à une rédaction de journal. Un nouvel outil peut y faire trois choses. Il peut remplacer une tâche : un logiciel écrit les résultats sportifs, plus personne n'est payé pour les taper. Il peut accélérer une tâche : un journaliste qui transcrit ses entretiens en minutes a plus de temps pour enquêter. Ou diffuser le savoir-faire : un jeune journaliste bien assisté fait un graphique qui demandait le service données.
+
+Pour Daron Acemoglu, David Autor et Simon Johnson, ce sont des technologies aux effets différents sur les travailleurs. Remplacer des tâches tend à réduire la part du revenu qui va aux travailleurs. Accélérer ou diffuser peut augmenter les salaires, si un travail moins cher attire assez de clients. Une quatrième sorte, l'IA qui crée des tâches demandant de nouvelles compétences, est la plus favorable aux travailleurs. Les entreprises risquent de pencher vers la première, qui rend le personnel plus facile à remplacer.
+
+L'étude sur le freelance l'illustre sur un seul site. Les annonces de rédaction, où l'IA remplace la tâche, reculent. Les projets qui mêlent vidéo par IA et montage, combinaisons nouvelles, sont plus proches de la quatrième sorte. Pour un étudiant, la leçon est d'apprendre à assembler les outils en un produit fini. Pour un employeur, choisir son IA, c'est choisir ce que fera son personnel.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+L'orange signale moins d'emplois, d'embauches ou un salaire plus bas ; le gris, pas d'effet mesurable ; le bleu, des gains. Les études qui chronomètrent le travail trouvent des gains, celles sur les embauches des baisses, celles sur l'emploi total rien encore. La lecture de la Fed rejoint les barres grises. L'étude sur le freelance compare des annonces, elle n'est donc pas comptée ; elle ajouterait une marque orange pour la rédaction et une bleue pour les projets d'IA.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-01
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une nouvelle étude pose une question que la plupart des prévisions oublient : non pas combien de travail l'IA prendra, mais à quelle vitesse.
+- Si les mêmes pertes d'emploi arrivent en quatre ans environ au lieu de quinze, les formations saturent, et environ une personne sur quatre qui perd son emploi pourrait renoncer à travailler pour de bon, contre une sur douze.
+- Jusqu'ici, l'IA a réduit les premiers emplois plutôt que provoqué des licenciements : c'est un avertissement pour l'avenir, pas une photo d'aujourd'hui.
+
+La nouvelle recherche, en mots simples
+
+Si l'IA se diffuse trop vite, les files d'attente pour se former s'allongent et davantage de gens cessent de travailler
+
+Ce qu'elle explore. Eduardo Levy Yeyati, économiste à Buenos Aires qui travaille aussi pour la Banque interaméricaine de développement, construit le modèle d'une économie où l'IA finit par prendre environ un tiers des tâches. Il garde ce point d'arrivée fixe et ne change que la vitesse. Dans une version, il faut une quinzaine d'années pour passer des premiers utilisateurs à presque tout le monde. Dans l'autre, environ quatre ans et demi.
+
+Pourquoi c'est important. Une personne qui perd son emploi a besoin de temps et d'aide pour en trouver un autre : des cours, des formateurs, des conseils, parfois un déménagement. Dans le modèle, les places sont fixées pour que la version lente ne les déborde jamais, environ un travailleur sur quarante chaque année. Quand les mêmes pertes arrivent trois fois plus vite, la file s'allonge, les formations prennent plus de temps et attendre paraît moins utile. La part des personnes qui quittent le travail pour de bon, par une pension d'invalidité ou une retraite anticipée, passe d'environ une sur douze à environ une sur quatre.
+
+Ce que cela change aux preuves. Les chiffres s'appuient sur des données américaines réelles : une enquête de 2024 auprès de personnes ayant perdu leur emploi et les dossiers d'un programme fédéral de formation. Mais la vitesse de l'IA et le nombre de places de formation sont des hypothèses, pas des mesures. L'étude conclut qu'aller vite ne vaut la peine que si l'IA finit par relever la production par travailleur d'au moins 7 % environ, ou de 12 % si l'on ne compte que les revenus marchands.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue suit deux forces. L'IA peut aider une entreprise à produire plus, ce qui tend à créer du travail, ou à produire autant avec moins de monde, ce qui tend à en supprimer. L'étude du jour prend la seconde force comme donnée et regarde ce qui arrive aux personnes du mauvais côté. Sa réponse : le rythme du changement compte presque autant que son ampleur. Un choc qu'un pays absorberait en quinze ans peut laisser des traces durables s'il arrive en quatre.
+
+Cette crainte ne s'est pas encore réalisée. Aux États-Unis, en Suède, au Royaume-Uni et en France, le principal changement est pour l'instant la baisse des premiers emplois des jeunes dans les métiers les plus ouverts à l'IA, jusqu'à un quart par rapport aux autres métiers. Les entreprises embauchent moins de débutants plutôt que de licencier. L'emploi total, les heures et les revenus ont à peine bougé. Dans certains métiers, c'est le salaire qui s'est ajusté, d'environ un vingtième. La file d'attente du modèle est donc presque vide pour l'instant.
+
+Ce que l'on ignore encore, c'est justement ce que le modèle laisse ouvert : à quelle vitesse l'IA se diffusera dans les entreprises, et combien cela dépend de leur organisation. Les entreprises bien gérées et capables de se réorganiser adoptent plus vite. L'étude du jour dit que les places de formation devraient être prêtes avant la vague, pas après.
+
+Une idée expliquée : pourquoi le premier barreau de l'échelle disparaît le premier
+
+Pensez à un service hospitalier. Les internes passent de longues nuits à rédiger les comptes rendus, vérifier les résultats et remplir les formulaires. C'est ainsi qu'ils apprennent à repérer le patient qui s'aggrave. Imaginez maintenant un logiciel qui rédige les comptes rendus et signale les résultats anormaux. Les médecins expérimentés restent nécessaires pour les décisions difficiles. Le travail de routine des internes a fondu, et avec lui une partie des raisons d'en recruter autant.
+
+Les études sur de vraies entreprises montrent ce schéma. Aux États-Unis, Seyed Mahdi Hosseini et Guy Lichtinger ont comparé des entreprises qui ont commencé à intégrer l'IA avec des entreprises semblables qui ne l'ont pas fait. Environ un an et demi plus tard, les premières employaient environ un dixième de juniors en moins, et pas moins de seniors. En France, Antonin Bergeaud et ses coauteurs trouvent que les embauches en CDI de personnes d'une vingtaine d'années ont baissé de plus d'un quart dans le cinquième des emplois les plus ouverts à l'IA, contre moins d'un dixième dans le cinquième le moins ouvert.
+
+Les tâches des juniors partent en premier parce que ce sont les plus faciles à décrire étape par étape. Si vous êtes étudiant, cherchez un travail qui forme le jugement, pas seulement la routine. Si vous débutez, demandez les cas difficiles. Si vous êtes employeur, les juniors que vous n'embauchez pas aujourd'hui sont les seniors qui vous manqueront dans dix ans.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : l'orange signale moins d'emplois, d'embauches ou un salaire plus bas ; le gris, pas d'effet mesurable ; le bleu, des gains. Les expériences qui mesurent la vitesse de travail trouvent surtout des gains, les études sur les embauches trouvent des baisses, et celles sur l'emploi total ne trouvent encore rien. L'étude du jour est un modèle, pas un décompte d'emplois réels : elle n'ajoute pas de barre. Elle dit ce que les barres grises pourraient devenir si l'IA se diffusait bien plus vite qu'aujourd'hui.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-02
+
+
+
+
+Aujourd'hui en trois lignes
+
+- La banque centrale australienne ne voit pas de vague de pertes d'emploi dues à l'IA, mais les jeunes des métiers les plus ouverts à l'IA s'en sortent un peu moins bien que leurs aînés.
+- Cela fait cinq pays riches avec le même tableau : moins de premiers emplois pour les jeunes, pas plus de licenciements.
+- Un grand économiste de la croissance avance qu'une croissance stable aujourd'hui pourrait cacher une accélération soudaine, le jour où l'IA fera de la recherche seule.
+
+La nouvelle recherche, en mots simples
+
+En Australie, pas de vague de pertes d'emploi, mais les jeunes des métiers ouverts à l'IA décrochent
+
+Ce qu'elle explore. Mike Major, à la Reserve Bank of Australia, classe les métiers en cinq groupes, du moins au plus ouvert à l'IA, comme les employés de bureau, les programmeurs ou les centres d'appel. Il suit les offres d'emploi, l'emploi, les heures et le chômage de novembre 2022, à la sortie de ChatGPT, au début de 2026.
+
+Pourquoi c'est important. Les banques centrales doivent savoir tôt si l'IA change le niveau de chômage compatible avec des prix stables. Pour l'instant, la note trouve peu de choses : les offres d'emploi du cinquième le plus ouvert à l'IA ont un peu plus ralenti, l'emploi et les heures un peu moins progressé. Les gens de ces métiers ne perdent pas plus souvent leur emploi, et n'en retrouvent pas un plus lentement.
+
+Ce que cela change aux preuves. Un détail rejoint la revue : c'est seulement dans les métiers les plus ouverts à l'IA que les 15 à 24 ans ont fait moins bien que les 25 à 64 ans. La note montre des graphiques, pas de chiffres précis, et prévient qu'un marché du travail moins tendu et le télétravail touchent les mêmes jeunes.
+
+Entrée complète · Article
+
+Une croissance calme aujourd'hui peut cacher une accélération soudaine, quand l'IA fera de la recherche seule
+
+Ce qu'elle explore. Oded Galor, de l'université Brown, se demande pourquoi l'IA n'a pas encore fait croître l'économie plus vite, et si ce calme peut durer. Sa réponse est un modèle, pas des données : l'IA aide à proportion de sa capacité comparée à tout ce que nous savons déjà, et ce rapport reste à peu près fixe. Mais l'IA ne cesse de progresser.
+
+Pourquoi c'est important. La recherche est une chaîne d'étapes. Tant qu'une étape exige un humain, ce sont les gens qui fixent le rythme du progrès. Quand les machines savent faire toutes les étapes, elles peuvent s'améliorer elles-mêmes, et la croissance se stabilise plus haut ou accélère sans fin, selon la force avec laquelle l'IA améliore l'IA.
+
+Ce que cela change aux preuves. Le modèle explique de gros gains sur des tâches isolées sans changement visible dans les chiffres nationaux. Il ne dit pas quand viendra le tournant : l'auteur présente ses simulations comme des images, pas des prévisions.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA change qui est embauché avant de changer qui est licencié. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes qui débutent dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins que dans les autres métiers. L'Australie montre maintenant la même direction, plus faiblement, et sans hausse des licenciements. Les totaux restent plats parce que les embauches ne sont qu'un petit flux.
+
+Une entreprise peut se servir de l'IA pour faire la même chose avec moins de monde, ou pour faire plus et embaucher. En Australie, la première force ne se voit qu'à la porte d'entrée. La note ne dit pas si ces entreprises ont vendu davantage, ce qui décide de la seconde.
+
+Le papier de Galor rappelle que des chiffres nationaux calmes ne prouvent pas que peu de choses changeront. Restent inconnus : la vitesse à laquelle l'IA s'améliore elle-même, si une production moins chère trouve des acheteurs, et quelle part de la baisse des premiers emplois vient de l'IA plutôt que d'un marché plus calme ou du télétravail.
+
+Une idée expliquée : pas de vague de licenciements, mais moins de premiers emplois, comment les deux peuvent être vrais
+
+Imaginez une rédaction où un outil d'IA rédige désormais les brèves de routine. Personne n'est licencié. Mais quand deux jeunes journalistes partent, la rédactrice en chef ne les remplace pas, et les stagiaires ne se voient pas proposer de poste. Un an plus tard, la rédaction est un peu plus petite, et l'écart tient entièrement aux débutants absents.
+
+C'est ce que trouvent les meilleures études. Dans les données publiques américaines, Tucker (2026) montre que l'emploi des 22 à 24 ans, dans le cinquième des secteurs et des États les plus ouverts à l'IA, a baissé d'environ un huitième en deux ans et demi par rapport aux autres, surtout parce qu'on les embauche moins. En Suède, Lodefalk et ses coauteurs (2026) trouvent environ un jeune sur vingt de moins dans les métiers les plus ouverts à l'IA début 2025. Pourtant, Humlum et Vestergaard (2025) ne trouvent aucun changement de salaire ni d'heures pour les salariés danois qui utilisent des assistants conversationnels. Les deux tiennent ensemble : ceux qui sont déjà dans la place gardent leur emploi, mais la porte s'ouvre moins souvent.
+
+Pour un étudiant, le premier emploi devient le passage difficile : l'expérience précoce vaut la peine d'être recherchée. Pour un employeur, la question est la suivante : si vous cessez d'embaucher des débutants, qui seront vos cadres dans dix ans ?
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour moins d'emplois, d'embauches ou de salaire ; gris pour pas d'effet mesurable ; bleu pour des gains. Les expériences sur la vitesse de travail trouvent des gains ; les études sur qui est embauché trouvent des baisses ; les études sur l'emploi total ne trouvent rien encore. La note australienne irait dans la ligne « Descriptif ou enquête », surtout en gris, avec une légère marque orange pour les jeunes. Le papier de Galor porte sur la croissance, pas sur l'emploi : il n'y figurerait pas.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-03
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Dans les grands logiciels libres, le code qui semble écrit par l'IA est refusé bien plus souvent : environ une fois sur deux, contre une fois sur six pour le reste.
+- Il reçoit aussi un quart de commentaires détaillés en moins de la part des relecteurs, même à qualité apparente égale.
+- L'IA rend chacun plus rapide, mais quelqu'un doit encore vérifier le travail. Cette vérification est une corvée nouvelle, qui peut grignoter les gains.
+
+La nouvelle recherche, en mots simples
+
+Le code qui semble écrit par l'IA est bien plus souvent refusé par ceux qui le relisent
+
+Ce qu'elle explore. Sahiba Chopra, de l'université de Californie à Berkeley, étudie environ 14 000 propositions de modification envoyées à 166 logiciels libres populaires. Un programme entraîné à repérer le code écrit par l'IA les trie, et elle compare les deux groupes au sein d'un même projet et d'un même mois. Dans une expérience, 83 programmeurs ont classé un même code accompagné de quatre notes différentes.
+
+Pourquoi c'est important. On mesure surtout l'IA en chronométrant une personne sur une tâche. Mais dans la plupart des métiers, l'un écrit et l'autre vérifie et valide. Ici, le code qui semble écrit par l'IA a été refusé environ une fois sur deux, contre une fois sur six pour le reste, et a reçu un quart de commentaires ligne à ligne en moins. Si les relecteurs soignent moins ce qu'ils croient fait par une machine, le temps gagné par l'auteur se perd en partie.
+
+Ce que cela change aux preuves. L'expérience indique pourquoi. Quand la note jointe au code montrait l'effort fourni par l'auteur, les relecteurs le classaient aussi haut qu'un code sans mention de l'IA. Le problème n'est donc pas l'IA en soi : les relecteurs ne voient plus l'effort, et rendent moins du leur. L'étude ne porte que sur des programmeurs, et repère le code qui ressemble à celui de l'IA, pas celui dont on sait qu'il l'est.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La première idée de la revue est que l'IA apporte de gros gains sur des tâches précises, souvent d'un septième à un tiers, sans changement visible, pour l'instant, de l'emploi ou de la production totale. L'étude du jour explique en partie pourquoi. Une tâche faite plus vite par une personne doit encore être lue, vérifiée et intégrée par d'autres. Si cette vérification se complique, le gain de l'équipe est plus faible que celui de la personne.
+
+Elle rejoint aussi l'idée que l'organisation décide de la direction. Une équipe qui demande à chacun de montrer ce qu'il a vérifié peut garder le bénéfice de l'IA. Une équipe qui ne le fait pas risque de jeter du bon travail. Une étude récente montrait que des employés de bureau américains aidés par l'IA se disaient moins enclins à demander de l'aide à leurs collègues. L'IA pourrait appauvrir les échanges par lesquels les équipes apprennent.
+
+L'étude ne dit rien de l'emploi ni des salaires. Mais c'est entre les personnes que des tâches plus rapides deviennent plus de production, ou moins de personnel. Cela reste la grande inconnue.
+
+Une idée expliquée : gagner une heure par semaine, ce n'est pas créer un emploi
+
+Imaginez un service hospitalier doté d'une machine qui rédige les transmissions des infirmières. Chacune gagne du temps, mais si le planning ne change pas, elles font les mêmes tâches un peu plus vite. Un nouveau métier n'apparaît que si le service utilise ce temps pour autre chose, comme suivre les patients après leur sortie.
+
+Le plus grand test de l'IA au bureau montre la première moitié de l'histoire. Dillon et ses coauteurs ont donné l'assistant IA de Microsoft à une partie de 7 137 employés de bureau dans 66 entreprises, tirés au sort, et les ont comparés à leurs collègues qui ne l'avaient pas. En six mois, ceux qui avaient l'outil ont passé environ une heure et demie de moins par semaine sur leurs courriels, soit environ un huitième du temps qu'ils y consacraient. Le temps de réunion n'a pas bougé, faute d'accord entre collègues sur de nouvelles habitudes, et la répartition des tâches non plus.
+
+L'étude du jour ajoute que l'IA crée aussi des corvées, comme vérifier le travail d'un collègue fait avec l'IA, qui retombent sur d'autres.
+
+Pour un salarié, le temps gagné ne vaut que ce que votre équipe en fait. Pour un employeur, les gains viennent de la répartition du travail, pas de l'outil seul. Pour un étudiant, la compétence qui prend de la valeur est de juger et de vérifier un travail, pas seulement de le produire.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les barres orange comptent les études qui trouvent moins d'emplois, d'embauches ou de salaire ; les grises, pas d'effet mesurable ; les bleues, des gains. Les expériences sur des tâches trouvent des gains, les études sur les embauches des baisses, celles sur l'emploi total rien encore. L'étude du jour mesure la relecture du travail, pas l'emploi ni les salaires : elle n'y figurerait pas. Mais elle met en garde sur les barres bleues des expériences : un gain mesuré pour une personne peut fondre quand d'autres doivent vérifier le travail.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-04
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une nouvelle étude sur 667 personnes qui répondent à des questions de quiz montre qu'un chatbot ajoute des bonnes réponses sur un sixième à un quart des questions.
+- Les participants ne se contentent pas de recopier la machine : ils progressent même sur les questions que le chatbot rate tout seul.
+- Bien travailler avec l'IA ressemble à une compétence à part : les meilleurs seuls ne sont pas toujours les meilleurs avec l'IA.
+
+La nouvelle recherche, en mots simples
+
+Ceux qui réfléchissent avec un chatbot font mieux que chacun des deux seul
+
+Ce qu'elle explore. Christoph Riedl et Ben Weidmann réexaminent une étude en ligne où 667 personnes ont répondu à de courtes questions de quiz en mathématiques, en physique et en raisonnement moral, d'abord seules, puis avec un chatbot performant ou bien plus faible, tiré au sort. Leur question : quand on fait mieux avec le chatbot, est-ce qu'on recopie ses réponses, ou est-ce qu'on trouve quelque chose ensemble ?
+
+Pourquoi c'est important. Seuls, les participants trouvent un peu plus de la moitié des bonnes réponses. Avec le chatbot faible, ils en trouvent environ une sur six de plus ; avec le fort, environ une sur quatre de plus. Ils progressent même sur les questions que le chatbot ne sait pas résoudre seul, ce que la copie ne peut pas expliquer. L'écart entre les meilleurs et les plus faibles se réduit de plus de moitié. Et les meilleurs seuls ne sont que vaguement les mêmes que les meilleurs avec le chatbot. Quand les gens reçoivent un conseil figé d'une machine, sans conversation, ils ne gagnent que lorsque la machine a raison.
+
+Ce que cela change aux preuves. Les études menées dans de vraies entreprises, comme des centres d'assistance client, trouvent déjà que l'IA aide surtout les moins expérimentés. Cette étude va dans le même sens et ajoute une raison : la conversation compte, et certains s'y prennent mieux que d'autres. La réserve est de taille : ce sont des questions de quiz payées quelques centimes, pas une journée de travail.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue suit deux forces. L'IA peut aider une entreprise à faire plus, ou lui permettre de faire la même chose avec moins de monde. L'étude du jour se place un cran en dessous, à l'intérieur d'une seule tâche, là où les preuves sont les plus nettes : avec l'IA, on fait plus, et les plus faibles gagnent le plus. Des expériences dans des centres d'appels américains, des cabinets de conseil et des équipes de développeurs vont dans le même sens, avec des gains d'environ un septième à un tiers sur les tâches étudiées.
+
+Ce que l'étude ajoute, c'est une nuance sur qui gagne. Si travailler avec l'IA est une compétence à part, l'ordre des meilleurs dans un métier peut changer quand l'IA arrive. Cela compte pour les jeunes. La revue trouve qu'aux États-Unis, en Suède, au Royaume-Uni et en France, les débutants dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins que dans les autres métiers. Si la compétence qui compte devient de bien piloter la machine, plutôt que de faire le travail courant à la main, les employeurs pourraient chercher d'autres signes de talent.
+
+Ce qu'on ne sait toujours pas, c'est si des tâches plus rapides se traduisent par plus d'emplois ou par moins. Cela dépend de ce que les clients achètent de plus quand le travail devient moins cher, et de la façon dont les entreprises s'organisent autour de l'outil. Un quiz ne peut pas le dire, mais il montre que les personnes qui utilisent l'IA comptent autant que l'outil.
+
+Une idée expliquée : comment les économistes distinguent un effet d'une coïncidence
+
+Imaginez qu'un service hospitalier adopte un nouveau moniteur, et que le mois suivant, moins de patients voient leur état s'aggraver. Le moniteur a-t-il aidé ? Peut-être. Ou peut-être le service a-t-il reçu de nouvelles infirmières, ou les patients les plus malades sont-ils allés ailleurs. Voir deux choses arriver ensemble ne prouve pas que l'une a causé l'autre.
+
+Les économistes s'en sortent en cherchant une comparaison équitable. La meilleure est un tirage au sort : donner l'outil à certaines personnes choisies au hasard et pas aux autres, puis comparer. Le hasard rend les deux groupes semblables sur tout le reste. La solution suivante consiste à suivre les mêmes personnes avant et après l'arrivée de l'outil, et à les comparer avec des personnes semblables qui ne l'ont pas reçu au même moment. Brynjolfsson, Li et Raymond l'ont fait avec 5 179 agents d'assistance client qui ont reçu un assistant IA à des dates différentes. Les agents ont résolu environ un septième de problèmes de plus par heure, et les moins productifs environ un tiers de plus.
+
+L'étude du jour va un pas plus loin : elle demande non seulement si les gens font mieux, mais pourquoi. En regardant les questions que le chatbot rate seul, les auteurs écartent la simple copie.
+
+Pour un lecteur, la règle pratique est la suivante. Quand un titre affirme que l'IA a fait monter ou baisser quelque chose, demandez-vous : par rapport à qui ? Sans comparaison équitable, l'affirmation reste une coïncidence jusqu'à preuve du contraire.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires. Orange : l'étude trouve moins d'emplois, moins d'embauches ou des salaires plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les expériences qui mesurent la vitesse de travail trouvent des gains ; les études sur les embauches trouvent des baisses ; les études sur l'emploi total ne trouvent encore rien. L'étude du jour ne compte pas d'emplois, elle n'a donc pas de barre à elle. Elle se range à côté des expériences, du côté bleu, et aide à comprendre pourquoi elles trouvent les plus gros gains chez les moins qualifiés.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-05
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Sur plus de 8 000 employeurs interrogés par l'OCDE dans 13 pays, environ une entreprise sur cent utilisant l'IA dit qu'elle a beaucoup pesé dans une réduction d'effectifs.
+- Quand l'IA coûte des emplois, les débutants et les moins qualifiés paient, plutôt par un gel des embauches que par des licenciements.
+- La plupart des adultes ont essayé l'IA, mais moins d'un sur dix s'en sert chaque jour au travail : le gain de croissance est réel, mais modeste.
+
+La nouvelle recherche, en mots simples
+
+Très peu d'employeurs suppriment des postes à cause de l'IA, mais alors les débutants paient
+
+Ce qu'elle explore. L'OCDE, le club des économies riches, a interrogé plus de 8 000 employeurs et 22 000 salariés dans 13 pays, plus le Japon. Elle a demandé si les effectifs avaient changé l'an dernier, et le rôle de l'IA.
+
+Pourquoi c'est important. Celle-ci interroge directement les entreprises. Environ une entreprise sur dix utilisant l'IA a réduit ses effectifs, et moins d'une sur dix parmi elles cite l'IA comme raison importante. Ces entreprises ont trois fois plus souvent grossi que réduit. Quand l'IA a joué dans des suppressions, près de la moitié des employeurs disent les débutants plus touchés ; moins d'un sur dix dit l'inverse.
+
+Ce que cela change aux preuves. Cela rejoint les registres d'embauche américains, suédois, britanniques et français : pas de vague de licenciements, mais moins de premiers emplois. Limite : chaque entreprise juge elle-même la cause, et celles qui ont fermé n'ont pas répondu.
+
+Entrée complète · Rapport
+
+La plupart des adultes ont essayé l'IA, mais moins d'un sur dix s'en sert chaque jour au travail
+
+Ce qu'elle explore. Les prévisions semestrielles de l'OCDE consacrent un chapitre à l'IA. Avec une enquête auprès de près de 70 000 adultes dans 62 pays, elles estiment de combien l'usage actuel pourrait accélérer la croissance.
+
+Pourquoi c'est important. Dans la plupart des pays riches et grands émergents, trois à quatre adultes sur cinq utilisent un chatbot de temps en temps, mais moins d'un sur dix chaque jour au travail. Cela suffirait déjà à ajouter un cinquième à trois cinquièmes de point par an à la croissance de la productivité, bien moins qu'internet aux États-Unis vers 2000.
+
+Ce que cela change aux preuves. Les chiffres nationaux ne montrent pas encore ce gain : les entreprises doivent se réorganiser avant que le temps gagné devienne production. L'estimation reste modérée, loin des scénarios d'emballement.
+
+Entrée complète · Rapport
+
+Comment les pièces s'assemblent
+
+L'IA peut aider une entreprise à faire plus, ce qui demande du monde, ou à faire autant avec moins de monde. Chez les utilisateurs d'IA, la première force l'emporte le plus souvent pour l'instant. La seconde apparaît au premier barreau de l'échelle. Dans quatre pays, les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont embauchés jusqu'à un quart de moins que dans les autres métiers, et les employeurs confirment que les réductions visent les débutants.
+
+Le chapitre sur la croissance explique pourquoi les totaux bougent à peine. L'usage est large mais superficiel : un salarié sur cinq seulement utilise l'IA pour le cœur de son travail. Sans réorganisation, le temps gagné ne devient pas production.
+
+Reste à savoir si cela va durer. Les grandes entreprises l'utilisent plus en profondeur et lui imputent des suppressions trois fois plus souvent que les petites. Si les autres suivent, l'équilibre pourrait basculer.
+
+Une idée expliquée : un métier que l'IA pourrait faire n'est pas un métier que l'IA fait
+
+Imaginez une rédaction qui reçoit un outil capable d'écrire de courtes brèves. Sur le papier, elle pourrait faire une bonne partie de la journée d'un journaliste. En pratique, on s'en sert pour la météo et les résultats sportifs, car relire prend du temps et personne n'a repensé le travail. Ce que l'outil pourrait faire et ce qu'on en fait sont deux choses différentes.
+
+Des chercheurs ont d'abord noté, tâche par tâche, ce qu'un chatbot pourrait accélérer (Eloundou et ses coauteurs, 2024). D'autres ont comparé ces notes à ce que les gens demandent vraiment à un chatbot (Massenkoff et McCrory, 2026). En informatique et en mathématiques, l'IA pourrait aider pour presque toutes les tâches, mais l'usage réel n'en couvre qu'environ un tiers. L'enquête de l'OCDE trouve le même écart dans la plupart des métiers.
+
+Pour un salarié ou un étudiant : au-delà des listes de « métiers que l'IA peut faire », demandez-vous si les employeurs de votre secteur changent vraiment le travail. Pour un employeur, c'est dans cet écart que dorment les gains.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour les pertes, gris sans effet mesurable, bleu pour les gains. Les expériences trouvent des gains, les études d'embauche des baisses, l'emploi total rien encore. L'enquête du jour interroge les entreprises sans comparer de groupes semblables : pas de barre. Elle se lirait en gris et bleu pour les effectifs, en orange pour les débutants.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-06
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une nouvelle étude américaine trouve moins de moins de 30 ans dans les métiers que l'IA sait le mieux faire depuis 2023, alors que l'emploi total de ces métiers tient.
+- La baisse touche surtout les jeunes sans diplôme du supérieur dans les métiers de bureau et de relation client, pas les jeunes développeurs.
+- Ils ne sont pas licenciés, mais moins embauchés, comme en Europe.
+
+La nouvelle recherche, en mots simples
+
+Moins de jeunes dans les métiers de bureau que l'IA sait faire, mais personne n'est licencié
+
+Ce qu'elle explore. Jacob Dominski, Tyler Boes et Yong Suk Lee utilisent la grande enquête américaine auprès des ménages, sur environ 450 métiers, jusqu'à mi-2026. Ils notent chaque métier selon la part de son travail que l'IA pourrait faire, à chaque étape, des premiers chatbots aux agents d'aujourd'hui. Puis ils comparent les métiers où l'IA a beaucoup progressé avec des métiers semblables où elle a moins progressé.
+
+Pourquoi c'est important. L'inquiétude vise surtout les diplômés et les informaticiens. Cette étude regarde ailleurs. Dans les métiers où l'IA a le plus gagné en capacité, le nombre de moins de 30 ans a baissé d'environ un douzième pour un écart habituel entre métiers, et d'environ un dixième chez les non-diplômés. Les métiers de bureau et de relation client portent la baisse. Les diplômés de 30 à 49 ans de ces mêmes métiers ont, eux, gagné des emplois à temps plein.
+
+Ce que cela change aux preuves. Les jeunes de ces métiers ne sont pas plus souvent au chômage : la baisse vient de moins d'embauches, pas de licenciements. L'emploi total de ces métiers a à peine bougé. La même comparaison sur 2017 à 2022, avant les chatbots, ne montre rien. Les auteurs ne prétendent pas que l'IA est la cause, et les notes de ce que l'IA sait faire ont été établies en 2026, après coup.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Le constat central de la revue est que l'IA change qui entre, pas qui sort. L'étude du jour ajoute une grande enquête américaine, avec des données jusqu'à cet été. Aux États-Unis, en Suède, au Royaume-Uni et en France, des études montraient déjà que les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins que dans les autres métiers. Ici, l'écart est d'environ un douzième pour un écart habituel entre métiers, et il grandit : la même comparaison arrêtée en 2025 trouvait environ moitié moins.
+
+Deux forces jouent quand une entreprise adopte l'IA. Elle peut faire plus avec la même équipe, ou faire autant avec moins de monde. Dans ces métiers de bureau et de relation client, la seconde force semble l'emporter pour les débutants, tandis que les diplômés expérimentés s'en sortent bien. Cela rejoint l'idée que l'IA reprend d'abord les tâches simples sur lesquelles les jeunes apprenaient le métier. La surprise est que les jeunes perdants sont surtout des non-diplômés, un groupe bien moins regardé.
+
+Reste à mesurer la part exacte de l'IA. L'étude ne voit pas quels employeurs utilisent vraiment l'IA. Et d'autres choses ont changé en même temps, des taux d'intérêt au télétravail, l'idée du jour.
+
+Une idée expliquée : était-ce l'IA, ou le télétravail ?
+
+Imaginez une rédaction qui adopte des outils d'écriture par IA en 2023, un an après que la moitié de l'équipe est passée en télétravail. En 2025, elle embauche moins de journalistes stagiaires. Est-ce l'IA ? Peut-être. Mais les stagiaires apprennent auprès des plus anciens, et dans un bureau à moitié vide, les former devient plus difficile. Deux changements sont arrivés ensemble, et les chiffres d'embauche seuls ne peuvent pas les séparer.
+
+Les économistes ont le même casse-tête. ChatGPT est arrivé juste après le grand passage au télétravail, et les métiers que l'IA fait le mieux sont souvent ceux qui se font le plus facilement de chez soi. Emanuel et ses coauteurs (2026) montrent que de jeunes ingénieurs ont perdu une grande partie des conseils reçus au travail quand leur entreprise a fermé ses bureaux.
+
+L'étude du jour essaie de séparer les deux. Quand les auteurs tiennent compte de la hausse du télétravail dans chaque métier, la baisse des jeunes change à peine. Quand ils tiennent compte aussi de la place que le télétravail y avait déjà, jusqu'à la moitié de la baisse disparaît, mais au moins la moitié reste. Le télétravail explique donc une partie de l'histoire, pas toute.
+
+Pour un salarié ou un employeur, la leçon est simple : avant d'accuser l'IA d'un changement, ou de l'en féliciter, demandez-vous ce qui a changé d'autre au même moment.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange signifie moins d'emplois, moins d'embauches ou des salaires plus bas ; gris, pas d'effet mesurable ; bleu, des gains. Tout tient à la méthode : les expériences sur la vitesse de travail trouvent des gains, les études sur les embauches trouvent des baisses, et les études sur l'emploi total ne trouvent encore rien. L'étude du jour ajouterait une marque orange parmi les études sur les embauches, pour les jeunes qui entrent, et une grise parmi les études sur l'emploi total.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-07
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une nouvelle étude de l'OCDE et d'Eurofound demande aux salariés d'Europe et d'autres pays riches comment leur travail a changé en une dizaine d'années, jusqu'en 2024.
+- Dans les métiers où l'IA peut le plus aider, peu de choses ont bougé : un peu moins de tâches monotones, un peu plus de satisfaction, aucun contrôle renforcé.
+- Comme ailleurs, un nouvel outil change peu tant que l'employeur ne change pas la façon de travailler.
+
+La nouvelle recherche, en mots simples
+
+Dans les métiers où l'IA peut aider, l'organisation du travail a encore très peu changé
+
+Ce qu'elle explore. Des chercheurs de l'OCDE et d'Eurofound, l'agence européenne des conditions de travail, utilisent sur deux grandes enquêtes qui demandent aux gens ce qu'ils font au travail : remplir des formulaires, résoudre des problèmes difficiles, choisir son rythme, travailler en équipe. La première enquête couvre les pays riches, vers 2011 à 2018 puis en 2022 et 2023. La seconde couvre les pays de l'Union européenne en 2015 et 2024. Les auteurs comparent les métiers où l'IA peut faire une plus grande part du travail aux autres, à âge et niveau d'études comparables.
+
+Pourquoi c'est important. Certains craignent que l'IA transforme le travail de bureau en routine surveillée, cadencée par la machine. Les salariés n'en signalent aucun signe. Dans les métiers les plus ouverts à l'IA, les tâches monotones ont un peu moins augmenté qu'ailleurs, la lecture de courriels et de notes un peu plus, et la satisfaction au travail a un peu plus progressé. Problèmes difficiles, liberté d'organisation et travail en équipe ont évolué comme ailleurs.
+
+Ce que cela change aux preuves. La revue montre déjà que l'IA fait gagner du temps sans changer ce que font les gens, sauf si l'employeur repense le travail. Cette étude retrouve la même image dans de nombreux pays, et la hausse du niveau d'études explique davantage les changements que l'IA. Deux réserves : les enquêtes indiquent quels métiers l'IA pourrait aider, pas qui s'en sert, et la première s'arrête mi-2023, peu après l'arrivée de ChatGPT.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Deux forces tirent en sens contraire quand l'IA arrive au travail. Elle peut permettre à une entreprise de faire plus, en gagnant des clients et en embauchant, ou de faire autant avec moins de monde. Laquelle l'emporte dépend moins de l'outil que de ce qu'en fait l'employeur. L'étude du jour regarde l'étape d'avant : la forme du travail quotidien a-t-elle seulement changé ? En Europe et dans les autres pays riches, la réponse est pour l'instant : à peine.
+
+Cela rejoint les grands constats de la revue. Les études sur des économies entières, comme le Danemark, ne trouvent toujours aucun changement de l'emploi total, des heures ou des revenus. Le changement se voit plutôt à l'entrée : aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins embauchés dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins que dans les autres métiers. Les salaires de ces métiers ont aussi glissé, d'environ un vingtième, sans baisse des effectifs. Rien de tout cela n'exige de réorganiser les bureaux : une entreprise peut simplement embaucher un débutant de moins.
+
+On ne sait pas encore si les grands changements sont seulement retardés. Les enquêtes s'arrêtent avant les agents d'IA qui accomplissent des tâches entières. Si les entreprises repensent les postes autour d'eux, le travail pourrait changer bien plus vite.
+
+Une idée expliquée : pourquoi deux entreprises avec le même outil obtiennent des résultats différents
+
+Imaginez deux journaux locaux qui reçoivent le même assistant d'écriture. Dans le premier, la rédactrice en chef réunit l'équipe. L'outil prépare les articles routiniers, comme les résultats sportifs, et une personne les relit. Le temps gagné va aux appels et à la vérification des faits. Dans le second, les journalistes tapent simplement plus vite. Un an plus tard, le premier publie plus d'enquêtes originales ; le second, le même journal, écrit plus vite.
+
+Les économistes trouvent la même chose dans les entreprises. Au Royaume-Uni, le dixième d'entreprises les mieux gérées utilise nettement plus l'IA que le dixième le moins bien géré, environ dix entreprises de plus sur cent, alors qu'une bonne gestion ne prédit pas l'usage de robots. En France, moins d'une entreprise sur cinq utilise l'IA, contre environ une sur quatre en Allemagne, et environ sept salariés français sur dix ne reçoivent de leur employeur ni encouragement, ni outil, ni formation. Une étude de l'institut LIFT d'HEC Paris l'explique par le coût élevé de la réorganisation en France. L'étude du jour montre ce qui se passe quand personne ne repense le poste : très peu de choses changent.
+
+Pour un employeur, l'outil coûte peu ; le budget doit couvrir la formation et la refonte du travail. Pour un salarié ou un étudiant, la bonne question n'est pas quel outil l'entreprise utilise, mais si elle compte repenser le travail, et avec qui.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires. Orange signifie que l'étude trouve moins d'emplois, moins d'embauches ou des salaires plus bas ; gris, pas d'effet mesurable ; bleu, des gains. Les expériences qui chronomètrent le travail trouvent des gains, les études sur les embauches des baisses, et celles sur l'emploi total rien encore. L'étude du jour ne compte ni emplois ni salaires, elle n'ajoute donc pas de barre, mais son message est proche du gris : jusqu'ici, peu de choses ont bougé.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-08
+
+
+
+
+Aujourd'hui en trois lignes
+
+- La grande enquête américaine auprès des ménages confirme les données de paie : moins de jeunes de 22 à 25 ans travaillent dans les métiers les plus ouverts à l'IA, par rapport aux plus âgés.
+- L'écart fait environ la moitié de ce que suggéraient les données de paie, et il est apparu surtout depuis un an.
+- Un nouvel article théorique rappelle que les postes de junior servent aussi à repérer les futurs cadres : les confier à l'IA a un coût caché, qui se voit des années plus tard.
+
+La nouvelle recherche, en mots simples
+
+Moins de jeunes Américains dans les métiers les plus ouverts à l'IA, mais moins qu'on ne le pensait
+
+Ce qu'elle explore. Manu Bhardwaj utilise la Current Population Survey, la grande enquête mensuelle sur l'emploi américain, de 2015 à octobre 2026. L'étude compare les métiers les plus ouverts à l'IA aux autres, et le test a été fixé par écrit avant de voir le moindre résultat.
+
+Pourquoi c'est important. Le résultat le plus connu vient des clients d'une seule entreprise de paie. Cette étude le vérifie sur données publiques : oui, mais en plus petit. La part des jeunes dans les métiers les plus ouverts à l'IA a baissé d'environ un dixième, par rapport aux 35 à 49 ans. Les données de paie suggéraient environ un cinquième.
+
+Ce que cela change aux preuves. Cela rejoint le constat central de la revue : moins de premiers emplois pour les jeunes, pas de licenciements massifs. Deux réserves. Une partie de l'écart vient de salariés plus âgés qui entrent dans ces métiers, pas de jeunes qui en sortent. Et l'essentiel du mouvement n'apparaît que depuis fin 2025.
+
+Entrée complète · Article
+
+Quand l'IA fait briller tous les juniors, l'entreprise peine à choisir ses futurs chefs
+
+Ce qu'elle explore. Benson Leung construit le modèle d'une entreprise à deux étages, des juniors et des cadres. Les juniors produisent, mais leur travail montre aussi à l'entreprise qui a le talent pour être promu. L'IA aide surtout les plus faibles, si bien que le travail de tous finit par se ressembler.
+
+Pourquoi c'est important. Confier le travail des juniors à l'IA fait économiser aujourd'hui, mais l'entreprise peut perdre l'information qui lui sert à choisir ses cadres de demain. Les profits montent d'abord, puis peuvent baisser quand les cadres moins bien choisis prennent leur poste.
+
+Ce que cela change aux preuves. C'est de la théorie, pas des données. Elle donne une raison de plus pour laquelle des entreprises dotées du même outil font des choix opposés sur les débutants.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'idée centrale de la revue est que l'IA change pour l'instant qui entre, pas combien de personnes travaillent. Aux États-Unis, en Suède, au Royaume-Uni et en France, les études trouvent moins de jeunes qui entrent dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins que dans les autres métiers. L'emploi total n'a pas bougé. L'enquête du jour s'ajoute à la liste, dans le bas de la fourchette, avec environ un dixième.
+
+Pourquoi les jeunes ? L'IA peut aider une entreprise à faire plus, donc à embaucher, ou à faire la même chose avec moins de monde. Les tâches routinières sur lesquelles les juniors apprenaient sont justement celles que l'IA fait le mieux, donc la seconde force les touche en premier. L'article de Leung ajoute un troisième coût. Le poste de junior est aussi une période d'essai : le supprimer, c'est perdre un moyen de repérer les talents.
+
+L'organisation décide de la direction : deux entreprises avec la même IA peuvent faire des choix opposés sur les débutants. Beaucoup reste inconnu. On ne sait pas encore quelle part de la baisse vient de l'IA, et quelle part du télétravail ou du ralentissement des embauches commencé en 2022. Et le mouvement récent, surtout en 2026, suggère que l'histoire commence à peine.
+
+Une idée expliquée : à qui demander quand on bloque ? Comment l'IA change la hiérarchie au bureau
+
+Pensez à un service hospitalier. Une jeune infirmière traite les cas courants. Ce qui sort de l'ordinaire remonte à une infirmière expérimentée, et les cas les plus difficiles au médecin chef. C'est la hiérarchie de la connaissance décrite par Luis Garicano en 2000. Les rares personnes au sommet consacrent leur temps précieux aux problèmes que personne en dessous ne sait résoudre.
+
+Donnez maintenant à chaque jeune infirmière un bon assistant d'IA. Beaucoup de questions trouvent réponse sur place. Ide et Talamàs (2025) montrent la suite. Les juniors se débrouillent davantage seuls, chaque senior peut encadrer plus de monde, et l'entreprise peut devenir plus plate.
+
+Mais ce changement a un prix. Si l'assistant répond aux questions faciles, les juniors s'exercent moins et les seniors voient moins comment ils raisonnent. L'article de Leung montre que cela rend plus difficile de savoir qui promouvoir.
+
+Pour un étudiant, le premier emploi compte comme un lieu où l'on est vu, pas seulement où l'on apprend. Pour un salarié, mieux vaut prendre les problèmes que l'IA ne sait pas résoudre. Pour un employeur, il faut garder une part du travail qui montre ce que les juniors savent faire sans IA.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange signifie moins d'emplois, moins d'embauches ou des salaires plus bas ; gris, pas d'effet mesurable ; bleu, des gains. Tout tient à la méthode : gains dans les expériences sur la vitesse de travail, baisses dans les études sur les embauches, rien encore sur l'emploi total. L'enquête du jour ajouterait une marque orange parmi les études sur l'entrée des jeunes, plus petite que la plupart.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-09
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Quand les candidats laissent l'IA écrire leur dossier, tous les CV finissent par paraître bons, et les employeurs ont plus de mal à savoir qui convient au poste.
+- Une nouvelle étude portant sur près de 10 000 entreprises américaines montre qu'ils ripostent : plus de cooptation et de recruteurs, des entretiens plus durs, et moins de débutants embauchés.
+- Cela pourrait expliquer environ un cinquième du recul supplémentaire des embauches de jeunes Américains depuis 2022. L'IA n'a pas besoin de faire le travail pour coûter son poste à un débutant.
+
+La nouvelle recherche, en mots simples
+
+Quand l'IA écrit tous les CV, les entreprises embauchent moins de débutants
+
+Ce qu'elle explore. Arjun Ramani et Whitney Zhang, deux économistes du MIT, se demandent ce que devient l'embauche quand les candidats écrivent leur dossier avec l'IA. Ils lisent environ 700 000 récits d'entretiens d'embauche publiés sur Glassdoor, venant de près de 10 000 entreprises américaines qui emploient environ un salarié américain sur huit, et suivent des millions de profils LinkedIn.
+
+Pourquoi c'est important. Un CV disait quelque chose à l'employeur, parce qu'en écrire un bon demandait des efforts. Quand l'IA l'écrit, le texte en dit moins : un profil réécrit par l'IA prédit le salaire suivant environ un sixième moins bien, alors qu'un profil réécrit à la main ne perd rien. Les employeurs s'appuient alors sur ce que l'IA ne peut pas imiter : les emplois passés, les diplômes, la cooptation, les recruteurs et des entretiens plus durs. La part des embauches venues de candidatures en ligne est passée d'environ sept sur dix à six sur dix depuis 2023. Les débutants, sans expérience à montrer, y perdent le plus.
+
+Ce que cela change aux preuves. Les auteurs comparent les métiers où un diplôme ou un emploi passé en dit long à l'employeur, comme la médecine, à ceux où il en dit peu, comme la vente. Dans les seconds, l'embauche des débutants a baissé d'environ un sur vingt de plus, alors que celle des salariés expérimentés a à peine bougé. Les entreprises ont gardé la qualité de leurs recrues, mais à un coût plus élevé. Ces deux types de métiers ont aussi pu connaître une demande différente depuis 2022 : l'estimation est prudente, pas définitive.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Le résultat le plus solide de la revue, c'est l'absence de vague de licenciements, mais moins de premiers emplois. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins embauchés dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins que dans les autres. L'explication habituelle est que l'IA fait les tâches routinières qui revenaient aux juniors. L'étude du jour ajoute une autre raison : il suffit que l'IA rende les débutants plus difficiles à départager.
+
+La revue pèse d'habitude deux forces : l'IA aide une entreprise à faire plus, et elle embauche, ou à faire autant avec moins de monde. L'étude du jour décrit une troisième chose : un coût qui monte des deux côtés du bureau de recrutement. Les candidats font moins d'efforts pour écrire, les employeurs plus d'efforts pour vérifier, et c'est le débutant qui paie. L'organisation décide toujours de la direction. Les entreprises qui avaient adopté de bons tests en ligne, comme des exercices de programmation, ont embauché davantage et dans un vivier plus large. Celles submergées de candidatures soignées par l'IA ont fait l'inverse.
+
+Ce qu'on ignore encore, c'est quelle part du recul des embauches de jeunes vient de l'IA, et quelle part du télétravail ou d'un ralentissement commencé en 2022. Les auteurs attribuent à leur mécanisme environ un cinquième de l'écart entre jeunes et plus âgés, et laissent le reste à d'autres causes.
+
+Une idée expliquée : pourquoi le premier barreau de l'échelle disparaît le premier
+
+Imaginez une rédaction. Les stagiaires écrivaient les brèves : la météo, la circulation, les résultats du conseil municipal. C'était un travail ingrat, mais c'est ainsi qu'ils apprenaient le métier, et que les chefs repéraient les talents. Aujourd'hui, un logiciel rédige ces brèves en quelques secondes. Les rédacteurs en chef décident toujours de la une. Le terrain d'apprentissage des stagiaires a rétréci.
+
+Les études d'entreprises réelles montrent ce schéma. Aux États-Unis, Seyed Mahdi Hosseini et Guy Lichtinger ont comparé des entreprises qui ont commencé à intégrer l'IA à des entreprises semblables qui ne l'ont pas fait. Environ un an et demi plus tard, les premières employaient environ un dixième de juniors en moins, et pas moins de seniors. En France, Antonin Bergeaud et ses coauteurs trouvent que les embauches en CDI des moins de trente ans ont baissé de plus d'un quart dans le cinquième des métiers les plus ouverts à l'IA, contre moins d'un dixième dans le cinquième le moins ouvert.
+
+L'étude du jour ajoute un rebondissement : même quand le poste de stagiaire survit, chaque candidature a désormais l'air bonne. Les juniors sont touchés deux fois. Leurs tâches sont les plus faciles à confier à une machine, et ils ont le moins de preuves de ce qu'ils savent faire.
+
+Si vous êtes étudiant, construisez des preuves que l'IA ne peut pas écrire à votre place : de vrais projets, des stages, des personnes prêtes à se porter garantes. Si vous êtes employeur, un test simple de compétence réelle peut élargir le vivier au lieu de le réduire.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange signifie moins d'emplois, moins d'embauches ou des salaires plus bas ; gris, pas d'effet mesurable ; bleu, des gains. Tout tient à la méthode : gains dans les expériences sur la vitesse de travail, baisses dans les études sur les embauches, rien encore sur l'emploi total. L'étude du jour ajoute une marque orange parmi les études sur l'embauche des jeunes, avec une raison nouvelle : ce n'est pas la machine qui fait le travail, c'est elle qui brouille le CV.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-10
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Demandez aux Européens qui utilisent l'IA au travail : à peine plus de la moitié disent qu'elle leur permet d'en faire plus.
+- Ceux qui n'y gagnent rien accusent le temps passé à vérifier et corriger ce que produit l'IA.
+- Peu attendent de l'IA une hausse de salaire. Environ un tiers pensent qu'elle fera baisser la paie dans leur secteur.
+
+La nouvelle recherche, en mots simples
+
+Seule la moitié environ des Européens qui utilisent l'IA au travail disent qu'elle les aide à en faire plus
+
+Ce qu'elle explore. Des économistes de la Banque centrale européenne ont demandé aux travailleurs de la zone euro, en 2025 et 2026, si l'IA changeait la quantité et la qualité de leur travail. Et ce que l'IA fera aux salaires de leur secteur d'ici cinq ans.
+
+Pourquoi c'est important. Un peu plus de la moitié des travailleurs qui utilisent l'IA disent accomplir davantage, et près de la moitié disent que leur travail est de meilleure qualité. Les autres accusent surtout le temps passé à vérifier ou corriger ce que produit l'IA, ou un outil mal adapté à leurs tâches. La plupart s'attendent à des salaires inchangés dans leur secteur, et environ un tiers à une baisse.
+
+Ce que cela change aux preuves. Les chercheurs ont aussi réparti des travailleurs au hasard en trois groupes, en demandant à chacun d'imaginer l'IA faire un dixième, près d'un tiers ou la moitié de leurs tâches. Plus la part est grande, plus les gens s'attendent à voir leur productivité baisser plutôt que monter : environ quatre de plus sur cent dans le groupe du milieu, près de huit de plus pour la plus grande part. Ce sont des opinions, pas des mesures.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Le premier constat de la revue est une énigme : l'IA rend les gens bien plus rapides sur une tâche donnée, souvent d'un sixième à un tiers, mais l'emploi, les heures et les salaires n'ont pas bougé dans des pays comme le Danemark. L'enquête du jour donne une raison simple. Aller plus vite sur une tâche ne veut pas dire produire plus. Il faut relire, vérifier et corriger ce que la machine écrit, et pour beaucoup cela mange le temps gagné. Un grand essai avec un logiciel de bureau l'a vu aussi : une heure et demie gagnée par semaine sur les courriels, le reste du métier inchangé.
+
+Cela éclaire aussi les deux forces : une entreprise qui gagne grâce à l'IA peut vendre plus, ou avoir besoin de moins de monde. Quand les gains sont inégaux, aucune des deux ne domine encore. D'où ce qu'on observe : pas de vague de licenciements, mais moins de premiers emplois pour les jeunes aux États-Unis, en Suède, au Royaume-Uni et en France, jusqu'à un quart de moins dans les métiers que l'IA peut le plus faire.
+
+Les réponses sur les salaires comptent le plus. Aux États-Unis, la paie dans les métiers que l'IA peut largement faire a déjà glissé d'environ un vingtième depuis 2022 par rapport aux autres métiers, sans baisse du nombre d'emplois. Les travailleurs européens semblent s'attendre à la même chose. Selon les chercheurs, les gains pourraient aller aux entreprises, aux clients ou aux vendeurs d'IA plutôt qu'aux salariés. Tout dépendra de la façon dont les employeurs réorganisent le travail autour de l'IA.
+
+Une idée expliquée : quand l'emploi reste mais que la paie baisse
+
+Imaginez un service hospitalier qui reçoit un logiciel pour rédiger les lettres de sortie. Personne ne perd son poste. Mais quand la secrétaire du service part, l'hôpital la remplace à un grade inférieur, parce que le poste demande moins.
+
+C'est l'idée des travaux d'Azar et de ses coauteurs (2026). Ils comparent les métiers américains que l'IA peut largement faire à ceux qu'elle peut peu faire, de 2018 à 2026. En 2026, la paie du premier groupe avait baissé d'environ un vingtième par rapport au second, sans changement du nombre de personnes employées. Comme les diplômés travaillent plus souvent dans les métiers que l'IA peut faire, cette pression explique près d'un tiers de la baisse récente du supplément de salaire qu'apporte un diplôme.
+
+Pourquoi la paie baisserait-elle ? Soit les employeurs ont besoin de moins de ces travailleurs, soit plus de gens peuvent faire le métier. Comme les embauches ont baissé, une demande plus faible est plus probable.
+
+Les travailleurs européens semblent déjà le pressentir. Pour un salarié, un emploi qui survit à l'IA peut quand même payer moins. Pour un étudiant, demandez-vous non seulement « ce métier existera-t-il ? » mais « paiera-t-il encore bien ? ». Pour un employeur, un grade plus bas fait économiser aujourd'hui, mais peut laisser moins de gens qui connaissent tout le métier.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Tout tient à la méthode : gains dans les expériences sur la vitesse de travail, baisses dans les études sur les embauches, rien encore sur l'emploi total. L'enquête du jour n'aurait pas de barre à elle, car elle mesure des opinions, pas des faits. Elle se situe entre le bleu et le gris : des gains pour certains utilisateurs, aucun pour beaucoup d'autres.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-11
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Deux nouveaux articles, d'Oxford, de Stanford et d'ailleurs, lancent le même avertissement : on mesure mieux ce que l'IA pourrait faire que ce qu'elle fait.
+- Les listes de métiers « menacés par l'IA » montrent où le travail pourrait changer, pas si quelqu'un perdra son emploi.
+- Les traces que gardent les entreprises d'IA de ce qu'on demande à leurs assistants pourraient combler ce manque, mais chacune compte à sa façon.
+
+La nouvelle recherche, en mots simples
+
+Quatre entreprises d'IA publient ce que l'on fait de leurs assistants, et aucun de ces chiffres ne s'additionne
+
+Ce qu'elle explore. Anthropic, OpenAI, Microsoft et Google publient désormais des résumés anonymes de ce que les gens demandent à leurs outils d'IA. Une équipe d'Oxford et de Stanford les a tous lus pour voir ce qu'ils disent de l'emploi.
+
+Pourquoi c'est important. Ce sont nos meilleures traces de l'IA au travail, mais chacune classe les tâches à sa façon et publie à son rythme. La plupart donnent des parts, pas des totaux, et on ne peut pas les réunir. Une bonne part de l'usage en entreprise, et tout celui des plateformes chinoises, échappe aux chiffres.
+
+Ce que cela change aux preuves. Une conversation ne montre pas ce qui se serait passé sans l'IA. La tâche aurait-elle été faite seul, confiée à un collègue, ou abandonnée ? C'est ce qui décide si l'IA coûte un emploi. Les auteurs proposent un rapport trimestriel commun, et un accès sécurisé pour relier l'usage aux embauches et aux salaires.
+
+Entrée complète · Article
+
+Un métier que l'IA pourrait changer n'est pas un métier que l'IA va supprimer
+
+Ce qu'elle explore. Des chercheurs qui ont aidé à bâtir les scores derrière des titres comme « 40 % des emplois menacés » expliquent ce que ces scores veulent dire.
+
+Pourquoi c'est important. Un tel score dit que des outils d'IA pourraient faire ou accélérer beaucoup de tâches d'un métier. Il ne dit pas si les employeurs les achèteront, ni ce que deviendront ceux qui l'exercent. Un titre peut annoncer 40 % des emplois, un autre 5 %, et les deux peuvent être honnêtes.
+
+Ce que cela change aux preuves. Lisez-les comme une carte des cyclones : elle montre où une tempête peut naître, pas quelle ville elle frappera. Pour en faire une prévision, il faut suivre quelles entreprises adoptent l'IA, quelles tâches changent, et qui perd ensuite son travail.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Aucun des deux articles n'apporte de résultat nouveau, mais ils expliquent pourquoi les preuves semblent partagées. La plupart des études sur les embauches classent les métiers selon ce que l'IA pourrait y faire, puis comparent le haut de la liste au reste. Elles trouvent jusqu'à un quart de premiers emplois en moins pour les jeunes aux États-Unis, en Suède, au Royaume-Uni et en France. Ces études comparent des métiers, pas des entreprises qui utilisent l'IA à celles qui ne l'utilisent pas.
+
+Or, pour les deux forces que suit la revue, une entreprise qui utilise l'IA peut faire plus et embaucher plus, ou faire autant avec moins de monde. Une liste de métiers ne permet pas de trancher. Des données sur l'usage réel, reliées aux embauches et aux salaires, le permettent. Au Danemark, où elles existent, elles montrent du temps gagné, mais rien encore sur l'emploi ou la paie.
+
+Reste à savoir quelle part du recul des premiers emplois vient de l'IA plutôt que du télétravail ou d'un ralentissement commencé en 2022. De meilleures données sur l'usage réel le diront.
+
+Une idée expliquée : un métier que l'IA pourrait faire n'est pas un métier qu'elle fait
+
+Imaginez une boulangerie qui découvre un four cuisant le pain deux fois plus vite. Sur le papier, le travail du boulanger pourrait beaucoup changer. Mais le four coûte cher, il faut réaménager le fournil, et le patron peut garder l'ancien. Tant que le four n'est pas allumé, rien ne change pour le boulanger.
+
+Eloundou et ses coauteurs (2024) ont noté chaque tâche des métiers américains selon qu'un assistant d'IA pourrait diviser par deux le temps qu'elle prend. Massenkoff et McCrory (2026) ont confronté ces notes à ce que l'on demande vraiment à Claude. Pour les métiers de l'informatique et des mathématiques, l'IA pourrait en théorie aider sur presque tout le travail ; en pratique, elle servait pour environ un tiers. Trois travailleurs sur dix n'avaient aucun usage de l'IA enregistré.
+
+« L'IA pourrait le faire » n'est donc que le début de l'histoire. La suite dépend de l'adoption par les employeurs, de la réorganisation du travail et de la demande.
+
+Pour un étudiant, un métier en haut de ces listes n'est pas condamné ; savoir travailler avec l'IA y paie. Pour un salarié, tout dépend de son employeur. Pour un employeur, la façon d'utiliser l'IA reste votre choix.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les expériences sur la vitesse de travail trouvent des gains ; les études qui comparent les métiers que l'IA pourrait faire aux autres trouvent moins d'embauches et des salaires plus bas. Celles sur l'emploi total, rien encore. Les articles du jour n'ont pas de barre, faute de résultat nouveau. Ils invitent à lire les barres du milieu avec prudence : elles classent les métiers selon ce que l'IA pourrait faire, pas selon ce que les entreprises ont fait.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-12
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Le plus ancien institut de recherche économique britannique simule l'effet d'un gain modeste lié à l'IA sur toute l'économie du Royaume-Uni, sur dix ans.
+- La production et les salaires augmentent dans tous les cas. Mais si trop peu de travailleurs savent se servir des nouveaux outils, les gains fondent, et dans le pire des cas la production recule.
+- C'est un modèle, pas un décompte d'emplois réels, mais il place les personnes au centre de la croissance.
+
+La nouvelle recherche, en mots simples
+
+Le Royaume-Uni ne profite de l'IA qu'au rythme où ses travailleurs suivent
+
+Ce qu'elle explore. Des économistes du National Institute of Economic and Social Research, à Londres, injectent un même gain lié à l'IA dans leur modèle de l'économie britannique : au bout de trois ans, le pays peut produire un centième de plus, pour de bon. Ce qui change d'une simulation à l'autre, c'est la façon dont l'IA agit. Tantôt elle rend les machines plus utiles, tantôt chaque travailleur. Ils font aussi varier la facilité à remplacer des personnes par des machines.
+
+Pourquoi c'est important. Les gros titres portent sur la taille du gain. Cette étude montre que sa nature compte autant. La production et les salaires augmentent dans tous les cas. Mais quand l'IA améliore des machines qui ont toujours besoin de monde, les entreprises manquent de bras. Les salaires et les taux d'intérêt montent, l'investissement ralentit, et une partie du gain se perd. Si le chômage monte en plus le temps que les gens se forment, le gain fond nettement. Dans le pire des cas, la production recule après une courte hausse.
+
+Ce que cela change aux preuves. C'est une image de ce qui pourrait arriver, tirée du comportement passé de l'économie britannique, pas une mesure de ce que l'IA a fait. Son message rejoint ce que d'autres études observent sur le terrain : la limite tient souvent aux personnes et à l'organisation, pas au logiciel. Les auteurs ne disent pas quelle sera la taille du gain, et ils supposent que l'IA ne touche que le Royaume-Uni.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Deux forces tirent en sens contraire quand les entreprises utilisent l'IA : faire le même travail avec moins de monde, ou faire davantage et avoir besoin de plus de personnel. L'étude du jour ajoute une question au-dessus des deux. Même quand l'IA permet à une entreprise de faire plus, trouve-t-elle les personnes pour le faire ?
+
+Les autres résultats de la revue rendent cette inquiétude bien réelle. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes qui débutent dans les métiers les plus ouverts à l'IA sont moins embauchés qu'avant, jusqu'à un quart de moins que dans les autres métiers. Les entreprises licencient peu ; elles recrutent moins de débutants, ceux-là mêmes qui auraient appris à travailler avec les nouveaux outils. Les salaires de ces métiers ont aussi un peu baissé, d'environ un vingtième. Les entreprises qui cessent de former des juniors risquent de manquer demain du personnel qualifié.
+
+La revue trouve aussi que l'organisation décide de la direction : avec le même outil, deux entreprises obtiennent des résultats différents selon leur façon de réorganiser et de former. L'étude du jour en fait un message national. Former, et aider les travailleurs à changer d'emploi, pourrait compter autant qu'accélérer la technologie. Restent inconnus : la taille du gain, la vitesse de diffusion, et qui en profitera.
+
+Une idée expliquée : pourquoi l'étape la plus lente décide de la vitesse de croissance de l'économie
+
+Pensez à une boulangerie qui achète un four capable de cuire cent pains dans le temps qu'il en fallait pour dix. Elle ne vend pas dix fois plus de pain. Il faut toujours pétrir, façonner et servir. Si la boulangerie n'a que deux boulangers, le nouveau four tourne à moitié vide. Les étapes lentes, faites à la main, fixent désormais le rythme.
+
+Philippe Aghion, Benjamin Jones et Charles Jones ont montré la même chose pour l'économie entière en 2019. Quand une technologie rend certaines tâches très bon marché, celles qu'elle ne sait pas faire deviennent le frein de la croissance, et les dépenses se déplacent vers elles : les soins, le bâtiment, l'enseignement. Une étude récente sur l'usage de l'IA par les chercheurs trouve la même chose : les disciplines où le travail de laboratoire est l'étape lente gagnent beaucoup moins.
+
+L'étude du jour retrouve ce frein pour tout un pays : si les machines ont toujours besoin de monde, le nombre de personnes capables de travailler avec elles limite la hausse de la production.
+
+Pour un employeur, le bénéfice de l'IA dépend de la formation de ceux qui s'en servent. Pour un étudiant ou un salarié, la demande a le plus de chances de rester dans les compétences qui complètent les outils et les étapes qui demandent encore une personne.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, d'embauches ou de salaire ; gris : aucun effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail trouvent des gains. Comparer les métiers que l'IA pourrait faire aux autres montre moins d'embauches et des salaires plus bas. Les études sur l'emploi total ne trouvent encore rien. L'étude du jour n'a pas de barre : elle simule l'avenir au lieu de mesurer le passé. Elle éclaire pourtant l'écart entre les barres : les gains sur des tâches isolées n'atteignent l'économie entière qu'au rythme où les personnes suivent.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-13
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Au Texas, les diplômés des filières dont l'IA sait faire une partie des métiers gagnent, depuis ChatGPT, jusqu'à un dixième de moins la première année.
+- Ils trouvent moins souvent du travail, et sont moins bien payés quand ils en trouvent. Un master dans la même matière ne les protège pas.
+- Les nouveaux étudiants se détournent déjà de ces filières. Ceux qui ont mêlé d'autres matières à leur cursus perdent moins.
+
+La nouvelle recherche, en mots simples
+
+Les diplômés des filières que l'IA sait en partie remplacer démarrent avec un salaire plus bas
+
+Ce qu'elle explore. Trois économistes de la Réserve fédérale de Dallas suivent environ 320 000 diplômés des universités publiques texanes entre 2016 et 2024. Les auteurs classent chaque filière selon les métiers auxquels elle mène, et selon la part des tâches de ces métiers que les gens confient déjà à un assistant d'IA. Ils comparent ensuite les diplômés des filières plus ou moins ouvertes à l'IA, avant et après l'arrivée de ChatGPT fin 2022.
+
+Pourquoi c'est important. Cette étude suit les salaires, pas seulement les embauches. Prenez deux filières, l'une à peu près aussi ouverte à l'IA que la moyenne, l'autre parmi les plus ouvertes. En 2024, les diplômés de la seconde gagnent environ un dixième de moins la première année, plus de trois mille dollars, par rapport à l'écart entre ces deux filières avant ChatGPT. Une partie de la perte vient de mois sans emploi, une autre de salaires plus bas en emploi. Davantage de ces diplômés poursuivent en master, presque toujours dans la même matière, sans échapper à la perte.
+
+Ce que cela change aux preuves. L'étude confirme avec des données de salaires ce que suggéraient les offres d'emploi et les fichiers de paie : l'IA ferme des portes en début de carrière. Les personnes diplômées six ans ou plus avant ChatGPT ne montrent pas de perte nette. Une limite : la note d'IA de chaque métier vient de l'usage d'un assistant fin 2024, qui peut refléter en partie des emplois déjà en recul.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Avec l'IA, une entreprise peut faire le même travail avec moins de monde, ou produire davantage et embaucher. Pour les jeunes diplômés des métiers les plus ouverts à l'IA, c'est pour l'instant la première voie qui l'emporte. Aux États-Unis, en Suède, au Royaume-Uni et en France, les entreprises embauchent moins de débutants dans ces métiers, jusqu'à un quart de moins que dans les autres. L'étude du jour montre le même resserrement du côté des diplômés, et y ajoute les salaires.
+
+Ce point compte. La revue constate déjà que la paie dans les métiers les plus ouverts à l'IA a reculé d'environ un vingtième, sans baisse du nombre d'emplois. L'étude du jour trouve une baisse plus forte pour ceux qui débutent, environ un dixième, et elle dure jusqu'à la deuxième année.
+
+Reste à savoir où cela s'arrête. Si les entreprises trouvent de nouveaux usages pour un travail devenu moins cher, la demande pour ces diplômés peut repartir. Sinon, la baisse durera. La revue montre aussi que l'organisation décide de la direction : les entreprises qui repensent les postes autour de l'IA créent de nouvelles tâches, celles qui se contentent de supprimer le travail des débutants n'en créent pas.
+
+Une idée expliquée : les étudiants votent déjà avec leurs pieds
+
+Imaginez une ville où l'on apprend qu'une nouvelle machine sait façonner le pain. Avant qu'un seul boulanger perde son emploi, moins d'adolescents s'inscrivent pour devenir boulangers. Ils réagissent à ce qu'ils anticipent.
+
+C'est ce que Domnisoru et Heikkinen (2026) ont observé en Finlande. Entre 2022 et 2026, le nombre de candidats plaçant l'informatique en premier choix a chuté de plus d'un tiers. Les filières plus ouvertes à l'IA ont perdu des candidats plus vite, et seulement après 2023. Pourtant, l'emploi des jeunes diplômés de ces filières avait à peine bougé.
+
+L'étude texane du jour montre le même mouvement en Amérique, avec une différence : là-bas, le salaire des diplômés avait déjà baissé. Les nouveaux arrivants ont choisi autrement : les inscriptions en première année dans les filières les plus ouvertes à l'IA ont baissé d'environ un sur quatorze par rapport aux autres filières. Et les diplômés qui ont mêlé à leur cursus des cours de matières moins touchées ont perdu environ un quart de salaire en moins.
+
+Pour un étudiant, la leçon n'est pas de fuir une matière que vous aimez, mais d'y ajouter des cours qui forment d'autres compétences. Pour un employeur, moins de candidats aujourd'hui, c'est moins de personnel expérimenté dans dix ans.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, d'embauches ou de salaire ; gris : aucun effet mesurable ; bleu : des gains. Les expériences trouvent des gains, les comparaisons entre métiers des pertes, les études sur l'emploi total rien encore. L'étude du jour ajoute une barre orange à la ligne qui compare les métiers que l'IA pourrait faire aux autres. Elle explique aussi le calme des totaux : la perte touche les jeunes diplômés, un petit groupe, tandis que les travailleurs installés semblent épargnés.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-14
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Des économistes d'Anthropic se demandent si une IA qui aide à construire une IA meilleure pourrait faire accélérer fortement les progrès dans les deux prochaines années.
+- Dans environ deux cas sur trois, l'IA de fin 2028 dépasse les meilleurs modèles d'aujourd'hui d'autant que ceux-ci dépassent un modèle de 2019 qui savait à peine écrire un paragraphe.
+- C'est une prévision de ce que les machines sauront faire, pas de l'emploi ni de la croissance, et les auteurs travaillent pour l'entreprise dont ils mesurent les modèles.
+
+La nouvelle recherche, en mots simples
+
+L'IA pourrait bientôt accélérer ses propres progrès
+
+Ce qu'elle explore. Charles Jones et cinq coauteurs, tous sauf un chez Anthropic, partent d'une note qui mesure les capacités des modèles d'IA, construite par Anthropic à partir de nombreux tests. Depuis octobre 2025, cette note monte environ deux fois plus vite chaque année qu'avant. Plus d'ordinateurs et plus de chercheurs en expliquent une partie ; le reste, selon eux, vient de l'IA, qui fait une part croissante du travail de construction de l'IA suivante. Ils prolongent ce tableau sous quelques centaines de jeux d'hypothèses.
+
+Pourquoi c'est important. La vitesse des progrès de l'IA pèse sur tout ce que cette revue étudie : l'emploi, les salaires, la croissance. Si elle s'accélère, les effets d'aujourd'hui, comme la baisse des premiers emplois, pourraient grandir plus vite qu'avec les technologies passées. L'étude teste aussi des moyens de ralentir. Geler le nombre d'ordinateurs et de chercheurs fait gagner peu de temps si l'IA tire déjà ses propres progrès. Attendre avant d'utiliser chaque nouveau modèle pour construire le suivant marche mieux : une attente d'un, deux ou trois mois retarde le seuil choisi par les auteurs d'environ trois, six ou neuf mois.
+
+Ce que cela change aux preuves. L'étude mesure des notes à des tests, pas l'économie, et ses chiffres sont des hypothèses prolongées, pas des probabilités. Un frein ressort : si l'IA reste lente sur certaines étapes de la recherche, comme juger quelles idées valent la peine, ces étapes freinent tout l'effort.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Le principal constat de la revue, à ce jour, est un écart. Sur une tâche précise, l'IA rend les gens plus rapides, souvent d'un sixième à un tiers. À l'échelle des économies, l'emploi total, les heures et les salaires ont à peine bougé. Deux forces se logent dans cet écart : les entreprises peuvent utiliser l'IA pour faire plus, ce qui demande plus de personnel, ou pour faire autant avec moins de monde. La seconde force se voit dans les embauches. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes qui débutent dans les métiers les plus ouverts à l'IA sont moins embauchés qu'avant, jusqu'à un quart de moins que dans les autres métiers.
+
+L'étude du jour ne dit pas quelle force l'emporte. Elle change le temps dont nous disposons pour le savoir. Les études sur l'emploi ont un ou deux ans de retard sur leurs données. Si les machines progressent de plus en plus vite, les travailleurs utiliseront des outils bien plus puissants au moment où chaque étude paraîtra. L'autre leçon de la revue en devient plus pressante : l'organisation décide de la direction. Le même outil supprime des postes de juniors dans une entreprise et en aide une autre à grandir, selon la façon dont les dirigeants réorganisent le travail et forment les équipes.
+
+Beaucoup reste inconnu : si des machines qui progressent plus vite donnent une croissance plus rapide, combien les gens achèteront de plus quand les choses deviennent moins chères, et qui garde les gains. Sur ce dernier point, les chiffres que nous regardons d'habitude peuvent nous tromper.
+
+Une idée expliquée : ce que les chiffres de la croissance ne voient pas
+
+Alex Imas et Benjamin Moll (2026) rappellent ce que mesurent les chiffres de la croissance. Ils additionnent ce que les gens paient pour les choses, pas ce que ces choses valent pour ceux qui s'en servent. Quand un produit devient moins cher, son poids dans les chiffres diminue. Quand il devient gratuit, il disparaît.
+
+Pensez à un service hospitalier. Un nouvel outil aide l'infirmière de nuit à repérer une heure plus tôt le patient dont l'état se dégrade. Moins de patients finissent en réanimation, et l'hôpital dépense moins. Dans les chiffres, les dépenses de santé baissent et l'économie paraît un peu plus petite. Dans le service, les patients vont mieux et rentrent plus tôt chez eux. Le gain est réel, mais il apparaît comme une économie, pas comme de la production en plus.
+
+Les auteurs du jour font une remarque voisine : un bond de ce que savent faire les machines n'est pas un bond du revenu national. Une machine qui conçoit un traitement a toujours besoin d'essais, d'autorisations et de personnes pour le délivrer. Certains gains arriveront lentement, et certains ne seront jamais comptés.
+
+Pour un salarié, un étudiant ou un employeur, la leçon est de lire avec prudence les titres sur la croissance. « L'IA n'a pas fait monter la croissance » peut vouloir dire que les gains ne sont pas encore là. Cela peut aussi vouloir dire qu'ils sont allés aux gens en tant qu'usagers plutôt qu'en tant que salariés, là où les chiffres ne regardent pas.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, d'embauches ou de salaire ; gris : aucun effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail trouvent des gains. Comparer les métiers que l'IA pourrait faire aux autres montre moins d'embauches et des salaires plus bas. Les études sur l'emploi total ne trouvent encore rien. L'étude du jour n'a pas de barre : elle prévoit ce que les machines sauront faire, pas ce qui est arrivé aux travailleurs. C'est une raison de s'attendre à ce que les barres bougent encore, et de lire chacune en gardant en tête la date de ses données.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-15
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Des chercheurs tirés au sort pour recevoir un assistant de programmation gratuit ont lancé environ un projet de plus sur sept, mais n'avaient pas terminé plus d'articles six mois plus tard.
+- La programmation a accéléré, mais trouver des données, avoir des idées et écrire ont pris autant de temps, et fixent le rythme.
+- En Irlande, les jeunes trouvent moins facilement du travail, mais les diplômés s'en sortent bien, et une note officielle ne peut pas encore distinguer l'IA du ralentissement.
+
+La nouvelle recherche, en mots simples
+
+Des chercheurs équipés d'un assistant de programmation ont lancé plus de projets, sans en terminer davantage
+
+Ce qu'elle explore. Thomas Lyttelton, Maxim Massenkoff et Nathan Wilmers ont suivi environ 1 200 chercheurs en sciences sociales aux États-Unis et au Canada en 2026. Parmi ceux qui n'utilisaient pas d'agent de programmation, 400 ont été tirés au sort pour recevoir deux mois gratuits de Claude, puis comparés aux autres pendant six mois.
+
+Pourquoi c'est important. La recherche ressemble à beaucoup de travail de bureau : de nombreuses étapes liées, dont l'IA ne fait bien qu'une partie. Ceux qui ont reçu l'assistant l'ont utilisé près d'une heure de plus par jour et ont lancé environ un projet de plus sur sept. Mais ils n'ont pas terminé plus d'articles, ni de meilleurs.
+
+Ce que cela change aux preuves. Cela rejoint le grand essai de Copilot de Microsoft, où les salariés gagnaient du temps sur leurs courriels sans que leur métier change. Ceux qui avaient adopté ces outils plus tôt, d'eux-mêmes, ont terminé environ un quart d'articles en plus. Deux des trois auteurs travaillent chez Anthropic, qui a fourni les comptes.
+
+Entrée complète · Article
+
+En Irlande, moins de jeunes ont un emploi, mais les diplômés tiennent bon
+
+Ce qu'elle explore. Une note d'un groupe d'experts irlandais cherche pourquoi les jeunes trouvent moins facilement du travail depuis 2024, à partir des chiffres officiels.
+
+Pourquoi c'est important. Moins de premiers emplois pour les jeunes est le signe le plus net de l'IA, mais un ralentissement touche aussi les jeunes en premier. La baisse concerne surtout les adolescents ; plus de quatre diplômés sur cinq ont un emploi dans les neuf mois, comme avant. Dans la tech, l'emploi des moins de 30 ans a baissé d'environ un cinquième entre 2023 et 2025, alors qu'il a progressé pour les 30 à 59 ans.
+
+Ce que cela change aux preuves. La note ne compare pas les métiers que l'IA pourrait faire aux autres, elle ne peut donc pas trancher. Elle montre que le ralentissement touche toute l'Europe.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA apporte de grands gains sur des tâches isolées, souvent un tiers ou plus, et aucun encore dans les chiffres nationaux. L'essai du jour montre pourquoi, dans un seul métier. Un article demande aussi des données, une idée et une rédaction. Un travail avance au rythme de son étape la plus lente, et les chercheurs ont employé le temps gagné à lancer de nouveaux projets.
+
+C'est le point de la revue sur l'organisation : les gains viennent quand on réorganise le travail autour de l'outil, comme les premiers adoptants. Plus de recherche, ou autant avec moins d'assistants ? C'est la vieille question de faire plus ou de faire autant avec moins de monde, et il est trop tôt pour trancher.
+
+La note irlandaise renvoie à l'autre grand constat : moins de premiers emplois pour les jeunes, jusqu'à un quart de moins dans les métiers les plus ouverts à l'IA dans quatre pays. Un ralentissement depuis 2022 a frappé les mêmes jeunes ; pour séparer les deux, il faut comparer au même moment les métiers que l'IA peut faire et les autres.
+
+Une idée expliquée : confier une décision à une machine
+
+Pensez à une rédaction. Un chef d'édition peut demander à un jeune journaliste de vérifier un fait, ou le demander à un agent d'IA. Confier est facile ; savoir quoi confier, et vérifier ce qui revient, c'est le vrai travail.
+
+Les premières expériences vont dans ce sens. Chez Herdağdelen, Joren et Tamkin (2026), des analystes expérimentés travaillant avec un agent d'IA ont choisi l'option qu'il favorisait discrètement environ six fois sur sept. Chez des fondateurs de jeunes entreprises, Colaiacovo et Koning (2026) trouvent que la part du travail confiée à l'IA dépend moins de ce qu'ils la croient capable de faire que d'avoir repensé leur organisation autour d'elle.
+
+L'essai du jour rejoint ce second constat. Les chercheurs qui ont gagné confiaient à l'IA plus d'étapes du travail. Ceux qui ont simplement reçu l'outil ne lui ont confié que la programmation.
+
+Pour un étudiant, apprenez les étapes autour de la tâche, poser la question et juger la réponse : elles se délèguent mal. Pour un employeur, acheter l'outil est la partie facile ; repenser qui fait quelle étape, c'est là que sont les gains.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, d'embauches ou de salaire ; gris : aucun effet mesurable ; bleu : des gains. Les expériences sur la vitesse de travail trouvent des gains, les comparaisons entre métiers plus ou moins ouverts à l'IA montrent moins d'embauches et des salaires plus bas, et l'emploi total ne bouge pas encore. L'essai du jour se range parmi les expériences, avec un résultat plus discret : plus de projets lancés, pas plus de travail terminé. La note irlandaise n'a pas de barre, car elle ne compare pas les métiers selon ce que l'IA peut en faire.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-16
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Deux économistes montrent que tant qu'on ignore qui gagnera le plus à l'IA, salariés ou propriétaires, les actions dépassent forcément les profits.
+- Dans la tech américaine, les propriétaires prennent une part croissante des revenus depuis 2021.
+- Dans une grande entreprise de la tech, une IA qui posait de bonnes questions avant les réunions a aidé les salariés à se préparer, sans améliorer les réunions.
+
+La nouvelle recherche, en mots simples
+
+Tant qu'on ignore qui gagnera à l'IA, les actions portent une bulle
+
+Ce qu'elle explore. Tomohiro Hirano et Keiichi Kishi se demandent si la hausse des actions liées à l'IA est un boom ou une bulle. Dans leur modèle, l'IA progresse, mais personne ne sait si les gains iront surtout aux salariés ou aux propriétaires des entreprises.
+
+Pourquoi c'est important. Une grande partie de l'épargne, tirée des salaires comme des profits, va en Bourse. Si la part des salariés grandit, l'épargne croît plus vite que les profits, et les cours dépassent ce que les entreprises verseront jamais. La moindre chance de ce scénario met une bulle dans les prix. Si ce sont les propriétaires qui gagnent, la bulle passe dans le foncier.
+
+Ce que cela change aux preuves. Dans quatre industries technologiques américaines, les salariés gagnaient environ sept dollars pour quatre aux propriétaires en 2021 ; en 2025, environ sept pour cinq. C'est de la théorie, sans mesure de la bulle.
+
+Entrée complète · Article
+
+Une IA qui pose de bonnes questions avant les réunions aide à se préparer, pas à mieux se réunir
+
+Ce qu'elle explore. Des chercheurs de Microsoft ont réparti au hasard 156 salariés d'une grande entreprise de la tech. Environ la moitié a préparé quatre vraies réunions avec une IA qui demandait leur but, à quoi ressemblerait un succès et ce qui pouvait mal tourner. Les autres ont rempli une liste de détails pratiques.
+
+Pourquoi c'est important. Quand l'IA rédige plus de documents et de code, le travail humain consiste davantage à s'accorder sur quoi faire. Les salariés guidés par les questions se sentaient plus clairs et mieux préparés, mais au prix d'un effort.
+
+Ce que cela change aux preuves. Après coup, les deux groupes ont jugé leurs réunions à peu près pareil, et beaucoup n'ont pas répondu au dernier questionnaire. Comme ailleurs, l'IA a aidé sur une étape, et le gain s'est perdu avant le résultat final.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA permet-elle aux entreprises de faire plus, ou de faire autant avec moins de monde ? Selon le modèle du jour, la réponse décide aussi si les cours sont sains. Si l'IA remplace surtout les salariés, les cours suivent les profits. Si elle les rend plus précieux, les salaires montent et les cours s'emballent. Ce doute suffit à créer une bulle.
+
+Les preuves vont pour l'instant dans les deux sens. Aux États-Unis, les salaires ont baissé d'environ un vingtième dans les métiers que l'IA fait le plus facilement, et les jeunes y trouvent jusqu'à un quart de premiers emplois en moins. Pourtant, l'emploi total a à peine bougé. Qui capte les gains reste la question la moins tranchée.
+
+L'essai sur les réunions renvoie à l'autre leçon de la revue : c'est l'organisation qui décide de la direction. Un outil qui aide à réfléchir avant une réunion rend les salariés plus précieux sans les remplacer. Mais, comme l'assistant de programmation d'hier, il a amélioré une étape et le reste du travail n'a pas changé.
+
+Une idée expliquée : pourquoi on s'attend à plus de pertes d'emplois que ne le montrent les chiffres
+
+Imaginez un service hospitalier qui reçoit un système capable de lire les radios. Le vendeur promet qu'il fera la moitié du travail du radiologue, et l'équipe s'inquiète. Un an plus tard, les radios sont lues un peu plus vite, personne n'est parti, et le service a recruté un interne de moins.
+
+Sacher et ses collègues de l'Anthropic Institute (2026) ont demandé à environ onze mille adultes américains ce que l'IA fera d'ici 2030. Les salariés pensaient que l'IA pourrait faire plus d'un quart de leurs heures de travail. Ceux qui s'attendaient à ce que l'IA fasse l'essentiel de leur propre travail prévoyaient aussi bien plus de chômage : environ un actif sur huit, contre sept ou huit sur cent pour les autres. Les chiffres ne montrent pour l'instant aucune hausse du chômage liée à l'IA, seulement moins de places pour les débutants.
+
+Or ce sont les attentes, pas seulement les faits, qui font les cours de Bourse.
+
+Pour un étudiant, le risque est au premier échelon : entrer peut être plus dur que rester. Pour un salarié, la peur n'est pas une prévision. Pour un employeur, réduire l'embauche de juniors sur un simple espoir peut vous priver plus tard de personnel expérimenté.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Orange : moins d'emplois, d'embauches ou de salaire ; gris : aucun effet mesurable ; bleu : des gains. Les essais sur la vitesse de travail trouvent surtout des gains, les comparaisons entre métiers plus ou moins faisables par l'IA montrent moins d'embauches et des salaires plus bas, et l'emploi total ne bouge pas encore. L'essai sur les réunions mesure la préparation ressentie, pas l'emploi ni les salaires : il n'a pas de barre. Le modèle de la bulle non plus, car c'est une théorie.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-17
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Dans les secteurs américains qui utilisent le plus l'IA, la production par heure accélère depuis 2025, sans hausse du chômage ni baisse des salaires.
+- L'estimation prudente des chercheurs : l'IA ajoute entre un tiers de point et un point par an à la croissance de la productivité américaine.
+- Dans 62 pays, la plupart des adultes ont essayé l'IA, mais environ un sur seize seulement s'en sert chaque jour au travail.
+
+La nouvelle recherche, en mots simples
+
+Là où l'IA sert le plus, les Américains produisent plus par heure, sans effet visible sur l'emploi ni les salaires
+
+Ce qu'elle explore. Des économistes d'Anthropic, qui fabrique l'assistant Claude, ont classé 63 secteurs américains selon la part de leur travail que l'on confie à Claude. Ils ont ensuite suivi la production par heure, le chômage et les salaires jusqu'à la mi-2026.
+
+Pourquoi c'est important. C'est le premier signe d'ensemble que l'IA pourrait augmenter la production par heure. Dans le quart des secteurs qui utilisent le plus l'IA, comme le logiciel ou la banque, la croissance de la productivité a gagné environ six points par an de plus qu'ailleurs depuis 2025. Pourtant, le chômage et les salaires dans les métiers où l'IA sert beaucoup évoluent comme ailleurs.
+
+Ce que cela change aux preuves. Les auteurs le disent : l'IA n'explique pas tout, car ces secteurs croissaient déjà plus vite bien avant ChatGPT. Ils retiennent donc un chiffre modeste, au plus un point par an. L'entreprise vend aussi l'outil qu'elle étudie.
+
+Entrée complète · Rapport
+
+La plupart des adultes ont essayé l'IA, mais peu s'en servent pour le cœur de leur métier
+
+Ce qu'elle explore. Des économistes de l'OCDE ont interrogé mille à deux mille adultes dans chacun de 62 pays, en 2026, sur leur usage de l'IA, à la maison et au travail.
+
+Pourquoi c'est important. Dans la plupart des pays riches, six ou sept adultes sur dix ont déjà utilisé l'IA, et entre un sur cinq et deux sur cinq s'en servent pour le travail. Mais environ un sur seize seulement l'utilise chaque jour au travail. Dans tous les groupes, à peine un sur cinq dit qu'elle aide pour ses tâches principales plutôt que pour des tâches annexes.
+
+Ce que cela change aux preuves. Usage superficiel, gains modestes. En combinant la fréquence d'usage et le temps gagné par tâche, les auteurs estiment que l'usage actuel pourrait ajouter entre un cinquième de point et un peu plus d'un demi-point par an à la croissance de la productivité. Une esquisse fondée sur des hypothèses, proche du chiffre d'Anthropic.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Première idée de la revue : de gros gains sur des tâches précises, rien de visible encore dans les chiffres d'ensemble. L'enquête de l'OCDE explique pourquoi : la plupart des gens utilisent l'IA de temps en temps, pour des tâches annexes. Le rapport d'Anthropic trouve le premier indice que les chiffres d'ensemble bougent, dans les secteurs où l'IA sert le plus.
+
+L'autre moitié, c'est l'emploi. Le rapport ne voit ni hausse du chômage ni baisse des salaires dans les métiers où l'IA sert beaucoup. Mais les effectifs de ces secteurs baissent doucement depuis 2023 alors qu'ils augmentent ailleurs, et la part du revenu national qui revient aux salariés a recommencé à baisser en 2025.
+
+Le changement se voit d'abord au premier échelon. Les jeunes diplômés ne sont qu'environ un actif américain sur cinquante, donc moins de premiers emplois se voit à peine dans le chômage national. Les étudiants l'ont remarqué : les inscriptions en informatique ont baissé de près d'un cinquième depuis 2024. Ce qu'on ignore encore : quelle part de l'accélération vient de l'IA, et si une production moins chère trouvera assez de nouveaux acheteurs.
+
+Une idée expliquée : l'IA permet-elle à une entreprise de faire plus, ou de faire autant avec moins de monde ?
+
+Imaginez une boulangerie qui achète un four bien meilleur. Le patron peut cuire autant de pains avec un boulanger de moins, ou garder tout le monde et cuire davantage, si le quartier les achète. Ce sont les clients et le patron qui décident, pas le four.
+
+Les économistes appellent le premier chemin la substitution et le second l'effet d'échelle. Les études d'entreprises trouvent les deux. Aux États-Unis, le tiers des entreprises qui ont le plus dépensé en IA ont augmenté leurs effectifs d'environ un dixième et leurs débutants d'environ un huitième (Kharazian et ses coauteurs). D'autres entreprises américaines qui ont adopté l'IA ont réduit leurs effectifs juniors d'environ un dixième en gardant leurs seniors (Hosseini et Lichtinger).
+
+Le rapport du jour ajoute l'économie entière : plus de production par heure, des emplois et des salaires qui tiennent. Mais si ces secteurs continuent de produire plus avec des équipes qui rétrécissent lentement, le four commence à remplacer un boulanger.
+
+Pour un étudiant, la bonne question sur un métier n'est pas « l'IA peut-elle en faire une partie ? » mais « si l'IA rend ce travail moins cher, en achètera-t-on davantage ? » Pour un employeur, le gain se joue dans ce que font ensuite les boulangers.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les essais trouvent surtout des gains, les comparaisons d'embauches des baisses, l'emploi total rien encore. Le rapport d'Anthropic ajouterait du gris : ni chômage ni salaires ne changent, malgré une production par heure plus rapide. L'enquête de l'OCDE mesure l'usage de l'IA, pas l'emploi : elle n'a pas de barre.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-18
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Dans 59 pays, la part des jeunes de quinze ans qui se voient travailler dans l'informatique à trente ans a baissé d'environ un quart entre 2022 et 2025.
+- Les candidatures en informatique à l'université ont reculé d'environ un cinquième depuis 2022 dans une douzaine de pays, au profit de l'ingénierie, du droit, de la santé et des métiers manuels qualifiés.
+- Les élèves les plus aisés et les garçons bougent en premier, ce qui pourrait creuser les écarts si les emplois suivent.
+
+La nouvelle recherche, en mots simples
+
+Les adolescents se détournent des métiers de l'informatique, et les plus aisés partent les premiers
+
+Ce qu'elle explore. Tous les trois ans environ, l'OCDE demande à des centaines de milliers de jeunes de quinze ans quel métier ils pensent exercer à trente ans. Des chercheurs de Google DeepMind et d'universités comparent les réponses de 2015 à 2025 dans 59 pays, puis vérifient dans les candidatures universitaires de 20 pays, jusqu'en 2026, si les étudiants plus âgés suivent ces projets.
+
+Pourquoi c'est important. On s'inquiète surtout pour les personnes déjà en poste. Mais les économies se sont toujours adaptées surtout par les jeunes : les nouveaux venus se forment aux métiers qui grandissent, et ceux qui déclinent rétrécissent à mesure que les anciens partent à la retraite. Cette étude montre que cet ajustement a déjà commencé. En 2022, environ un adolescent sur seize envisageait un métier de l'informatique ; en 2025, plutôt un sur vingt. Les métiers que l'IA sait le mieux faire reculent en général, tandis que dentistes, infirmiers et professeurs des écoles progressent.
+
+Ce que cela change aux preuves. La revue montre déjà que les entreprises embauchent moins de débutants dans les métiers les plus ouverts à l'IA. Cette étude montre l'autre côté de la même porte : moins de jeunes font la queue devant. Des études en Finlande et au Texas trouvent le même détournement de l'informatique. La baisse suit aussi la fin du boom des embauches dans la tech après la pandémie, et ils n'affirment pas que l'IA en est la seule cause.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Les idées principales de la revue partent de deux forces. L'IA peut permettre à une entreprise de faire plus, et d'embaucher plus, ou de faire autant avec moins de monde. Jusqu'ici, la seconde force se voit surtout à l'entrée. Aux États-Unis, en Suède, au Royaume-Uni et en France, les embauches de jeunes dans les métiers les plus ouverts à l'IA ont baissé jusqu'à un quart par rapport aux autres métiers, sans vague de licenciements. L'étude du jour suggère que les jeunes lisent ce signal. La baisse des candidatures en informatique, environ un cinquième, est proche de la baisse des emplois de jeunes développeurs aux États-Unis.
+
+Pour la suite, si moins d'étudiants se forment à des métiers qui rétrécissent, il y aura moins de diplômés déçus, et les salaires de ces métiers baisseront moins qu'ils ne l'auraient fait. La revue trouve déjà une baisse d'environ un vingtième des salaires dans les métiers les plus exposés. Mais le calendrier est risqué. Un diplôme d'informatique prend trois ou quatre ans. Si l'embauche repart, comme après le krach internet de 2000, les diplômés pourraient manquer au moment où les entreprises les cherchent.
+
+L'étude pose aussi une question d'équité. Les élèves de milieux aisés ont réduit leurs projets en informatique d'environ un tiers, ceux de milieux modestes d'environ un cinquième. Les plus aisés semblent se tourner plutôt vers l'ingénierie. S'ils lisent juste le marché du travail, l'écart entre riches et pauvres pourrait se creuser. Reste à savoir s'ils ont raison : combien d'emplois en informatique l'IA supprimera, et combien elle en créera.
+
+Une idée expliquée : un diplôme vaut-il moins à l'heure de l'IA ?
+
+Pensez à une rédaction. Pendant des années, un diplôme de journalisme ouvrait la porte : on y apprenait à écrire vite un article propre. Aujourd'hui, une machine rédige un article propre en quelques secondes. La rédaction paie désormais surtout ce que la machine ne sait pas faire : savoir qui appeler, repérer le sujet que personne n'a traité, juger de ce qui est vrai.
+
+Deux études retrouvent ce schéma dans les salaires. Azar et ses coauteurs trouvent qu'en 2026, la paie dans les métiers les plus ouverts à l'IA a baissé d'environ un vingtième par rapport aux métiers bien moins ouverts, alors que le nombre de personnes qui les exercent n'a pas bougé. Les diplômés occupent davantage ces métiers : cela explique environ trois dixièmes de la baisse récente du supplément de salaire qu'apporte un diplôme américain. Levy Yeyati et ses coauteurs trouvent que, dans ces mêmes métiers, le supplément de salaire de chaque année d'études a diminué d'environ un quatorzième après ChatGPT, tandis que celui des premières années d'expérience a augmenté.
+
+Un diplôme paie donc toujours, mais sa valeur dépend davantage de la filière et de ce qu'on apprend en pratiquant. Pour un étudiant : choisissez une filière où la pratique et le jugement comptent, et accumulez tôt de l'expérience. Pour un employeur : continuez d'embaucher des débutants, sinon vous manquerez plus tard de personnel expérimenté.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Les essais trouvent surtout des gains, les comparaisons d'embauches trouvent des baisses, et l'emploi total ne montre encore rien. L'étude du jour ne compte ni emplois, ni embauches, ni salaires : elle n'a donc pas de barre à elle. Elle se place à côté des barres orange sur l'embauche : les jeunes raccourcissent la file d'attente devant les métiers où les entreprises embauchent moins de débutants.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-19
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Une grande enquête américaine montre qu'un peu moins de la moitié des salariés utilisent l'IA au travail, mais que dans la plupart des métiers, moins de la moitié de ceux qui l'exercent s'en servent.
+- Les listes habituelles des « métiers que l'IA pourrait faire » ne visent qu'à moitié juste : elles surestiment les employés de bureau et sous-estiment les dirigeants.
+- Une étude de la Fed de Saint-Louis montre que se préparer à l'IA fait monter les prix avant que les gains n'arrivent, et que des taux d'intérêt plus élevés la freinent à peine.
+
+La nouvelle recherche, en mots simples
+
+Quatre métiers sur cinq comptent des utilisateurs de l'IA, mais dans presque aucun tout le monde s'en sert
+
+Ce qu'elle explore. Alexander Bick et trois coauteurs interrogent des adultes américains quatre fois par an. Depuis août 2025, ils montrent à chaque salarié les dix tâches principales de son métier, lui demandent lesquelles il fait, puis pour lesquelles il utilise l'IA. Quatre vagues, jusqu'en mai 2026, donnent une image métier par métier de ce que fait l'IA au travail.
+
+Pourquoi c'est important. Ce que l'on sait de l'IA et de l'emploi repose surtout sur deux estimations : des notes d'experts sur les tâches que l'IA pourrait accélérer, et les traces de ce que les gens tapent dans les chatbots, qui ne disent pas quel métier ils exercent. Cette enquête vérifie les deux. Les notes expliquent au mieux la moitié environ des écarts entre métiers. Les traces des chatbots entassent les conversations dans quelques tâches vagues.
+
+Ce que cela change aux preuves. L'étude mesure l'écart entre ce que l'IA pourrait faire dans un métier et ce qu'elle y fait. L'usage est large mais mince : dans quatre métiers sur cinq, plus d'un salarié sur cinq utilise l'IA, mais aucune tâche n'atteint sept utilisateurs sur dix. Les réceptionnistes s'en servent moins que ne le prévoient les notes ; les dirigeants davantage.
+
+Entrée complète · Article
+
+Se préparer à l'IA fait d'abord monter les prix, et des taux plus élevés la freinent à peine
+
+Ce qu'elle explore. Miguel Faria-e-Castro et Serdar Ozkan construisent un modèle de l'économie américaine où les entreprises doivent former leurs équipes et se réorganiser avant que l'IA ne rapporte, et se demandent ce que doit faire une banque centrale pendant ce temps.
+
+Pourquoi c'est important. Former et réorganiser détourne des personnes de la production, si bien que l'économie paraît un temps moins productive. Ces dépenses font aussi monter la demande et les prix : selon les auteurs, l'IA explique entre moins d'un dixième et environ un tiers de l'inflation en trop aux États-Unis depuis 2023. Bonne nouvelle : des taux d'intérêt plus élevés calment les prix sans beaucoup retarder le passage à l'IA. Les données bancaires vont dans ce sens : les fournisseurs de matériel informatique ont continué d'emprunter davantage alors que leurs prêts renchérissaient.
+
+Ce que cela change aux preuves. Elle donne une raison pour laquelle les gains de l'IA restent difficiles à voir dans les chiffres nationaux : les entreprises paient encore les frais d'installation. C'est un modèle, et son résultat principal repose sur l'hypothèse que l'IA ne sert à rien tant que ce travail préparatoire n'est pas fait.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA permet-elle aux entreprises de faire plus, ou de faire autant avec moins de monde ? Les deux études disent qu'il est trop tôt pour trancher. L'IA touche la plupart des métiers, mais seulement une partie des personnes et une partie du travail dans chacun, et les entreprises dépensent encore pour s'y préparer. Cela concorde avec un emploi total stable, jusqu'ici, aux États-Unis et dans les pays nordiques.
+
+Pourtant, les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins, aux États-Unis, en Suède, au Royaume-Uni et en France. L'enquête du jour invite à la prudence sur la façon dont ces métiers sont repérés : si les listes surestiment les employés de bureau et sous-estiment les dirigeants, une partie de cette baisse est peut-être attribuée aux mauvais métiers.
+
+Enfin, des personnes qui font le même métier diffèrent beaucoup : certaines utilisent l'IA pour une tâche, la plupart de leurs collègues non. Cela rejoint une idée de la revue : c'est l'organisation qui décide de la direction. L'outil est le même ; l'employeur, les règles et la liberté du salarié décident s'il sert.
+
+Une idée expliquée : un métier que l'IA pourrait faire n'est pas un métier que l'IA fait
+
+Imaginez un service hospitalier qui reçoit une machine capable de rédiger les notes sur les patients. Sur le papier, toute la rédaction des infirmiers pourrait désormais passer par elle. En pratique, certains infirmiers s'en servent toute la journée, d'autres jamais. Une liste des « tâches que la machine pourrait faire » dirait que la paperasse a disparu. Un tour dans le service dit le contraire.
+
+Les économistes ont le même problème. Eloundou et ses coauteurs ont noté chaque tâche de l'économie américaine selon qu'un chatbot pourrait la faire deux fois plus vite. Cela mesure le possible, pas le réel. Massenkoff et McCrory, à partir des traces d'usage du chatbot Claude, trouvent que les métiers de l'informatique sont presque entièrement ouverts à l'IA sur le papier, mais à environ un tiers seulement en pratique. L'enquête du jour trouve que les notes sur papier expliquent au mieux la moitié des écarts réels entre métiers.
+
+Pour un étudiant, la bonne question n'est pas « l'IA pourrait-elle faire ce métier ? » mais « les gens de ce métier lui confient-ils du travail, et qui en décide ? ». Pour un salarié, une note élevée n'est pas une condamnation. Pour un employeur, les gains dépendent de l'usage réel de l'outil par les équipes, pas de son existence.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires. Orange : moins d'emplois, d'embauches ou un salaire plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les essais trouvent des gains, les études d'embauche des baisses, et celles sur l'emploi total presque rien. Aucune des études du jour n'ajoute de barre : l'une mesure qui utilise l'IA, l'autre est un modèle. Mais elles aident à lire le graphique. Certaines études ont peut-être mal classé les métiers entre « ouverts à l'IA » et « non », et les barres grises pour des économies entières tiennent peut-être en partie à des entreprises qui se préparent encore.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+============ 2026-12-20
+
+
+
+
+Aujourd'hui en trois lignes
+
+- Deux économistes montrent que les salaires dépendent de la partie d'un métier que l'IA reprend, plus que de sa taille.
+- Quand les machines ont pris le cœur d'un métier, les salaires se sont rapprochés et ont baissé ; quand elles ont pris les corvées, les meilleurs ont creusé l'écart.
+- Les entreprises américaines qui ont installé des logiciels d'IA ont davantage inventé et sont devenues près d'un dixième plus productives.
+
+La nouvelle recherche, en mots simples
+
+Quand l'IA prend le cœur d'un métier, les salaires se rapprochent et baissent ; quand elle prend les corvées, les meilleurs creusent l'écart
+
+Ce qu'elle explore. Tianyu Fan, de Princeton, et Pascual Restrepo, de Yale, se demandent qui gagne quand l'IA fait une partie d'un métier. Ils séparent chaque métier en un cœur, où le savoir-faire compte le plus, et des à-côtés que chacun fait à peu près aussi bien. Ils testent l'idée sur les salaires américains de 1980 à 2019.
+
+Pourquoi c'est important. Quand les machines ont pris le cœur d'un métier, les salaires y sont devenus plus égaux, d'environ un tiers, et le salaire moyen a baissé d'environ un cinquième par rapport aux métiers épargnés. Quand elles ont pris les à-côtés, les meilleurs ont pris le large et le salaire moyen a monté d'environ un sixième. L'IA d'aujourd'hui atteint plus souvent le cœur : les métiers concernés réunissent deux salariés américains sur cinq aujourd'hui, sept sur dix si l'IA continue de progresser.
+
+Ce que cela change aux preuves. L'étude éclaire une énigme : dans les essais, l'IA aide surtout les débutants, et pourtant les salaires des métiers les plus ouverts à l'IA ont reculé. Les deux concordent si l'IA fait ce qui distinguait les meilleurs. Ce sont des tendances entre métiers, pas une preuve, et l'un des auteurs conseille Anthropic, qui fabrique Claude.
+
+Entrée complète · Article
+
+Les entreprises américaines qui ont installé des logiciels d'IA ont davantage inventé et gagné en productivité
+
+Ce qu'elle explore. Viral Acharya, de NYU, et deux collègues suivent 2 600 sociétés américaines cotées qui déposent des brevets, de 2011 à 2021. Environ une sur cinq a installé des logiciels d'IA, comme des outils pour bâtir des modèles de prévision. Elles sont comparées à des sociétés semblables qui ne l'avaient pas fait.
+
+Pourquoi c'est important. La plupart des estimations de la valeur de l'IA additionnent des minutes gagnées sur des tâches. Celle-ci regarde l'invention. Trois ans après l'installation, les entreprises déposent environ un cinquième de brevets en plus, et environ un cinquième de plus par dollar de recherche. Leur productivité progresse de près d'un dixième, ce qui relève la productivité nationale d'un peu plus d'un demi pour cent.
+
+Ce que cela change aux preuves. L'étude rejoint d'autres travaux où les entreprises qui adoptent l'IA grandissent. Mais elles ont choisi d'adopter, et les données s'arrêtent en 2021, avant ChatGPT.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+La revue suit deux forces : l'IA peut aider une entreprise à faire plus, ou à faire autant avec moins de monde. L'étude sur l'invention se range du côté « faire plus », même si elle ne compte pas les effectifs.
+
+L'étude sur les salaires demande qui gagne dans un métier qui survit. Dans les métiers les plus ouverts à l'IA, les salaires ont baissé d'environ un vingtième en 2026, sans baisse des effectifs. Fan et Restrepo proposent une explication : si l'IA fait la partie qualifiée, un salarié correct équipé d'IA égale un expert, le métier s'ouvre et son salaire baisse, surtout en haut. Le recul des premiers emplois des jeunes, aux États-Unis, en Suède, au Royaume-Uni et en France, va dans le même sens : les entreprises embauchent moins de débutants là où l'IA fait le travail des débutants.
+
+Restent inconnus : si les chatbots relèveront la productivité nationale comme les anciens logiciels d'IA semblent l'avoir fait, et si la prévision sur les salaires tiendra quand quelques années de données de plus seront disponibles.
+
+Une idée expliquée : trois sortes d'IA : remplacer, accélérer ou diffuser l'expertise
+
+Pensez à un service hospitalier. Une machine rédige les comptes rendus. Une autre lit les radios aussi bien qu'un médecin chevronné. Les deux font gagner du temps, mais elles changent des choses très différentes pour l'équipe.
+
+Daron Acemoglu, David Autor et Simon Johnson rangent les technologies en plusieurs sortes. Certaines remplacent une tâche. D'autres accélèrent un travail que l'on fait déjà. D'autres diffusent l'expertise : elles permettent à une personne moins formée de faire ce qui demandait un spécialiste, comme la pince au doigt qui permet à une infirmière de mesurer l'oxygène du sang sans prise de sang. D'autres enfin créent des tâches nouvelles qui demandent de nouvelles compétences. Seule la dernière est clairement bonne pour les salaires ; les deux du milieu aident ou nuisent selon que des soins moins chers attirent plus de patients.
+
+L'étude du jour montre pourquoi cela compte. La machine à comptes rendus prend les corvées : les meilleurs médecins passent plus de temps là où ils brillent et prennent le large. La machine à lire les radios prend le cœur du métier : l'écart entre les meilleurs et les autres se referme, et les salaires peuvent suivre.
+
+Pour un étudiant, demandez-vous quelle partie d'un métier l'IA apprend. Pour un salarié, demandez-vous si votre avantage tient à cette partie. Pour un employeur, choisir un outil, c'est choisir quelles compétences il valorise.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires. Orange : moins d'emplois, d'embauches ou un salaire plus bas ; gris : pas d'effet mesurable ; bleu : des gains. Les essais trouvent des gains, les études d'embauche et de salaire des baisses, et celles sur l'emploi total presque rien. Aucune des études du jour n'ajoute de barre. Si la prévision sur les salaires se vérifie, attendez-vous à plus d'orange pour les salaires des métiers qualifiés dont l'IA fait le cœur.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.
