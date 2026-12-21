@@ -1,0 +1,31 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+Une nouvelle étude sur l'IA et le travail, vérifiée sur son texte intégral.
+
+Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism"
+Federal Reserve Bank of New York, Liberty Street Economics, 16 décembre 2026. Rapport. Données d'enquête : les anticipations des travailleurs dans la Survey of Consumer Expectations, selon l'exposition de leur profession à l'IA ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+Ce que l'étude trouve. Les travailleurs des professions plus exposées à l'IA sont devenus plus pessimistes que les autres. Les auteurs attribuent aux répondants de la Survey of Consumer Expectations de la Fed de New York (2013 à juin 2026) un score d'exposition de leur profession à l'IA et les séparent à la médiane. La probabilité perçue de perdre son emploi dans l'année évoluait de concert dans les deux groupes jusqu'en 2023 ; en juin 2026, celle de la moitié la plus exposée dépassait l'autre de près de 3 points de pourcentage (28%). Sa probabilité d'une hausse du chômage américain dans l'année était supérieure de plus de 16 points (53%), un écart qui s'est creusé après la sortie de Claude Code en février 2025.
+
+Pourquoi c'est important. Principaux constats, l'écart entre anticipations et réalisations : l'étude prolonge Sacher et al. (2026) et Hartley et al. (2026), selon lesquels les travailleurs anticipent plus de pertes d'emploi que les données n'en montrent, en datant cet écart de l'arrivée des outils. La crainte d'un licenciement personnel monte moins que celle du chômage, ce qui concorde avec la section « Dispositifs d’exposition : embauches et entrée », où l'ajustement passe par moins d'embauches, non par des licenciements.
+
+Limite. Deux groupes comparés sans contrôles : les plus exposés sont plus diplômés et mieux payés, si bien que l'actualité de l'IA, plutôt que l'expérience au travail, peut expliquer l'écart. Les réponses sont des croyances, pas des résultats.
+
+https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/
+https://ajoly35.github.io/gen-ai-living-review/fr/latest/#johnson-et-al-2026-ai-exposure-and-the-rise-of-labor-market-pessimism
+
+——————————————————————————————
+
+IDÉES PRINCIPALES
+- De grands gains sur les tâches, aucun encore dans les agrégats. Dans les expériences de terrain, l'IA générative accroît la production sur des tâches étroites de 14 à 34%, surtout pour les travailleurs qui étaient les moins productifs auparavant. Dans les registres nordiques, l'emploi total, les heures et les revenus sont inchangés jusqu'ici.
+- L'ajustement passe par l'entrée, pas par les licenciements. Les embauches de jeunes dans les professions les plus exposées ont baissé aux États-Unis, en Suède, au Royaume-Uni et en France, jusqu'à un quart par rapport aux professions moins exposées, et les fins de contrat ont baissé aussi : les entreprises cessent d'embaucher des juniors plutôt que de licencier des salariés. Les embauches sont un petit flux, de sorte que le stock d'emplois évolue lentement et que les totaux paraissent stables.
+- Les professions exposées s'ajustent aussi par la rémunération. Les salaires des professions les plus exposées ont baissé d'environ 5% en 2026 sans changement des effectifs, et cela explique près d'un tiers de la baisse de la prime salariale des diplômés du supérieur.
+- Les résultats au niveau des entreprises divergent. Certaines entreprises adoptantes réduisent l'emploi junior d'environ 9% tandis que l'emploi senior est inchangé ; d'autres, surtout celles qui dépensent le plus en IA, ont crû et embauché davantage d'entrants. Qui compte comme entreprise adoptante explique une grande partie de l'écart, et savoir si la substitution ou l'échelle l'emporte est la grande question ouverte.
+- Les juniors perdent parce que leurs tâches sont les plus codifiables. L'IA accroît le plus la production des novices, mais l'embauche dépend de la demande pour la production de l'entreprise, pas de la production par travailleur. Si l'IA accomplit le travail routinier sur lequel les juniors se formaient, les entreprises ont moins de raisons de les embaucher et de les former.
+- L'organisation décide de la direction. La qualité du management, le coût de la réorganisation et la flexibilité du droit du travail déterminent la profondeur de l'adoption par les entreprises. Jusqu'ici, l'IA fait surtout gagner du temps au sein des emplois existants et fait descendre le savoir dans la hiérarchie ; de nouvelles tâches n'apparaissent que là où les employeurs se réorganisent.
+- Ce qui reste inconnu. La force de la réaction de la demande à une production moins chère, la part de la baisse de l'entrée qui revient à l'IA plutôt qu'au télétravail ou à un ralentissement amorcé en 2022, où s'arrête la baisse de l'entrée à mesure que les modèles s'améliorent, et qui capte les gains.
+
+Lire la revue complète: https://ajoly35.github.io/gen-ai-living-review/fr/
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.

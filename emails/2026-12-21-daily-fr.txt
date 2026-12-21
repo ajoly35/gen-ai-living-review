@@ -1,0 +1,67 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La nouvelle recherche du jour sur l'IA et le travail, en mots simples.
+
+IA et travail, en bref
+
+
+
+Aujourd'hui en trois lignes
+
+- Aux États-Unis, les salariés des métiers les plus ouverts à l'IA craignent désormais de perdre leur emploi environ un quart de plus que les autres.
+- Les relevés de 60 millions d'échanges avec l'IA de Google montrent qu'elle touche la plupart des métiers, mais rarement l'essentiel d'un métier.
+- Ensemble, ils disent que l'inquiétude va plus vite que ce que l'IA fait réellement au travail, pour l'instant.
+
+La nouvelle recherche, en mots simples
+
+Les salariés des métiers les plus ouverts à l'IA sont devenus plus inquiets que les autres
+
+Ce qu'elle explore. Chaque mois, la Réserve fédérale de New York demande à des ménages américains quelle chance ils ont de perdre leur emploi dans l'année. Ses économistes ont séparé les répondants en deux moitiés, selon la part du travail de leur métier que l'IA peut accélérer, et les ont suivies de 2013 à juin 2026.
+
+Pourquoi c'est important. Les deux moitiés répondaient de la même façon jusqu'en 2024. Ensuite, la moitié dont l'IA peut faire une plus grande part du travail s'est mise à s'inquiéter davantage. En juin 2026, sa crainte de perdre son propre emploi était plus forte d'environ un quart, et elle s'attendait une fois et demie plus souvent à une hausse du chômage. Cette crainte compte : elle décide si l'on se reconvertit ou si l'on change d'emploi.
+
+Ce que cela change aux preuves. Le résultat rejoint les enquêtes précédentes : les gens attendent bien plus de pertes d'emploi que les données n'en montrent. Les plus inquiets sont aussi plus diplômés et lisent peut-être plus d'articles sur l'IA. Leur crainte du chômage a plus monté que leur crainte pour leur propre poste, ce qui rejoint la revue : les entreprises embauchent moins de débutants plutôt qu'elles ne licencient.
+
+Entrée complète · Rapport
+
+L'IA de Google sert dans la plupart des métiers, mais pour une fine tranche de chacun
+
+Ce qu'elle explore. Des chercheurs de Google ont classé 60 millions de demandes anonymisées adressées à son IA, venues de 151 pays en septembre 2026, parmi les quelque deux mille activités du répertoire officiel américain des métiers.
+
+Pourquoi c'est important. 250 activités seulement, comme rédiger des documents, créer des visuels ou analyser des données, font près des trois quarts de l'usage professionnel. Elles apparaissent dans quatre métiers sur cinq, mais ne font la moitié du travail que dans un métier sur dix environ. Le travail ne représente qu'une conversation sur dix. Les adultes de moins de 35 ans l'utilisent deux fois plus que ceux de 45 à 64 ans.
+
+Ce que cela change aux preuves. C'est le deuxième grand relevé d'usage réel, après celui d'Anthropic, et il raconte la même histoire : partout, mais en surface. Google vend les produits qu'il mesure, et les relevés montrent ce que les gens demandent, pas s'ils ont gagné du temps.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+L'IA peut permettre à une entreprise de produire plus, ou de produire autant avec moins de monde. Les relevés de Google expliquent pourquoi aucune des deux ne se voit encore dans l'emploi total : une fine tranche de chaque métier fait gagner un peu de temps, sans remplacer presque aucun métier. Cela cadre avec les registres danois, où l'emploi, les heures et les salaires des métiers les plus ouverts à l'IA n'ont pas bougé.
+
+L'IA mord plutôt à l'entrée. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins embauchés dans les métiers que l'IA peut le plus faire, jusqu'à un quart de moins que dans les autres métiers. L'enquête de New York montre que les salariés le sentent : ils craignent davantage un marché du travail plus faible que pour leur propre poste. Les salaires de ces métiers ont aussi un peu baissé, d'environ un vingtième.
+
+Reste à savoir si la crainte est en avance ou erronée. La façon dont les entreprises se réorganisent décidera si la fine tranche s'élargit.
+
+Une idée expliquée : un salarié remplacé par l'IA peut-il se reconvertir vers mieux ?
+
+Pensez à une rédaction qui achète un logiciel pour écrire les comptes rendus de matchs de routine. L'employée qui les saisissait n'est plus nécessaire pour cette tâche. Peut-elle se reconvertir, et cela paie-t-il ?
+
+Hyman, Lahey, Ni et Pilossoph ont suivi près de cent mille passages par la formation professionnelle publique américaine entre 2012 et 2024. Ils ont comparé les personnes formées à des personnes semblables qui n'avaient reçu qu'une aide à la recherche d'emploi. Pour les salariés quittant les métiers que l'IA peut le plus faire, la formation ajoutait autrefois environ $1 000 de revenus par trimestre. En 2022 à 2024, elle en ajoutait environ $3 000. Une bonne part de ce gain vient du passage vers des métiers où l'IA pèse moins, comme les métiers du soin.
+
+Les personnes formées sont peut-être plus motivées que les autres, les revenus n'ont été suivis que moins d'un an, et presque aucune n'était un jeune cherchant un premier emploi.
+
+Pour un salarié, la reconversion n'est pas une impasse : elle rapporte plus, et non moins, depuis l'arrivée de l'IA. Pour un employeur ou un gouvernement, l'argent de la formation achète peut-être plus qu'avant, et l'enquête du jour montre que ceux qui en ont le plus besoin sont déjà inquiets.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour moins d'emplois, d'embauches ou de salaire, gris pour aucun effet mesurable, bleu pour des gains. Les expériences trouvent des gains, les études sur les embauches des baisses, celles sur l'emploi total rien encore. Aucune des études du jour n'ajoute de barre, car aucune ne mesure l'emploi ou les salaires. Les relevés de Google aident à comprendre les barres grises : un outil qui fait une fine tranche de chaque métier bouge à peine les totaux. L'enquête de New York mesure des craintes, qui penchent vers les barres orange, pas ce qui s'est produit.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.

@@ -1,0 +1,37 @@
+# New study: AI Exposure and the Rise of Labor Market Pessimism
+
+*One new study on AI and work, checked against its full text.*
+
+## Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism"
+
+Federal Reserve Bank of New York, Liberty Street Economics, 16 December 2026. [Report](https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/). Survey evidence: worker expectations in the Survey of Consumer Expectations by occupational AI exposure; descriptive, outside the review's causal evidence standard; reported as context.
+
+**What it finds.** Workers in more AI-exposed occupations have grown more pessimistic than others. The authors give respondents to the New York Fed Survey of Consumer Expectations (2013 to June 2026) an occupational AI exposure score and split them at the median. Expected chances of losing one's job within a year moved together until 2023; by June 2026 the more exposed half's was almost 3 percentage points (28%) higher. Its probability that US unemployment rises within a year was over 16 points (53%) higher, a gap that widened after Claude Code's release in February 2025.
+
+**Why it matters.** Main patterns, the gap between expectations and outcomes: it extends Sacher et al. (2026) and Hartley et al. (2026), who find workers expect more job loss than the data show, by dating that gap to the arrival of the tools. Own layoff fears rising less than unemployment fears matches section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), where adjustment runs through fewer hires, not layoffs.
+
+*Caveat.* Two groups compared without controls: more exposed workers are more educated and better paid, so news about AI, not experience at work, may drive the gap. Answers are beliefs, not outcomes.
+
+## Abi-Rafeh et al. (2026), "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0"
+
+Google AI & Economy Program, arXiv:2612.24667, 15 December 2026. [Paper](https://arxiv.org/abs/2612.24667). Descriptive usage data from Google AI products in 151 countries, classified by O\*NET work activity; outside the review's causal evidence standard; reported as context.
+
+**What it finds.** AI use at work is broad but shallow. Classifying 60.3 million interactions (Gemini App and AI Mode, 29 August to 25 September 2026, plus Gemini API calls) against 2,083 O\*NET detailed work activities, the authors find that 250 activities generate 73% of work-related use. These appear in 78% of occupations but cover at least half of a job's activities in only 11%. White-collar roles generate about 90% of work use; work is 9.7% of consumer conversations. Adults aged 18 to 34 adopt AI at twice the rate of those aged 45 to 64.
+
+**Why it matters.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it adds observed use from a second provider to Anthropic's index (Massenkoff and McCrory 2026), and its broad but shallow pattern matches the OECD survey of Filippucci et al. (2026). Low coverage of whole jobs keeps the diffusion term $$b_o\Delta a$$ small in Main patterns, consistent with flat aggregates in Humlum and Vestergaard (2025).
+
+*Caveat.* Google sells the products it measures, and the data exclude Workspace, enterprise accounts and agentic coding tools. Usage logs show what people ask, not time saved or jobs changed.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
