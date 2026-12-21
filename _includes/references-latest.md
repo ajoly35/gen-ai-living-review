@@ -1,3 +1,5 @@
+Abi-Rafeh, Rossi, Guillaume Aimard, Yiyuan Chen, Mihai Codreanu, Zanna Iscenko, Joseph Levine, Shree Pandya, Vivek Sampathkumar, Scott Strand, Jacob Light, Natalia Ordaz Reynoso, Arthur Turrell, Daniel Rock, Anu Madgavkar, Fabien Curto Millet, and James Manyika. 2026. *Useful, Ubiquitous, Uneven: Findings from Google’s AI & Economy ATLAS 2.0*. arXiv:2612.24667. Google AI & Economy Program, 15 December. [Link](https://arxiv.org/abs/2612.24667).
+
 Acharya, Viral V., Xuehua Shao, and Zhaoxia Xu. 2026. *AI and Productivity: The Role of Innovation*. Working paper. NYU Stern School of Business, 7 December. [Link](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf).
 
 Aghion, Philippe, Benjamin F. Jones, and Charles I. Jones. 2019. “Artificial Intelligence and Economic Growth.” In *The Economics of Artificial Intelligence: An Agenda*, edited by Ajay Agrawal, Joshua Gans, and Avi Goldfarb, 237–82. University of Chicago Press.
@@ -41,6 +43,8 @@ Frank, Morgan R., Daniel Rock, Matthew Beane, and Benjamin Labaschin. 2026. *Mak
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
 Hirano, Tomohiro, and Keiichi Kishi. 2026. *AI Booms or AI Bubbles: Uncertainty about Who Gains from AI*. arXiv:2612.24388. Royal Holloway, University of London, and Kansai University, December. [Link](https://arxiv.org/abs/2612.24388).
+
+Johnson, Annika, Gizem Kosar, Eungik Lee, Nick Montalbano, and Wilbert van der Klaauw. 2026. “AI Exposure and the Rise of Labor Market Pessimism.” *Liberty Street Economics*, Federal Reserve Bank of New York, 16 December. [Link](https://doi.org/10.59576/lse.20261216).
 
 Jones, Charles I., and Christopher Tonetti. 2026. *Past Automation and Future AI: How Weak Links Tame the Growth Explosion*. Working Paper No. 36050. NBER. [Link](https://www.nber.org/papers/w36050).
 

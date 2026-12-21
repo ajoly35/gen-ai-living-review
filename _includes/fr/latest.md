@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism" {#johnson-et-al-2026-ai-exposure-and-the-rise-of-labor-market-pessimism}
+<!-- kind: paper -->
+
+Federal Reserve Bank of New York, Liberty Street Economics, 16 décembre 2026. [Rapport](https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/). Données d'enquête : les anticipations des travailleurs dans la Survey of Consumer Expectations, selon l'exposition de leur profession à l'IA ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : si les travailleurs américains des métiers les plus ouverts à l'IA craignent désormais davantage que les autres de perdre leur emploi.
+Pourquoi c'est important : la crainte oriente les choix, comme se reconvertir ou changer d'emploi, avant même toute perte d'emploi.
+Ce que cela change aux preuves : comme les enquêtes précédentes, elle montre une inquiétude en avance sur les données, qui montrent moins d'embauches de jeunes, pas de licenciements.
+
+**Ce que l'étude trouve.** Les travailleurs des professions plus exposées à l'IA sont devenus plus pessimistes que les autres. Les auteurs attribuent aux répondants de la Survey of Consumer Expectations de la Fed de New York (2013 à juin 2026) un score d'exposition de leur profession à l'IA et les séparent à la médiane. La probabilité perçue de perdre son emploi dans l'année évoluait de concert dans les deux groupes jusqu'en 2023 ; en juin 2026, celle de la moitié la plus exposée dépassait l'autre de près de 3 points de pourcentage (28%). Sa probabilité d'une hausse du chômage américain dans l'année était supérieure de plus de 16 points (53%), un écart qui s'est creusé après la sortie de Claude Code en février 2025.
+
+**Où cela se place.** Principaux constats, l'écart entre anticipations et réalisations : l'étude prolonge Sacher et al. (2026) et Hartley et al. (2026), selon lesquels les travailleurs anticipent plus de pertes d'emploi que les données n'en montrent, en datant cet écart de l'arrivée des outils. La crainte d'un licenciement personnel monte moins que celle du chômage, ce qui concorde avec la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry), où l'ajustement passe par moins d'embauches, non par des licenciements.
+
+**Limite.** Deux groupes comparés sans contrôles : les plus exposés sont plus diplômés et mieux payés, si bien que l'actualité de l'IA, plutôt que l'expérience au travail, peut expliquer l'écart. Les réponses sont des croyances, pas des résultats.
+
+### Abi-Rafeh et al. (2026), "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0" {#abi-rafeh-et-al-2026-useful-ubiquitous-uneven-findings-from-googles-ai--economy-atlas-20}
+<!-- kind: paper -->
+
+Google AI & Economy Program, arXiv:2612.24667, 15 décembre 2026. [Article](https://arxiv.org/abs/2612.24667). Données d'usage descriptives tirées des produits d'IA de Google dans 151 pays, classées par activité de travail O\*NET ; hors du standard de preuve causale de la revue ; présentées comme contexte.
+
+**En bref.**
+Ce qu'elle explore : ce que les habitants de 151 pays demandent à l'IA de Google, au travail et à la maison.
+Pourquoi c'est important : les listes de ce que l'IA pourrait faire disent peu de chose de son usage. Les relevés d'usage montrent sa profondeur réelle.
+Ce que cela change aux preuves : l'IA touche la plupart des métiers mais rarement l'essentiel d'un métier, ce qui cadre avec des totaux d'emploi stables à ce jour.
+
+**Ce que l'étude trouve.** L'usage de l'IA au travail est large mais superficiel. En classant 60,3 millions d'interactions (Gemini App et AI Mode du 29 août au 25 septembre 2026, plus des appels à l'API Gemini) selon 2 083 activités de travail détaillées d'O\*NET, les auteurs trouvent que 250 activités produisent 73% de l'usage lié au travail. Elles figurent dans 78% des professions mais couvrent au moins la moitié des activités d'un métier dans 11% seulement. Les professions de bureau produisent environ 90% de l'usage professionnel ; le travail représente 9,7% des conversations grand public. Les adultes de 18 à 34 ans adoptent l'IA deux fois plus que ceux de 45 à 64 ans.
+
+**Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : l'étude ajoute l'usage observé d'un second fournisseur à l'indice d'Anthropic (Massenkoff et McCrory 2026), et son constat d'un usage large mais superficiel concorde avec l'enquête de l'OCDE de Filippucci et al. (2026). La faible couverture des métiers entiers maintient petit le terme de diffusion $$b_o\Delta a$$ des Principaux constats, en cohérence avec les agrégats stables de Humlum et Vestergaard (2025).
+
+**Limite.** Google vend les produits qu'il mesure, et les données excluent Workspace, les comptes entreprise et les outils de code agentiques. Les journaux d'usage montrent les demandes, pas le temps gagné ni les emplois modifiés.
+
 ### Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?" {#fan-and-restrepo-2026-a-theory-of-partial-automation-will-jobs-be-commoditized-or-winner-take-all}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : elle explique environ un cinquième du recul r
 **Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : elle ajoute au recul des embauches de jeunes chez Brynjolfsson et al. (2025), Tucker (2026) et Bhardwaj (2026) un canal qui passe par la capacité de sélection des entreprises, le terme d'éligibilité $$ps_o$$, et non par la substitution des tâches. Elle étaye la perte de sélection modélisée par Leung (2026) et résiste aux contrôles pour le télétravail demandés par Emanuel et al. (2026).
 
 **Limite.** La lisibilité n'est pas aléatoire : les professions à parcours balisé ont pu connaître une demande différente depuis 2022. La part d'un cinquième traite le cinquième le plus lisible comme épargné, une borne inférieure selon les auteurs.
-
-### Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026" {#bhardwaj-2026-young-workers-and-generative-ai-exposed-occupations-evidence-from-the-current-population-survey-2015-2026}
-<!-- kind: paper -->
-
-Document de travail arXiv econ.GN, Unified Open Intelligence, 16 novembre 2026. [Article](https://arxiv.org/abs/2612.08082). Dispositif d'exposition pré-enregistré : 22 à 25 ans contre 35 à 49 ans, professions les plus contre les moins exposées, avec un placebo 2015 à 2019 ; l'auteur ne revendique pas d'effet causal.
-
-**En bref.**
-Ce qu'elle explore : si la grande enquête américaine auprès des ménages montre des jeunes quittant les métiers les plus ouverts à l'IA depuis fin 2022.
-Pourquoi c'est important : elle vérifie un résultat très cité, tiré de fiches de paie, sur des données publiques nationales, avec un test fixé avant tout calcul.
-Ce que cela change aux preuves : elle confirme moins de jeunes dans les métiers exposés, environ moitié moins que les fiches de paie, et surtout en 2026.
-
-**Ce que l'étude trouve.** Les jeunes ont quitté les professions les plus exposées, moins et plus tard que ne le suggèrent les données de paie. Dans 141 fichiers mensuels de la Current Population Survey (2015 à 2026), avec des quintiles d'exposition figés l'année précédant ChatGPT, le rapport entre l'emploi des deux quintiles supérieurs et celui des trois inférieurs a baissé de 9.0% chez les 22 à 25 ans par rapport aux 35 à 49 ans, entre décembre 2021 à novembre 2022 et décembre 2024 à octobre 2026. Environ 38% vient de la hausse du rapport des plus âgés ; face aux 50 à 64 ans, les 5.0% ne se distinguent pas de zéro. L'essentiel se produit en 2026. Sur la fenêtre des données de paie, le rapport des jeunes baisse de 9.2%, contre un écart de 19% dans ces données.
-
-**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : elle confirme Brynjolfsson et al. (2025) sur données publiques, avec un effet environ deux fois plus faible, et rejoint Dominski, Boes et Lee (2026). Elle ne peut pas séparer l'IA du télétravail, comme le soulignent Emanuel et al. (2026).
-
-**Limite.** L'enquête mesure où les gens travaillent, pas les embauches, et les cellules de 2026 sont les plus minces. L'année de base était déjà sous le niveau de 2015 à 2019, et le test de calendrier a été ajouté après les résultats.
-
-### Leung (2026), "Artificial Intelligence, Screening, and the Promotion Pipeline" {#leung-2026-artificial-intelligence-screening-and-the-promotion-pipeline}
-<!-- kind: paper -->
-
-Document de travail arXiv econ.TH, Hong Kong Baptist University, 1er décembre 2026. [Article](https://arxiv.org/abs/2612.01082). Théorie : modèle à générations imbriquées d'une entreprise à deux niveaux qui apprend la compétence des juniors par leur production ; pas de données.
-
-**En bref.**
-Ce qu'elle explore : ce que deviennent les promotions quand l'IA rend le travail de tous les juniors semblable, et que l'entreprise ne repère plus ses futurs cadres.
-Pourquoi c'est important : les postes de junior servent aussi à tester qui doit monter. Les supprimer, ou les confier à l'IA, peut affaiblir l'encadrement futur.
-Ce que cela change aux preuves : elle donne une raison, au-delà de la production, aux écarts entre entreprises, et avertit que les gains initiaux peuvent s'inverser.
-
-**Ce que l'étude trouve.** L'IA n'accroît la valeur de l'entreprise que si le gain de production dépasse le coût d'une moins bonne sélection des cadres ; l'entreprise peut donc vouloir que l'IA fasse une partie du travail junior, pas tout. Comme l'IA aide surtout les moins compétents, elle resserre les performances et affaiblit la sélection. Dans les entreprises fondées sur les procédures, où les résultats au sommet dépendent peu du titulaire, l'IA élargit la base de la hiérarchie. Dans celles fondées sur le talent, elle le fait à faible usage mais alourdit le sommet à fort usage, et dégrade plus probablement la qualité des cadres. Le profit monte toujours d'abord, car les cadres moins bien sélectionnés arrivent un cycle de promotion plus tard. Les salariés investissent aussi moins dans leurs compétences.
-
-**Où cela se place.** Sections [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et [« Qui détient le savoir ? »](#who-holds-knowledge) : elle ajoute un canal de sélection aux hiérarchies de connaissance d'Ide et Talamàs (2025) et au canal de formation de Garicano et Rayo (2025). Elle concilie des entreprises plus plates après adoption et moins de juniors par senior chez Brynjolfsson et al. (2025) et Hosseini et Lichtinger (2025).
-
-**Limite.** La perte d'information est supposée sous forme réduite, non mesurée, et le modèle porte sur une seule entreprise au nombre de postes fixe. Les prédictions sont qualitatives et non testées.

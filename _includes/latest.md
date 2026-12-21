@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+Federal Reserve Bank of New York, Liberty Street Economics, 16 December 2026. [Report](https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/). Survey evidence: worker expectations in the Survey of Consumer Expectations by occupational AI exposure; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Whether American workers in the jobs most open to AI now worry more than others about losing them.
+Why it matters: Fear shapes choices, such as retraining or switching jobs, before any job is lost.
+How it fits the evidence: Like earlier surveys, it finds worry running ahead of the data, which show fewer young hires, not layoffs.
+
+**What it finds.** Workers in more AI-exposed occupations have grown more pessimistic than others. The authors give respondents to the New York Fed Survey of Consumer Expectations (2013 to June 2026) an occupational AI exposure score and split them at the median. Expected chances of losing one's job within a year moved together until 2023; by June 2026 the more exposed half's was almost 3 percentage points (28%) higher. Its probability that US unemployment rises within a year was over 16 points (53%) higher, a gap that widened after Claude Code's release in February 2025.
+
+**Where it fits.** Main patterns, the gap between expectations and outcomes: it extends Sacher et al. (2026) and Hartley et al. (2026), who find workers expect more job loss than the data show, by dating that gap to the arrival of the tools. Own layoff fears rising less than unemployment fears matches section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), where adjustment runs through fewer hires, not layoffs.
+
+**Caveat.** Two groups compared without controls: more exposed workers are more educated and better paid, so news about AI, not experience at work, may drive the gap. Answers are beliefs, not outcomes.
+
+### Abi-Rafeh et al. (2026), "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+Google AI & Economy Program, arXiv:2612.24667, 15 December 2026. [Paper](https://arxiv.org/abs/2612.24667). Descriptive usage data from Google AI products in 151 countries, classified by O\*NET work activity; outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: What people in 151 countries ask Google's AI to do, at work and at home.
+Why it matters: Lists of what AI could do say little about its use. Usage records show how deep it goes.
+How it fits the evidence: AI touches most jobs but rarely most of a job, which fits flat employment totals so far.
+
+**What it finds.** AI use at work is broad but shallow. Classifying 60.3 million interactions (Gemini App and AI Mode, 29 August to 25 September 2026, plus Gemini API calls) against 2,083 O\*NET detailed work activities, the authors find that 250 activities generate 73% of work-related use. These appear in 78% of occupations but cover at least half of a job's activities in only 11%. White-collar roles generate about 90% of work use; work is 9.7% of consumer conversations. Adults aged 18 to 34 adopt AI at twice the rate of those aged 45 to 64.
+
+**Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it adds observed use from a second provider to Anthropic's index (Massenkoff and McCrory 2026), and its broad but shallow pattern matches the OECD survey of Filippucci et al. (2026). Low coverage of whole jobs keeps the diffusion term $$b_o\Delta a$$ small in Main patterns, consistent with flat aggregates in Humlum and Vestergaard (2025).
+
+**Caveat.** Google sells the products it measures, and the data exclude Workspace, enterprise accounts and agentic coding tools. Usage logs show what people ask, not time saved or jobs changed.
+
 ### Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -305,37 +339,3 @@ How it fits the evidence: It accounts for about a fifth of the relative fall in 
 **Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it adds a channel for the fall in young hiring in Brynjolfsson et al. (2025), Tucker (2026) and Bhardwaj (2026) that runs through firms' ability to screen, the eligibility term $$ps_o$$, not task substitution. It gives evidence for the screening loss modelled by Leung (2026), and holds with controls for remote work, as Emanuel et al. (2026) urge.
 
 **Caveat.** Legibility is not random: occupations with set career paths may have had different demand since 2022. The one-fifth share treats the most legible fifth of occupations as untouched, a lower bound by the authors' account.
-
-### Bhardwaj (2026), "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-arXiv econ.GN working paper, Unified Open Intelligence, 16 November 2026. [Paper](https://arxiv.org/abs/2612.08082). Pre-registered exposure design: ages 22 to 25 against 35 to 49, most against least exposed occupations, with a 2015 to 2019 placebo; the author does not claim a causal effect.
-
-**In brief.**
-What it explores: Whether the main US household survey shows young workers moving out of the jobs most open to AI since late 2022.
-Why it matters: It checks a much-cited payroll finding in public national data, with the test written down before any result was computed.
-How it fits the evidence: It confirms fewer young workers in AI-exposed jobs, at about half the payroll size, and mostly in 2026.
-
-**What it finds.** Young workers left the most exposed occupations, less and later than payroll data suggest. In 141 monthly Current Population Survey files (2015 to 2026), with exposure quintiles frozen in the year before ChatGPT, the ratio of employment in the top two to the bottom three quintiles fell 9.0% at ages 22 to 25 relative to ages 35 to 49, between December 2021 to November 2022 and December 2024 to October 2026. About 38% reflects the older ratio rising; against ages 50 to 64, the 5.0% is not distinguishable from zero. Most falls in 2026. At the payroll window, the young ratio fell 9.2%, against a 19% payroll gap.
-
-**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms Brynjolfsson et al. (2025) in public data at about half the size, and matches Dominski, Boes and Lee (2026). It cannot separate AI from remote work, as Emanuel et al. (2026) warn.
-
-**Caveat.** The survey measures where people work, not hiring, and 2026 cells are the thinnest. The base year already sat below 2015 to 2019, and the timing test was added after the results.
-
-### Leung (2026), "Artificial Intelligence, Screening, and the Promotion Pipeline"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-arXiv econ.TH working paper, Hong Kong Baptist University, 1 December 2026. [Paper](https://arxiv.org/abs/2612.01082). Theory: overlapping-generations model of a two-tier firm that learns junior workers' ability from their output; no data.
-
-**In brief.**
-What it explores: What happens to promotions when AI makes every junior's work look alike, so the firm can no longer spot its future managers.
-Why it matters: Junior jobs are also a test of who should rise. Cutting them, or filling them with AI, can weaken a firm's future management.
-How it fits the evidence: It offers a reason, beyond output, why firms differ in cutting juniors, and warns that early gains may reverse.
-
-**What it finds.** AI raises a firm's value only if the output gain exceeds the cost of choosing managers less well, so a firm may want AI to do part of junior work but not all of it. Because AI lifts weak workers most, it compresses performance and weakens screening. In process-driven firms, where top results depend little on who holds the job, AI makes the hierarchy more bottom-heavy. In talent-driven firms it does so at low use but makes it more top-heavy at high use, and it more likely lowers manager quality. Profit always rises at first, since worse-screened managers arrive one promotion cycle later. Workers also invest less in skills.
-
-**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and [“Who holds knowledge?”](#who-holds-knowledge): it adds a screening channel to the knowledge hierarchies of Ide and Talamàs (2025) and the training channel of Garicano and Rayo (2025). It reconciles flatter firms after adoption with fewer juniors per senior in Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025).
-
-**Caveat.** The loss of signal is assumed in reduced form, not measured, and the model has one firm with a fixed number of positions. Predictions are qualitative and untested.
