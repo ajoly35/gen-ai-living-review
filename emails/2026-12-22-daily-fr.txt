@@ -1,0 +1,65 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La nouvelle recherche du jour sur l'IA et le travail, en mots simples.
+
+IA et travail, en bref
+
+
+
+Aujourd'hui en trois lignes
+
+- Aux États-Unis, les districts scolaires qui ont acheté des outils d'IA pour leurs enseignants ont vu leurs élèves progresser, surtout au collège, pour moins de quatre dollars par élève et par an.
+- Le gain vient d'enseignants qui ont changé leur façon d'enseigner, avec une formation de leur employeur, pas du temps gagné.
+- Une nouvelle théorie avance que si l'IA fait le travail des débutants, le salaire d'entrée peut baisser, mais l'expérience valoir davantage sur une carrière.
+
+La nouvelle recherche, en mots simples
+
+Les écoles qui ont donné des outils d'IA aux enseignants ont vu leurs élèves progresser
+
+Ce qu'elle explore. Campos et ses coauteurs ont relevé les achats, par des districts scolaires américains, d'outils d'IA pour enseignants, qui rédigent des plans de cours ou adaptent une fiche au niveau d'un élève. Sur environ 28 000 écoles, ils comparent les 353 districts acheteurs entre 2024 et 2026 aux districts du même État qui n'avaient pas acheté, ou pas encore.
+
+Pourquoi c'est important. Deux ans plus tard, leurs élèves font un peu mieux en mathématiques et en anglais. Le collège gagne le plus : presque deux fois ce qu'apportent quatre années de mille dollars de plus par élève, pour moins de quatre dollars par élève. Il est rare de voir l'IA changer le résultat d'un métier, pas seulement sa durée.
+
+Ce que cela change aux preuves. Beaucoup d'enseignants utilisaient déjà l'IA seuls : la moitié environ là où le district n'a pas acheté, quatre sur cinq ailleurs. Le temps gagné déclaré est le même. Ce qui change, c'est l'enseignement, plus adapté aux petits groupes, et la formation. Les districts ont choisi quand acheter, et les plus motivés ont pu changer autre chose.
+
+Entrée complète · Article
+
+Si l'IA fait le travail des débutants, l'expérience pourrait valoir plus, pas moins
+
+Ce qu'elle explore. Alvarez, Buera et Trachter modélisent les carrières. Les jeunes apprennent un métier en faisant le travail de débutant. L'IA peut faire une partie de ce travail, pas ce que savent les anciens.
+
+Pourquoi c'est important. Beaucoup craignent que, si l'IA prend les tâches des débutants, personne ne devienne l'expert de demain. Ici, les jeunes continuent de travailler et d'apprendre. Le salaire d'entrée baisse par rapport à celui des anciens, les carrières deviennent plus pentues et les gains sur toute une vie augmentent pour tous.
+
+Ce que cela change aux preuves. C'est une théorie, sans données nouvelles, qui n'explique pas les jeunes sans premier emploi que montrent les données. Elle dit quoi surveiller : les salaires d'entrée dans les métiers les plus ouverts à l'IA.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Avec l'IA, un employeur peut faire le même travail avec moins de monde, ou faire plus et mieux avec les mêmes personnes. Les écoles se rangent du second côté : elles ont gardé leurs enseignants, et moins sont partis. L'outil leur a permis d'adapter les cours à chaque élève, ce qu'ils avaient rarement le temps de faire.
+
+L'organisation décide aussi de la direction. Seuls, les enseignants gagnaient du temps mais enseignaient comme avant. Là où l'employeur a acheté l'outil et formé les équipes, l'enseignement a changé et les résultats ont suivi.
+
+L'article théorique touche au constat le plus net de la revue : aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins souvent embauchés dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins qu'ailleurs. Les salaires de ces métiers ont aussi reculé, d'environ un vingtième. Selon le modèle, l'ajustement passerait surtout par la paie, pas par une formation perdue. On ne sait pas encore lequel l'emportera.
+
+Une idée expliquée : pas de vague de licenciements, mais moins de premiers emplois
+
+Imaginez un service hospitalier qui confie à l'IA les comptes rendus des patients. Aucune infirmière n'est renvoyée. Mais quand deux partent à la retraite, le service n'en remplace qu'une, et l'élève qui finit son stage n'obtient pas de poste. Il manque une débutante.
+
+Les meilleures études le confirment. Avec des données publiques américaines, Tucker (2026) montre que l'emploi des 22 à 24 ans, dans le cinquième des secteurs et des États les plus ouverts à l'IA, a baissé d'environ un huitième en deux ans et demi par rapport aux autres, surtout par moins d'embauches. En Suède, Lodefalk et ses coauteurs (2026) trouvent environ un jeune sur vingt de moins dans les métiers les plus ouverts à l'IA début 2025. Pourtant, au Danemark, Humlum et Vestergaard (2025) ne voient aucun changement de salaire, d'heures ou d'emplois chez les utilisateurs de chatbots. Les deux tiennent ensemble : les salariés gardent leur poste, mais la porte s'ouvre moins souvent.
+
+Pour un étudiant, le premier emploi est désormais l'étape difficile : cherchez tôt une première expérience. Pour un employeur : si vous embauchez moins de débutants, qui seront vos cadres dans dix ans ?
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+Chaque barre compte des études : orange pour moins d'emplois, d'embauches ou de salaire, gris pour aucun effet mesurable, bleu pour des gains. Les expériences trouvent des gains, les études sur les embauches des baisses, celles sur l'emploi total rien encore. Les études du jour n'ajoutent aucune barre : aucune ne mesure l'emploi ou les salaires. L'étude sur les écoles, qui mesure ce que produisent les enseignants, rejoint dans l'esprit les expériences en bleu. La théorie suggère que l'orange des embauches pourrait bientôt gagner les salaires.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.

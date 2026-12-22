@@ -1,0 +1,61 @@
+# AI and work, in brief: 22 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- American school districts that bought AI tools for their teachers saw pupils' test results rise, most in middle schools, for under four dollars per pupil a year.
+- The gain came from teachers changing how they teach, with training from their employer, not from time saved.
+- A new theory argues that if AI does beginners' work, starting pay may fall but experience could become worth more over a career.
+
+## New research, in plain words
+
+### Schools that gave teachers AI tools saw pupils do better in tests
+
+**What it explores.** Campos and co-authors collected the purchase records of US school districts that bought AI tools built for teachers, which write lesson plans or adapt a worksheet to a pupil's level. Across about 28,000 schools in 36 states, they compare the 353 districts that bought one between 2024 and 2026 with districts in the same state that had not, or not yet.
+
+**Why it matters.** Two years on, pupils in buying districts scored a little higher in maths and English. Middle schools gained most: nearly twice what four years of an extra thousand dollars per pupil buys, for under four dollars per pupil. It is rare to see AI change the result of a job, not just its hours.
+
+**How it fits the evidence.** Many teachers already used AI on their own: about half in districts that did not buy, four in five in those that did. Both groups of headteachers reported the same time saved. What differed was teaching, with more lessons tailored to small groups, and more training. Districts chose when to buy, so the keenest may have changed other things too.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#campos-et-al-2026-the-effects-of-teacher-facing-generative-ai-national-k-12-evidence) · [Paper](https://www.nber.org/papers/w36146)
+
+### If AI does beginners' work, experience may become worth more, not less
+
+**What it explores.** Alvarez, Buera and Trachter build a model of careers. The young learn a trade by doing junior work, on a given technology. AI can do some junior work, but not what experienced people know.
+
+**Why it matters.** Many fear that if AI takes junior tasks, nobody will train to become tomorrow's expert. In this model the young still work and learn. Starting pay falls compared with senior pay, careers get steeper, and lifetime earnings rise for everyone.
+
+**How it fits the evidence.** It is a theory, not new data, and it cannot explain young people who find no first job at all, which the data show. It points to something to watch: falling starting pay in the jobs most open to AI.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#alvarez-buera-and-trachter-2026-where-the-young-learn-ai-and-the-pipeline-of-experts) · [Paper](https://www.nber.org/papers/w36166)
+
+## How it fits together
+
+When an employer adopts AI, it can do the same work with fewer people, or more and better work with the same people. The school study sits on the second side. Districts kept their teachers, and fewer left. The tool let teachers do something they rarely had time for: adapting lessons to each pupil.
+
+It also shows that organisation decides the direction. Teachers using AI on their own saved time but taught much as before. Where the employer bought the tool and trained staff, teaching changed and results improved. New kinds of work appear where employers reorganise.
+
+The theory paper speaks to the review's sharpest finding. In the United States, Sweden, the United Kingdom and France, young people are hired less often into the jobs most open to AI, by up to a quarter compared with other jobs. Pay in those jobs has slipped by about a twentieth. The model says the change could run mostly through pay rather than lost training. Which one the coming years show is still unknown.
+
+## One idea, explained: no wave of layoffs, yet fewer first jobs: how both can be true
+
+Think of a hospital ward that starts using AI to write up patient notes. No nurse is sent home. But when two nurses retire, the ward hires one replacement, and the student finishing a placement is not offered a post. The difference is a missing beginner.
+
+This is what the best studies find. Using US government records, Tucker (2026) finds that employment of 22 to 24 year olds in the fifth of industries and states most open to AI fell by about an eighth over two and a half years, compared with others, mostly through fewer hires. In Sweden, Lodefalk and co-authors (2026) find about one in twenty fewer young people in the jobs most open to AI by early 2025. Yet in Denmark, Humlum and Vestergaard (2025) find no change in pay, hours or jobs for chatbot users. Both hold because people in work keep their jobs while the door opens less often, and totals barely move.
+
+For a student, the first job is now the hard part, so early experience is worth chasing. For an employer, the question is: if you hire fewer beginners, who will be senior in ten years?
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay. Orange means fewer jobs, fewer hires or lower pay; grey, no measurable effect; blue, gains. Experiments find gains, studies of who gets hired find falls, studies of total employment find nothing yet. Neither of today's papers adds a bar, since neither measures jobs or pay. The school study, which measures what teachers produce, sits in spirit with the blue experiments. The theory paper suggests the orange bars on hiring may soon show in pay too.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

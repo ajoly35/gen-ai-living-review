@@ -1,0 +1,37 @@
+# New study: The Effects of Teacher-Facing Generative AI: National K-12 Evidence
+
+*One new study on AI and work, checked against its full text.*
+
+## Campos et al. (2026), "The Effects of Teacher-Facing Generative AI: National K-12 Evidence"
+
+NBER Working Paper 36146, December 2026 (dated 14 December). [Paper](https://www.nber.org/papers/w36146). Staggered difference in differences on district purchases of teacher AI platforms, 28,313 schools in 36 US states, plus a principal survey and platform records.
+
+**What it finds.** District purchases of teacher AI platforms raised test scores. Linking procurement records to grade 3 to 8 school results (5,076 districts, 353 adopting by spring 2024, 2025 or 2026), the authors compare adopting schools with not-yet or never-adopting schools in the same state. Two years after adoption, achievement was 0.066 school-level standard deviations higher, and 0.136 in middle schools, at a median licence cost of &#36;3.8 per pupil. In a survey of 1,054 principals, teacher use was 79.5% in adopting districts against 47.3% elsewhere. Reported time savings did not differ; differentiated instruction and AI training did. School-level teacher turnover fell 1.6 percentage points in eight states.
+
+**Why it matters.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): gains appear where the employer bundles the tool with training, not where teachers already used it alone. It extends Dillon et al. (2025), where AI saved time within unchanged tasks: here time savings are equal across groups and the gain comes from new task content. Like Brynjolfsson, Li and Raymond (2025), it measures output, not employment.
+
+*Caveat.* Districts chose when to buy, so keen districts may have changed other things too; pre-adoption trends are flat. Only 15% of invited principals answered, and the evidence on mechanisms is descriptive.
+
+## Alvarez, Buera and Trachter (2026), "Where the Young Learn: AI and the Pipeline of Experts"
+
+NBER Working Paper 36166, December 2026 (dated 21 December). [Paper](https://www.nber.org/papers/w36166). Theory: a vintage human capital model in which AI replaces junior work; no new data; reported for the debate on junior hiring.
+
+**What it finds.** Cheaper AI that replaces junior work raises the value of experience. Extending Chari and Hopenhayn (1991), skills are specific to a technology and learnt only through junior work. Old technologies must pay the young more, since their skills soon become obsolete, so they use AI most. Cheaper AI therefore keeps old technologies in use longer, lowers junior relative to senior wages, steepens careers and raises every worker's lifetime earnings. This requires experience to be less substitutable for junior work than AI is. AI spending relative to labour income, by technology, governs the effects. When AI is nearly free and experience essential, the young train almost only in the newest technology.
+
+**Why it matters.** Section [“Why these patterns: theory”](#why-these-patterns-theory): it shows why fewer junior hires, as in Hosseini and Lichtinger (2025), need not mean fewer future experts. Unlike Garicano and Rayo (2025), training never stops; adjustment runs through junior wages, the pay channel of Azar et al. (2026b). It also predicts junior employment falling relative to senior employment within adopters.
+
+*Caveat.* Every young worker works, so the model cannot produce the falls in youth employment seen in the data. Results hinge on how easily experience substitutes for junior work, which the paper does not estimate.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
