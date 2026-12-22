@@ -32,13 +32,13 @@
   }
  ],
  "adoption": {
-  "wave": "2026-08",
-  "wave_en": "August 2026",
-  "wave_fr": "août 2026",
-  "any": 60.8,
-  "work": 40.5,
-  "any_prev": 54.5,
-  "work_prev": 37.4
+  "wave": "2026-11",
+  "wave_en": "November 2026",
+  "wave_fr": "novembre 2026",
+  "any": 61.0,
+  "work": 38.2,
+  "any_prev": 56.0,
+  "work_prev": 40.6
  },
  "lift": {
   "genai_total": 4576,
@@ -51,5 +51,5 @@
   "quarter_en": "Q3 2025",
   "quarter_fr": "3e trimestre 2025"
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-22"
 }
