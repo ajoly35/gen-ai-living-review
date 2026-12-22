@@ -6,15 +6,17 @@ Aghion, Philippe, Benjamin F. Jones, and Charles I. Jones. 2019. “Artificial I
 
 Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor Market Reallocation*. Working paper. Board of Governors of the Federal Reserve System, 16 July; posted by the Federal Reserve Bank of San Francisco, 17 November. [Link](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/).
 
+Alvarez, Fernando E., Francisco J. Buera, and Nicholas Trachter. 2026. *Where the Young Learn: AI and the Pipeline of Experts*. Working Paper No. 36166. NBER, December. [Link](https://www.nber.org/papers/w36166).
+
 Bhardwaj, Manu. 2026. *Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015–2026*. arXiv:2612.08082. Unified Open Intelligence, November. [Link](https://arxiv.org/abs/2612.08082).
 
 Bick, Alexander, Adam Blandin, David J. Deming, and Tyler Schumacher. 2026. *What Work Does Generative AI Do?* Working Paper 2026-017B. Federal Reserve Bank of St. Louis, December. [Link](https://doi.org/10.20955/wp.2026.017).
 
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
 
-Borlescu, Ana Maria, Dimitris Georgarakos, Geoff Kenny, Justus Meyer, and Trixi Pairan. 2026. *AI at Work: Perceived Productivity Gains and Expectations in the Euro Area*. Research Bulletin. European Central Bank, 9 December. [Link](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html).
-
 Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise of Agents and the Labor Market*. arXiv:2611.27210. [Link](https://arxiv.org/abs/2611.27210).
+
+Campos, Christopher, Eric Chyn, Ryan Lee, and John Singleton. 2026. *The Effects of Teacher-Facing Generative AI: National K-12 Evidence*. Working Paper No. 36146. NBER, December. [Link](https://www.nber.org/papers/w36146).
 
 Carollo, Nick, Leland D. Crane, Daniel Garcia Molina, and Joseph Nichols. 2026. *Artificial Intelligence and the U.S. Economy: Current Evidence*. Finance and Economics Discussion Series 2026-074. Board of Governors of the Federal Reserve System, 12 November. [Link](https://doi.org/10.17016/FEDS.2026.074).
 
@@ -63,8 +65,6 @@ Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Str
 Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. *Coding Agents in the Social Sciences*. Working Paper No. 2026-03. The Anthropic Institute, 7 December. [Link](https://www.anthropic.com/research/working-papers/2026-03).
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
-
-Ramani, Arjun, and Whitney Zhang. 2026. *Adversarial Hiring*. Job market paper, Department of Economics, MIT, 7 December. [Link](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view).
 
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 

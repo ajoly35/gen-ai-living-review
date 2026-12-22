@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Campos et al. (2026), "The Effects of Teacher-Facing Generative AI: National K-12 Evidence" {#campos-et-al-2026-the-effects-of-teacher-facing-generative-ai-national-k-12-evidence}
+<!-- kind: paper -->
+
+NBER Working Paper 36146, décembre 2026 (daté du 14 décembre). [Article](https://www.nber.org/papers/w36146). Doubles différences échelonnées sur les achats de plateformes d'IA pour enseignants par les districts scolaires, 28 313 écoles dans 36 États américains, avec une enquête auprès des chefs d'établissement et des données de plateforme.
+
+**En bref.**
+Ce qu'elle explore : si les districts scolaires américains qui ont acheté des outils d'IA pour leurs enseignants ont vu leurs élèves progresser davantage.
+Pourquoi c'est important : c'est l'une des premières études nationales sur ce que l'IA change aux résultats d'un métier, pas seulement aux heures gagnées.
+Ce que cela change aux preuves : les gains viennent là où l'employeur ajoute une formation et où les enseignants changent leur façon d'enseigner : l'organisation décide du résultat.
+
+**Ce que l'étude trouve.** L'achat de plateformes d'IA pour enseignants par les districts a relevé les résultats aux tests. En reliant les registres d'achats publics aux résultats des écoles du CE2 à la quatrième (grades 3 à 8 ; 5 076 districts, dont 353 adoptants aux printemps 2024, 2025 ou 2026), les auteurs comparent les écoles adoptantes aux écoles du même État qui n'ont pas encore adopté ou n'adoptent jamais. Deux ans après l'adoption, les résultats sont supérieurs de 0,066 écart-type au niveau de l'école, et de 0,136 au collège, pour un coût médian de licence de &#36;3.8 par élève. Dans une enquête auprès de 1 054 chefs d'établissement, l'usage par les enseignants atteint 79,5% dans les districts adoptants contre 47,3% ailleurs. Les gains de temps déclarés ne diffèrent pas ; l'enseignement différencié et la formation à l'IA, si. La rotation des enseignants au niveau de l'école baisse de 1,6 point de pourcentage dans huit États.
+
+**Où cela se place.** Section [« Organisation : qui décide de l’usage de l’IA »](#organisation-who-decides-how-ai-is-used) : les gains apparaissent là où l'employeur associe l'outil à une formation, non là où les enseignants s'en servaient déjà seuls. L'étude prolonge Dillon et al. (2025), où l'IA faisait gagner du temps sans changer les tâches : ici, les gains de temps sont égaux entre groupes et le gain vient d'un contenu nouveau des tâches. Comme Brynjolfsson, Li et Raymond (2025), elle mesure la production, pas l'emploi.
+
+**Limite.** Les districts ont choisi quand acheter, et les plus motivés ont pu changer d'autres choses ; les tendances avant l'adoption sont parallèles. Seuls 15% des chefs d'établissement sollicités ont répondu, et l'analyse des mécanismes reste descriptive.
+
+### Alvarez, Buera and Trachter (2026), "Where the Young Learn: AI and the Pipeline of Experts" {#alvarez-buera-and-trachter-2026-where-the-young-learn-ai-and-the-pipeline-of-experts}
+<!-- kind: paper -->
+
+NBER Working Paper 36166, décembre 2026 (daté du 21 décembre). [Article](https://www.nber.org/papers/w36166). Théorie : un modèle de capital humain par générations de technologies, où l'IA remplace le travail des juniors ; pas de données nouvelles ; présenté pour le débat sur l'embauche des juniors.
+
+**En bref.**
+Ce qu'elle explore : si une IA qui fait le travail des débutants laissera trop peu de personnes devenir les experts de demain.
+Pourquoi c'est important : la baisse des premiers emplois est le signe le plus net de l'IA sur le marché du travail, et l'inquiétude porte sur des carrières entières.
+Ce que cela change aux preuves : une théorie, pas des données. Les débutants peuvent gagner moins au départ, tandis que l'expérience vaut davantage sur une carrière.
+
+**Ce que l'étude trouve.** Une IA moins chère qui remplace le travail des juniors accroît la valeur de l'expérience. Dans une extension de Chari et Hopenhayn (1991), les compétences sont propres à une technologie et ne s'acquièrent que par le travail de junior. Les technologies anciennes doivent mieux payer les jeunes, car leurs compétences deviendront vite obsolètes ; elles utilisent donc le plus l'IA. Une IA moins chère maintient ainsi les technologies anciennes plus longtemps, abaisse le salaire des juniors relativement à celui des seniors, accentue la pente des carrières et accroît les gains de toute une vie de chaque travailleur. Il faut pour cela que l'expérience soit moins substituable au travail des juniors que l'IA. Le ratio des dépenses d'IA aux revenus du travail, par technologie, gouverne ces effets. Quand l'IA est presque gratuite et l'expérience indispensable, les jeunes se forment presque uniquement sur la technologie la plus récente.
+
+**Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le modèle montre pourquoi moins d'embauches de juniors, comme chez Hosseini et Lichtinger (2025), ne signifie pas forcément moins d'experts demain. À la différence de Garicano et Rayo (2025), la formation ne s'arrête jamais ; l'ajustement passe par le salaire des juniors, le canal salarial d'Azar et al. (2026b). Il prédit aussi la baisse de l'emploi junior relativement à l'emploi senior chez les adoptants.
+
+**Limite.** Chaque jeune travaille, si bien que le modèle ne peut reproduire la baisse de l'emploi des jeunes observée dans les données. Les résultats dépendent de la facilité avec laquelle l'expérience se substitue au travail des juniors, que l'article n'estime pas.
+
 ### Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism" {#johnson-et-al-2026-ai-exposure-and-the-rise-of-labor-market-pessimism}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : elle conforte la lecture de la revue : l'expo
 **Où cela se place.** Sections [« Concepts clés et définitions »](#key-concepts-and-definitions) et [« Évaluation »](#evaluation) : elle formalise l'écart entre exposition et usage observé chez Massenkoff et McCrory (2026) et rejoint Imas et Schaal (2026) : l'exposition ne distingue pas le remplacement des travailleurs de l'aide qui leur est apportée. Elle invite à lire les dispositifs de la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) comme des effets relatifs, à interpréter avec des données d'adoption.
 
 **Limite.** Un argument, non une preuve. Daniel Rock a coconçu la mesure d'exposition d'Eloundou et al. (2024) et, comme l'article l'indique, dirige le programme de recherche AI x Economy de Google.
-
-### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area" {#borlescu-et-al-2026-ai-at-work-perceived-productivity-gains-and-expectations-in-the-euro-area}
-<!-- kind: paper -->
-
-Bulletin de recherche de la BCE, Banque centrale européenne, 9 décembre 2026. [Article](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Enquête auprès des travailleurs (enquête sur les anticipations des consommateurs de la BCE, 2025 à 2026) avec une expérience d'enquête randomisée ; descriptif, présenté comme contexte.
-
-**En bref.**
-Ce qu'elle explore : comment les travailleurs de la zone euro qui utilisent l'IA jugent son effet sur leur travail, et ce qu'ils attendent si l'IA en fait davantage.
-Pourquoi c'est important : seule la moitié environ des utilisateurs dit que l'IA leur permet d'en faire plus, et peu attendent une hausse de salaire.
-Ce que cela change aux preuves : elle rejoint les expériences qui trouvent des gains sur les tâches, mais vérifier le travail de l'IA en absorbe une partie.
-
-**Ce que l'étude trouve.** Environ la moitié des utilisateurs d'IA au travail perçoit des gains, et les travailleurs attendent des rendements plus faibles à mesure que l'IA prend en charge davantage de tâches. Dans la vague de juin 2026 de l'enquête sur les anticipations des consommateurs de la BCE, 56% des utilisateurs d'IA en emploi âgés de 18 à 64 ans déclarent accomplir plus de travail et 47% un travail de meilleure qualité ; ceux sans gain invoquent surtout le temps passé à vérifier ou corriger les résultats de l'IA, ou leur utilité limitée. Dans une expérience de septembre 2026, les travailleurs à qui l'on annonce que l'IA ferait 30% ou 50% de leurs tâches ont environ 4 et près de 8 points de pourcentage de plus de chances d'anticiper une productivité plus faible que ceux à qui l'on annonce 10%. En août 2026, la plupart s'attendaient à ce que l'IA laisse les salaires de leur secteur inchangés sur cinq ans ; environ un tiers anticipait une baisse.
-
-**Où cela se place.** Section [« Enquêtes auprès des travailleurs appariées aux registres »](#worker-surveys-linked-to-registers) : comme chez Humlum et Vestergaard (2025), les travailleurs déclarent des gains sur les tâches mais aucun gain de salaire. Le coût de vérification rejoint les gains de temps étroits de Dillon et al. (2025) et le goulot de la relecture chez Demirer et al. (2026). L'expérience met en garde contre une extrapolation des gains sur les tâches, $$\pi_o$$, proportionnelle à la part des tâches confiées à l'IA, comme le fait Acemoglu (2025).
-
-**Limite.** Il s'agit de perceptions et de scénarios hypothétiques, non de production mesurée. Le bulletin ne donne ni la taille des échantillons ni les résultats par pays ; l'analyse complète attend un document de travail de la BCE à paraître.
-
-### Ramani and Zhang (2026), "Adversarial Hiring" {#ramani-and-zhang-2026-adversarial-hiring}
-<!-- kind: paper -->
-
-Job market paper du MIT, 7 décembre 2026. [Article](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view). Études d'événement comparant les professions à peu et à beaucoup de signaux à l'épreuve de l'IA (expérience, diplômes) avant et après 2023, avec un modèle de sélection.
-
-**En bref.**
-Ce qu'elle explore : si les candidatures écrites par l'IA rendent les candidats plus difficiles à départager, et comment les entreprises réagissent.
-Pourquoi c'est important : elle propose une nouvelle raison au recul des premiers emplois : l'IA ne fait pas le travail, elle brouille le CV, et l'on embauche moins de débutants.
-Ce que cela change aux preuves : elle explique environ un cinquième du recul relatif des embauches de jeunes aux États-Unis depuis 2022.
-
-**Ce que l'étude trouve.** Les candidatures écrites par l'IA brouillent les signaux de compétence ; les entreprises sélectionnent plus durement et embauchent moins de débutants. Sur les profils LinkedIn américains, les modifications écrites par l'IA réduisent de 17.5% le pouvoir supplémentaire du texte pour prédire le salaire suivant ; les modifications humaines, non. Avec 700 000 comptes rendus d'entretiens Glassdoor dans près de 10 000 entreprises et des profils Revelio Labs, les auteurs comparent les professions où l'expérience et les diplômes renseignent moins, 2024 à 2026 contre 2019 à 2022. Un écart type de « lisibilité » en moins accroît de 0.28 écart type un indice de sélection défensive (cooptation, recruteurs, entretiens plus durs) pour les postes de débutant, et réduit de 4.7% l'embauche des salariés ayant moins de trois ans d'expérience. L'embauche des expérimentés bouge à peine.
-
-**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : elle ajoute au recul des embauches de jeunes chez Brynjolfsson et al. (2025), Tucker (2026) et Bhardwaj (2026) un canal qui passe par la capacité de sélection des entreprises, le terme d'éligibilité $$ps_o$$, et non par la substitution des tâches. Elle étaye la perte de sélection modélisée par Leung (2026) et résiste aux contrôles pour le télétravail demandés par Emanuel et al. (2026).
-
-**Limite.** La lisibilité n'est pas aléatoire : les professions à parcours balisé ont pu connaître une demande différente depuis 2022. La part d'un cinquième traite le cinquième le plus lisible comme épargné, une borne inférieure selon les auteurs.

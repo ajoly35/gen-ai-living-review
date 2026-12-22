@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Campos et al. (2026), "The Effects of Teacher-Facing Generative AI: National K-12 Evidence"
+<!-- kind: paper -->
+<!-- topics: tasks, reorganisation -->
+
+NBER Working Paper 36146, December 2026 (dated 14 December). [Paper](https://www.nber.org/papers/w36146). Staggered difference in differences on district purchases of teacher AI platforms, 28,313 schools in 36 US states, plus a principal survey and platform records.
+
+**In brief.**
+What it explores: Whether US school districts that bought AI tools for their teachers saw pupils learn more.
+Why it matters: It is among the first nationwide studies of what AI changes in a job's results, not just hours saved.
+How it fits the evidence: Gains came where employers added training and teachers changed how they teach: organisation decides the payoff.
+
+**What it finds.** District purchases of teacher AI platforms raised test scores. Linking procurement records to grade 3 to 8 school results (5,076 districts, 353 adopting by spring 2024, 2025 or 2026), the authors compare adopting schools with not-yet or never-adopting schools in the same state. Two years after adoption, achievement was 0.066 school-level standard deviations higher, and 0.136 in middle schools, at a median licence cost of &#36;3.8 per pupil. In a survey of 1,054 principals, teacher use was 79.5% in adopting districts against 47.3% elsewhere. Reported time savings did not differ; differentiated instruction and AI training did. School-level teacher turnover fell 1.6 percentage points in eight states.
+
+**Where it fits.** Section [“Organisation: who decides how AI is used”](#organisation-who-decides-how-ai-is-used): gains appear where the employer bundles the tool with training, not where teachers already used it alone. It extends Dillon et al. (2025), where AI saved time within unchanged tasks: here time savings are equal across groups and the gain comes from new task content. Like Brynjolfsson, Li and Raymond (2025), it measures output, not employment.
+
+**Caveat.** Districts chose when to buy, so keen districts may have changed other things too; pre-adoption trends are flat. Only 15% of invited principals answered, and the evidence on mechanisms is descriptive.
+
+### Alvarez, Buera and Trachter (2026), "Where the Young Learn: AI and the Pipeline of Experts"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+NBER Working Paper 36166, December 2026 (dated 21 December). [Paper](https://www.nber.org/papers/w36166). Theory: a vintage human capital model in which AI replaces junior work; no new data; reported for the debate on junior hiring.
+
+**In brief.**
+What it explores: Whether AI that does beginners' work will leave too few people to become tomorrow's experts.
+Why it matters: Fewer first jobs is the clearest labour market sign of AI so far, and the worry is about whole careers.
+How it fits the evidence: A theory, not data. Beginners may earn less at first, while experience becomes worth more over a career.
+
+**What it finds.** Cheaper AI that replaces junior work raises the value of experience. Extending Chari and Hopenhayn (1991), skills are specific to a technology and learnt only through junior work. Old technologies must pay the young more, since their skills soon become obsolete, so they use AI most. Cheaper AI therefore keeps old technologies in use longer, lowers junior relative to senior wages, steepens careers and raises every worker's lifetime earnings. This requires experience to be less substitutable for junior work than AI is. AI spending relative to labour income, by technology, governs the effects. When AI is nearly free and experience essential, the young train almost only in the newest technology.
+
+**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory): it shows why fewer junior hires, as in Hosseini and Lichtinger (2025), need not mean fewer future experts. Unlike Garicano and Rayo (2025), training never stops; adjustment runs through junior wages, the pay channel of Azar et al. (2026b). It also predicts junior employment falling relative to senior employment within adopters.
+
+**Caveat.** Every young worker works, so the model cannot produce the falls in youth employment seen in the data. Results hinge on how easily experience substitutes for junior work, which the paper does not estimate.
+
 ### Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -305,37 +339,3 @@ How it fits the evidence: It backs the review's reading: exposure marks where wo
 **Where it fits.** Sections [“Key concepts and definitions”](#key-concepts-and-definitions) and [“Evaluation”](#evaluation): it formalises the gap between exposure and observed use in Massenkoff and McCrory (2026) and agrees with Imas and Schaal (2026) that exposure does not separate replacing workers from helping them. It supports reading the designs of section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) as relative effects needing adoption data.
 
 **Caveat.** An argument, not evidence. Daniel Rock co-authored the exposure measure of Eloundou et al. (2024) and, as the paper discloses, directs Google's AI x Economy research programme.
-
-### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area"
-<!-- kind: paper -->
-<!-- topics: tasks -->
-
-ECB Research Bulletin, European Central Bank, 9 December 2026. [Paper](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Worker survey (ECB Consumer Expectations Survey, 2025 to 2026) with a randomised survey experiment; descriptive, reported as context.
-
-**In brief.**
-What it explores: How euro-area workers who use AI rate its effect on their work, and what they expect if AI does more.
-Why it matters: Only about half of users say AI lets them do more, and few expect it to raise their pay.
-How it fits the evidence: It matches experiments finding gains on tasks, but checking the AI's output eats part of them.
-
-**What it finds.** About half of workplace AI users perceive gains, and workers expect smaller returns as AI does more tasks. In the June 2026 ECB Consumer Expectations Survey, 56% of employed AI users aged 18 to 64 report completing more work and 47% better quality; those without gains mostly cite checking or correcting AI output, or limited usefulness. In a September 2026 experiment, workers told AI would do 30% or 50% of their tasks were about 4 and nearly 8 percentage points more likely to expect lower productivity than those told 10%. In August 2026, most expected unchanged sector wages over five years; roughly a third expected a fall.
-
-**Where it fits.** Section [“Worker surveys linked to registers”](#worker-surveys-linked-to-registers): like Humlum and Vestergaard (2025), workers report gains on tasks but no pay gain. The cost of checking output matches the narrow time savings of Dillon et al. (2025) and the review bottleneck of Demirer et al. (2026). The experiment cautions against scaling task gains, $$\pi_o$$, in proportion to the share of tasks AI performs, as Acemoglu (2025) does.
-
-**Caveat.** These are perceptions and hypothetical scenarios, not measured output. The bulletin reports neither sample sizes nor country results; the full analysis awaits a forthcoming ECB working paper.
-
-### Ramani and Zhang (2026), "Adversarial Hiring"
-<!-- kind: paper -->
-<!-- topics: labour, reorganisation -->
-
-MIT job market paper, 7 December 2026. [Paper](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view). Event studies comparing occupations with few and many AI-proof signals (experience, credentials) before and after 2023, with a screening model.
-
-**In brief.**
-What it explores: Whether AI-written job applications make candidates harder to tell apart, and how firms react.
-Why it matters: It offers a new reason for fewer first jobs: AI does not do the work, it blurs the CV, so firms hire fewer beginners.
-How it fits the evidence: It accounts for about a fifth of the relative fall in young US hiring since 2022.
-
-**What it finds.** AI-written applications blur signals of ability; firms screen harder and hire fewer beginners. On US LinkedIn profiles, AI-written edits cut the extra power of profile text to predict the next wage by 17.5%; human edits do not. With 700,000 Glassdoor interview reports from nearly 10,000 firms and Revelio Labs profiles, occupations where experience and credentials reveal less are compared, 2024 to 2026 against 2019 to 2022. One standard deviation less of this "legibility" raises a defensive screening index (referrals, recruiters, harder interviews) by 0.28 standard deviations in entry-level roles, and lowers hiring of workers with under three years' experience by 4.7%. Experienced hiring barely moves.
-
-**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it adds a channel for the fall in young hiring in Brynjolfsson et al. (2025), Tucker (2026) and Bhardwaj (2026) that runs through firms' ability to screen, the eligibility term $$ps_o$$, not task substitution. It gives evidence for the screening loss modelled by Leung (2026), and holds with controls for remote work, as Emanuel et al. (2026) urge.
-
-**Caveat.** Legibility is not random: occupations with set career paths may have had different demand since 2022. The one-fifth share treats the most legible fifth of occupations as untouched, a lower bound by the authors' account.
