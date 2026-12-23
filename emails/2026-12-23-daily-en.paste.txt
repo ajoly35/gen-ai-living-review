@@ -1,0 +1,53 @@
+# AI and work, in brief: 23 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- A new theory asks whether people choosing a career guess right about how fast AI will take its work, and what a wrong guess does to their pay.
+- Its answer: pay in the jobs most open to AI is set by those who fear AI least, because they are the ones who still train for them.
+- So widespread fear of AI can sit alongside newcomers who are paid too little for the risk they take.
+
+## New research, in plain words
+
+### People who still train for the jobs most open to AI may be the ones who fear it least
+
+**What it explores.** Joshua Gans and Peter Landry, of the University of Toronto, build a model of how people choose a career. Training costs years without pay, and pays off only if the extra pay lasts. AI may one day take that extra pay away, sooner where pay is high, since employers save most there. Each person guesses how fast AI is coming, and the guess can be wrong.
+
+**Why it matters.** Many people fear AI: applications to computing degrees in Ontario fell by more than two fifths between 2023 and 2026. Yet this fear need not show up in pay. Those who still train are the most hopeful about AI, and pay only has to attract them. If they guess too low, they accept too little. In one worked example, newcomers to the job most open to AI end up about a fortieth worse off over their working life than if they had never trained.
+
+**How it fits the evidence.** This is a theory, not new data, but it helps read the data. If fear had reached the last people willing to train, pay would rise to tempt them. Instead, American graduates of the degrees most open to AI have seen both their job chances and their starting pay fall, compared with other graduates. The authors read that as employers wanting less of their work.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#gans-and-landry-2026-unafraid-and-underpaid-occupational-choice-when-workers-disagree-about-ai) · [Paper](https://www.nber.org/papers/w36094)
+
+## How it fits together
+
+When a firm starts using AI, it can do more and hire more, or do the same work with fewer people. Today's paper does not settle which wins. It asks a quieter question: how guesses about AI shape who enters a trade and what they are paid.
+
+That question matters because the clearest sign of AI so far is at the start of careers. In the United States, Sweden, the United Kingdom and France, young people are hired less often into the jobs most open to AI, by up to a quarter compared with other jobs. Pay in those jobs has slipped too, by about a twentieth, with headcount unchanged. The new theory says fear is unlikely to drive this, since fear would push pay up. Falling pay points to employers needing less of that work.
+
+Much is still unknown. Nobody knows how fast AI will improve, so nobody can say whether today's recruits are too hopeful or too fearful. The authors suggest a test: if fear reaches the last students choosing computing, starting pay for those graduating around 2030 should rise.
+
+## One idea, explained: when the job stays but the pay falls
+
+Think of a local newsroom that starts using AI to draft routine reports: council meetings, sports results, weather. No reporter is fired. But the next pay rise is smaller, and the new hire starts on less than the last one. The same number of people still work there. Their pay packets tell a different story.
+
+This is what Azar and co-authors (2026) find across the United States. Comparing jobs that are very open to AI with jobs that are barely open to it, pay in the first fell by about a twentieth between 2022 and 2026, with no change in how many people held them. Before 2022 the two groups had moved together. The pay gap between graduates and non-graduates shrank too, and these jobs explain close to a third of that shrinking.
+
+Why would pay fall in a job that AI makes faster? Either employers need fewer of its hours, or AI lets more people do the job, so more compete for it. Since fewer young people are being hired into these jobs, the first reason fits better.
+
+For a worker, a safe job is not the same as safe pay. For a student, what newcomers earn matters more than what today's staff earn. For an employer, holding pay down may work for a while, but it tells good candidates where not to train.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay. Orange means fewer jobs, fewer hires or lower pay; grey, no measurable effect; blue, gains. Experiments that time people at work find gains. Studies of who gets hired find falls, and so do the few studies of pay. Studies of total employment find nothing yet. Today's paper adds no bar, since it is a theory. It helps read the orange ones: when hiring and pay fall together, the likeliest reason is that employers want less of the work, not that recruits are scared away.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

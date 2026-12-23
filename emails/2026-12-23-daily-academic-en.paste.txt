@@ -1,0 +1,27 @@
+# New study: Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI
+
+*One new study on AI and work, checked against its full text.*
+
+## Gans and Landry (2026), "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI"
+
+NBER Working Paper 36094, December 2026 (7 December). [Paper](https://www.nber.org/papers/w36094). Theory extending Mincer's occupational choice model: AI risk rises with pay, and workers misjudge AI's pace; numerical examples, no new data.
+
+**What it finds.** Pay in exposed occupations reflects the most optimistic workers' beliefs, not the average worker's. AI takes an occupation's premium at a rate proportional to its wage bill. Workers who share an underestimate of AI's pace accept less pay, are underpaid for their risk, slow automation and keep open occupations that would otherwise close. When beliefs differ, optimists sort into the most exposed occupations. In an eight-occupation example with a correct median belief and 70% of workers training, entrants to the most exposed occupation lose 2.48% of fallback lifetime earnings; entrants to the sixth gain 0.73%. Pay reveals relative beliefs only; realised premium losses reveal their level.
+
+**Why it matters.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and section [“Exposure designs: wages”](#exposure-designs-wages). It reads the joint fall in young graduates' employment and starting pay in Orr et al. (2026) as falling demand, since pessimism at the margin alone would raise pay. It complements Garicano and Rayo (2025) and Alvarez, Buera and Trachter (2026), where AI changes training, not beliefs.
+
+*Caveat.* Workers hold fixed priors and learn nothing from pay; the numbers come from chosen parameters, not estimates. Pay cannot separate optimism from ability. One author discloses relationships of potential relevance.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
