@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Gans and Landry (2026), "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+NBER Working Paper 36094, December 2026 (7 December). [Paper](https://www.nber.org/papers/w36094). Theory extending Mincer's occupational choice model: AI risk rises with pay, and workers misjudge AI's pace; numerical examples, no new data.
+
+**In brief.**
+What it explores: Whether people choosing a career misjudge how fast AI will take its work, and what that does to their pay.
+Why it matters: Many young people fear AI, yet those who still train for exposed careers may be the ones who fear it least.
+How it fits the evidence: A theory, not data. It shows how pay in exposed jobs can stay low even when fear of AI is widespread.
+
+**What it finds.** Pay in exposed occupations reflects the most optimistic workers' beliefs, not the average worker's. AI takes an occupation's premium at a rate proportional to its wage bill. Workers who share an underestimate of AI's pace accept less pay, are underpaid for their risk, slow automation and keep open occupations that would otherwise close. When beliefs differ, optimists sort into the most exposed occupations. In an eight-occupation example with a correct median belief and 70% of workers training, entrants to the most exposed occupation lose 2.48% of fallback lifetime earnings; entrants to the sixth gain 0.73%. Pay reveals relative beliefs only; realised premium losses reveal their level.
+
+**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and section [“Exposure designs: wages”](#exposure-designs-wages). It reads the joint fall in young graduates' employment and starting pay in Orr et al. (2026) as falling demand, since pessimism at the margin alone would raise pay. It complements Garicano and Rayo (2025) and Alvarez, Buera and Trachter (2026), where AI changes training, not beliefs.
+
+**Caveat.** Workers hold fixed priors and learn nothing from pay; the numbers come from chosen parameters, not estimates. Pay cannot separate optimism from ability. One author discloses relationships of potential relevance.
+
 ### Campos et al. (2026), "The Effects of Teacher-Facing Generative AI: National K-12 Evidence"
 <!-- kind: paper -->
 <!-- topics: tasks, reorganisation -->
@@ -322,20 +339,3 @@ How it fits the evidence: Knowing that AI did a task does not yet tell us whethe
 **Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it qualifies observed exposure (Massenkoff and McCrory 2026): a transcript cannot show whether the task would otherwise have been done unaided, delegated or left undone. Usage data therefore cannot yet separate labour saving from scale effects in Main patterns. Its proposed firm-level linkage would replicate, for usage, what Humlum and Vestergaard (2025) do with surveys and registers.
 
 **Caveat.** No new estimates. Its value depends on developers reporting, which the New Delhi commitments require only by June 2027.
-
-### Frank et al. (2026), "Making AI exposure meaningful: understanding potential, not prediction"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-Perspective, Case Western Reserve University and Stanford Digital Economy Lab, arXiv, 7 December 2026 (listed as "Exposed does not mean hosed"). [Paper](https://arxiv.org/abs/2612.11288). Conceptual essay with a research agenda; no new data, reported as context.
-
-**In brief.**
-What it explores: Why a score saying AI could do much of a job is often misread as a forecast of job loss.
-Why it matters: Headlines saying 40% or 5% of jobs are exposed can both be defensible, yet neither says what will happen to workers.
-How it fits the evidence: It backs the review's reading: exposure marks where work may change, and real effects depend on whether firms adopt.
-
-**What it finds.** Exposure scores measure where work could change, not whether, when or how, yet are routinely read as forecasts. The authors identify four barriers: ambiguity about which AI and which disruption are measured; unreported uncertainty, with metrics disagreeing most on the occupations rated most exposed; rigid task taxonomies such as O\*NET, revised only about every five years; and missing adoption context, since firms with the same exposure differ in capital and willingness to invest. They propose sensitivity ranges, embedding-based descriptions of work, and testing each link from exposure to adoption, task change, restructuring and job loss, using staggered enterprise rollouts, within-firm occupation panels and unemployment insurance claims.
-
-**Where it fits.** Sections [“Key concepts and definitions”](#key-concepts-and-definitions) and [“Evaluation”](#evaluation): it formalises the gap between exposure and observed use in Massenkoff and McCrory (2026) and agrees with Imas and Schaal (2026) that exposure does not separate replacing workers from helping them. It supports reading the designs of section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) as relative effects needing adoption data.
-
-**Caveat.** An argument, not evidence. Daniel Rock co-authored the exposure measure of Eloundou et al. (2024) and, as the paper discloses, directs Google's AI x Economy research programme.

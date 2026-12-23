@@ -40,7 +40,7 @@ Faria-e-Castro, Miguel, and Serdar Ozkan. 2026. *Monetary Policy During Technolo
 
 Filippucci, Francesco, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, and Andrea Cancellieri. 2026. *AI Adoption Is Widespread but Still Shallow: Evidence from the New Global Economic Survey on AI*. OECD Artificial Intelligence Papers No. 71. OECD Publishing, Paris, December. [Link](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html).
 
-Frank, Morgan R., Daniel Rock, Matthew Beane, and Benjamin Labaschin. 2026. *Making AI Exposure Meaningful: Understanding Potential, Not Prediction*. Perspective. arXiv:2612.11288. [Link](https://arxiv.org/abs/2612.11288).
+Gans, Joshua S., and Peter Landry. 2026. *Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI*. Working Paper No. 36094. NBER, December. [Link](https://www.nber.org/papers/w36094).
 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 

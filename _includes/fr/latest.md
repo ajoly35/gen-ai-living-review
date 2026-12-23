@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Gans and Landry (2026), "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI" {#gans-and-landry-2026-unafraid-and-underpaid-occupational-choice-when-workers-disagree-about-ai}
+<!-- kind: paper -->
+
+NBER Working Paper 36094, décembre 2026 (7 décembre). [Article](https://www.nber.org/papers/w36094). Théorie prolongeant le modèle de choix de profession de Mincer : le risque lié à l'IA croît avec le salaire, et les travailleurs se trompent sur le rythme de l'IA ; exemples numériques, pas de données nouvelles.
+
+**En bref.**
+Ce qu'elle explore : si ceux qui choisissent un métier se trompent sur la vitesse à laquelle l'IA en prendra le travail, et ce que cela fait à leur salaire.
+Pourquoi c'est important : beaucoup de jeunes craignent l'IA, mais ceux qui se forment encore aux métiers exposés sont peut-être ceux qui la craignent le moins.
+Ce que cela change aux preuves : une théorie, pas des données. Elle montre comment le salaire des métiers exposés peut rester bas même quand la peur de l'IA est répandue.
+
+**Ce que l'étude trouve.** Le salaire des professions exposées reflète les croyances des travailleurs les plus optimistes, non celles du travailleur moyen. L'IA supprime la prime d'une profession à un taux proportionnel à sa masse salariale. Des travailleurs qui sous-estiment tous le rythme de l'IA acceptent un salaire plus bas, sont sous-payés pour leur risque, ralentissent l'automatisation et maintiennent ouvertes des professions qui fermeraient sinon. Quand les croyances divergent, les optimistes se placent dans les professions les plus exposées. Dans un exemple à huit professions où la croyance médiane est juste et 70% des travailleurs se forment, les entrants de la profession la plus exposée perdent 2,48% des gains de toute une vie de l'emploi de repli, ceux de la sixième gagnent 0,73%. Le salaire ne révèle que les croyances relatives ; seules les pertes de primes effectives en révèlent le niveau.
+
+**Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et section [« Dispositifs d’exposition : salaires »](#exposure-designs-wages). Le modèle lit la baisse conjointe de l'emploi et du salaire d'embauche des jeunes diplômés chez Orr et al. (2026) comme une baisse de la demande, car un pessimisme accru à la marge ferait seul monter le salaire. Il complète Garicano et Rayo (2025) et Alvarez, Buera et Trachter (2026), où l'IA modifie la formation, non les croyances.
+
+**Limite.** Les travailleurs ont des croyances a priori fixes et n'apprennent rien du salaire ; les chiffres viennent de paramètres choisis, non estimés. Le salaire ne distingue pas l'optimisme de la compétence. Un auteur déclare des liens d'intérêt potentiellement pertinents.
+
 ### Campos et al. (2026), "The Effects of Teacher-Facing Generative AI: National K-12 Evidence" {#campos-et-al-2026-the-effects-of-teacher-facing-generative-ai-national-k-12-evidence}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : savoir que l'IA a fait une tâche ne dit pas e
 **Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : elle nuance l'exposition observée (Massenkoff et McCrory 2026), car une conversation ne montre pas si la tâche aurait sinon été faite sans aide, déléguée ou abandonnée. Les données d'usage ne séparent donc pas encore l'économie de travail de l'effet d'échelle dans les Principaux constats. L'appariement proposé au niveau des entreprises ferait, pour l'usage, ce que Humlum et Vestergaard (2025) font avec enquêtes et registres.
 
 **Limite.** Aucune estimation nouvelle. Sa portée dépend de la publication par les développeurs, que les engagements de New Delhi n'exigent qu'en juin 2027.
-
-### Frank et al. (2026), "Making AI exposure meaningful: understanding potential, not prediction" {#frank-et-al-2026-making-ai-exposure-meaningful-understanding-potential-not-prediction}
-<!-- kind: paper -->
-
-Perspective, Case Western Reserve University et Stanford Digital Economy Lab, arXiv, 7 décembre 2026 (référencé sous le titre "Exposed does not mean hosed"). [Article](https://arxiv.org/abs/2612.11288). Essai conceptuel avec un programme de recherche ; pas de données nouvelles, présenté comme contexte.
-
-**En bref.**
-Ce qu'elle explore : pourquoi un score disant que l'IA pourrait faire une grande part d'un métier est souvent lu, à tort, comme une prévision de pertes d'emplois.
-Pourquoi c'est important : des titres annonçant 40% ou 5% d'emplois exposés peuvent être tous deux défendables, sans rien dire du sort des travailleurs.
-Ce que cela change aux preuves : elle conforte la lecture de la revue : l'exposition indique où le travail peut changer, l'effet réel dépend de l'adoption.
-
-**Ce que l'étude trouve.** Les scores d'exposition mesurent où le travail pourrait changer, non s'il changera, quand ni comment, mais sont couramment lus comme des prévisions. Les auteurs relèvent quatre obstacles : l'ambiguïté sur l'IA et la perturbation mesurées ; une incertitude non publiée, les mesures divergeant surtout sur les professions jugées les plus exposées ; des nomenclatures de tâches rigides comme O\*NET, révisée environ tous les cinq ans ; l'absence du contexte d'adoption, des entreprises également exposées différant par leur capital et leur volonté d'investir. Ils proposent des fourchettes de sensibilité, des descriptions du travail fondées sur des plongements sémantiques, et de tester chaque maillon, de l'exposition à l'adoption, au changement de tâches, à la réorganisation et à la perte d'emploi, grâce aux déploiements échelonnés en entreprise, à des panels de professions au sein des entreprises et aux demandes d'assurance chômage.
-
-**Où cela se place.** Sections [« Concepts clés et définitions »](#key-concepts-and-definitions) et [« Évaluation »](#evaluation) : elle formalise l'écart entre exposition et usage observé chez Massenkoff et McCrory (2026) et rejoint Imas et Schaal (2026) : l'exposition ne distingue pas le remplacement des travailleurs de l'aide qui leur est apportée. Elle invite à lire les dispositifs de la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) comme des effets relatifs, à interpréter avec des données d'adoption.
-
-**Limite.** Un argument, non une preuve. Daniel Rock a coconçu la mesure d'exposition d'Eloundou et al. (2024) et, comme l'article l'indique, dirige le programme de recherche AI x Economy de Google.
