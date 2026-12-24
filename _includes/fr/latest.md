@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Davies et al. (2026), "Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence" {#davies-et-al-2026-adopting-fast-and-slow-cross-country-evidence-on-business-adoption-of-artificial-intelligence}
+<!-- kind: paper -->
+
+World Bank Policy Research Working Paper 11531, décembre 2026 (mis en ligne le 18 décembre). [Article](https://openknowledge.worldbank.org/entities/publication/0a1159d2-7aeb-4300-8652-12002632bd05). Données d'enquête : enquêtes représentatives auprès des dirigeants de 4 205 entreprises dans sept pays, de janvier à mai 2026. Travail descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : combien d'entreprises aux États-Unis et dans six pays en développement utilisent l'IA, pour quoi faire, et ce que les dirigeants disent de ses effets sur leur personnel.
+Pourquoi c'est important : la plupart des données sur les entreprises viennent des pays riches ; ici, les mêmes questions sont posées en Inde, Jordanie, Kenya, Mexique, Nigeria, Thaïlande et aux États-Unis.
+Ce que cela change aux preuves : les dirigeants citent plus souvent un gel des embauches que des licenciements, comme la revue, où l'ajustement passe par l'embauche.
+
+**Ce que l'étude trouve.** L'IA s'est diffusée vite, et les adoptants américains déclarent plus de suppressions d'emplois liées à l'IA que ceux des pays en développement. Selon les dirigeants d'entreprises formelles d'au moins cinq salariés, l'usage de l'IA passe de 1% des entreprises en 2020 à 27% en 2025 dans les six économies en développement, contre 40% aux États-Unis. Parmi les adoptants, 16,2% des entreprises américaines déclarent des licenciements dus à l'IA contre 7,4% ailleurs, et 25,2% contre 12,8% un ralentissement ou un gel des embauches. Hors des États-Unis, 35,2% ont réaffecté des salariés et 21% ont embauché grâce à l'IA, quatre fois la part américaine. Les entreprises attendent de l'IA une hausse de leurs effectifs de 5,2% (États-Unis) et 7,2% (autres pays) d'ici trois ans.
+
+**Où cela se place.** Section [« Études d’adoption par les entreprises »](#firm-adoption-studies) : selon les dirigeants eux-mêmes, les gels d'embauche l'emportent sur les licenciements, la marge d'entrée de Hosseini et Lichtinger (2025) et de Humlum et Vestergaard (2025). Les réaffectations et les embauches liées à l'IA hors des États-Unis correspondent à l'effet d'échelle de Hampole et al. (2025). Le taux d'adoption américain de 40% se situe entre Bonney et al. (2026) et Yotzov et al. (2026).
+
+**Limite.** Il s'agit de perceptions des dirigeants, non d'effectifs mesurés, et seuls les adoptants sont interrogés sur l'emploi. Les entreprises informelles et les micro-entreprises, qui concentrent l'essentiel de l'emploi dans les pays en développement, sont hors de l'échantillon.
+
+### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area" {#borlescu-et-al-2026-ai-at-work-perceived-productivity-gains-and-expectations-in-the-euro-area}
+<!-- kind: paper -->
+
+ECB Research Bulletin No. 150, 9 décembre 2026. [Rapport](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Données d'enquête : enquête de la BCE sur les anticipations des consommateurs (Consumer Expectations Survey), travailleurs de la zone euro, vagues 2025 à 2026, avec une expérience d'enquête randomisée. Hors du standard de preuve causale de la revue ; présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : si les travailleurs de la zone euro qui utilisent l'IA se sentent plus productifs, et s'ils attendent d'un usage accru de l'IA une hausse de leur salaire.
+Pourquoi c'est important : vérifier le travail de l'IA absorbe une bonne part du temps gagné, et les travailleurs n'attendent pas d'augmentation grâce à elle.
+Ce que cela change aux preuves : cela rejoint les expériences où l'IA accélère des tâches isolées sans que la production ni les salaires bougent beaucoup.
+
+**Ce que l'étude trouve.** Environ la moitié des utilisateurs de l'IA disent en faire plus grâce à elle ; peu en attendent un meilleur salaire. Dans la vague de juin 2026, environ 56% des utilisateurs de l'IA en emploi âgés de 18 à 64 ans déclarent accomplir plus de travail et 47% un travail de meilleure qualité. Ceux qui ne constatent aucun gain citent surtout le temps passé à vérifier ou corriger les résultats de l'IA, et son utilité limitée. Dans une expérience d'enquête de septembre 2026, les travailleurs à qui l'on décrit une IA effectuant 30% ou 50% de leurs tâches ont environ 4 et près de 8 points de pourcentage de probabilité en plus d'anticiper une baisse de productivité que ceux à qui l'on décrit 10%. En août 2026, environ un tiers s'attend à ce que l'IA fasse baisser les salaires de son secteur d'ici cinq ans ; la plupart n'attendent aucun changement.
+
+**Où cela se place.** Sections [« Expériences de terrain »](#field-experiments) et [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : comme chez Dillon et al. (2025), l'IA fait gagner du temps dans des emplois inchangés, et le coût de la vérification plafonne le gain, comme chez Demirer et al. (2026). L'absence attendue de hausse de salaire rejoint les effets quasi nuls sur les revenus chez Humlum et Vestergaard (2025). Les rendements décroissants d'un usage élargi rappellent les maillons faibles d'Aghion, Jones et Jones (2019).
+
+**Limite.** Les réponses sont des perceptions, non une production mesurée, et les utilisateurs enthousiastes déclarent peut-être plus volontiers des gains. Le bulletin ne donne pas la taille des échantillons ; le document de travail complet est à paraître.
+
 ### Gans and Landry (2026), "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI" {#gans-and-landry-2026-unafraid-and-underpaid-occupational-choice-when-workers-disagree-about-ai}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : elle ajoute des salaires de départ plus bas �
 **Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude montre le resserrement à l'entrée de Brynjolfsson et al. (2025) et de Hosseini et Lichtinger (2025) dans les salaires de départ comme dans l'emploi. Le résultat tient avec des contrôles pour le télétravail, comme le demandent Emanuel et al. (2026). La baisse de salaire des entrants en emploi étend Azar et al. (2026) aux jeunes diplômés.
 
 **Limite.** L'exposition vient de l'usage de Claude fin 2024, qui peut refléter en partie une demande déjà en baisse. Les données texanes perdent les diplômés partis de l'État, mais l'émigration n'a pas évolué différemment selon l'exposition.
-
-### Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM" {#cornforth-millard-and-mortimer-lee-2026-ai-and-the-uk-macroeconomy-an-initial-exploration-through-the-lens-of-nigem}
-<!-- kind: paper -->
-
-NIESR Discussion Paper n° 590, 4 décembre 2026. [Article](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy). Simulations d'un choc d'IA de taille fixée dans NiGEM, le modèle macroéconomique semi-structurel du NIESR ; scénarios calibrés, pas une preuve causale.
-
-**En bref.**
-Ce qu'elle explore : ce qu'un gain donné apporté par l'IA ferait à la production, à l'emploi, aux salaires, aux prix et à la dette publique britanniques sur dix ans.
-Pourquoi c'est important : les gains dépendent moins de la qualité de l'IA que du nombre de travailleurs capables de s'en servir.
-Ce que cela change aux preuves : c'est un modèle, pas des données ; il rejoint les études où le manque de compétences et les étapes lentes plafonnent les gains de l'IA.
-
-**Ce que l'étude trouve.** Le travail est le facteur limitant. Un choc qui relève la production potentielle britannique de 1% au bout de trois ans, de façon permanente, est simulé comme un progrès augmentant le capital ou le travail. L'élasticité de substitution entre capital et travail (la facilité à remplacer des travailleurs par des machines) vaut 0,5, 1 ou 1,5. Le PIB et les salaires réels augmentent dans tous les scénarios de base, davantage quand le progrès augmente le travail. Quand il augmente le capital et que les facteurs sont complémentaires (0,5), la rareté du travail pousse à la hausse salaires et taux directeur, freine l'investissement et plafonne la production. Le chômage monte d'abord. Ajouter une hausse de 0,5 point du taux de chômage naturel, résorbée en dix ans, réduit fortement les gains ; avec des facteurs complémentaires, le PIB recule après une hausse initiale.
-
-**Où cela se place.** Revue compagnon sur la croissance, partie sur l'agrégation des gains par tâche sur la décennie : contrairement à Acemoglu (2025) et Korinek et al. (2026), l'étude fixe la taille du choc et en fait varier la nature. Un travail complémentaire rare qui plafonne la production rappelle les goulets d'étranglement d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026). Le scénario de chômage naturel est la face macroéconomique de l'inadéquation des compétences derrière la section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry).
-
-**Limite.** La taille du choc est supposée, non estimée, et l'IA ne touche que le Royaume-Uni, à taux de change fixe. NiGEM repose sur des relations agrégées passées, qui peuvent manquer la réorganisation des tâches.
-
-### Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs" {#sharp-et-al-2026-unlocking-ai-usage-data-for-labor-market-research-design-choices-and-tradeoffs}
-<!-- kind: paper -->
-
-Oxford Martin AI Governance Initiative et Stanford Digital Economy Lab, arXiv, 9 décembre 2026. [Article](https://arxiv.org/abs/2612.15240). Revue des études de données d'usage publiées par les développeurs d'IA, avec une proposition de normes de publication ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
-
-**En bref.**
-Ce qu'elle explore : ce que les traces de ce que l'on demande aux assistants d'IA peuvent dire de l'emploi, et comment les rendre plus utiles.
-Pourquoi c'est important : Anthropic, OpenAI, Microsoft et Google publient chacun leurs propres chiffres d'usage, qu'on ne peut encore ni comparer ni additionner.
-Ce que cela change aux preuves : savoir que l'IA a fait une tâche ne dit pas encore si ceux qui la faisaient sont embauchés ou remplacés.
-
-**Ce que l'étude trouve.** Les études d'usage des quatre développeurs partagent huit limites, au premier rang desquelles l'impossibilité de comparer ou d'additionner leurs statistiques entre plateformes. Deux tiennent à la publication : taxonomies, unités et calendriers incompatibles, et usages non publiés en entreprise, via les plateformes cloud ou sur les plateformes chinoises. Six tiennent à la mesure : représentativité, usage professionnel ou non, profession de l'utilisateur, tâches nouvelles, augmentation ou automatisation, usage agentique. La plupart des publications donnent des parts, non des niveaux. Les auteurs proposent un socle public trimestriel aux définitions communes, avec nombre d'utilisateurs et part d'usage professionnel, et un accès contrôlé reliant l'usage aux fichiers d'employeurs dans les instituts statistiques. Parmi les résultats recensés, la part de délégation directive chez Anthropic passe de 27% à 39% entre fin 2024 et août 2025.
-
-**Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : elle nuance l'exposition observée (Massenkoff et McCrory 2026), car une conversation ne montre pas si la tâche aurait sinon été faite sans aide, déléguée ou abandonnée. Les données d'usage ne séparent donc pas encore l'économie de travail de l'effet d'échelle dans les Principaux constats. L'appariement proposé au niveau des entreprises ferait, pour l'usage, ce que Humlum et Vestergaard (2025) font avec enquêtes et registres.
-
-**Limite.** Aucune estimation nouvelle. Sa portée dépend de la publication par les développeurs, que les engagements de New Delhi n'exigent qu'en juin 2027.

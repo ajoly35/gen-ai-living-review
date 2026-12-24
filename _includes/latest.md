@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Davies et al. (2026), "Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence"
+<!-- kind: paper -->
+<!-- topics: labour, reorganisation -->
+
+World Bank Policy Research Working Paper 11531, December 2026 (posted 18 December). [Paper](https://openknowledge.worldbank.org/entities/publication/0a1159d2-7aeb-4300-8652-12002632bd05). Survey evidence: nationally representative surveys of 4,205 firms' top managers in seven countries, January to May 2026. Descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: How many firms in the US and six developing countries use AI, for what, and what managers say it did to their staff.
+Why it matters: Most evidence on firms comes from rich countries; this asks the same questions in India, Jordan, Kenya, Mexico, Nigeria, Thailand and the US.
+How it fits the evidence: Managers report hiring freezes more often than layoffs, which matches the review's finding that the adjustment runs through hiring.
+
+**What it finds.** AI spread fast, and US adopters report more AI job cuts than adopters in developing economies. Managers of formal firms with five or more workers report that AI use rose from 1% of firms in 2020 to 27% by 2025 in the six developing economies, against 40% in the United States. Among adopters, 16.2% of US firms report layoffs due to AI against 7.4% elsewhere, and 25.2% against 12.8% report slowing or freezing hiring. Outside the US, 35.2% reassigned workers and 21% hired because of AI, four times the US hiring share. Firms expect AI to raise their employment by 5.2% (US) and 7.2% (others) within three years.
+
+**Where it fits.** Section [“Firm adoption studies”](#firm-adoption-studies): in managers' own accounts, hiring freezes outnumber layoffs, the entry margin of Hosseini and Lichtinger (2025) and Humlum and Vestergaard (2025). Reassignment and AI-driven hiring outside the US fit the scale effect in Hampole et al. (2025). The 40% US adoption rate sits between Bonney et al. (2026) and Yotzov et al. (2026).
+
+**Caveat.** These are managers' perceptions, not measured headcounts, and only adopters were asked about jobs. Informal and micro firms, which hold most jobs in developing economies, are outside the sample.
+
+### Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area"
+<!-- kind: paper -->
+<!-- topics: tasks, productivity -->
+
+ECB Research Bulletin No. 150, 9 December 2026. [Report](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html). Survey evidence: ECB Consumer Expectations Survey of euro area workers, 2025 to 2026 rounds, with a randomised survey experiment. Outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: Whether euro area workers who use AI feel it makes them more productive, and whether they expect more AI to raise their pay.
+Why it matters: Checking the AI's work eats much of the time it saves, and workers do not expect AI to bring them pay rises.
+How it fits the evidence: It matches experiments in which AI speeds up single tasks while output and pay barely move.
+
+**What it finds.** About half of AI users say it lets them do more; few expect higher pay. In the June 2026 round, about 56% of employed AI users aged 18 to 64 report completing more work and 47% better quality. Those reporting no gain mostly cite time spent checking or correcting AI output, and limited usefulness. In a September 2026 survey experiment, workers told AI would do 30% or 50% of their tasks were about 4 and nearly 8 percentage points more likely to expect lower productivity than those told 10%. In August 2026, roughly one third expected AI to lower wages in their sector over five years; most expected no change.
+
+**Where it fits.** Sections [“Field experiments”](#field-experiments) and [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): as in Dillon et al. (2025), AI saves time within unchanged jobs, and verification costs cap the gain, as in Demirer et al. (2026). Expected flat pay matches the near-zero earnings effects in Humlum and Vestergaard (2025). Falling returns to wider use echo the weak links of Aghion, Jones and Jones (2019).
+
+**Caveat.** Answers are perceptions, not measured output, and keen users may report gains more readily. The bulletin gives no sample sizes; the full working paper is forthcoming.
+
 ### Gans and Landry (2026), "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -305,37 +339,3 @@ How it fits the evidence: It adds lower starting pay to the fall in young hiring
 **Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it shows the entry squeeze of Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025) in starting pay as well as jobs, and holds with remote-work controls, as Emanuel et al. (2026) ask. Lower pay for employed entrants extends Azar et al. (2026) to new graduates.
 
 **Caveat.** Exposure comes from Claude use in late 2024, which may partly reflect demand already falling. Texas records miss graduates who leave the state, though out-migration did not change differentially by exposure.
-
-### Cornforth, Millard and Mortimer-Lee (2026), "AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM"
-<!-- kind: paper -->
-<!-- topics: growth, labour -->
-
-NIESR Discussion Paper No. 590, 4 December 2026. [Paper](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy). Simulations of a fixed-size AI shock in NiGEM, NIESR's semi-structural macro model; calibrated scenarios, not causal evidence.
-
-**In brief.**
-What it explores: What a given boost from AI would do to British output, jobs, wages, prices and public debt over ten years.
-Why it matters: The gains depend less on how good AI is than on whether enough workers can work with it.
-How it fits the evidence: A model, not data; it agrees with studies where scarce skills and slow steps cap AI's gains.
-
-**What it finds.** Labour is the limiting factor. A shock raising UK potential output by 1% after three years, permanently, is run as capital-augmenting or labour-augmenting progress, with an elasticity of substitution between capital and labour (how easily machines replace workers) of 0.5, 1 or 1.5. GDP and real wages rise in every baseline, more with labour-augmenting gains. With capital-augmenting gains and complements (0.5), scarce labour bids up wages and Bank Rate, holds back investment and caps output. Unemployment rises at first. Adding a 0.5 point rise in the natural rate of unemployment, unwinding over ten years, cuts the gains sharply; with complements, GDP shrinks after an initial rise.
-
-**Where it fits.** Companion growth review, on aggregating task gains over the next decade: unlike Acemoglu (2025) and Korinek et al. (2026), it fixes the shock's size and varies its type. Scarce complementary labour capping output echoes the bottlenecks of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026). The natural-rate scenario is the macro face of the skill mismatch behind section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry).
-
-**Caveat.** The shock size is assumed, not estimated, and AI hits the UK alone, with a fixed exchange rate. NiGEM rests on past aggregate relationships that may miss task reorganisation.
-
-### Sharp et al. (2026), "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs"
-<!-- kind: paper -->
-<!-- topics: policy -->
-
-Oxford Martin AI Governance Initiative and Stanford Digital Economy Lab, arXiv, 9 December 2026. [Paper](https://arxiv.org/abs/2612.15240). Review of AI developers' usage-data studies with a reporting proposal; descriptive, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: What records of what people ask AI chatbots can tell us about jobs, and how to make them more useful.
-Why it matters: Anthropic, OpenAI, Microsoft and Google each publish their own usage figures, and these cannot yet be compared or added up.
-How it fits the evidence: Knowing that AI did a task does not yet tell us whether the people who did it are hired or replaced.
-
-**What it finds.** The four developers' usage studies share eight limitations, chiefly that their statistics cannot be compared or summed across platforms. Two concern reporting: incomparable taxonomies, units and release schedules, and unreported enterprise, cloud-hosted and Chinese platform use. Six concern measurement: representativeness, work versus non-work use, the user's occupation, new tasks, augmentation versus automation, and agentic use. Most releases give shares, not levels. The authors propose a quarterly public core with shared definitions, user counts and work shares, plus controlled access linking usage to employer records at statistical agencies. Among reviewed findings, Anthropic's share of directive delegation rose from 27% to 39% between late 2024 and August 2025.
-
-**Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it qualifies observed exposure (Massenkoff and McCrory 2026): a transcript cannot show whether the task would otherwise have been done unaided, delegated or left undone. Usage data therefore cannot yet separate labour saving from scale effects in Main patterns. Its proposed firm-level linkage would replicate, for usage, what Humlum and Vestergaard (2025) do with surveys and registers.
-
-**Caveat.** No new estimates. Its value depends on developers reporting, which the New Delhi commitments require only by June 2027.

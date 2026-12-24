@@ -14,6 +14,8 @@ Bick, Alexander, Adam Blandin, David J. Deming, and Tyler Schumacher. 2026. *Wha
 
 Björkegren, Daniel, David Lagakos, and Mitchell VanVuren. 2026. *Will AI Growth Reach the Developing World?* Working Paper No. 36035. NBER. [Link](https://www.nber.org/papers/w36035).
 
+Borlescu, Ana Maria, Dimitris Georgarakos, Geoff Kenny, Justus Meyer, and Trixi Pairan. 2026. *AI at work: perceived productivity gains and expectations in the euro area*. Research Bulletin No. 150. European Central Bank, 9 December. [Link](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html).
+
 Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise of Agents and the Labor Market*. arXiv:2611.27210. [Link](https://arxiv.org/abs/2611.27210).
 
 Campos, Christopher, Eric Chyn, Ryan Lee, and John Singleton. 2026. *The Effects of Teacher-Facing Generative AI: National K-12 Evidence*. Working Paper No. 36146. NBER, December. [Link](https://www.nber.org/papers/w36146).
@@ -24,7 +26,7 @@ Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Ve
 
 Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the Age of AI*. Economic Commentary 2026-26. Federal Reserve Bank of Cleveland. [Link](https://doi.org/10.26509/frbc-ec-202626).
 
-Cornforth, Ed, Stephen Millard, and Paul Mortimer-Lee. 2026. *AI and the UK Macroeconomy: An Initial Exploration through the Lens of NiGEM*. NIESR Discussion Paper No. 590. National Institute of Economic and Social Research, 4 December. [Link](https://niesr.ac.uk/publications/ai-and-uk-macroeconomy).
+Davies, Elwyn, David C. Francis, Filip Jolevski, Gaurav Nayyar, Katherine Stapleton, and Shu Yu. 2026. *Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence*. Policy Research Working Paper 11531. World Bank, December. [Link](https://openknowledge.worldbank.org/entities/publication/0a1159d2-7aeb-4300-8652-12002632bd05).
 
 del Rio-Chanona, R. Maria, Pedro Aldighieri, Julian Jacobs, Mihai Codreanu, and Alex Imas. 2026. *How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions*. arXiv:2612.29231. Google DeepMind, November. [Link](https://arxiv.org/abs/2612.29231).
 
@@ -69,8 +71,6 @@ Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the 
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).
-
-Sharp, Matthew, Ole Teutloff, Bharat Chandar, Mateo Petel, and Rishi Bommasani. 2026. *Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs*. arXiv:2612.15240. [Link](https://arxiv.org/abs/2612.15240).
 
 Smyth, Diarmaid. 2026. *Youth Employment in Ireland: Cyclical Slowdown or Structural Change*. Skills Insights Note 2026-4. Expert Group on Future Skills Needs, Department of Enterprise, Tourism and Employment, Dublin, 9 December. [Link](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/).
 
