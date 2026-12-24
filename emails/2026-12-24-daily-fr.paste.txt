@@ -1,0 +1,61 @@
+# IA et travail, en bref : 24 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Selon la Banque mondiale, environ une entreprise américaine sur quatre qui utilise l'IA a ralenti ou gelé ses embauches à cause d'elle ; une sur six a licencié.
+- Dans six pays en développement, de l'Inde au Mexique, les entreprises déclarent bien moins de suppressions, et davantage disent que l'IA les a fait embaucher ou confier de nouvelles tâches à leurs salariés.
+- Dans la zone euro, environ la moitié des travailleurs qui utilisent l'IA disent en faire plus grâce à elle, mais vérifier son travail mange le gain pour beaucoup, et peu attendent une augmentation.
+
+## La nouvelle recherche, en mots simples
+
+### Une entreprise américaine sur quatre qui utilise l'IA dit avoir freiné ses embauches
+
+**Ce qu'elle explore.** Entre janvier et mai 2026, des économistes de la Banque mondiale ont demandé aux dirigeants de 4 205 entreprises aux États-Unis, en Inde, en Jordanie, au Kenya, au Mexique, au Nigeria et en Thaïlande s'ils utilisent l'IA, pour quoi faire, et ce qu'elle a changé pour leur personnel.
+
+**Pourquoi c'est important.** L'IA s'est diffusée dans les entreprises plus vite que l'e-mail. Dans les six pays en développement, environ une entreprise sur cent l'utilisait en 2020, plus d'une sur quatre en 2025 ; aux États-Unis, deux sur cinq. Parmi les utilisatrices américaines, un quart ont ralenti ou gelé leurs embauches à cause d'elle et une sur six a licencié. Ailleurs, ces parts sont à peu près deux fois plus faibles, et une entreprise sur cinq dit que l'IA l'a fait embaucher davantage.
+
+**Ce que cela change aux preuves.** Ce sont les déclarations des dirigeants, pas des comptes d'emplois. Elles vont pourtant dans le sens de la revue : les entreprises s'ajustent surtout en embauchant moins.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#davies-et-al-2026-adopting-fast-and-slow-cross-country-evidence-on-business-adoption-of-artificial-intelligence) · [Article](https://openknowledge.worldbank.org/entities/publication/0a1159d2-7aeb-4300-8652-12002632bd05)
+
+### La moitié des travailleurs européens qui utilisent l'IA disent qu'elle aide, mais la vérifier prend du temps
+
+**Ce qu'elle explore.** En 2026, l'enquête régulière de la Banque centrale européenne a interrogé les habitants de la zone euro sur l'IA. En juin, environ la moitié des travailleurs qui utilisent l'IA au travail disaient en faire plus grâce à elle, et un peu moins de la moitié disaient que leur travail était meilleur.
+
+**Pourquoi c'est important.** L'autre moitié ne voyait aucun gain, et sa raison la plus fréquente était le temps passé à vérifier et corriger ce que l'IA produit. Invités à imaginer l'IA faisant un tiers ou la moitié de leurs tâches plutôt qu'un dixième, davantage de travailleurs s'attendaient à devenir moins productifs, pas plus. Environ un travailleur sur trois pense que l'IA fera baisser les salaires de son secteur d'ici cinq ans.
+
+**Ce que cela change aux preuves.** Cela rejoint les meilleures expériences en entreprise : l'IA fait gagner du temps sur des tâches isolées, mais production et salaires bougent à peine sans réorganisation du travail. C'est ce que les travailleurs ressentent, pas ce qui a été mesuré.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#borlescu-et-al-2026-ai-at-work-perceived-productivity-gains-and-expectations-in-the-euro-area) · [Rapport](https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html)
+
+## Comment les pièces s'assemblent
+
+Deux forces tirent en sens opposé quand une entreprise adopte l'IA. Elle peut faire autant avec moins de monde, ou faire plus avec plus de monde. L'enquête d'aujourd'hui montre les deux. Aux États-Unis, où l'IA est utilisée de façon plus avancée, le côté « moins de monde » domine. Dans les pays en développement, le côté « faire plus » est plus visible : une entreprise sur trois a confié de nouvelles tâches à ses salariés et une sur cinq a embauché.
+
+Selon la revue, le premier effet de l'IA sur l'emploi passe par l'embauche, pas par le licenciement : aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes qui entrent dans les métiers les plus ouverts à l'IA sont moins embauchés, jusqu'à un quart de moins. Les dirigeants interrogés aujourd'hui disent la même chose.
+
+Les travailleurs européens apportent l'autre moitié. Du temps gagné n'est pas une production plus grande, et une production plus grande n'est pas un meilleur salaire. Que les travailleurs profitent des gains dépend de la façon dont les entreprises se réorganisent, et c'est toujours la plus grande inconnue.
+
+## Une idée expliquée : gagner une heure par semaine n'est pas créer un nouvel emploi
+
+Imaginez une rédaction qui reçoit un logiciel capable d'écrire les premiers jets des brèves. Chaque journaliste gagne une heure ou deux par semaine. Mais si le planning et les pages restent les mêmes, les journalistes rendent simplement les mêmes articles un peu plus tôt. Rien de nouveau ne se crée, sauf si le temps libéré sert à autre chose, comme une enquête chaque semaine.
+
+Le plus grand test de l'IA au bureau a trouvé la première moitié de cette histoire. Dillon et ses coauteurs ont donné l'assistant IA de Microsoft à une partie de 7 137 employés de bureau dans 66 entreprises, tirés au sort, et les ont comparés à des collègues qui ne l'avaient pas. En six mois, ceux qui avaient l'outil passaient environ une heure et demie de moins par semaine sur leurs e-mails. Les réunions et le mélange des tâches n'ont pas changé. L'enquête européenne d'aujourd'hui ajoute que beaucoup d'utilisateurs reperdent ce temps à vérifier le travail de l'IA.
+
+Pour un salarié, le temps gagné vaut ce que votre équipe décide d'en faire. Pour un employeur, les gains viennent d'une nouvelle répartition du travail, pas de l'outil seul. Pour un étudiant, la compétence qui prend de la valeur est de juger et vérifier un travail, pas seulement de le produire.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour moins d'emplois, d'embauches ou un salaire plus bas, gris pour aucun effet mesurable, bleu pour des gains. Les expériences sur la vitesse de travail trouvent des gains, les études sur l'embauche des baisses, celles sur l'emploi total rien encore. Les articles du jour sont des enquêtes et n'entrent pas dans le graphique. Sinon, les entreprises américaines iraient avec les études orange sur l'embauche, et les travailleurs européens avec les gains sur les tâches, en plus petit.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*
