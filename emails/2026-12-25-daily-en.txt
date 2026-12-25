@@ -1,0 +1,77 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- At a global tech firm, an AI coding assistant helped most where juniors work hours apart from the seniors they ask.
+- Four economists set out three numbers that will show whether AI's gains are shared or kept by a few.
+- In Korea, fewer young people in AI-heavy jobs mostly means more older graduates moving in, not fewer young ones.
+
+New research, in plain words
+
+Software teams spread across time zones gained most from an AI coding assistant
+
+What it explores. Jin, Wu and co-authors follow about 7,000 software teams at one global firm through 2024 and early 2025, comparing teams that had started using an AI coding assistant with similar teams that had not yet.
+
+Why it matters. Teams with the assistant wrote nearly twice as much code and shipped a little more finished software, about one release in fourteen more. Gains were largest where juniors and seniors share few working hours: a junior in India no longer waits a day for an answer from the American West Coast. Seniors wrote more code too, even those who never used it.
+
+How it fits the evidence. The review finds that AI lets beginners do more alone. Here the time saved also reaches the experts.
+
+Full entry · Paper
+
+Who will keep AI's gains? Three numbers to watch
+
+What it explores. Lichtinger, Hosseini, Imas and Moll ask whether AI will spread prosperity or concentrate it, through three things: how unequal pay is, how unequal wealth is, and how much income goes to owners rather than workers.
+
+Why it matters. In the United States all three start high. The richest thousandth of households hold about a fifth of the wealth, up from under a tenth in the late 1970s. Gains can go to chip makers and AI labs, to firms using AI, to their staff, or to customers through lower prices.
+
+How it fits the evidence. This is a map, not a new measurement. And unequal is not the same as poorer: with fast enough growth, everyone's income can rise while the top takes a larger slice.
+
+Full entry · Paper
+
+In Korea, fewer young people in AI jobs mostly means more older graduates
+
+What it explores. Heo and Jang use Korea's labour force survey, 2016 to mid-2026, to ask why the share of workers in their twenties fell in the jobs AI can do most of.
+
+Why it matters. The share fell because more people aged 35 to 54 took these jobs, not because fewer young people held them. The generation of Korea's university boom is now middle-aged: seven in ten employees aged 35 to 54 hold a degree, more than those in their twenties.
+
+How it fits the evidence. Studies that count the young as a share of each job can be misled this way; studies that count hires, as in France, Sweden and the United States, cannot. These jobs were already changing before ChatGPT, so the authors do not blame AI.
+
+Full entry · Paper
+
+How it fits together
+
+A firm can use AI to do more with the same people, or the same with fewer. The software teams sit on the first side, though the study does not count hiring.
+
+The review's clearest finding is fewer first jobs for the young in the jobs most open to AI, by up to a quarter in the United States, Sweden, the United Kingdom and France. Korea does not overturn this, since those figures count hires, but it shows why counting matters.
+
+Organisation decides the direction: the authors argue the software gains come where expertise is written down for the assistant to use. Who keeps the gains is what the second paper sets out to track. Pay in American jobs most open to AI has slipped by about a twentieth. Whether cheaper output finds enough new buyers is still unknown.
+
+One idea, explained: How economists tell an effect from a coincidence
+
+Picture two bakeries on one street. One buys a new oven in March, and by June it outsells its neighbour. Did the oven do it? Look at the months before March. If the two shops sold about the same until then, the oven is the likely reason. If the first shop was already pulling ahead in January, the oven is riding a trend.
+
+Brynjolfsson, Li and Raymond ran this check on 5,179 customer support agents who got an AI assistant on different dates. Before the switch, early and late groups moved together. After it, agents with the assistant solved about a seventh more problems per hour, and the newest and least skilled about a third more.
+
+Today's papers show both outcomes. The software teams passed: early and late adopters were on the same path before. The Korean jobs failed: they were already changing before ChatGPT, so the authors rightly refuse to blame AI.
+
+For a student or a worker reading the news, the rule is simple. When a headline says AI raised or cut something, ask: were the two groups alike before? If nobody checked, it may be a coincidence.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange for losses, grey for no measurable effect, blue for gains. Experiments on how fast people work find gains, studies of hiring find falls, studies of total employment find nothing yet. None of today's papers adds a bar: the software study measures output, not jobs, and would sit with the task gains; the Korean study cannot credit AI; the inequality paper is a map.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

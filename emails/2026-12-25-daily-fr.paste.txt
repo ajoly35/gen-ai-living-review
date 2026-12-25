@@ -1,0 +1,73 @@
+# IA et travail, en bref : 25 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Dans une grande entreprise technologique, un assistant de code IA a surtout aidé là où les juniors travaillent à des heures d'écart des seniors qu'ils consultent.
+- Quatre économistes proposent trois chiffres qui diront si les gains de l'IA seront partagés ou gardés par quelques-uns.
+- En Corée, s'il y a moins de jeunes dans les métiers les plus touchés par l'IA, c'est surtout parce que des diplômés plus âgés y arrivent, pas parce que les jeunes en partent.
+
+## La nouvelle recherche, en mots simples
+
+### Les équipes réparties sur plusieurs fuseaux horaires gagnent le plus avec un assistant de code IA
+
+**Ce qu'elle explore.** Jin, Wu et leurs coauteurs suivent environ 7 000 équipes de développeurs d'une entreprise mondiale en 2024 et début 2025. Ils comparent les équipes qui ont commencé à utiliser un assistant de code IA à des équipes semblables qui ne l'avaient pas encore fait.
+
+**Pourquoi c'est important.** Avec l'assistant, les équipes écrivent presque deux fois plus de code et livrent un peu plus de logiciels finis, environ une version sur quatorze en plus. Le gain est le plus fort quand juniors et seniors partagent peu d'heures de travail : un junior en Inde n'attend plus une journée la réponse d'un collègue de la côte ouest américaine. Les seniors écrivent aussi plus de code, même ceux qui n'utilisent jamais l'outil.
+
+**Ce que cela change aux preuves.** La revue montre que l'IA permet aux débutants d'en faire plus seuls. Ici, le temps gagné profite aussi aux experts.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#jin-et-al-2026-from-substitution-to-augmentation-how-generative-ai-changes-temporal-coordination-in-distributed-teams) · [Article](https://arxiv.org/abs/2612.32963)
+
+### Qui gardera les gains de l'IA ? Trois chiffres à surveiller
+
+**Ce qu'elle explore.** Lichtinger, Hosseini, Imas et Moll se demandent si l'IA répandra la prospérité ou la concentrera, à travers trois choses : l'inégalité des salaires, l'inégalité du patrimoine, et la part du revenu qui va aux propriétaires plutôt qu'aux salariés.
+
+**Pourquoi c'est important.** Aux États-Unis, les trois partent de haut. Le millième le plus riche des ménages détient environ un cinquième du patrimoine, contre moins d'un dixième à la fin des années 1970. Les gains peuvent aller aux fabricants de puces et aux laboratoires d'IA, aux entreprises qui l'utilisent, à leurs salariés, ou aux clients par des prix plus bas.
+
+**Ce que cela change aux preuves.** C'est une carte, pas une nouvelle mesure. Et plus inégal ne veut pas dire plus pauvre : avec une croissance assez forte, tous les revenus peuvent monter pendant que le haut prend une plus grosse part.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#lichtinger-et-al-2026-ai-and-the-distribution-of-prosperity-a-unified-framework-for-understanding-how-technology-shapes-inequality) · [Article](https://arxiv.org/abs/2612.29597)
+
+### En Corée, moins de jeunes dans les métiers de l'IA veut surtout dire plus de diplômés plus âgés
+
+**Ce qu'elle explore.** Heo et Jang utilisent l'enquête coréenne sur la population active, de 2016 à mi-2026, pour comprendre pourquoi la part des moins de 30 ans a baissé dans les métiers que l'IA peut le plus faire.
+
+**Pourquoi c'est important.** La part a baissé parce que davantage de 35-54 ans ont pris ces emplois, pas parce que moins de jeunes les occupent. La génération du boom universitaire coréen a aujourd'hui la quarantaine : sept salariés de 35 à 54 ans sur dix ont un diplôme du supérieur, plus que les salariés de moins de 30 ans.
+
+**Ce que cela change aux preuves.** Les études qui comptent les jeunes en part de chaque métier peuvent s'y tromper ; celles qui comptent les embauches, comme en France, en Suède et aux États-Unis, non. Ces métiers changeaient déjà avant ChatGPT, et les auteurs n'accusent donc pas l'IA.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#heo-and-jang-2026-youth-employment-shares-and-prime-age-educational-upgrading-in-ai-exposed-occupations-in-korea) · [Article](https://arxiv.org/abs/2612.40114)
+
+## Comment les pièces s'assemblent
+
+Une entreprise peut utiliser l'IA pour faire plus avec les mêmes personnes, ou autant avec moins. Les équipes de développeurs sont du premier côté, même si l'étude ne compte pas les embauches.
+
+Le constat le plus net de la revue, ce sont moins de premiers emplois pour les jeunes dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins aux États-Unis, en Suède, au Royaume-Uni et en France. La Corée ne remet pas cela en cause, puisque ces chiffres comptent des embauches, mais elle montre que la façon de compter compte.
+
+L'organisation décide de la direction : selon les auteurs, les gains viennent là où le savoir des seniors est écrit et accessible à l'assistant. Qui garde ces gains, c'est ce que le deuxième article veut suivre. Aux États-Unis, la paie des métiers les plus ouverts à l'IA a déjà reculé d'environ un vingtième. Reste l'inconnue principale : une production moins chère trouvera-t-elle assez de nouveaux acheteurs ?
+
+## Une idée expliquée : comment les économistes distinguent un effet d'une coïncidence
+
+Imaginez deux boulangeries dans la même rue. L'une achète un nouveau four en mars, et en juin elle vend plus que sa voisine. Est-ce le four ? Regardez les mois d'avant mars. Si les deux vendaient à peu près autant jusque-là, le four est l'explication probable. Si la première prenait déjà de l'avance en janvier, le four ne fait que suivre une tendance.
+
+Brynjolfsson, Li et Raymond ont fait ce test sur 5 179 conseillers de service client qui ont reçu un assistant IA à des dates différentes. Avant, les premiers et les derniers équipés évoluaient ensemble. Après, ceux qui avaient l'assistant résolvaient environ un septième de problèmes de plus par heure, et les plus nouveaux et les moins expérimentés environ un tiers de plus.
+
+Les articles du jour montrent les deux issues. Les équipes de développeurs passent le test : celles qui ont adopté tôt et tard suivaient la même trajectoire avant. Les métiers coréens l'échouent : ils changeaient déjà avant ChatGPT, et les auteurs refusent à raison d'accuser l'IA.
+
+Pour un étudiant ou un salarié qui lit l'actualité, la règle est simple. Quand un titre dit que l'IA a fait monter ou baisser quelque chose, demandez-vous : les deux groupes se ressemblaient-ils avant ? Si personne n'a vérifié, c'est peut-être une coïncidence.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires : orange pour des pertes, gris pour aucun effet mesurable, bleu pour des gains. Les expériences sur la vitesse de travail trouvent des gains, les études sur l'embauche des baisses, celles sur l'emploi total rien encore. Aucun article du jour n'ajoute de barre : l'étude sur les développeurs mesure la production, pas l'emploi, et irait avec les gains sur les tâches ; l'étude coréenne ne peut pas attribuer d'effet à l'IA ; l'article sur les inégalités est une carte.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*

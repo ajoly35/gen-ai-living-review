@@ -1,0 +1,47 @@
+# New study: From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams
+
+*One new study on AI and work, checked against its full text.*
+
+## Jin et al. (2026), "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams"
+
+arXiv:2612.32963, 20 December 2026. [Paper](https://arxiv.org/abs/2612.32963). Staggered difference in differences on one global technology firm's records, comparing teams that adopt an AI coding assistant with teams not yet adopting, with peer-adoption instruments.
+
+**What it finds.** Adoption raises team output, most where juniors are far in time from seniors. Across 7,074 teams (75,912 developers in 41 countries) followed monthly from January 2024 to May 2025, adoption raises software releases by 7% and code submissions plus review requests by 92%, against teams not yet adopting. A team whose members are one hour apart on average gains about 10% more releases than a single-time-zone team; physical distance plays no role. In months when juniors use the assistant, seniors make 11.9% more code submissions, and seniors who never use it 3.5% more. By May 2025, 4,947 teams (70%) had adopted.
+
+**Why it matters.** Section [“Who holds knowledge?”](#who-holds-knowledge): AI stands in for asking the expert, as in Garicano (2000) and Ide and Talamàs (2025), and frees senior time, extending Brynjolfsson, Li and Raymond (2025). A 7% release gain against 92% more code echoes Demirer et al. (2026): activity rises far more than shipped output. Spillovers to non-users mean user versus non-user comparisons understate team effects.
+
+*Caveat.* One unnamed firm and voluntary adoption: more active teams adopt earlier, though pre-adoption trends are flat. Code quality and review time are not measured, and one co-author works in industry.
+
+## Lichtinger et al. (2026), "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality"
+
+arXiv:2612.29597, 17 December 2026. [Paper](https://arxiv.org/abs/2612.29597). Conceptual framework and synthesis of existing evidence, no new estimates; outside the review's causal evidence standard, reported as context.
+
+**What it finds.** Who gains from AI turns on three quantities: the concentration of labour income and of capital income, and the capital share. AI moves them through production (automation, augmentation, new tasks), the split of gains between AI suppliers, adopters, workers and consumers, and winners' spending. In the US all three start high: the top 0.1% held 16 to 22% of wealth by the early 2010s, against about 7% in the late 1970s, and the labour share fell 6 to 8 points from near 63%. Growth can still lift the bottom: if the top 10% share rises from 35% to 40%, the rest gain if output grows over 8.3%.
+
+**Why it matters.** Companion review, "What GDP misses and who captures the gains": it takes the question of Imas and Moll (2026) and Restrepo (2025) from the factor split to personal incomes, with the technology types of Acemoglu, Autor and Johnson (2026). It lists falling entry hiring in exposed work, section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), as a signal of concentrated gains.
+
+*Caveat.* It synthesises rather than estimates, and its two scenarios are illustrations, not forecasts. Imas and Moll also wrote the companion review's core reference, so these are not independent checks.
+
+## Heo and Jang (2026), "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea"
+
+arXiv:2612.40114, 24 December 2026 (preprint dated 23 December). [Paper](https://arxiv.org/abs/2612.40114). Exposure design with a decomposition, Korean Local Area Labor Force Survey; event studies reject pre-2023 parallel trends, so it is descriptive, outside the review's causal evidence standard.
+
+**What it finds.** The youth share fell more in exposed occupations because prime-age employment grew, not because youth employment fell. Using 20 semiannual waves (2016 to mid-2026, about 8 million records, 163 occupations) and comparing 2021–2022 with 2023 to mid-2026, one standard deviation more exposure (Eloundou et al. 2024 scores) goes with a 1.08 point larger fall in the share aged 20 to 29: −1.19 points from growth at ages 35 to 54, +0.11 from youth. The youth headcount estimate is +0.42 log points (95% interval −3.46 to +4.30). Degree holders: 71.0% of prime-age workers against 63.4% of the young in 2026, reversing 52.5% against 59.6% in 2016.
+
+**Why it matters.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): a falling youth share without falling youth employment cautions share-based designs such as Bhardwaj (2026). Designs built on hires, as in Hosseini and Lichtinger (2025) and Tucker (2026), escape this problem. Like Frank et al. (2026), it finds the timing hard to pin on ChatGPT.
+
+*Caveat.* Pre-2023 trends differ across occupations, so no effect can be attributed to AI. Exposure scores are US measures mapped to Korean occupations and correlate at 0.82 with teleworkability.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
