@@ -1,5 +1,53 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Jin et al. (2026), "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams" {#jin-et-al-2026-from-substitution-to-augmentation-how-generative-ai-changes-temporal-coordination-in-distributed-teams}
+<!-- kind: paper -->
+
+arXiv:2612.32963, 20 décembre 2026. [Article](https://arxiv.org/abs/2612.32963). Doubles différences échelonnées sur les données internes d'une entreprise technologique mondiale, comparant les équipes qui adoptent un assistant de code IA aux équipes qui ne l'ont pas encore adopté, avec des instruments fondés sur l'adoption des pairs.
+
+**En bref.**
+Ce qu'elle explore : si un assistant de code IA aide surtout les équipes de développeurs dont les juniors et les seniors travaillent dans des fuseaux horaires différents.
+Pourquoi c'est important : si l'IA répond aux juniors quand les seniors sont hors ligne, les entreprises peuvent disperser leurs équipes, et les seniors regagnent du temps.
+Ce que cela change aux preuves : l'étude confirme que l'IA fait descendre le savoir dans la hiérarchie, et montre des gains chez des collègues qui ne l'utilisent jamais.
+
+**Ce que l'étude trouve.** L'adoption accroît la production des équipes, surtout quand les juniors sont loin des seniors dans le temps. Sur 7 074 équipes (75 912 développeurs dans 41 pays) suivies chaque mois de janvier 2024 à mai 2025, l'adoption augmente les mises en production de 7% et les soumissions de code et demandes de revue de 92%, par rapport aux équipes qui n'ont pas encore adopté. Une équipe dont les membres sont en moyenne à une heure d'écart gagne environ 10% de mises en production de plus qu'une équipe sur un seul fuseau ; la distance physique ne joue aucun rôle. Les mois où les juniors utilisent l'assistant, les seniors soumettent 11,9% de code en plus, et ceux qui ne l'utilisent jamais 3,5%. En mai 2025, 4 947 équipes (70%) l'avaient adopté.
+
+**Où cela se place.** Section [« Qui détient le savoir ? »](#who-holds-knowledge) : l'IA remplace la question posée à l'expert, comme chez Garicano (2000) et Ide et Talamàs (2025), et libère le temps des seniors, ce qui prolonge Brynjolfsson, Li et Raymond (2025). Un gain de 7% des mises en production contre 92% de code en plus rejoint Demirer et al. (2026) : l'activité augmente bien plus que la production livrée. Les effets sur les non-utilisateurs impliquent que comparer utilisateurs et non-utilisateurs sous-estime l'effet sur l'équipe.
+
+**Limite.** Une seule entreprise, non nommée, et une adoption volontaire : les équipes les plus actives adoptent plus tôt, même si les tendances avant adoption sont parallèles. La qualité du code et la durée des revues ne sont pas mesurées, et un coauteur travaille dans le secteur privé.
+
+### Lichtinger et al. (2026), "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality" {#lichtinger-et-al-2026-ai-and-the-distribution-of-prosperity-a-unified-framework-for-understanding-how-technology-shapes-inequality}
+<!-- kind: paper -->
+
+arXiv:2612.29597, 17 décembre 2026. [Article](https://arxiv.org/abs/2612.29597). Cadre conceptuel et synthèse des résultats existants, sans nouvelle estimation ; hors du standard de preuve causale de la revue, présenté comme contexte.
+
+**En bref.**
+Ce qu'elle explore : si les gains de l'IA seront largement partagés ou captés par quelques entreprises, de riches propriétaires et des salariés très bien payés.
+Pourquoi c'est important : l'article découpe une inquiétude vague en trois quantités mesurables et liste les statistiques qui montreront la direction prise.
+Ce que cela change aux preuves : les signaux vont dans les deux sens : l'IA aide surtout les novices, mais les emplois d'entrée reculent et les fournisseurs de puces dégagent des marges très élevées.
+
+**Ce que l'étude trouve.** Qui gagne à l'IA dépend de trois quantités : la concentration des revenus du travail, celle des revenus du capital, et la part du capital dans le revenu national. L'IA les déplace par la production (automatisation, augmentation, nouvelles tâches), par le partage des gains entre fournisseurs d'IA, entreprises adoptantes, salariés et consommateurs, et par les dépenses des gagnants. Aux États-Unis, les trois partent de haut : le 0,1% le plus riche détenait 16 à 22% du patrimoine au début des années 2010, contre environ 7% à la fin des années 1970, et la part du travail a perdu 6 à 8 points depuis près de 63%. La croissance peut toutefois relever le bas : si la part des 10% du haut passe de 35% à 40%, le reste gagne dès que la production croît de plus de 8,3%.
+
+**Où cela se place.** Revue compagnon sur la croissance, partie sur ce que le PIB ne voit pas et qui capte les gains : l'article porte la question d'Imas et Moll (2026) et de Restrepo (2025) du partage capital-travail aux revenus des personnes, avec les types de technologie d'Acemoglu, Autor et Johnson (2026). Il range la baisse des embauches d'entrée dans les métiers exposés, section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry), parmi les signaux de gains concentrés.
+
+**Limite.** L'article synthétise plus qu'il n'estime, et ses deux scénarios sont des illustrations, non des prévisions. Imas et Moll ont aussi écrit la référence centrale de la revue compagnon : les deux ne se vérifient pas de façon indépendante.
+
+### Heo and Jang (2026), "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea" {#heo-and-jang-2026-youth-employment-shares-and-prime-age-educational-upgrading-in-ai-exposed-occupations-in-korea}
+<!-- kind: paper -->
+
+arXiv:2612.40114, 24 décembre 2026 (prépublication datée du 23 décembre). [Article](https://arxiv.org/abs/2612.40114). Dispositif d'exposition avec décomposition, enquête coréenne sur la population active locale ; les études d'événement rejettent des tendances parallèles avant 2023, donc travail descriptif, hors du standard de preuve causale de la revue.
+
+**En bref.**
+Ce qu'elle explore : pourquoi la part des jeunes a baissé dans les métiers coréens les plus ouverts à l'IA : moins de jeunes, ou plus de salariés plus âgés ?
+Pourquoi c'est important : une part des jeunes en baisse peut signifier moins d'embauches de jeunes ou l'arrivée de diplômés plus âgés ; les deux appellent des réponses différentes.
+Ce que cela change aux preuves : l'étude avertit que les mesures par part des jeunes, utilisées dans plusieurs études, trompent quand les salariés plus âgés deviennent plus diplômés.
+
+**Ce que l'étude trouve.** La part des jeunes a davantage baissé dans les métiers exposés parce que l'emploi des 35-54 ans a augmenté, non parce que celui des jeunes a reculé. Sur 20 vagues semestrielles (2016 à mi-2026, environ 8 millions d'observations, 163 métiers), en comparant 2021-2022 à 2023 jusqu'à mi-2026, un écart type d'exposition en plus (scores d'Eloundou et al. 2024) va avec une baisse de 1,08 point de plus de la part des 20-29 ans : −1,19 point dû à la hausse chez les 35-54 ans, +0,11 dû aux jeunes. L'estimation sur l'effectif des jeunes est de +0,42 point de log (intervalle à 95% de −3,46 à +4,30). Diplômés du supérieur : 71,0% des 35-54 ans contre 63,4% des jeunes en 2026, l'inverse de 2016 (52,5% contre 59,6%).
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : une part des jeunes en baisse sans baisse de leur emploi appelle à la prudence sur les dispositifs fondés sur des parts, comme Bhardwaj (2026). Les dispositifs fondés sur les embauches, comme Hosseini et Lichtinger (2025) et Tucker (2026), échappent à ce problème. Comme Frank et al. (2026), l'étude peine à rattacher le calendrier de la baisse à ChatGPT.
+
+**Limite.** Les tendances d'avant 2023 diffèrent entre métiers, donc aucun effet ne peut être attribué à l'IA. Les scores d'exposition sont des mesures américaines appliquées aux métiers coréens, corrélées à 0,82 avec la possibilité de télétravail.
+
 ### Davies et al. (2026), "Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence" {#davies-et-al-2026-adopting-fast-and-slow-cross-country-evidence-on-business-adoption-of-artificial-intelligence}
 <!-- kind: paper -->
 
@@ -271,51 +319,3 @@ Ce que cela change aux preuves : comme les salariés de bureau équipés de Cop
 **Où cela se place.** Sections [« Expériences de terrain »](#field-experiments) et [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : comme chez Dillon et al. (2025), l'accès accélère une tâche sans changer la composition des tâches et, contrairement à Cui et al. (2026), les gains en programmation n'atteignent pas la production finale. C'est le maillon faible d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026) à l'intérieur d'un seul métier, en accord avec Hermle et al. (2026).
 
 **Limite.** Deux des trois auteurs travaillent chez Anthropic, qui a offert les comptes, et les résultats sont déclarés par les chercheurs ou notés par un modèle d'Anthropic. Six mois peuvent être trop courts pour que les méthodes de travail s'ajustent.
-
-### Smyth (2026), "Youth Employment in Ireland: Cyclical Slowdown or Structural Change" {#smyth-2026-youth-employment-in-ireland-cyclical-slowdown-or-structural-change}
-<!-- kind: paper -->
-
-Expert Group on Future Skills Needs, Irlande, Skills Insights Note n° 2026-4, 9 décembre 2026. [Article](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/). Statistiques officielles par âge et par secteur ; descriptif, hors du standard de preuve causale de la revue ; présenté comme contexte.
-
-**En bref.**
-Ce qu'elle explore : pourquoi les jeunes Irlandais trouvent plus difficilement du travail depuis 2024, et si l'IA en est responsable.
-Pourquoi c'est important : moins de premiers emplois pour les jeunes est le signe le plus net de l'IA à ce jour, mais un ralentissement économique laisse le même signe.
-Ce que cela change aux preuves : les diplômés s'en sortent bien ; les adolescents et les jeunes de la tech et de la finance, non. La note ne peut séparer l'IA du ralentissement.
-
-**Ce que l'étude trouve.** Le recul de l'emploi des jeunes en Irlande semble surtout conjoncturel, avec un reste inexpliqué dans les secteurs intensifs en connaissances. Smyth (2026) exploite des données d'emploi irlandaises et d'Eurostat. Le taux d'emploi des 15 à 24 ans a baissé de 2 à 5 points de pourcentage depuis 2024, surtout chez les 15 à 19 ans, et la zone euro connaît un ralentissement comparable. Plus de 80% des diplômés étaient en emploi ou sur le point de commencer neuf mois après leur diplôme, comme les promotions précédentes. Selon le ministère des Finances, l'emploi des 15 à 29 ans dans les TIC a baissé d'un cinquième de 2023 à 2025, contre une hausse de 12% pour les 30 à 59 ans.
-
-**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) et la question ouverte des [Principaux constats](#main-patterns) : quelle part du recul de l'entrée tient à l'IA plutôt qu'à un ralentissement. Faute de comparaison par exposition, elle ne peut tester Hosseini et Lichtinger (2025) ni Tucker (2026) ; la stabilité des débouchés des diplômés contraste avec Dodini, Smith et Xu (2026) pour le Texas.
-
-**Limite.** Aucune comparaison entre métiers selon l'exposition à l'IA : ni l'IA ni le cycle ne sont testés. Les jeunes de la tech et de la finance sont peu nombreux, environ 5% des 15 à 24 ans en emploi.
-
-### Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress" {#jones-et-al-2026-recursive-self-improvement-and-the-pace-of-ai-progress}
-<!-- kind: paper -->
-
-The Anthropic Institute, Working Paper n° 2026-04, 10 décembre 2026. [Article](https://www.anthropic.com/research/working-papers/2026-04). Modèle semi-endogène de la recherche en IA, calé sur l'indice de capacités d'Anthropic, 2024 à 2026 ; scénarios calibrés, pas une preuve causale.
-
-**En bref.**
-Ce qu'elle explore : si une IA qui aide à construire une IA meilleure pourrait faire accélérer fortement les progrès de l'IA dans les deux prochaines années.
-Pourquoi c'est important : la vitesse des progrès de l'IA fixe quand arrivent ses effets sur l'emploi et la croissance, et si les ralentir fonctionne.
-Ce que cela change aux preuves : un modèle calé sur la mesure des capacités de l'IA d'un seul laboratoire, pas sur la production ni l'emploi.
-
-**Ce que l'étude trouve.** Sans effort de ralentissement, les capacités de l'IA continuent probablement d'accélérer. L'AECI, la version par Anthropic de l'indice de capacités d'Epoch AI, progressait de 15,3 points par an avant octobre 2025 et de 32,3 depuis, pour atteindre environ 186. Dans un modèle où l'IA automatise la recherche et où les idées deviennent plus difficiles à trouver, l'indice dépasse 300 fin 2028 dans 69% des 216 jeux de paramètres (44% si la part du calcul dans la recherche est constante, 94% si elle augmente) ; ces parts ne sont pas des probabilités. Les maillons faibles, tâches de recherche où l'IA progresse lentement, le limitent alors à 260 à 335. Attendre 1, 2 ou 3 mois avant d'utiliser les nouveaux modèles pour la recherche retarde le seuil de 300 de 3,5, 6,4 et 9,0 mois en médiane.
-
-**Où cela se place.** Revue compagnon sur la croissance, partie sur l'automatisation des idées et la croissance de long terme : l'étude confronte aux données la condition d'explosion de Davidson et al. (2026) et de Trammell et Korinek (2026), avec les maillons faibles d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026) comme frein. Les auteurs soulignent que les capacités ne sont pas le PIB, le point d'Imas et Moll (2026).
-
-**Limite.** Cinq des six auteurs travaillent chez Anthropic, et l'indice est celui d'Anthropic, construit à partir de tests choisis. Aux bornes de son intervalle de confiance, les 69% deviennent 39% ou 96%.
-
-### Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply" {#dodini-smith-and-xu-2026-degrees-for-gpts-the-effects-of-generative-ai-on-skill-demand-and-supply}
-<!-- kind: paper -->
-
-Federal Reserve Bank of Dallas, Working Paper n° 2642, novembre 2026. [Article](https://www.dallasfed.org/research/papers/2026/wp2642). Doubles différences entre filières et promotions sur des données texanes reliant étudiants et revenus ; exposition mesurée par l'usage observé de Claude pour automatiser.
-
-**En bref.**
-Ce qu'elle explore : comment s'en sortent, depuis ChatGPT, les diplômés texans de filières menant à des métiers exposés à l'IA, et comment les étudiants s'adaptent.
-Pourquoi c'est important : en reliant le diplôme de chacun à ses revenus, elle voit le choc à l'entrée dans les salaires, pas seulement dans les embauches.
-Ce que cela change aux preuves : elle ajoute des salaires de départ plus bas à la baisse des embauches de jeunes, et montre que les nouveaux étudiants quittent déjà les filières exposées.
-
-**Ce que l'étude trouve.** Les diplômés des filières plus exposées gagnent moins la première année. Pour la promotion de mai 2024, une part de tâches automatisables plus élevée de 10 points dans la filière (moyenne 7,6%, écart type 7,1 points) réduit les revenus texans de première année de plus de &#36;3,000, près de 10% de la moyenne d'avant ChatGPT, par rapport à la promotion de mai 2021. Moins de trimestres en emploi (2,8%) et un salaire plus bas en emploi (5%) y contribuent. Données : 320 301 diplômés de mai des universités publiques texanes de premier cycle, 2016 à 2024. Les diplômés exposés s'inscrivent davantage en master (6%) mais restent dans leur domaine ; les titulaires de master exposés perdent aussi. Les inscriptions en première année dans ces filières baissent de 7% de plus entre l'automne 2022 et l'automne 2025.
-
-**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude montre le resserrement à l'entrée de Brynjolfsson et al. (2025) et de Hosseini et Lichtinger (2025) dans les salaires de départ comme dans l'emploi. Le résultat tient avec des contrôles pour le télétravail, comme le demandent Emanuel et al. (2026). La baisse de salaire des entrants en emploi étend Azar et al. (2026) aux jeunes diplômés.
-
-**Limite.** L'exposition vient de l'usage de Claude fin 2024, qui peut refléter en partie une demande déjà en baisse. Les données texanes perdent les diplômés partis de l'État, mais l'émigration n'a pas évolué différemment selon l'exposition.

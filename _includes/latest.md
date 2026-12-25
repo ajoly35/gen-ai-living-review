@@ -1,5 +1,56 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Jin et al. (2026), "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams"
+<!-- kind: paper -->
+<!-- topics: reorganisation, productivity -->
+
+arXiv:2612.32963, 20 December 2026. [Paper](https://arxiv.org/abs/2612.32963). Staggered difference in differences on one global technology firm's records, comparing teams that adopt an AI coding assistant with teams not yet adopting, with peer-adoption instruments.
+
+**In brief.**
+What it explores: Whether an AI coding assistant helps most in software teams whose junior and senior members work in different time zones.
+Why it matters: If AI answers juniors' questions while seniors are offline, firms can spread teams more widely and seniors get time back.
+How it fits the evidence: It matches findings that AI moves knowledge down the hierarchy, and shows gains reaching colleagues who never use the tool.
+
+**What it finds.** Adoption raises team output, most where juniors are far in time from seniors. Across 7,074 teams (75,912 developers in 41 countries) followed monthly from January 2024 to May 2025, adoption raises software releases by 7% and code submissions plus review requests by 92%, against teams not yet adopting. A team whose members are one hour apart on average gains about 10% more releases than a single-time-zone team; physical distance plays no role. In months when juniors use the assistant, seniors make 11.9% more code submissions, and seniors who never use it 3.5% more. By May 2025, 4,947 teams (70%) had adopted.
+
+**Where it fits.** Section [“Who holds knowledge?”](#who-holds-knowledge): AI stands in for asking the expert, as in Garicano (2000) and Ide and Talamàs (2025), and frees senior time, extending Brynjolfsson, Li and Raymond (2025). A 7% release gain against 92% more code echoes Demirer et al. (2026): activity rises far more than shipped output. Spillovers to non-users mean user versus non-user comparisons understate team effects.
+
+**Caveat.** One unnamed firm and voluntary adoption: more active teams adopt earlier, though pre-adoption trends are flat. Code quality and review time are not measured, and one co-author works in industry.
+
+### Lichtinger et al. (2026), "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality"
+<!-- kind: paper -->
+<!-- topics: growth -->
+
+arXiv:2612.29597, 17 December 2026. [Paper](https://arxiv.org/abs/2612.29597). Conceptual framework and synthesis of existing evidence, no new estimates; outside the review's causal evidence standard, reported as context.
+
+**In brief.**
+What it explores: Whether AI's gains will be widely shared or end up with a few firms, wealthy owners and highly paid workers.
+Why it matters: It breaks a vague worry into three measurable parts and lists the statistics that will show which way the economy is heading.
+How it fits the evidence: Signs point both ways: AI helps novices most, but entry jobs shrink and AI chip suppliers earn very high margins.
+
+**What it finds.** Who gains from AI turns on three quantities: the concentration of labour income and of capital income, and the capital share. AI moves them through production (automation, augmentation, new tasks), the split of gains between AI suppliers, adopters, workers and consumers, and winners' spending. In the US all three start high: the top 0.1% held 16 to 22% of wealth by the early 2010s, against about 7% in the late 1970s, and the labour share fell 6 to 8 points from near 63%. Growth can still lift the bottom: if the top 10% share rises from 35% to 40%, the rest gain if output grows over 8.3%.
+
+**Where it fits.** Companion review, "What GDP misses and who captures the gains": it takes the question of Imas and Moll (2026) and Restrepo (2025) from the factor split to personal incomes, with the technology types of Acemoglu, Autor and Johnson (2026). It lists falling entry hiring in exposed work, section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), as a signal of concentrated gains.
+
+**Caveat.** It synthesises rather than estimates, and its two scenarios are illustrations, not forecasts. Imas and Moll also wrote the companion review's core reference, so these are not independent checks.
+
+### Heo and Jang (2026), "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+arXiv:2612.40114, 24 December 2026 (preprint dated 23 December). [Paper](https://arxiv.org/abs/2612.40114). Exposure design with a decomposition, Korean Local Area Labor Force Survey; event studies reject pre-2023 parallel trends, so it is descriptive, outside the review's causal evidence standard.
+
+**In brief.**
+What it explores: Why the share of young workers fell in the Korean jobs most open to AI: fewer young workers, or more older ones?
+Why it matters: A falling youth share can mean fewer young hires or more older graduates moving in; the two call for different responses.
+How it fits the evidence: It warns that youth-share measures used in several studies can mislead when older workers become more educated.
+
+**What it finds.** The youth share fell more in exposed occupations because prime-age employment grew, not because youth employment fell. Using 20 semiannual waves (2016 to mid-2026, about 8 million records, 163 occupations) and comparing 2021–2022 with 2023 to mid-2026, one standard deviation more exposure (Eloundou et al. 2024 scores) goes with a 1.08 point larger fall in the share aged 20 to 29: −1.19 points from growth at ages 35 to 54, +0.11 from youth. The youth headcount estimate is +0.42 log points (95% interval −3.46 to +4.30). Degree holders: 71.0% of prime-age workers against 63.4% of the young in 2026, reversing 52.5% against 59.6% in 2016.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): a falling youth share without falling youth employment cautions share-based designs such as Bhardwaj (2026). Designs built on hires, as in Hosseini and Lichtinger (2025) and Tucker (2026), escape this problem. Like Frank et al. (2026), it finds the timing hard to pin on ChatGPT.
+
+**Caveat.** Pre-2023 trends differ across occupations, so no effect can be attributed to AI. Exposure scores are US measures mapped to Korean occupations and correlate at 0.82 with teleworkability.
+
 ### Davies et al. (2026), "Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence"
 <!-- kind: paper -->
 <!-- topics: labour, reorganisation -->
@@ -288,54 +339,3 @@ How it fits the evidence: Like office workers given Copilot, researchers sped up
 **Where it fits.** Sections [“Field experiments”](#field-experiments) and [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): as in Dillon et al. (2025), access speeds one task without changing the task mix, and unlike Cui et al. (2026), coding gains do not reach final output. It is the weak link of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) inside one job, consistent with Hermle et al. (2026).
 
 **Caveat.** Two of the three authors work at Anthropic, which donated the accounts, and outcomes are self-reported or scored by an Anthropic model. Six months may be too short for workflows to adjust.
-
-### Smyth (2026), "Youth Employment in Ireland: Cyclical Slowdown or Structural Change"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-Expert Group on Future Skills Needs, Ireland, Skills Insights Note 2026-4, 9 December 2026. [Paper](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/). Official statistics by age and sector; descriptive, outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: Why young people in Ireland have found work harder to get since 2024, and whether AI is to blame.
-Why it matters: Fewer first jobs for the young is the clearest sign of AI so far, but a slowing economy leaves the same sign.
-How it fits the evidence: Graduates are doing fine; teenagers and young people in tech and finance are not. The note cannot separate AI from the slowdown.
-
-**What it finds.** Ireland's youth slowdown looks mostly cyclical, with a residual in knowledge-intensive sectors. Smyth (2026) reads Irish and Eurostat labour data. The employment rate of 15 to 24 year olds has fallen by 2 to 5 percentage points since 2024, mostly among 15 to 19 year olds, and the euro area shows a similar slowdown. Over 80% of graduates were in or about to start work nine months after graduating, in line with past cohorts. Citing the Department of Finance, ICT employment of 15 to 29 year olds fell by a fifth from 2023 to 2025, while it rose 12% for those aged 30 to 59.
-
-**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry) and the open question in [Main patterns](#main-patterns): how much of the fall in entry is AI rather than a slowdown. Without an exposure comparison it cannot test Hosseini and Lichtinger (2025) or Tucker (2026); its stable graduate outcomes contrast with Dodini, Smith and Xu (2026) for Texas.
-
-**Caveat.** There is no comparison across occupations by AI exposure, so neither AI nor the cycle is tested. Young workers in ICT and finance are few, about 5% of employed 15 to 24 year olds.
-
-### Jones et al. (2026), "Recursive Self-Improvement and the Pace of AI Progress"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-The Anthropic Institute Working Paper 2026-04, 10 December 2026. [Paper](https://www.anthropic.com/research/working-papers/2026-04). Semi-endogenous model of AI research fitted to Anthropic's capabilities index, 2024 to 2026; calibrated scenarios, not causal evidence.
-
-**In brief.**
-What it explores: Whether AI that helps build better AI could make AI progress speed up sharply over the next two years.
-Why it matters: How fast AI improves sets how soon its effects on jobs and growth arrive, and whether slowing it down works.
-How it fits the evidence: A model fitted to one lab's measure of AI ability, not to output or jobs.
-
-**What it finds.** Absent pacing, AI capabilities probably keep accelerating. The AECI, Anthropic's version of Epoch AI's capabilities index, rose 15.3 points a year before October 2025 and 32.3 since, to about 186. In a model where AI automates research and ideas get harder to find, the index passes 300 by end-2028 in 69% of 216 parameter cases (44% with a constant compute share of research, 94% when it rises); these shares are not probabilities. Weak links, research tasks where AI improves slowly, hold it to 260 to 335 by then. Waiting 1, 2 or 3 months before using new models for research delays 300 by a median 3.5, 6.4 and 9.0 months.
-
-**Where it fits.** Companion growth review, on automating ideas and long-run growth: it takes the explosion condition of Davidson et al. (2026) and Trammell and Korinek (2026) to data, with the weak links of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) as the brake. The authors stress that capability is not GDP, the point of Imas and Moll (2026).
-
-**Caveat.** Five of the six authors work at Anthropic, and the index is Anthropic's own, built from chosen benchmarks. At the ends of its confidence interval, the 69% becomes 39% or 96%.
-
-### Dodini, Smith and Xu (2026), "Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply"
-<!-- kind: paper -->
-<!-- topics: labour, policy -->
-
-Federal Reserve Bank of Dallas Working Paper 2642, November 2026. [Paper](https://www.dallasfed.org/research/papers/2026/wp2642). Difference in differences across majors and graduation cohorts on Texas student-earnings records; exposure from observed Claude automation use.
-
-**In brief.**
-What it explores: How Texas graduates from degrees feeding AI-exposed jobs fared after ChatGPT, and how students changed course.
-Why it matters: Linking each graduate's degree to later pay, it sees the entry squeeze in earnings, not only in hiring.
-How it fits the evidence: It adds lower starting pay to the fall in young hiring, and shows newer students already leaving exposed degrees.
-
-**What it finds.** Graduates of more exposed majors earn less in their first year. For May 2024 graduates, a 10 percentage point higher share of automatable tasks in the major (mean 7.6%, standard deviation 7.1 points) cut first-year Texas earnings by over &#36;3,000, nearly 10% of the pre-ChatGPT mean, relative to May 2021 graduates. Fewer quarters employed (2.8%) and lower pay when employed (5%) both contribute. Data: 320,301 May graduates of Texas public four-year universities 2016 to 2024. Exposed graduates enrolled more in graduate school (6%) but stayed in their field; exposed master's graduates lost too. Freshman enrollment in such majors fell 7% more, Fall 2022 to Fall 2025.
-
-**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it shows the entry squeeze of Brynjolfsson et al. (2025) and Hosseini and Lichtinger (2025) in starting pay as well as jobs, and holds with remote-work controls, as Emanuel et al. (2026) ask. Lower pay for employed entrants extends Azar et al. (2026) to new graduates.
-
-**Caveat.** Exposure comes from Claude use in late 2024, which may partly reflect demand already falling. Texas records miss graduates who leave the state, though out-migration did not change differentially by exposure.

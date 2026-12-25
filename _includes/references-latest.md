@@ -44,15 +44,17 @@ Filippucci, Francesco, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, a
 
 Gans, Joshua S., and Peter Landry. 2026. *Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI*. Working Paper No. 36094. NBER, December. [Link](https://www.nber.org/papers/w36094).
 
+Heo, Jiseon, and Myeonghyeon Jang. 2026. *Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea*. arXiv:2612.40114. [Link](https://arxiv.org/abs/2612.40114).
+
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
 Hirano, Tomohiro, and Keiichi Kishi. 2026. *AI Booms or AI Bubbles: Uncertainty about Who Gains from AI*. arXiv:2612.24388. Royal Holloway, University of London, and Kansai University, December. [Link](https://arxiv.org/abs/2612.24388).
 
+Jin, Bruce (Siyuan), Lynn Wu, Wei Thoo Yue, Kar Yan Tam, and Eros Ye. 2026. *From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams*. arXiv:2612.32963. [Link](https://arxiv.org/abs/2612.32963).
+
 Johnson, Annika, Gizem Kosar, Eungik Lee, Nick Montalbano, and Wilbert van der Klaauw. 2026. “AI Exposure and the Rise of Labor Market Pessimism.” *Liberty Street Economics*, Federal Reserve Bank of New York, 16 December. [Link](https://doi.org/10.59576/lse.20261216).
 
 Jones, Charles I., and Christopher Tonetti. 2026. *Past Automation and Future AI: How Weak Links Tame the Growth Explosion*. Working Paper No. 36050. NBER. [Link](https://www.nber.org/papers/w36050).
-
-Jones, Charles I., Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, and Peter McCrory. 2026. *Recursive Self-Improvement and the Pace of AI Progress*. Working Paper No. 2026-04. The Anthropic Institute, 10 December. [Link](https://www.anthropic.com/research/working-papers/2026-04).
 
 Korinek, Anton, and Donghyun Suh. 2024. *Scenarios for the Transition to AGI*. Working Paper No. 32255. NBER. [Link](https://www.nber.org/papers/w32255).
 
@@ -61,6 +63,8 @@ Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory.
 Legate-Yang, Russell, Eva Lyubich, Ryan Heller, Maxim Massenkoff, and Peter McCrory. 2026. *Anthropic Economic Index Report: Undercurrents*. Research report. Anthropic, 15 December. [Link](https://www.anthropic.com/research/economic-index-december-2026-report).
 
 Leung, Benson Tsz Kin. 2026. *Artificial Intelligence, Screening, and the Promotion Pipeline*. arXiv:2612.01082. Hong Kong Baptist University, November. [Link](https://arxiv.org/abs/2612.01082).
+
+Lichtinger, Guy, Seyed M. Hosseini, Alex Imas, and Benjamin Moll. 2026. *AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality*. arXiv:2612.29597. [Link](https://arxiv.org/abs/2612.29597).
 
 Lu, Beichen, Honglin Bao, Qi Huang, Qingguo Meng, and James A. Evans. 2026. *Stronger Artificial Intelligence Breakthroughs Hasten Their Own Exhaustion*. arXiv:2610.27296. [Link](https://arxiv.org/abs/2610.27296).
 
@@ -71,8 +75,6 @@ Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the 
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).
-
-Smyth, Diarmaid. 2026. *Youth Employment in Ireland: Cyclical Slowdown or Structural Change*. Skills Insights Note 2026-4. Expert Group on Future Skills Needs, Department of Enterprise, Tourism and Employment, Dublin, 9 December. [Link](https://www.skillsireland.ie/latest-news/2026/youth-employment-in-ireland-cyclical-slowdown-or-structural-change/).
 
 Soda, Giuseppe, Alessandro Iorio, and Leonardo Rizzo. 2026. *The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers*. arXiv:2610.32461. [Link](https://arxiv.org/abs/2610.32461).
 
