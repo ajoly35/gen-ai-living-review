@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Camacho Peláez (2026), "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT" {#camacho-peláez-2026-the-missing-first-rung-young-workers-in-ai-exposed-occupations-before-and-after-chatgpt}
+<!-- kind: paper -->
+
+arXiv:2612.39375, 23 décembre 2026. [Article](https://arxiv.org/abs/2612.39375). Plan d'exposition sur les tableaux publics du BLS par profession et par âge, 294 professions américaines, 2014–2025 ; sans contrôle du télétravail, donc descriptif, hors du standard de preuve causale de la revue.
+
+**En bref.**
+Ce qu'elle explore : si les travailleurs de 20 à 24 ans ont perdu du terrain dans les métiers américains où l'IA sert le plus, et depuis quand.
+Pourquoi c'est important : si l'IA supprime les postes de débutants, les entreprises manqueront ensuite de gens expérimentés ; si la baisse est plus ancienne, l'IA n'en est pas la cause principale.
+Ce que cela change aux preuves : l'étude confirme qu'il y a moins de jeunes dans les métiers exposés, mais l'essentiel de la baisse précède ChatGPT.
+
+**Ce que l'étude trouve.** Seuls les 20–24 ans ont perdu du terrain, surtout avant 2023. Dans le cinquième des professions le plus exposé (indice d'usage d'Anthropic de décembre 2026), le nombre de 20–24 ans par travailleur de 35–44 ans était en 2025 inférieur de 20% à sa moyenne 2014–19, contre 6% là où aucun usage de l'IA n'est mesuré. Ce ratio était déjà inférieur de 15% en 2022 : 77% de la baisse était acquise (intervalle à 95% de 43% à plus de 100%). Un écart-type d'exposition en plus va avec un emploi des 20–24 ans inférieur de 6,0% en 2023–25 par rapport à 2014–19, contre −1,0% à +0,1% entre 25 et 54 ans. L'écart avec les métiers non exposés passe de 12 à 14 points après 2022, dans la marge d'erreur.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'étude confirme le profil par âge de Hosseini et Lichtinger (2025) et de Bhardwaj (2026), mais rejoint Frank et al. (2026) sur le calendrier. Au sein des familles de professions, l'estimation du ratio tombe à −0,027 et perd en précision. L'auteur annonce à l'avance qu'un écart de 16 points ou plus en 2026 signalerait un creusement.
+
+**Limite.** Le télétravail n'est pas contrôlé, et les vendeurs du commerce de détail expliquent les trois cinquièmes de la baisse chez les jeunes. Auteur indépendant unique ; l'indice d'exposition est produit par Anthropic.
+
 ### Jin et al. (2026), "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams" {#jin-et-al-2026-from-substitution-to-augmentation-how-generative-ai-changes-temporal-coordination-in-distributed-teams}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : comme dans d'autres essais, l'IA aide sur la t
 **Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : l'article teste une IA tournée vers la coordination, le travail qui grandit quand la production s'automatise, et ne trouve de gains qu'au niveau de la tâche, comme Dillon et al. (2025) et Lyttelton, Massenkoff et Wilmers (2026). C'est un petit exemple des outils d'augmentation que réclament Acemoglu, Autor et Johnson (2026).
 
 **Limite.** Tous les résultats sont déclarés, et les auteurs ont conçu l'outil qu'ils évaluent. L'attrition après les réunions laisse peu de puissance aux tests en aval.
-
-### Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences" {#lyttelton-massenkoff-and-wilmers-2026-coding-agents-in-the-social-sciences}
-<!-- kind: paper -->
-
-The Anthropic Institute, Working Paper n° 2026-03, 7 décembre 2026. [Article](https://www.anthropic.com/research/working-papers/2026-03). Essai randomisé préenregistré : 400 des 960 chercheurs en sciences sociales américains et canadiens se voient offrir deux mois de Claude Max et un tutoriel, puis sont suivis six mois.
-
-**En bref.**
-Ce qu'elle explore : ce qui se passe quand des chercheurs reçoivent gratuitement un assistant de programmation : produisent-ils plus de recherche, ou une meilleure recherche ?
-Pourquoi c'est important : la recherche est un travail intellectuel fait d'étapes liées. L'essai teste si accélérer une étape accélère tout le travail.
-Ce que cela change aux preuves : comme les salariés de bureau équipés de Copilot, les chercheurs ont accéléré une tâche mais n'ont pas terminé plus de travaux en six mois.
-
-**Ce que l'étude trouve.** L'accès gratuit à un agent de programmation fait démarrer plus de projets, sans faire terminer plus d'articles. Lyttelton, Massenkoff et Wilmers (2026) recrutent 1 208 chercheurs quantitatifs en sciences sociales en février et mars 2026 ; parmi les 960 non-utilisateurs, 400 reçoivent l'accès par tirage au sort. À six mois, les traités utilisent Claude Code 0,9 heure de plus par jour que le groupe de contrôle et lancent 14% de projets empiriques en plus. Les articles terminés augmentent de 3,5% (IC à 95% : −6,4% à +14,5%), et la qualité et l'effort notés par un LLM ne changent pas. L'usage de l'IA progresse sur les étapes de code, pas sur l'accès aux données, les idées ou l'écriture. Les 248 premiers adoptants, non tirés au sort, terminent 27% d'articles de plus que le groupe de contrôle.
-
-**Où cela se place.** Sections [« Expériences de terrain »](#field-experiments) et [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : comme chez Dillon et al. (2025), l'accès accélère une tâche sans changer la composition des tâches et, contrairement à Cui et al. (2026), les gains en programmation n'atteignent pas la production finale. C'est le maillon faible d'Aghion, Jones et Jones (2019) et de Jones et Tonetti (2026) à l'intérieur d'un seul métier, en accord avec Hermle et al. (2026).
-
-**Limite.** Deux des trois auteurs travaillent chez Anthropic, qui a offert les comptes, et les résultats sont déclarés par les chercheurs ou notés par un modèle d'Anthropic. Six mois peuvent être trop courts pour que les méthodes de travail s'ajustent.

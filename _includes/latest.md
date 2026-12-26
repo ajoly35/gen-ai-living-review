@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Camacho Peláez (2026), "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT"
+<!-- kind: paper -->
+<!-- topics: labour -->
+
+arXiv:2612.39375, 23 December 2026. [Paper](https://arxiv.org/abs/2612.39375). Exposure design on public BLS occupation-by-age tables, 294 US occupations, 2014–2025; no control for remote work, so descriptive, outside the review's causal evidence standard.
+
+**In brief.**
+What it explores: Whether workers in their early twenties lost ground in the US jobs where AI is used most, and when.
+Why it matters: If AI removes beginner jobs, firms may later lack experienced staff; if the fall came earlier, AI is not the main cause.
+How it fits the evidence: It confirms fewer young workers in exposed jobs, but finds most of the fall already there before ChatGPT.
+
+**What it finds.** Only workers aged 20–24 lost ground, mostly before 2023. In the most exposed fifth of occupations (Anthropic's December 2026 usage index), workers aged 20–24 per worker aged 35–44 stood 20% below the 2014–19 average in 2025, against 6% where no AI use is measured. The exposed ratio was already 15% below in 2022: 77% of the fall came first (95% interval 43% to over 100%). Each standard deviation of exposure goes with 6.0% lower employment at ages 20–24 in 2023–25 against 2014–19, and −1.0% to +0.1% at ages 25–54. The gap with unexposed jobs grew from 12 to 14 points after 2022, within noise.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it confirms the age pattern of Hosseini and Lichtinger (2025) and Bhardwaj (2026), but sides with Frank et al. (2026) on timing. Within occupational families the ratio estimate shrinks to −0.027 and loses precision. It states in advance that a 2026 gap of 16 points or more would signal widening.
+
+**Caveat.** Remote work is not controlled, and retail salespeople drive three-fifths of the young workers' fall. Single independent author; the exposure index comes from Anthropic.
+
 ### Jin et al. (2026), "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams"
 <!-- kind: paper -->
 <!-- topics: reorganisation, productivity -->
@@ -322,20 +339,3 @@ How it fits the evidence: As in other trials, AI helped with the task itself, bu
 **Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): it tests AI aimed at coordination, the work that grows as production is automated, and finds gains at the task level only, as in Dillon et al. (2025) and Lyttelton, Massenkoff and Wilmers (2026). It is a small example of the augmenting tools Acemoglu, Autor and Johnson (2026) call for.
 
 **Caveat.** All outcomes are self-reported, and the authors designed the tool they evaluate. Attrition after the meetings leaves the downstream tests with little power.
-
-### Lyttelton, Massenkoff and Wilmers (2026), "Coding agents in the social sciences"
-<!-- kind: paper -->
-<!-- topics: tasks, productivity -->
-
-The Anthropic Institute Working Paper 2026-03, 7 December 2026. [Paper](https://www.anthropic.com/research/working-papers/2026-03). Pre-registered randomised trial: 400 of 960 US and Canadian social scientists offered two months of Claude Max and a tutorial, followed for six months.
-
-**In brief.**
-What it explores: What happens when researchers get a free AI coding assistant: do they produce more research, or better research?
-Why it matters: Research is knowledge work made of linked steps. The trial tests whether speeding up one step speeds up the whole job.
-How it fits the evidence: Like office workers given Copilot, researchers sped up one task but finished no more work within six months.
-
-**What it finds.** Free access to a coding agent made researchers start more projects but not finish more papers. Lyttelton, Massenkoff and Wilmers (2026) recruited 1,208 quantitative social scientists in February and March 2026; among 960 non-users, 400 were randomly offered access. At six months, the treated used Claude Code 0.9 hours a day more than controls and started 14% more empirical projects. Finished papers rose by 3.5% (95% CI −6.4% to +14.5%), and LLM-graded quality and effort did not change. AI use rose on coding steps, not on data access, ideas or writing. The 248 early adopters, not randomised, finished 27% more papers than controls.
-
-**Where it fits.** Sections [“Field experiments”](#field-experiments) and [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): as in Dillon et al. (2025), access speeds one task without changing the task mix, and unlike Cui et al. (2026), coding gains do not reach final output. It is the weak link of Aghion, Jones and Jones (2019) and Jones and Tonetti (2026) inside one job, consistent with Hermle et al. (2026).
-
-**Caveat.** Two of the three authors work at Anthropic, which donated the accounts, and outcomes are self-reported or scored by an Anthropic model. Six months may be too short for workflows to adjust.

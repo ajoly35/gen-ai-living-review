@@ -18,6 +18,8 @@ Borlescu, Ana Maria, Dimitris Georgarakos, Geoff Kenny, Justus Meyer, and Trixi 
 
 Borri, Nicola, Anton Cheremukhin, Yukun Liu, and Aleh Tsyvinski. 2026. *The Rise of Agents and the Labor Market*. arXiv:2611.27210. [Link](https://arxiv.org/abs/2611.27210).
 
+Camacho Peláez, Leonardo. 2026. *The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT*. arXiv:2612.39375. Independent researcher, 23 December. [Link](https://arxiv.org/abs/2612.39375).
+
 Campos, Christopher, Eric Chyn, Ryan Lee, and John Singleton. 2026. *The Effects of Teacher-Facing Generative AI: National K-12 Evidence*. Working Paper No. 36146. NBER, December. [Link](https://www.nber.org/papers/w36146).
 
 Carollo, Nick, Leland D. Crane, Daniel Garcia Molina, and Joseph Nichols. 2026. *Artificial Intelligence and the U.S. Economy: Current Evidence*. Finance and Economics Discussion Series 2026-074. Board of Governors of the Federal Reserve System, 12 November. [Link](https://doi.org/10.17016/FEDS.2026.074).
