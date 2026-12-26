@@ -1,0 +1,55 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- In the American jobs where AI is used most, there are a fifth fewer workers in their early twenties for every worker in their late thirties than before the pandemic.
+- But most of that fall had already happened by 2022, the year ChatGPT came out in its last weeks.
+- So young people are losing ground in these jobs, but AI cannot be the whole story, and next year's figures will help tell.
+
+New research, in plain words
+
+Young workers lost ground in AI-heavy jobs, but mostly before ChatGPT
+
+What it explores. Leonardo Camacho Peláez uses public American labour statistics for 294 occupations from 2014 to 2025. He sorts the jobs by how much people already use AI in them, from customer service and accounting at one end to carpentry and waiting tables at the other. For each job he counts workers aged 20 to 24 for every worker aged 35 to 44, and follows that count over twelve years.
+
+Why it matters. If AI lets experienced staff do what beginners were once hired for, firms need fewer beginners, even without layoffs. That would remove the first rung of the career ladder, where people learn the trade. The study finds that only the youngest workers lost ground. In the fifth of jobs where AI is used most, the count of young workers per older worker was a fifth below its old level by 2025. In jobs with no measured AI use, it was only slightly lower. Workers aged 25 to 54 show no such loss.
+
+How it fits the evidence. The surprise is the timing. Three quarters of the fall in the AI-heavy jobs was already there in 2022, before ChatGPT was in wide use. Since then the gap between the two groups of jobs has widened only a little, too little to be sure it is real. Retail sales jobs drive much of the fall, and the study cannot separate AI from working from home.
+
+Full entry · Paper
+
+How it fits together
+
+The review's central finding is that AI is changing jobs through the door people enter by, not through layoffs. In the United States, Sweden, the United Kingdom and France, young people are hired less into the jobs most open to AI, by up to a quarter compared with other jobs. Today's study sees the same pattern in plain public tables: fewer people in their early twenties, no change for anyone older.
+
+What it adds is a warning about the clock. Many charts of young workers start in 2022, the year ChatGPT launched. This one goes back to 2014, and shows that the slide in the jobs now heavy with AI began earlier. It also fits the review's list of unknowns: how much of the fall in first jobs is AI, and how much is working from home or the slowdown in hiring after the pandemic boom.
+
+None of this means AI does nothing to beginners. Studies that follow individual firms after they adopt AI still find fewer junior hires, by about a tenth, and the biggest gaps in these public tables appeared in 2025. The fairest reading is that AI may be adding to a fall that something else started. Whether firms then use AI to grow, and hire again, or to do the same with fewer people, is still open.
+
+One idea, explained: Was it AI, or working from home?
+
+Think of a hospital ward. For years, new nurses learned by working next to senior ones: watching, asking, being corrected on the spot. Then two things happen almost at once. Half the senior staff start doing paperwork from home, and a new computer system arrives that answers routine questions. A year later, the ward hires fewer new nurses. Which change caused it?
+
+That is the puzzle facing economists studying young workers. The jobs where AI is used most, office, sales and admin work, are largely the same jobs that moved home in 2020. Deming (2026) argues that working from home also turned office tasks into digital records, which made them easier for AI to take on later. Emanuel and co-authors (2026) show the cost for beginners: when a large firm's engineers stopped sitting together, the youngest lost most of the advice they used to get from colleagues. A beginner who learns less is worth less to hire.
+
+So the two stories are tangled, and today's study cannot untangle them. For a student, the lesson is the same either way: seek out jobs where you will work alongside experienced people. For an employer, a junior who never sits with a senior learns slowly, whatever the tools.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay. Orange means the study found fewer jobs, fewer hires or lower pay; grey, no measurable effect; blue, gains. Experiments that time how fast people work find gains, studies of who gets hired find falls, and studies of total employment find nothing yet. Today's paper would be an orange mark among the studies of young workers and entry, with a note attached: most of the fall it sees came before AI was in wide use.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

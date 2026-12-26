@@ -1,0 +1,51 @@
+# IA et travail, en bref : 26 décembre 2026
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Dans les métiers américains où l'IA sert le plus, on compte un cinquième de jeunes de 20 à 24 ans en moins pour chaque salarié de 35 à 44 ans qu'avant la pandémie.
+- Mais l'essentiel de cette baisse avait déjà eu lieu en 2022, l'année où ChatGPT est sorti, dans ses dernières semaines.
+- Les jeunes perdent donc du terrain dans ces métiers, mais l'IA ne peut pas tout expliquer, et les chiffres de l'an prochain aideront à trancher.
+
+## La nouvelle recherche, en mots simples
+
+### Les jeunes ont reculé dans les métiers où l'IA sert le plus, mais surtout avant ChatGPT
+
+**Ce qu'elle explore.** Leonardo Camacho Peláez utilise les statistiques publiques américaines de l'emploi pour 294 métiers, de 2014 à 2025. Il classe les métiers selon l'usage qu'on y fait déjà de l'IA, du service client à la menuiserie. Pour chaque métier, il compte les salariés de 20 à 24 ans pour chaque salarié de 35 à 44 ans, et suit ce rapport sur douze ans.
+
+**Pourquoi c'est important.** Si l'IA permet aux salariés expérimentés de faire ce pour quoi on embauchait autrefois des débutants, les entreprises ont besoin de moins de débutants, même sans licenciements. L'étude trouve que seuls les plus jeunes ont perdu du terrain. Dans le cinquième des métiers où l'IA sert le plus, le nombre de jeunes par salarié plus âgé était, en 2025, d'un cinquième inférieur à son ancien niveau. Dans les métiers sans usage mesuré de l'IA, la baisse est faible. Les 25 à 54 ans ne perdent rien de comparable.
+
+**Ce que cela change aux preuves.** La surprise, c'est le calendrier. Les trois quarts de la baisse dans les métiers où l'IA sert le plus étaient déjà là en 2022, avant que ChatGPT soit largement utilisé. Depuis, l'écart entre les deux groupes de métiers ne s'est creusé que légèrement, trop peu pour être sûr qu'il soit réel. L'étude ne peut pas séparer l'IA du télétravail.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#camacho-peláez-2026-the-missing-first-rung-young-workers-in-ai-exposed-occupations-before-and-after-chatgpt) · [Article](https://arxiv.org/abs/2612.39375)
+
+## Comment les pièces s'assemblent
+
+Le résultat central de la revue est que l'IA transforme l'emploi par la porte d'entrée, pas par les licenciements. Aux États-Unis, en Suède, au Royaume-Uni et en France, les jeunes sont moins embauchés dans les métiers les plus ouverts à l'IA, jusqu'à un quart de moins que dans les autres métiers. L'étude du jour retrouve ce schéma dans de simples tableaux publics : moins de gens au début de la vingtaine, aucun changement pour les plus âgés.
+
+Ce qu'elle ajoute, c'est une mise en garde sur la date de départ. Beaucoup de graphiques sur les jeunes commencent en 2022, l'année du lancement de ChatGPT. Celui-ci remonte à 2014, et montre que le recul dans les métiers aujourd'hui gros utilisateurs d'IA a commencé plus tôt. Cela rejoint la liste des inconnues de la revue : quelle part de la baisse des premiers emplois vient de l'IA, et quelle part du télétravail ou du ralentissement des embauches après le boom de la pandémie ?
+
+Rien de tout cela ne veut dire que l'IA est sans effet sur les débutants. Les études qui suivent des entreprises après leur adoption de l'IA trouvent toujours moins d'embauches de juniors, d'environ un dixième. La lecture la plus juste est que l'IA pourrait accentuer une baisse que quelque chose d'autre a commencée. Reste à savoir si les entreprises s'en serviront pour grandir et réembaucher, ou pour faire la même chose avec moins de monde.
+
+## Une idée expliquée : était-ce l'IA, ou le télétravail ?
+
+Pensez à un service hospitalier. Pendant des années, les jeunes infirmières apprennent en travaillant à côté des anciennes : elles observent, posent des questions, sont corrigées sur le moment. Puis deux choses arrivent presque en même temps. La moitié des anciennes passent au travail à domicile, et un logiciel arrive pour répondre aux questions courantes. Un an plus tard, le service embauche moins de débutantes. Quel changement en est la cause ?
+
+C'est l'énigme des économistes qui étudient les jeunes travailleurs. Les métiers où l'IA sert le plus, bureau, vente, administration, sont en grande partie ceux qui sont passés au télétravail en 2020. Deming (2026) montre que le télétravail a aussi transformé les tâches de bureau en traces numériques, plus faciles à confier ensuite à l'IA. Emanuel et ses coauteurs (2026) montrent ce qu'il en coûte aux débutants : quand les ingénieurs d'une grande entreprise ont cessé de travailler côte à côte, les plus jeunes ont perdu l'essentiel des conseils qu'ils recevaient de leurs collègues. Un débutant qui apprend moins vaut moins à l'embauche.
+
+Les deux histoires sont donc emmêlées, et l'étude du jour ne peut pas les démêler. Pour un étudiant, la leçon est la même dans les deux cas : cherchez des postes où vous travaillerez aux côtés de gens expérimentés. Pour un employeur, un junior qui ne s'assoit jamais à côté d'un senior apprend lentement, quels que soient les outils.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre compte des études sur l'emploi, les embauches ou les salaires. Orange signifie que l'étude trouve moins d'emplois, moins d'embauches ou des salaires plus bas ; gris, pas d'effet mesurable ; bleu, des gains. Les expériences qui chronomètrent le travail trouvent des gains, les études sur les embauches trouvent des baisses, et les études sur l'emploi total ne trouvent encore rien. L'article du jour serait une marque orange parmi les études sur les jeunes et l'entrée dans l'emploi, avec une réserve : l'essentiel de la baisse qu'il observe est antérieur à l'usage répandu de l'IA.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*
