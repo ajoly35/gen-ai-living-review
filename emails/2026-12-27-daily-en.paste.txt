@@ -1,0 +1,61 @@
+# AI and work, in brief: 27 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- Office workers who could use AI at any point did much better work, but felt less involved in it and less sure it was their own.
+- Those who wrote a first draft alone and then asked AI to improve it did equally good work and still felt it was theirs.
+- A second study finds that AI, for the same quality, is getting about a sixth cheaper every year.
+
+## New research, in plain words
+
+### Using AI from start to finish made work better but left workers less involved
+
+**What it explores.** Annya Dahmani and three colleagues, working at the online marketplace eBay, gave 103 staff one fifteen-minute job: summarise a report, learn a new internal process, or critique a colleague's email. Each person was put, by lot, into one of four groups: no AI, AI only before starting, AI only after a first draft, or AI throughout.
+
+**Why it matters.** Every group with AI did clearly better work: about five out of seven, against about three without AI. But those who used AI throughout said they thought less hard and felt less ownership of the result, and their answers looked more alike. Those who drafted alone first felt as much ownership as those with no AI. Nobody finished faster.
+
+**How it fits the evidence.** The review already finds that AI improves work on single tasks without changing what people do all week. This study adds that the order of turns between person and machine is a choice, usually the employer's. The sample is small, from one firm, and the tasks were short.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#dahmani-et-al-2026-no-ai-ai-before-ai-after-or-ai-throughout-how-ai-workflow-configuration-shapes-experiences-and-outcomes-in-workplace-tasks) · [Paper](https://arxiv.org/abs/2612.39877)
+
+### For the same quality, AI is getting about a sixth cheaper each year
+
+**What it explores.** Yukun Zhang and Qiqi Xu study the market for AI models, which are strong at some things and weak at others. Do buyers judge a model by its average score, or mark it down for its weakest skill, as a chain is only as strong as its weakest link?
+
+**Why it matters.** To count what AI adds to the economy, statisticians need to know how fast it gets cheaper for the same quality. Buyers do not punish a weak spot, mostly because they send each job to the model best at it. On a simple average, the price fell by about a sixth a year from autumn 2025 to autumn 2026. Scoring by the weakest skill would show a fall about half as fast.
+
+**How it fits the evidence.** This is about measuring the gains, not jobs, and it backs the simple averages in use today. Prices exclude discounts, and costs are for test runs, not real work.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#zhang-and-xu-2026-sorting-out-the-weakest-link-demand-sorting-and-the-market-value-of-jagged-ai-capabilities) · [Paper](https://arxiv.org/abs/2612.37404)
+
+## How it fits together
+
+AI can help a business do more, or do the same with fewer people. Studies of single tasks find large gains, often a third or more, while studies of whole economies, such as Denmark's, find no change yet in total jobs or pay. Today's first study sits on the task side: better work, but no time saved.
+
+Other findings point to the young. In the United States, Sweden, the United Kingdom and France, beginners are hired less often in the jobs where AI helps most, by up to a quarter compared with other jobs, while few people are laid off. Pay in those jobs has slipped by about a twentieth. If AI writes every first draft, a junior may never learn to write one. Today's study suggests a fix: people try first, then the machine.
+
+Organisation decides the direction. The same tool, used in a different order, gave a different result. Still unknown: whether this matters over months rather than minutes, and whether firms will choose it.
+
+## One idea, explained: why two firms with the same tool get different results
+
+Think of two hospital wards that get the same new scanner. On the first, junior nurses look at each patient first, the scanner checks their reading, and the team talks through any gap. On the second, the scanner simply replaces the first look. A year later, both wards move patients faster. Only the first has juniors who can read a patient without the machine.
+
+Firms show the same pattern. In the United Kingdom, the best-managed tenth of firms are more likely to use AI than the worst-managed tenth, by about ten firms in every hundred, while good management does not predict the use of robots. A policy paper for HEC Paris's LIFT institute argues that French firms use AI less than German ones because reorganising work is costly in France. Today's study shows the same idea inside one job: who goes first, person or machine, changes how involved the person stays.
+
+For an employer, the tool is the cheap part; the real decision is how to arrange the work. For a worker or a student, a good habit is to draft first and ask the machine second.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay: orange for falls, grey for no measurable effect, blue for gains. Studies that time people at work find gains, studies of who gets hired find falls, and studies of total employment find nothing yet. Today's first paper would add a blue mark among the task studies, with a note: less involvement when AI is used throughout. The second measures prices, not jobs, so it would not appear.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
