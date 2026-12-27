@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Dahmani et al. (2026), "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks" {#dahmani-et-al-2026-no-ai-ai-before-ai-after-or-ai-throughout-how-ai-workflow-configuration-shapes-experiences-and-outcomes-in-workplace-tasks}
+<!-- kind: paper -->
+
+arXiv:2612.39877, 23 décembre 2026. [Article](https://arxiv.org/abs/2612.39877). Expérience randomisée auprès de 103 salariés d'une grande entreprise de commerce en ligne (les auteurs étaient chez eBay) sur trois tâches standard, précédée d'une enquête descriptive auprès de 251 salariés (65% jugent préférable de réfléchir d'abord ; 74% utilisent l'IA tout du long).
+
+**En bref.**
+Ce qu'elle explore : s'il importe à quel moment les salariés font appel à l'IA dans une tâche : avant de commencer, après un premier jet, tout du long, ou jamais.
+Pourquoi c'est important : l'employeur choisit quand l'IA entre dans le travail ; ce choix peut opposer un meilleur travail aujourd'hui à des salariés engagés et compétents demain.
+Ce que cela change aux preuves : comme dans les essais précédents, l'IA améliore le travail, mais ici elle ne fait pas gagner de temps.
+
+**Ce que l'étude trouve.** L'IA améliore la qualité notée à toutes les étapes, mais utilisée tout du long elle réduit l'engagement et le sentiment d'appropriation. Dahmani et al. (2026) affectent au hasard 103 salariés à quatre modalités (sans IA, IA avant, après ou tout du long) pour une tâche de 15 minutes : synthèse, apprentissage ou critique. La qualité, notée de 1 à 7 par un juge IA validé par des évaluateurs humains en aveugle, est de 2,77 sans IA contre 4,71 à 5,08 avec. Par rapport à l'absence d'IA, l'IA tout du long réduit l'engagement déclaré de 0,61 point sur une échelle de cinq (depuis 3,36) et l'appropriation de 0,58 ; l'IA après ne change pas l'appropriation. Le temps passé ne diffère pas de façon fiable.
+
+**Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : comme Dillon et al. (2025), l'étude trouve des gains dans la tâche et aucun gain de temps. Le gain de qualité rejoint Noy et Zhang (2023) dans la section [« Expériences de terrain »](#field-experiments), et les réponses convergent comme chez Doshi et Hauser (2024). L'organisation du travail, choix de l'employeur, fixe l'arbitrage, comme le soutiennent Acemoglu, Autor et Johnson (2026).
+
+**Limite.** Petit échantillon d'utilisateurs assidus de l'IA dans une seule entreprise, tâches de 15 minutes et engagement déclaré. Un modèle d'IA note la qualité ; les modalités diffèrent aussi par le nombre de révisions.
+
+### Zhang and Xu (2026), "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities" {#zhang-and-xu-2026-sorting-out-the-weakest-link-demand-sorting-and-the-market-value-of-jagged-ai-capabilities}
+<!-- kind: paper -->
+
+arXiv:2612.37404, 21 décembre 2026. [Article](https://arxiv.org/abs/2612.37404). Modèle et estimations de prix hédoniques sur données publiques : scores de 261 modèles d'IA, prix catalogue de 226 modèles sur 15 mois et usage sur OpenRouter ; données de marché, pas une expérience.
+
+**En bref.**
+Ce qu'elle explore : si les acheteurs jugent un modèle d'IA sur sa compétence moyenne ou le pénalisent pour sa compétence la plus faible.
+Pourquoi c'est important : la statistique publique a besoin d'un prix de l'IA corrigé de la qualité ; une mauvaise mesure de la qualité fausserait la baisse de son coût.
+Ce que cela change aux preuves : l'étude valide les moyennes simples utilisées aujourd'hui et trouve un prix de l'IA, corrigé de la qualité, en baisse d'environ un sixième par an.
+
+**Ce que l'étude trouve.** Le marché ne pénalise pas les modèles d'IA pour leur compétence la plus faible : les moyennes simples des scores conviennent aux indices de prix. Zhang et Xu (2026) étudient 261 modèles sortis jusqu'en janvier 2026. Un profil équilibré améliore la réussite dans l'usage d'outils, mais, à moyenne donnée, la compétence la plus faible porte une prime de prix négative (−0,38, intervalle à 95% de −0,65 à −0,06) entre familles de modèles, pas en leur sein. Avec la moyenne équipondérée, le prix de l'inférence corrigé de la qualité baisse de 16,7% par an de septembre 2025 à novembre 2026 ; un indice fondé sur le maillon le plus faible réduirait cette baisse de 9,8 points par an (4,5 à 14,2).
+
+**Où cela se place.** Revue compagnon, ce que le PIB ne voit pas : l'indice de prix des services d'IA détermine la part des gains de l'IA qui apparaît en production réelle ; la moyenne reste à moins de 1,2 point par an de tout agrégateur compatible avec les données. L'étude cantonne l'argument « O-ring » de Gans et Goldfarb (2026) à la production, et non à la valeur marchande.
+
+**Limite.** Les prix catalogue omettent les remises et reflètent en partie la tarification des gammes par les laboratoires ; novembre 2026 repose sur un seul relevé. Les coûts portent sur des tests, non sur du travail réel, et les acheteurs liés à un seul fournisseur ne sont pas observés.
+
 ### Camacho Peláez (2026), "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT" {#camacho-peláez-2026-the-missing-first-rung-young-workers-in-ai-exposed-occupations-before-and-after-chatgpt}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : cela aide à comprendre des totaux stables : l'
 **Où cela se place.** Revue compagnon, agrégation des gains par tâche : l'article applique le cadre d'Acemoglu (2025) à l'adoption observée plutôt que projetée, sous Korinek et al. (2026) et près de Legate-Yang et al. (2026). Le faible usage pour les tâches principales rejoint les petits gains de temps de Humlum et Vestergaard (2025) et la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks).
 
 **Limite.** L'usage est déclaré, surtout dans des panels en ligne. La correspondance entre fréquence d'usage et tâches est supposée : la fourchette de productivité est une illustration, pas une mesure.
-
-### Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI" {#hirano-and-kishi-2026-ai-booms-or-ai-bubbles-uncertainty-about-who-gains-from-ai}
-<!-- kind: paper -->
-
-Prépublication arXiv (econ.TH), 15 décembre 2026. [Article](https://arxiv.org/abs/2612.24388). Modèle d'équilibre général de l'innovation et des prix d'actifs, avec une comptabilité de la croissance pour les industries technologiques américaines ; théorie, pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si la flambée des actions liées à l'IA reflète des profits futurs ou une bulle, alors que personne ne sait qui, des salariés ou des propriétaires, gagnera.
-Pourquoi c'est important : des sommes immenses sont investies en pariant que les profits de l'IA iront aux entreprises. Si les gains vont aux salariés, les prix dépassent les profits.
-Ce que cela change aux preuves : depuis 2021, le revenu glisse des salariés vers le capital dans la tech américaine, mais la moindre chance d'inversion met une bulle dans les prix.
-
-**Ce que l'étude trouve.** Tant qu'on ignore qui gagnera à l'IA, le cours des actions contient forcément une bulle. Chez Hirano et Kishi (2026), le capital technologique croît plus vite que le travail efficace pendant une vague d'IA ; ensuite, la part du travail ou celle du capital continue de monter. L'épargne croît avec tous les revenus : si la part du travail monte, les cours croissent plus vite que les dividendes, et la moindre probabilité de ce scénario met une bulle dans le prix d'aujourd'hui. Si l'IA remplace le travail et que le capital continue de gagner, c'est le foncier qui porte la bulle. Dans quatre industries technologiques américaines, le rapport entre revenus du travail et du capital passe de 1,74 en 2021 à 1,38 en 2025, alors qu'il montait pendant la bulle internet.
-
-**Où cela se place.** Revue compagnon, ce que le PIB ne voit pas et qui capte les gains : l'article transforme la question ouverte de Restrepo (2025) et d'Imas et Moll (2026), travail ou capital, en un résultat de prix d'actifs. Sa comptabilité pour 2021 à 2024 (capital en hausse de 8,4% par an, travail de 2,0%) indique une substitution dans la tech, contrepartie financière des scénarios de Korinek et al. (2026).
-
-**Limite.** Théorie pure : régimes et probabilités sont supposés, non estimés. Les données couvrent quatre industries technologiques américaines, et les auteurs notent que l'économie entière n'a pas forcément la même élasticité.
-
-### Tankelevitch et al. (2026), "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality" {#tankelevitch-et-al-2026-ai-augmented-human-collaboration-a-field-experiment-in-meeting-intentionality}
-<!-- kind: paper -->
-
-Microsoft Research, prépublication arXiv, 11 décembre 2026. [Article](https://arxiv.org/abs/2612.18618). Expérience de terrain randomisée : 156 salariés d'une grande entreprise technologique, 624 réunions réelles, réflexion guidée par une IA contre une liste de vérification logistique par IA ; résultats déclarés.
-
-**En bref.**
-Ce qu'elle explore : si un assistant d'IA qui pose les bonnes questions avant une réunion aide les salariés à savoir à quoi elle sert.
-Pourquoi c'est important : quand l'IA produit documents et code, le travail humain se concentre sur la coordination et le jugement, que peu d'outils d'IA cherchent à aider.
-Ce que cela change aux preuves : comme dans d'autres essais, l'IA aide sur la tâche elle-même, mais le gain ne se retrouve pas dans de meilleures réunions ensuite.
-
-**Ce que l'étude trouve.** La réflexion guidée par l'IA rend les salariés plus clairs sur leurs réunions, sans que les réunions s'améliorent de façon mesurable. Tankelevitch et al. (2026) tirent au sort 156 salariés : 74 préparent quatre réunions à venir avec une IA qui les interroge sur les objectifs, les critères de réussite et les obstacles probables ; 82 remplissent une liste de vérification logistique. Les traités déclarent une meilleure clarté des objectifs (0,39 point sur une échelle à six points), une meilleure compréhension des critères de réussite (0,30) et une meilleure préparation (0,39), au prix d'un effort mental accru. Après les réunions, l'influence perçue sur leur efficacité ne diffère pas (0,30, IC à 95% : −0,21 à 0,81), les actions préparatoires sont mitigées, et l'attrition atteint 34 à 43%.
-
-**Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : l'article teste une IA tournée vers la coordination, le travail qui grandit quand la production s'automatise, et ne trouve de gains qu'au niveau de la tâche, comme Dillon et al. (2025) et Lyttelton, Massenkoff et Wilmers (2026). C'est un petit exemple des outils d'augmentation que réclament Acemoglu, Autor et Johnson (2026).
-
-**Limite.** Tous les résultats sont déclarés, et les auteurs ont conçu l'outil qu'ils évaluent. L'attrition après les réunions laisse peu de puissance aux tests en aval.

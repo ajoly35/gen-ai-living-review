@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Dahmani et al. (2026), "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks"
+<!-- kind: paper -->
+<!-- topics: tasks -->
+
+arXiv:2612.39877, 23 December 2026. [Paper](https://arxiv.org/abs/2612.39877). Randomised experiment with 103 employees of a large e-commerce firm (the authors were at eBay) on three standard tasks, preceded by a descriptive survey of 251 employees (65% think ideas-first works better; 74% use AI throughout).
+
+**In brief.**
+What it explores: Whether it matters when workers bring AI into a task: before they start, after a first draft, throughout, or not at all.
+Why it matters: Employers choose when AI enters the work; that choice may trade better work today against engaged, skilled workers later.
+How it fits the evidence: As in earlier trials, AI improved the work, but here it saved no time.
+
+**What it finds.** AI at any stage raised rated quality, but AI used throughout lowered engagement and ownership. Dahmani et al. (2026) randomly assigned 103 employees to no AI, AI before, after or throughout one 15-minute summary, learning or critique task. Quality, graded 1 to 7 by an AI judge checked against blind human raters, averaged 2.77 without AI and 4.71 to 5.08 with it. Against no AI, AI throughout cut self-reported engagement by 0.61 points on a five-point scale (from 3.36) and ownership by 0.58; AI after left ownership unchanged. Time on task did not differ reliably.
+
+**Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): like Dillon et al. (2025), it finds gains inside the task and no time saved. The quality gain matches Noy and Zhang (2023) in section [“Field experiments”](#field-experiments), and answers converge as in Doshi and Hauser (2024). Workflow design, an employer's choice, sets the trade-off, as Acemoglu, Autor and Johnson (2026) argue.
+
+**Caveat.** A small sample of keen AI users at one firm, 15-minute tasks and self-reported engagement. An AI model grades quality; conditions also differ in revision rounds.
+
+### Zhang and Xu (2026), "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities"
+<!-- kind: paper -->
+<!-- topics: productivity -->
+
+arXiv:2612.37404, 21 December 2026. [Paper](https://arxiv.org/abs/2612.37404). Model and hedonic price estimates on public data: benchmark scores for 261 AI models, list prices for 226 models over 15 months, and OpenRouter usage; market evidence, not an experiment.
+
+**In brief.**
+What it explores: Whether buyers value an AI model by its average skill or mark it down for its weakest skill.
+Why it matters: Statistics need a quality-adjusted price for AI; the wrong yardstick for quality would misstate how fast AI gets cheaper.
+How it fits the evidence: It supports the simple averages used today and finds the quality-adjusted price of AI falling by about a sixth a year.
+
+**What it finds.** Markets do not mark AI models down for their weakest skill, so simple averages of benchmark scores suit price indexes. Zhang and Xu (2026) use 261 models released by January 2026. A balanced skill profile raises agentic tool-use success, yet, holding the mean fixed, the weakest skill carries a negative price premium (−0.38, 95% interval −0.65 to −0.06) across model families, not within them. With the equal-weight composite, quality-adjusted inference prices fell 16.7% a year from September 2025 to November 2026; a weakest-link index would cut that decline by 9.8 points a year (4.5 to 14.2).
+
+**Where it fits.** Companion review, what GDP misses: the price index for AI services decides how much of AI's gains show up as real output; the composite stays within 1.2 points a year of any aggregator the data allow. It confines the O-ring argument of Gans and Goldfarb (2026) to production, not market value.
+
+**Caveat.** List prices omit discounts and partly reflect how labs price product lines; November 2026 is a single snapshot. Costs are for benchmark runs, not real work, and buyers locked into one vendor are unobserved.
+
 ### Camacho Peláez (2026), "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT"
 <!-- kind: paper -->
 <!-- topics: labour -->
@@ -305,37 +339,3 @@ How it fits the evidence: It helps explain flat totals: AI touches many jobs but
 **Where it fits.** Companion review, aggregating task gains: it applies the Acemoglu (2025) framework to observed rather than projected adoption, landing below Korinek et al. (2026) and close to Legate-Yang et al. (2026). Low use for core tasks fits the small time savings in Humlum and Vestergaard (2025) and section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks).
 
 **Caveat.** Usage is self-reported, mostly in online panels. Mapping usage frequency to tasks is assumed, so the productivity range is an illustration, not a measurement.
-
-### Hirano and Kishi (2026), "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI"
-<!-- kind: paper -->
-<!-- topics: growth -->
-
-arXiv preprint (econ.TH), 15 December 2026. [Paper](https://arxiv.org/abs/2612.24388). General-equilibrium model of innovation and asset prices, with US growth accounting for the technology industries; theory, not a causal design.
-
-**In brief.**
-What it explores: Whether soaring AI share prices reflect future profits or a bubble, when nobody knows if workers or owners will gain from AI.
-Why it matters: Vast sums are invested on the bet that AI profits flow to firms. If gains go to workers, prices run ahead of profits.
-How it fits the evidence: US tech industries show income moving from workers to owners since 2021, but even a small chance of reversal puts a bubble in prices.
-
-**What it finds.** While it is uncertain who gains from AI, share prices must contain a bubble. In Hirano and Kishi (2026), technology capital outgrows effective labour during an AI surge; then either labour's or capital's share keeps rising. Savings grow with all income, so if the labour share rises, stock prices outgrow dividends; any chance of this puts a bubble in today's price. If AI replaces labour and capital keeps gaining, land carries the bubble instead. In four US technology industries, labour income relative to capital income fell from 1.74 in 2021 to 1.38 in 2025, whereas it rose in the dot-com era.
-
-**Where it fits.** Companion review, what GDP misses and who captures the gains: it turns the open question of Restrepo (2025) and Imas and Moll (2026), labour or capital, into an asset-pricing result. Its accounting for 2021 to 2024 (capital input up 8.4% a year, labour input 2.0%) points to substitution in tech industries, a financial counterpart to the scenarios of Korinek et al. (2026).
-
-**Caveat.** Pure theory: regimes and probabilities are assumed, not estimated. The evidence covers four US technology industries, and the authors note that the whole economy need not share their elasticity.
-
-### Tankelevitch et al. (2026), "AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality"
-<!-- kind: paper -->
-<!-- topics: tasks -->
-
-Microsoft Research, arXiv preprint, 11 December 2026. [Paper](https://arxiv.org/abs/2612.18618). Randomised field experiment: 156 employees of a global technology company, 624 real meetings, AI-guided reflection versus an AI logistics checklist; outcomes self-reported.
-
-**In brief.**
-What it explores: Whether an AI assistant that asks good questions before a meeting helps workers know what the meeting is for.
-Why it matters: As AI takes over producing documents and code, more of the human job is coordination and judgment, which few AI tools try to support.
-How it fits the evidence: As in other trials, AI helped with the task itself, but the gain did not carry through to better meetings afterwards.
-
-**What it finds.** AI-guided reflection made workers clearer about their meetings, but the meetings did not measurably improve. Tankelevitch et al. (2026) randomised 156 employees: 74 prepared four upcoming meetings with an AI that asked about goals, success criteria and likely problems; 82 completed an AI checklist of logistics. Treated workers reported higher goal clarity (0.39 points on a six-point scale), understanding of success criteria (0.30) and preparedness (0.39), at the cost of more mental effort. After the meetings, the rated influence on effectiveness did not differ (0.30, 95% CI −0.21 to 0.81), preparatory actions were mixed, and attrition reached 34 to 43%.
-
-**Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): it tests AI aimed at coordination, the work that grows as production is automated, and finds gains at the task level only, as in Dillon et al. (2025) and Lyttelton, Massenkoff and Wilmers (2026). It is a small example of the augmenting tools Acemoglu, Autor and Johnson (2026) call for.
-
-**Caveat.** All outcomes are self-reported, and the authors designed the tool they evaluate. Attrition after the meetings leaves the downstream tests with little power.

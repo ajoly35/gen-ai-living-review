@@ -28,6 +28,8 @@ Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Ve
 
 Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the Age of AI*. Economic Commentary 2026-26. Federal Reserve Bank of Cleveland. [Link](https://doi.org/10.26509/frbc-ec-202626).
 
+Dahmani, Annya, Markelle Roesti, Renata Barreto, and Mohammad Tahaei. 2026. *No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks*. arXiv:2612.39877, December. [Link](https://arxiv.org/abs/2612.39877).
+
 Davies, Elwyn, David C. Francis, Filip Jolevski, Gaurav Nayyar, Katherine Stapleton, and Shu Yu. 2026. *Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence*. Policy Research Working Paper 11531. World Bank, December. [Link](https://openknowledge.worldbank.org/entities/publication/0a1159d2-7aeb-4300-8652-12002632bd05).
 
 del Rio-Chanona, R. Maria, Pedro Aldighieri, Julian Jacobs, Mihai Codreanu, and Alex Imas. 2026. *How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions*. arXiv:2612.29231. Google DeepMind, November. [Link](https://arxiv.org/abs/2612.29231).
@@ -82,8 +84,8 @@ Soda, Giuseppe, Alessandro Iorio, and Leonardo Rizzo. 2026. *The Effects of Gene
 
 Strauss, Delphine, Valentina Romei, and Sam Fleming. 2026. "What Is Behind the Surprising Resilience of the UK Economy?" *Financial Times*, 17 October.
 
-Tankelevitch, Lev, Emily Doherty, Martin Grayson, Britta Burlin, Payod Panda, Senja Filipi, and Sean Rintel. 2026. *AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality*. arXiv:2612.18618. Microsoft Research, December. [Link](https://arxiv.org/abs/2612.18618).
-
 Wilmers, Nathan, Maxim Massenkoff, and Peter McCrory. 2026. *Working with AI*. Research report. Anthropic, 23 November. [Link](https://www.anthropic.com/research/working-with-ai).
 
 Yang, Longqi, David Holtz, Sonia Jaffe, Siddharth Suri, Shilpi Sinha, Jeffrey Weston, Connor Joyce, Neha Shah, Kevin Sherman, Brent Hecht, and Jaime Teevan. 2022. “The Effects of Remote Work on Collaboration among Information Workers.” *Nature Human Behaviour* 6: 43–54.
+
+Zhang, Yukun, and Qiqi Xu. 2026. *Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities*. arXiv:2612.37404, December. [Link](https://arxiv.org/abs/2612.37404).
