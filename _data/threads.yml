@@ -7,11 +7,11 @@ growth:
   updated_en: "25 December 2026"
   updated_fr: "25 décembre 2026"
 productivity:
-  count: 10
+  count: 11
   practitioner: 0
-  updated: "2026-12-25"
-  updated_en: "25 December 2026"
-  updated_fr: "25 décembre 2026"
+  updated: "2026-12-27"
+  updated_en: "27 December 2026"
+  updated_fr: "27 décembre 2026"
 labour:
   count: 31
   practitioner: 0
@@ -25,11 +25,11 @@ reorganisation:
   updated_en: "25 December 2026"
   updated_fr: "25 décembre 2026"
 tasks:
-  count: 12
+  count: 13
   practitioner: 0
-  updated: "2026-12-22"
-  updated_en: "22 December 2026"
-  updated_fr: "22 décembre 2026"
+  updated: "2026-12-27"
+  updated_en: "27 December 2026"
+  updated_fr: "27 décembre 2026"
 policy:
   count: 6
   practitioner: 0
