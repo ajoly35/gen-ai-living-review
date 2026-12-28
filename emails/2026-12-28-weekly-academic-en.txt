@@ -1,0 +1,171 @@
+GEN-AI, JOBS AND GROWTH
+The studies added to the living review this week.
+
+Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#fleck-et-al-2026-ai-implementation-at-work-worker-preferences-for-task-changes
+
+——————————————————————————————
+
+Dahmani et al. (2026), "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#dahmani-et-al-2026-no-ai-ai-before-ai-after-or-ai-throughout-how-ai-workflow-configuration-shapes-experiences-and-outcomes-in-workplace-tasks
+
+——————————————————————————————
+
+Zhang and Xu (2026), "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#zhang-and-xu-2026-sorting-out-the-weakest-link-demand-sorting-and-the-market-value-of-jagged-ai-capabilities
+
+——————————————————————————————
+
+Camacho Peláez (2026), "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#camacho-peláez-2026-the-missing-first-rung-young-workers-in-ai-exposed-occupations-before-and-after-chatgpt
+
+——————————————————————————————
+
+Jin et al. (2026), "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#jin-et-al-2026-from-substitution-to-augmentation-how-generative-ai-changes-temporal-coordination-in-distributed-teams
+
+——————————————————————————————
+
+Lichtinger et al. (2026), "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#lichtinger-et-al-2026-ai-and-the-distribution-of-prosperity-a-unified-framework-for-understanding-how-technology-shapes-inequality
+
+——————————————————————————————
+
+Heo and Jang (2026), "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea"
+arXiv:2612.40114, 24 December 2026 (preprint dated 23 December). Paper. Exposure design with a decomposition, Korean Local Area Labor Force Survey; event studies reject pre-2023 parallel trends, so it is descriptive, outside the review's causal evidence standard.
+What it explores: Why the share of young workers fell in the Korean jobs most open to AI: fewer young workers, or more older ones?
+Why it matters: A falling youth share can mean fewer young hires or more older graduates moving in; the two call for different responses.
+How it fits the evidence: It warns that youth-share measures used in several studies can mislead when older workers become more educated.
+What it finds. The youth share fell more in exposed occupations because prime-age employment grew, not because youth employment fell. Using 20 semiannual waves (2016 to mid-2026, about 8 million records, 163 occupations) and comparing 2021–2022 with 2023 to mid-2026, one standard deviation more exposure (Eloundou et al. 2024 scores) goes with a 1.08 point larger fall in the share aged 20 to 29: −1.19 points from growth at ages 35 to 54, +0.11 from youth. The youth headcount estimate is +0.42 log points (95% interval −3.46 to +4.30). Degree holders: 71.0% of prime-age workers against 63.4% of the young in 2026, reversing 52.5% against 59.6% in 2016.
+Where it fits. Section “Exposure designs: hiring and entry”: a falling youth share without falling youth employment cautions share-based designs such as Bhardwaj (2026). Designs built on hires, as in Hosseini and Lichtinger (2025) and Tucker (2026), escape this problem. Like Frank et al. (2026), it finds the timing hard to pin on ChatGPT.
+Caveat. Pre-2023 trends differ across occupations, so no effect can be attributed to AI. Exposure scores are US measures mapped to Korean occupations and correlate at 0.82 with teleworkability.
+
+https://arxiv.org/abs/2612.40114
+https://ajoly35.github.io/gen-ai-living-review/latest/#heo-and-jang-2026-youth-employment-shares-and-prime-age-educational-upgrading-in-ai-exposed-occupations-in-korea
+
+——————————————————————————————
+
+Davies et al. (2026), "Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#davies-et-al-2026-adopting-fast-and-slow-cross-country-evidence-on-business-adoption-of-artificial-intelligence
+
+——————————————————————————————
+
+Borlescu et al. (2026), "AI at work: perceived productivity gains and expectations in the euro area"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#borlescu-et-al-2026-ai-at-work-perceived-productivity-gains-and-expectations-in-the-euro-area
+
+——————————————————————————————
+
+Gans and Landry (2026), "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#gans-and-landry-2026-unafraid-and-underpaid-occupational-choice-when-workers-disagree-about-ai
+
+——————————————————————————————
+
+Campos et al. (2026), "The Effects of Teacher-Facing Generative AI: National K-12 Evidence"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#campos-et-al-2026-the-effects-of-teacher-facing-generative-ai-national-k-12-evidence
+
+——————————————————————————————
+
+Alvarez, Buera and Trachter (2026), "Where the Young Learn: AI and the Pipeline of Experts"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#alvarez-buera-and-trachter-2026-where-the-young-learn-ai-and-the-pipeline-of-experts
+
+——————————————————————————————
+
+Johnson et al. (2026), "AI Exposure and the Rise of Labor Market Pessimism"
+Federal Reserve Bank of New York, Liberty Street Economics, 16 December 2026. Report. Survey evidence: worker expectations in the Survey of Consumer Expectations by occupational AI exposure; descriptive, outside the review's causal evidence standard; reported as context.
+What it explores: Whether American workers in the jobs most open to AI now worry more than others about losing them.
+Why it matters: Fear shapes choices, such as retraining or switching jobs, before any job is lost.
+How it fits the evidence: Like earlier surveys, it finds worry running ahead of the data, which show fewer young hires, not layoffs.
+What it finds. Workers in more AI-exposed occupations have grown more pessimistic than others. The authors give respondents to the New York Fed Survey of Consumer Expectations (2013 to June 2026) an occupational AI exposure score and split them at the median. Expected chances of losing one's job within a year moved together until 2023; by June 2026 the more exposed half's was almost 3 percentage points (28%) higher. Its probability that US unemployment rises within a year was over 16 points (53%) higher, a gap that widened after Claude Code's release in February 2025.
+Where it fits. Main patterns, the gap between expectations and outcomes: it extends Sacher et al. (2026) and Hartley et al. (2026), who find workers expect more job loss than the data show, by dating that gap to the arrival of the tools. Own layoff fears rising less than unemployment fears matches section “Exposure designs: hiring and entry”, where adjustment runs through fewer hires, not layoffs.
+Caveat. Two groups compared without controls: more exposed workers are more educated and better paid, so news about AI, not experience at work, may drive the gap. Answers are beliefs, not outcomes.
+
+https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/
+https://ajoly35.github.io/gen-ai-living-review/latest/#johnson-et-al-2026-ai-exposure-and-the-rise-of-labor-market-pessimism
+
+——————————————————————————————
+
+Abi-Rafeh et al. (2026), "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#abi-rafeh-et-al-2026-useful-ubiquitous-uneven-findings-from-googles-ai-economy-atlas-20
+
+——————————————————————————————
+
+Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#fan-and-restrepo-2026-a-theory-of-partial-automation-will-jobs-be-commoditized-or-winner-take-all
+
+——————————————————————————————
+
+Acharya, Shao and Xu (2026), "AI and Productivity: The Role of Innovation"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#acharya-shao-and-xu-2026-ai-and-productivity-the-role-of-innovation
+
+——————————————————————————————
+
+Bick et al. (2026), "What Work Does Generative AI Do?"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#bick-et-al-2026-what-work-does-generative-ai-do
+
+——————————————————————————————
+
+Faria-e-Castro and Ozkan (2026), "Monetary Policy During Technological Transformation"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#faria-e-castro-and-ozkan-2026-monetary-policy-during-technological-transformation
+
+——————————————————————————————
+
+del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#del-rio-chanona-et-al-2026-how-students-adapt-to-technological-change-career-expectations-and-human-capital-decisions
+
+——————————————————————————————
+
+Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents"
+
+
+https://ajoly35.github.io/gen-ai-living-review/latest/#legate-yang-et-al-2026-anthropic-economic-index-report-undercurrents
+
+——————————————————————————————
+
+MAIN IDEAS
+- Large gains on tasks, none yet in the aggregates. In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- The adjustment runs through entry, not layoffs. Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- Exposed occupations adjust through pay as well. Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- Firm-level results split. Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- Juniors lose because their tasks are the most codifiable. AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- Organisation decides the direction. Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- What is still unknown. How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+Read the full review: https://ajoly35.github.io/gen-ai-living-review/
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.
