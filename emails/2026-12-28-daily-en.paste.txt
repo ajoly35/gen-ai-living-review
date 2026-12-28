@@ -1,0 +1,53 @@
+# AI and work, in brief: 28 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- Factory inspectors asked to pick between job offers would give up a pay rise of about 3% to work with AI that helps them decide.
+- AI that takes most decisions off their hands appealed to them far less, about as much as the right to choose their own breaks.
+- How a firm rolls out AI, as a helper or as a replacement, matters to the people who will use it, not only to the accounts.
+
+## New research, in plain words
+
+### Factory inspectors would trade a small raise for AI that helps rather than replaces them
+
+**What it explores.** Lara Fleck and three colleagues at Maastricht University worked with a large maker of car electronics. Its inspectors look at images of tiny soldered parts and decide, one by one, whether each is faulty. The firm is bringing in AI in two steps: first a pop-up that suggests an answer, then a system that decides the easy cases alone. The researchers asked 423 inspectors in eight countries, mostly in Mexico and Romania, to choose six times between two imaginary versions of their job.
+
+**Why it matters.** Each offer mixed the type of AI with breaks, training, a say over tasks and a pay rise of nothing, 3% or 6%. The helper AI raised the chance that a job was picked by about ten in a hundred, as much as a 3% raise. The AI that decides alone raised it by only three in a hundred. Oddly, those who liked the helper most liked the next step least, perhaps because only the hard cases would be left.
+
+**How it fits the evidence.** Most studies measure what AI does to output or hiring. This one asks what workers want: keep me in the loop. It is a single firm, and people's choices between imaginary jobs may differ from what they do when the change arrives.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#fleck-et-al-2026-ai-implementation-at-work-worker-preferences-for-task-changes) · [Paper](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes)
+
+## How it fits together
+
+AI can help a business do more, or do the same with fewer people. Studies of single tasks find large gains, often a third or more, while studies of whole economies, such as Denmark's, find no change yet in total jobs or pay. Today's study looks at the step after the gains: keep the person in charge, or hand over the routine work.
+
+That choice links to the clearest pattern in the review. In the United States, Sweden, the United Kingdom and France, beginners are hired less often in the jobs where AI helps most, by up to a quarter compared with other jobs, while few people are laid off. Pay in those jobs has slipped by about a twentieth. The easy cases are where beginners learn. A machine that takes them all leaves fewer ways in.
+
+Organisation decides the direction. Yesterday's brief showed that the order of turns between person and machine changes how involved people stay. Today's study shows workers notice the difference and would pay for it. Still unknown: whether firms will listen, and whether a helper today simply prepares the ground for a replacement tomorrow.
+
+## One idea, explained: who do you ask when you are stuck? How AI changes the office pecking order
+
+Think of a hospital ward. Junior nurses handle the everyday cases. When something looks odd, they call a senior nurse, and the hardest cases go to the consultant. The economist Luis Garicano described firms the same way in 2000: people at the bottom solve the common problems and pass the rare ones up to those who know more. The cheaper it is to find an answer, the more the juniors can solve alone, and the fewer bosses are needed.
+
+In 2025 the economists Enrique Ide and Eduard Talamàs added AI to this picture. What kind of AI arrives matters. An AI that only advises, like a senior nurse on the phone, helps the least experienced most, because they had the most to ask. An AI that works alone, taking the everyday cases itself, helps the most experienced most, and raises total output more.
+
+Today's study is a real example. The pop-up is the senior on the phone. The system that decides alone takes the everyday cases. The inspectors much preferred the first.
+
+For a worker, the question to ask about a new tool is which role it takes: adviser or stand-in. For a student, the everyday cases are where skill is built, so seek jobs that still give them to you. For an employer, an adviser keeps the pipeline of future experts full.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay: orange for falls, grey for no measurable effect, blue for gains. Studies that time people at work find gains, studies of who gets hired find falls, and studies of total employment find nothing yet. Today's paper measures what workers prefer, not jobs or pay, so it would not add a mark. It helps read the chart, though: the gains come from helper tools, and the falls in hiring come where the machine takes the beginners' work.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
