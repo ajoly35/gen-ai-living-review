@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes"
+<!-- kind: paper -->
+<!-- topics: tasks, reorganisation -->
+
+IZA Discussion Paper No. 19076, November 2026. [Paper](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes). Survey evidence: a discrete choice experiment (workers pick between job offers) with 423 quality control operators at one multinational automotive supplier in eight countries; stated preferences, not observed behaviour.
+
+**In brief.**
+What it explores: Whether factory workers prefer AI that helps them decide or AI that takes most decisions off their hands.
+Why it matters: Firms often roll AI out in steps, help first and automation later; workers' acceptance of each step shapes how that goes.
+How it fits the evidence: Workers value AI that keeps them in charge, here as much as a small pay rise.
+
+**What it finds.** Inspectors would give up a raise of about 3% to have AI support their decisions, but value AI that takes over most decisions far less. Fleck et al. (2026) survey operators who classify flagged electronic components; 423, mostly in Mexico and Romania, made up to six paired job choices (response rate about 69%). Against today's task without AI, a job with decision-support AI was 10.4 percentage points more likely to be chosen, worth a 2.8% raise (95% interval 2.0 to 3.6). AI that handles the easy cases added 3.0 points, worth 0.7% (−0.04 to 1.5). Those who rated the support tool most useful liked automation least.
+
+**Where it fits.** Section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): one tool can serve as support or as automation, and workers price the difference, as the pro-worker framing of Acemoglu, Autor and Johnson (2026) implies. It complements Dahmani et al. (2026), where AI used throughout lowered engagement, and warns that success with a support stage can raise resistance to the next one.
+
+**Caveat.** Stated choices between hypothetical jobs at one firm, mostly women with intermediate schooling in two countries. Behaviour may differ once automation, and the insecurity it signals, arrives.
+
 ### Dahmani et al. (2026), "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks"
 <!-- kind: paper -->
 <!-- topics: tasks -->
@@ -322,20 +339,3 @@ How it fits the evidence: It matches the review's pattern: gains on tasks, flat 
 **Where it fits.** Section [“Main patterns”](#main-patterns), the gap between task gains and flat aggregates: it reports the first industry-level productivity break, above the 0.4 point implied by workers' time savings. Flat unemployment gaps agree with Humlum and Vestergaard (2025); flat pay gaps sit against the wage falls in Azar et al. (2026). Companion review: aggregating task gains, between Acemoglu (2025) and Korinek et al. (2026).
 
 **Caveat.** The 2025 start date was chosen partly after seeing the data, and AI-heavy industries grew faster before ChatGPT. The authors sell the AI whose use they measure.
-
-### Filippucci et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI"
-<!-- kind: paper -->
-<!-- topics: productivity, tasks -->
-
-OECD Artificial Intelligence Papers No. 71, December 2026. [Paper](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html). Descriptive survey of 1,000 to 2,000 adults in each of 62 countries, February to July 2026; outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: How many people in 62 countries use AI, how often at work, and for which tasks.
-Why it matters: Gains depend on how deeply AI is used. Most adults in rich countries have tried it, but few use it daily at work.
-How it fits the evidence: It helps explain flat totals: AI touches many jobs but mostly side tasks, so the gains it allows so far are modest.
-
-**What it finds.** AI use is broad but shallow. Filippucci et al. (2026) report that 60 to 75% of adults use generative AI in most OECD countries and 19 to 41% use it for work, yet only 6% use it daily for work. Work use reaches 61% among graduates in highly exposed jobs, against 36% among non-graduates in low-exposure jobs, but in every group only 18 to 24% say AI helps with core tasks. Applying a 30% task-level gain to reported usage, they put the scope for gains at 0.2 to 0.6 points of annual MFP growth.
-
-**Where it fits.** Companion review, aggregating task gains: it applies the Acemoglu (2025) framework to observed rather than projected adoption, landing below Korinek et al. (2026) and close to Legate-Yang et al. (2026). Low use for core tasks fits the small time savings in Humlum and Vestergaard (2025) and section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks).
-
-**Caveat.** Usage is self-reported, mostly in online panels. Mapping usage frequency to tasks is assumed, so the productivity range is an illustration, not a measurement.

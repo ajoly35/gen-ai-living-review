@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes" {#fleck-et-al-2026-ai-implementation-at-work-worker-preferences-for-task-changes}
+<!-- kind: paper -->
+
+IZA Discussion Paper No. 19076, novembre 2026. [Article](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes). Enquête : expérience de choix discrets (les salariés choisissent entre des offres d'emploi) auprès de 423 opérateurs de contrôle qualité d'un équipementier automobile multinational, dans huit pays ; préférences déclarées, non comportements observés.
+
+**En bref.**
+Ce qu'elle explore : si des ouvriers préfèrent une IA qui les aide à décider ou une IA qui prend la plupart des décisions à leur place.
+Pourquoi c'est important : les entreprises déploient souvent l'IA par étapes, l'aide d'abord, l'automatisation ensuite ; l'adhésion des salariés à chaque étape compte.
+Ce que cela change aux preuves : les salariés tiennent à une IA qui les laisse aux commandes, ici autant qu'à une petite augmentation.
+
+**Ce que l'étude trouve.** Les contrôleurs renonceraient à une hausse de salaire d'environ 3% pour être aidés par l'IA dans leurs décisions, mais valorisent bien moins une IA qui prend la plupart des décisions. Fleck et al. (2026) interrogent des opérateurs qui classent des composants électroniques signalés ; 423, surtout au Mexique et en Roumanie, font jusqu'à six choix entre deux emplois (taux de réponse d'environ 69%). Par rapport à la tâche actuelle sans IA, un emploi avec une IA d'aide à la décision a 10,4 points de pourcentage de chances en plus d'être choisi, soit l'équivalent d'une hausse de 2,8% (intervalle à 95% de 2,0 à 3,6). Une IA qui traite les cas faciles ajoute 3,0 points, soit 0,7% (−0,04 à 1,5). Ceux qui jugent l'outil d'aide le plus utile apprécient le moins l'automatisation.
+
+**Où cela se place.** Section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : un même outil peut servir d'aide ou d'automatisation, et les salariés évaluent la différence, comme l'implique l'approche pro-travailleurs d'Acemoglu, Autor et Johnson (2026). L'étude complète Dahmani et al. (2026), où l'IA utilisée tout du long réduit l'engagement. Elle signale qu'une étape d'aide réussie peut accroître la résistance à la suivante.
+
+**Limite.** Choix déclarés entre emplois hypothétiques dans une seule entreprise, surtout des femmes de niveau d'études intermédiaire dans deux pays. Les comportements peuvent différer quand l'automatisation, et l'insécurité qu'elle signale, arrive vraiment.
+
 ### Dahmani et al. (2026), "No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks" {#dahmani-et-al-2026-no-ai-ai-before-ai-after-or-ai-throughout-how-ai-workflow-configuration-shapes-experiences-and-outcomes-in-workplace-tasks}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : cela confirme le schéma de la revue : gains su
 **Où cela se place.** [Principaux constats](#main-patterns), l'écart entre gains par tâche et agrégats stables : premier décrochage de productivité mesuré au niveau des industries, au-dessus des 0,4 point impliqués par les gains de temps déclarés. Les écarts de chômage stables rejoignent Humlum et Vestergaard (2025) ; les écarts de salaire stables contredisent les baisses de salaire d'Azar et al. (2026). Revue compagnon : agrégation des gains par tâche, entre Acemoglu (2025) et Korinek et al. (2026).
 
 **Limite.** La date de départ de 2025 a été choisie en partie après avoir vu les données, et les industries très utilisatrices croissaient déjà plus vite avant ChatGPT. Les auteurs vendent l'IA dont ils mesurent l'usage.
-
-### Filippucci et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI" {#filippucci-et-al-2026-ai-adoption-is-widespread-but-still-shallow-evidence-from-the-new-global-economic-survey-on-ai}
-<!-- kind: paper -->
-
-OECD Artificial Intelligence Papers n° 71, décembre 2026. [Article](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html). Enquête descriptive auprès de 1 000 à 2 000 adultes dans chacun de 62 pays, de février à juillet 2026 ; hors du standard de preuve causale de la revue ; présentée comme contexte.
-
-**En bref.**
-Ce qu'elle explore : combien de personnes, dans 62 pays, utilisent l'IA, à quelle fréquence au travail, et pour quelles tâches.
-Pourquoi c'est important : les gains dépendent de la profondeur de l'usage. La plupart des adultes des pays riches l'ont essayée, mais peu s'en servent chaque jour au travail.
-Ce que cela change aux preuves : cela aide à comprendre des totaux stables : l'IA touche beaucoup d'emplois, surtout pour des tâches annexes, donc les gains possibles restent modestes.
-
-**Ce que l'étude trouve.** L'usage de l'IA est large mais superficiel. Filippucci et al. (2026) montrent que 60 à 75% des adultes utilisent l'IA générative dans la plupart des pays de l'OCDE et 19 à 41% pour le travail, mais seulement 6% chaque jour au travail. L'usage au travail atteint 61% chez les diplômés du supérieur dans les emplois très exposés, contre 36% chez les non-diplômés dans les emplois peu exposés, mais dans chaque groupe seuls 18 à 24% disent que l'IA aide pour les tâches principales. En appliquant un gain de 30% par tâche à l'usage déclaré, les auteurs situent les gains possibles entre 0,2 et 0,6 point de croissance annuelle de la PGF.
-
-**Où cela se place.** Revue compagnon, agrégation des gains par tâche : l'article applique le cadre d'Acemoglu (2025) à l'adoption observée plutôt que projetée, sous Korinek et al. (2026) et près de Legate-Yang et al. (2026). Le faible usage pour les tâches principales rejoint les petits gains de temps de Humlum et Vestergaard (2025) et la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks).
-
-**Limite.** L'usage est déclaré, surtout dans des panels en ligne. La correspondance entre fréquence d'usage et tâches est supposée : la fourchette de productivité est une illustration, pas une mesure.
