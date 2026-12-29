@@ -24,6 +24,8 @@ Campos, Christopher, Eric Chyn, Ryan Lee, and John Singleton. 2026. *The Effects
 
 Carollo, Nick, Leland D. Crane, Daniel Garcia Molina, and Joseph Nichols. 2026. *Artificial Intelligence and the U.S. Economy: Current Evidence*. Finance and Economics Discussion Series 2026-074. Board of Governors of the Federal Reserve System, 12 November. [Link](https://doi.org/10.17016/FEDS.2026.074).
 
+Chen, Jiawei, and Chen Zhang. 2026. *AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment*. arXiv:2612.38693. University of California, Irvine, December. [Link](https://arxiv.org/abs/2612.38693).
+
 Chow, Kevin, Sophia Deng, Bowen He, Hanyi Min, Qiaosi Wang, Koustuv Saha, and Vedant Das Swain. 2026. *AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues*. arXiv:2611.25269. [Link](https://arxiv.org/abs/2611.25269).
 
 Cline, Alexander, and Barış Kaymak. 2026. *Job Finding and Unemployment in the Age of AI*. Economic Commentary 2026-26. Federal Reserve Bank of Cleveland. [Link](https://doi.org/10.26509/frbc-ec-202626).
@@ -32,11 +34,11 @@ Dahmani, Annya, Markelle Roesti, Renata Barreto, and Mohammad Tahaei. 2026. *No 
 
 Davies, Elwyn, David C. Francis, Filip Jolevski, Gaurav Nayyar, Katherine Stapleton, and Shu Yu. 2026. *Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence*. Policy Research Working Paper 11531. World Bank, December. [Link](https://openknowledge.worldbank.org/entities/publication/0a1159d2-7aeb-4300-8652-12002632bd05).
 
-del Rio-Chanona, R. Maria, Pedro Aldighieri, Julian Jacobs, Mihai Codreanu, and Alex Imas. 2026. *How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions*. arXiv:2612.29231. Google DeepMind, November. [Link](https://arxiv.org/abs/2612.29231).
-
 Dodini, Samuel, Tucker Smith, and Yaling Xu. 2026. *Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply*. Working Paper 2642. Federal Reserve Bank of Dallas, November. [Link](https://doi.org/10.24149/wp2642).
 
 Dominski, Jacob, Tyler Boes, and Yong Suk Lee. 2026. *Advancing AI Capabilities and Evolving Labor Outcomes*. arXiv:2507.08244, version 5. [Link](https://arxiv.org/abs/2507.08244).
+
+Eckardt, Dita, and Friedrich Geiecke. 2026. *The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews*. arXiv:2612.42986. University of Warwick and London School of Economics, 26 December. [Link](https://arxiv.org/abs/2612.42986).
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
 

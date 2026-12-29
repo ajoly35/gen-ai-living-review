@@ -1,5 +1,39 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Eckardt and Geiecke (2026), "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews"
+<!-- kind: paper -->
+<!-- topics: tasks -->
+
+arXiv:2612.42986, 26 December 2026. [Paper](https://arxiv.org/abs/2612.42986). Survey evidence: AI-led voice interviews with 769 US workers on Prolific, September to October 2026, weighted by occupation; descriptive, outside the review's causal evidence standard; reported as context.
+
+**In brief.**
+What it explores: For how many of their main tasks American workers use AI, how they use it, and why they leave it out.
+Why it matters: Knowing why AI goes unused tells us how far it can spread as it improves, and which jobs it reaches next.
+How it fits the evidence: Like earlier surveys, it finds AI used widely but thinly, mostly helping people rather than replacing them.
+
+**What it finds.** Half of US workers use AI, but for a small slice of their work, and it rarely does a task alone. Eckardt and Geiecke (2026) asked 769 workers in every major occupation group about their key tasks before raising AI. Weighted by occupation, 51% use AI for at least one key task: 68% in non-routine analytical jobs, 25% in routine manual ones. Users apply it to 27% of key tasks on average; 57% of workers use it for a tenth or less. Only 3.5% of users report a task AI does alone; 65% use it to save time, 57% to improve quality.
+
+**Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it confirms the gap between exposure and use in Bick et al. (2026) and Massenkoff and McCrory (2026). Rare full automation supports section [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): AI mostly saves time and adds quality inside existing jobs, as in Dillon et al. (2025). Physical work, human contact and rules, not capability alone, limit its spread.
+
+**Caveat.** A small, self-selected online panel; occupation weights cannot fully fix that. An AI interviewer and an open-weight model code the transcripts, so the measures depend on both.
+
+### Chen and Zhang (2026), "AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment"
+<!-- kind: paper -->
+<!-- topics: labour, growth -->
+
+arXiv:2612.38693, 23 December 2026 (University of California, Irvine). [Paper](https://arxiv.org/abs/2612.38693). Theory with a calibration: a general equilibrium model of occupational choice where automation displaces employees and widens entrepreneurs' span of control; no new data.
+
+**In brief.**
+What it explores: Whether automation can first create more wage jobs, by letting bosses run bigger firms, before it finally removes them.
+Why it matters: Early job gains from AI would then say little about the long run; who owns the machines decides who keeps an income.
+How it fits the evidence: It offers one reason for today's stable employment, but its turning point lies far beyond current automation.
+
+**What it finds.** Wage employment keeps rising until automation is nearly complete, then collapses. In Chen and Zhang (2026), people run a firm, work for a wage or take a tax-financed transfer; automation removes employee tasks but lets entrepreneurs oversee more, so marginal proprietors become employees. In the calibration, the wage share of output peaks when 31% of tasks are automated; the population share earning wages keeps rising, from 43.0% to 54.8%, until 91.5% are automated. Near full automation, the after-tax income Gini is 0.04 with equal capital ownership and 0.89 if a tenth owns all capital, against 0.49 without automation.
+
+**Where it fits.** Companion review, who captures the gains: as in Restrepo (2025), labour's share of output falls long before jobs do, and capital ownership sets inequality. For Main patterns, it gives one reason the scale force can beat displacement early on, as in firm studies where heavy adopters hire more, while the wage share turns down early.
+
+**Caveat.** Results rest on the span-of-control channel and on targets from historical self-employment, not AI data. The automation share is not mapped to today's level, so the timing is not a forecast.
+
 ### Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes"
 <!-- kind: paper -->
 <!-- topics: tasks, reorganisation -->
@@ -305,37 +339,3 @@ How it fits the evidence: It explains why productivity figures can dip before th
 **Where it fits.** Companion review, what the data show so far: a productivity J-curve, as in Brynjolfsson et al. (2021), explains why the scope for gains in Filippucci et al. (2026) is not yet measured. Its failed-news scenario echoes the bubble in Hirano and Kishi (2026); unlike Fornaro and Wolf (2026), automation first raises demand rather than causing a slump.
 
 **Caveat.** Near-zero substitution between the frontier and intangible capital is assumed, and drives the finding that adoption ignores rates. The bank evidence covers suppliers, not adopters, and is not causal.
-
-### del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-arXiv:2612.29231, 17 December 2026; authors at Google DeepMind and universities. [Paper](https://arxiv.org/abs/2612.29231). Descriptive: PISA career expectations in 59 countries (2015 to 2025) and university applications in 20 countries (2019 to 2026), by occupational AI exposure; not causal, by the authors' account.
-
-**In brief.**
-What it explores: Whether teenagers and university applicants in dozens of countries have moved their career plans away from jobs that AI can do.
-Why it matters: If new workers avoid jobs AI is taking over, the labour market can adjust through training choices rather than layoffs.
-How it fits the evidence: It adds the student side to fewer first jobs: young people are already leaving computing, richer students and boys first.
-
-**What it finds.** Students are leaving AI-exposed careers, computing above all. In PISA surveys of 15-year-olds in 59 countries, the share expecting a computing career at 30 fell from 6.2% in 2022 to 4.7% in 2025, a 24% drop, seen in 51 countries. Across occupations, one standard deviation more AI exposure lowered the expected share by 6 to 9% over 2022 to 2025, with no such pattern before. Computing expectations fell 33% in the top socioeconomic quartile against 22% in the bottom, and 28% for boys against 14% for girls. In 12 early-reporting countries, 2026 computer science applications were about 20% below 2022.
-
-**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry), the supply side of entry: it extends Domnisoru and Heikkinen (2026) in Finland and Dodini, Smith and Xu (2026) in Texas to dozens of countries, and departs from the UK rise in Vossos et al. (2026). Fast supply responses could cushion the wage falls in Azar et al. (2026).
-
-**Caveat.** The 2022 break coincides with the post-pandemic tech hiring slump, and exposure does not significantly predict applications before 2026. The authors work for an AI vendor.
-
-### Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents"
-<!-- kind: paper -->
-<!-- topics: productivity, labour -->
-
-Anthropic research report, 15 December 2026. [Report](https://www.anthropic.com/research/economic-index-december-2026-report). Compares 63 US industries and occupations by AI use, before and since 2025, plus a panel survey of Claude users; suggestive, not causal, by the authors' account.
-
-**In brief.**
-What it explores: Whether AI has yet changed productivity, unemployment and pay in the US, comparing work where AI is used a lot with other work.
-Why it matters: It is the first broad sign that AI may be raising output per hour, while jobs and pay look untouched so far.
-How it fits the evidence: It matches the review's pattern: gains on tasks, flat totals, and quieter shifts in young people's hiring and study choices.
-
-**What it finds.** Productivity has sped up where AI is used most, but unemployment and pay have not moved. Legate-Yang et al. (2026) link Claude usage by task to quarterly productivity in 63 US industries through Q2 2026. Since 2025, annual productivity growth in the quarter of industries using AI most rose 6 points more than elsewhere; 10 points more usage predicts 2.4 points faster growth (95% CI 1.2 to 3.5). Overall, they settle on 0.3 to 1 point a year from AI. In the CPS, unemployment and real pay gaps between more and less exposed occupations are flat since the pandemic.
-
-**Where it fits.** Section [“Main patterns”](#main-patterns), the gap between task gains and flat aggregates: it reports the first industry-level productivity break, above the 0.4 point implied by workers' time savings. Flat unemployment gaps agree with Humlum and Vestergaard (2025); flat pay gaps sit against the wage falls in Azar et al. (2026). Companion review: aggregating task gains, between Acemoglu (2025) and Korinek et al. (2026).
-
-**Caveat.** The 2025 start date was chosen partly after seeing the data, and AI-heavy industries grew faster before ChatGPT. The authors sell the AI whose use they measure.

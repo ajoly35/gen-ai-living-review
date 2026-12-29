@@ -1,5 +1,37 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Eckardt and Geiecke (2026), "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews" {#eckardt-and-geiecke-2026-the-reach-of-ai-at-work-evidence-from-large-scale-us-worker-interviews}
+<!-- kind: paper -->
+
+arXiv:2612.42986, 26 décembre 2026. [Article](https://arxiv.org/abs/2612.42986). Enquête : entretiens vocaux menés par une IA auprès de 769 salariés américains recrutés sur Prolific, de septembre à octobre 2026, pondérés par profession ; descriptive, hors du critère de preuve causale de la revue ; présentée comme contexte.
+
+**En bref.**
+Ce qu'elle explore : pour combien de leurs tâches principales les salariés américains utilisent l'IA, comment, et pourquoi ils s'en passent.
+Pourquoi c'est important : savoir pourquoi l'IA n'est pas utilisée indique jusqu'où elle peut s'étendre en progressant, et quels emplois elle touchera ensuite.
+Ce que cela change aux preuves : comme les enquêtes précédentes, elle trouve une IA répandue mais peu intensive, qui aide plus qu'elle ne remplace.
+
+**Ce que l'étude trouve.** La moitié des salariés américains utilisent l'IA, mais pour une petite part de leur travail, et elle accomplit rarement une tâche seule. Eckardt et Geiecke (2026) interrogent 769 salariés de tous les grands groupes de professions sur leurs tâches clés avant d'aborder l'IA. Pondérés par profession, 51% utilisent l'IA pour au moins une tâche clé : 68% dans les emplois analytiques non routiniers, 25% dans les emplois manuels routiniers. Les utilisateurs y recourent pour 27% de leurs tâches clés en moyenne ; 57% des salariés l'utilisent pour un dixième ou moins. Seuls 3,5% des utilisateurs citent une tâche que l'IA accomplit seule ; 65% l'utilisent pour gagner du temps, 57% pour améliorer la qualité.
+
+**Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : l'étude confirme l'écart entre exposition et usage de Bick et al. (2026) et de Massenkoff et McCrory (2026). La rareté de l'automatisation complète conforte la section [« La réorganisation crée-t-elle de nouvelles tâches ? »](#does-reorganisation-create-new-tasks) : l'IA fait surtout gagner du temps et de la qualité dans les emplois existants, comme chez Dillon et al. (2025). Le travail physique, le contact humain et les règles, pas seulement les capacités, freinent sa diffusion.
+
+**Limite.** Un petit panel en ligne autosélectionné ; la pondération par profession ne corrige pas tout. Un intervieweur IA et un modèle ouvert codent les transcriptions, si bien que les mesures dépendent des deux.
+
+### Chen and Zhang (2026), "AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment" {#chen-and-zhang-2026-ai-and-the-labor-bubble-a-general-equilibrium-theory-of-the-rise-and-fall-of-mass-employment}
+<!-- kind: paper -->
+
+arXiv:2612.38693, 23 décembre 2026 (University of California, Irvine). [Article](https://arxiv.org/abs/2612.38693). Théorie avec calibrage : un modèle d'équilibre général de choix professionnel où l'automatisation déplace les salariés et élargit l'étendue du contrôle des entrepreneurs ; pas de nouvelles données.
+
+**En bref.**
+Ce qu'elle explore : si l'automatisation peut d'abord créer davantage d'emplois salariés, en permettant aux patrons de diriger de plus grandes entreprises, avant de les supprimer.
+Pourquoi c'est important : des gains d'emploi précoces dus à l'IA diraient alors peu du long terme ; la propriété des machines décide qui garde un revenu.
+Ce que cela change aux preuves : l'étude offre une raison à la stabilité actuelle de l'emploi, mais son point de bascule est très au-delà de l'automatisation actuelle.
+
+**Ce que l'étude trouve.** L'emploi salarié continue de croître jusqu'à une automatisation presque complète, puis s'effondre. Chez Chen et Zhang (2026), chacun dirige une entreprise, travaille contre un salaire ou perçoit un transfert financé par l'impôt ; l'automatisation retire des tâches aux salariés mais permet aux entrepreneurs de superviser davantage, si bien que les petits patrons marginaux deviennent salariés. Dans le calibrage, la part des salaires dans la production culmine quand 31% des tâches sont automatisées ; la part de la population salariée continue de monter, de 43,0% à 54,8%, jusqu'à 91,5% de tâches automatisées. Près de l'automatisation complète, le Gini du revenu après impôt est de 0,04 si le capital est détenu à parts égales et de 0,89 si un dixième en détient la totalité, contre 0,49 sans automatisation.
+
+**Où cela se place.** Revue compagnon, qui capte les gains : comme chez Restrepo (2025), la part du travail dans la production baisse bien avant l'emploi, et la propriété du capital fixe les inégalités. Pour les Principaux constats, l'étude donne une raison pour laquelle l'effet d'échelle peut l'emporter tôt sur le déplacement, comme dans les études d'entreprises où les gros adoptants embauchent davantage, alors que la part des salaires baisse tôt.
+
+**Limite.** Les résultats reposent sur le canal de l'étendue du contrôle et sur des cibles tirées du travail indépendant historique, non de données sur l'IA. La part automatisée n'est pas rapportée au niveau actuel : le calendrier n'est pas une prévision.
+
 ### Fleck et al. (2026), "AI Implementation at Work: Worker Preferences for Task Changes" {#fleck-et-al-2026-ai-implementation-at-work-worker-preferences-for-task-changes}
 <!-- kind: paper -->
 
@@ -287,35 +319,3 @@ Ce que cela change aux preuves : cela explique pourquoi la productivité mesur�
 **Où cela se place.** Revue compagnon, ce que montrent les données jusqu'ici : une courbe en J de la productivité, comme chez Brynjolfsson et al. (2021), explique pourquoi le potentiel de gains de Filippucci et al. (2026) n'est pas encore mesuré. Le scénario de nouvelles démenties rejoint la bulle de Hirano et Kishi (2026) ; contrairement à Fornaro et Wolf (2026), l'automatisation accroît d'abord la demande au lieu de provoquer un marasme.
 
 **Limite.** Le modèle suppose une substituabilité quasi nulle entre la frontière et le capital immatériel, ce qui commande le résultat selon lequel l'adoption ignore les taux. Les données bancaires portent sur les fournisseurs, non sur les adoptants, et ne sont pas causales.
-
-### del Rio-Chanona et al. (2026), "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions" {#del-rio-chanona-et-al-2026-how-students-adapt-to-technological-change-career-expectations-and-human-capital-decisions}
-<!-- kind: paper -->
-
-arXiv:2612.29231, 17 décembre 2026 ; auteurs chez Google DeepMind et dans des universités. [Article](https://arxiv.org/abs/2612.29231). Étude descriptive : métiers envisagés dans PISA dans 59 pays (2015 à 2025) et candidatures universitaires dans 20 pays (2019 à 2026), selon l'exposition des professions à l'IA ; non causale, selon les auteurs.
-
-**En bref.**
-Ce qu'elle explore : si les adolescents et les candidats à l'université, dans des dizaines de pays, se détournent des métiers que l'IA sait faire.
-Pourquoi c'est important : si les nouveaux venus évitent les métiers que l'IA prend en charge, le marché du travail peut s'ajuster par les choix de formation plutôt que par des licenciements.
-Ce que cela change aux preuves : cela ajoute le côté des étudiants à la baisse des premiers emplois : les jeunes quittent déjà l'informatique, les plus aisés et les garçons d'abord.
-
-**Ce que l'étude trouve.** Les élèves quittent les métiers exposés à l'IA, surtout de l'informatique. Dans les enquêtes PISA auprès des jeunes de 15 ans de 59 pays, la part qui envisage un métier informatique à 30 ans passe de 6,2% en 2022 à 4,7% en 2025, soit une baisse de 24%, observée dans 51 pays. Entre professions, un écart-type d'exposition à l'IA en plus réduit la part envisagée de 6 à 9% entre 2022 et 2025, sans relation de ce type auparavant. Les projets informatiques reculent de 33% dans le quartile socio-économique le plus aisé contre 22% dans le plus modeste, et de 28% chez les garçons contre 14% chez les filles. Dans 12 pays publiant tôt, les candidatures en informatique de 2026 sont environ 20% sous leur niveau de 2022.
-
-**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry), le côté de l'offre à l'entrée : l'étude étend Domnisoru et Heikkinen (2026) en Finlande et Dodini, Smith et Xu (2026) au Texas à des dizaines de pays, et s'écarte de la hausse britannique de Vossos et al. (2026). Un ajustement rapide de l'offre pourrait amortir les baisses de salaire d'Azar et al. (2026).
-
-**Limite.** La rupture de 2022 coïncide avec le recul de l'embauche dans la tech après la pandémie, et l'exposition ne prédit pas significativement les candidatures avant 2026. Les auteurs travaillent pour un vendeur d'IA.
-
-### Legate-Yang et al. (2026), "Anthropic Economic Index report: Undercurrents" {#legate-yang-et-al-2026-anthropic-economic-index-report-undercurrents}
-<!-- kind: paper -->
-
-Rapport de recherche d'Anthropic, 15 décembre 2026. [Rapport](https://www.anthropic.com/research/economic-index-december-2026-report). Compare 63 industries et des professions américaines selon l'usage de l'IA, avant et depuis 2025, plus une enquête en panel auprès d'utilisateurs de Claude ; résultats suggestifs, non causaux, selon les auteurs.
-
-**En bref.**
-Ce qu'elle explore : si l'IA a déjà changé la productivité, le chômage et les salaires aux États-Unis, en comparant le travail où l'IA sert beaucoup au reste.
-Pourquoi c'est important : c'est le premier signe large que l'IA pourrait accroître la production par heure, alors que l'emploi et les salaires semblent intacts.
-Ce que cela change aux preuves : cela confirme le schéma de la revue : gains sur les tâches, totaux stables, et changements discrets dans l'embauche des jeunes et leurs études.
-
-**Ce que l'étude trouve.** La productivité accélère là où l'IA sert le plus, mais le chômage et les salaires ne bougent pas. Legate-Yang et al. (2026) relient l'usage de Claude par tâche à la productivité trimestrielle de 63 industries américaines jusqu'au deuxième trimestre 2026. Depuis 2025, la croissance annuelle de la productivité du quart des industries utilisant le plus l'IA a accéléré de 6 points de plus qu'ailleurs ; 10 points d'usage en plus prédisent 2,4 points de croissance en plus (IC à 95% : 1,2 à 3,5). Au total, les auteurs retiennent 0,3 à 1 point par an dû à l'IA. Dans la CPS, les écarts de chômage et de salaire réel entre professions plus ou moins exposées sont stables depuis la pandémie.
-
-**Où cela se place.** [Principaux constats](#main-patterns), l'écart entre gains par tâche et agrégats stables : premier décrochage de productivité mesuré au niveau des industries, au-dessus des 0,4 point impliqués par les gains de temps déclarés. Les écarts de chômage stables rejoignent Humlum et Vestergaard (2025) ; les écarts de salaire stables contredisent les baisses de salaire d'Azar et al. (2026). Revue compagnon : agrégation des gains par tâche, entre Acemoglu (2025) et Korinek et al. (2026).
-
-**Limite.** La date de départ de 2025 a été choisie en partie après avoir vu les données, et les industries très utilisatrices croissaient déjà plus vite avant ChatGPT. Les auteurs vendent l'IA dont ils mesurent l'usage.
