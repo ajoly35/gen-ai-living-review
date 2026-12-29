@@ -1,0 +1,63 @@
+# AI and work, in brief: 29 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- About half of American workers use AI on the job, though most apply it to one task in ten or fewer, and it almost never acts on its own.
+- A new model suggests automation could add salaried jobs for a long stretch by helping managers run bigger firms, before eventually cutting them.
+- Both studies warn that today's quiet job numbers tell us little about where we will end up.
+
+## New research, in plain words
+
+### Most American workers who use AI use it for only a small part of their job
+
+**What it explores.** This autumn, Dita Eckardt and Friedrich Geiecke used a voice-based AI interviewer to speak with 769 American workers. People first listed their main tasks, then explained which ones they use AI for, and why they skip it for the rest.
+
+**Why it matters.** Half of workers use AI for at least one main task. Yet a typical user applies it to roughly a quarter of their duties, and over half of all workers use it for a tenth or less. Only about one user in thirty says AI handles any task entirely alone. Analytical office workers use it far more than routine manual workers: two in three compared with one in four.
+
+**How it fits the evidence.** This lines up with an earlier American survey: AI reaches many people, but only for a small slice of their work. Plenty of workers say the tools are not good enough yet. Most also point to physical labor, face-to-face contact, or company rules, barriers that smarter software will not clear. Because the group surveyed is small and recruited online, treat the exact shares as rough.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#eckardt-and-geiecke-2026-the-reach-of-ai-at-work-evidence-from-large-scale-us-worker-interviews) · [Paper](https://arxiv.org/abs/2612.42986)
+
+### Automation could add wage jobs for a long time before it takes them away
+
+**What it explores.** Jiawei Chen and Chen Zhang, at the University of California, Irvine, sketch a theoretical economy where everyone runs a small business, works for wages, or gets by on a public benefit. As machines take over tasks, they also help capable bosses oversee larger teams, so top firms expand and some small business owners switch to salaried jobs.
+
+**Why it matters.** In their setup, the share of people earning wages climbs until machines handle roughly nine tasks in ten, then drops sharply. The share of total income going to wages peaks much sooner, once machines do about three tasks in ten. Where inequality lands depends on who owns the machines: it stays low if everyone holds a piece, and spikes if one tenth of the population owns everything.
+
+**How it fits the evidence.** Treat this as a thought experiment rather than a prediction. Its core warning holds up: rising job counts and a shrinking slice of the pie for workers can coexist for a very long time.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#chen-and-zhang-2026-ai-and-the-labor-bubble-a-general-equilibrium-theory-of-the-rise-and-fall-of-mass-employment) · [Paper](https://arxiv.org/abs/2612.38693)
+
+## How it fits together
+
+AI can help a company produce more and hire more people, or produce the same amount with a smaller team. Today's worker interviews show why that job-cutting force remains weak across the American economy: AI touches only a sliver of most jobs and rarely takes over a whole task. That matches national data from Denmark and other countries, which show no dent in overall employment or pay so far.
+
+The model adds a twist: machines that remove tasks also let managers run bigger operations, which keeps jobs growing, as at the heaviest AI users in firm studies. But workers' share of income can fall well before jobs do.
+
+Where we already see real movement is at the very start of people's careers. Across the United States, Sweden, the United Kingdom, and France, hiring of young workers has dropped by up to a quarter in the jobs where AI fits best compared with other roles, and pay in those jobs has slipped by roughly a twentieth. Two big questions remain open: how widely AI will eventually spread, and who will own the profits.
+
+## One idea, explained: why the first rung of the ladder is the first to go
+
+Picture a newsroom. Junior reporters rewrite press releases, double-check names, and draft short briefs. It is repetitive work, yet it is how beginners learn the trade. Now hand the editors a tool that writes those short briefs in seconds. Nobody gets fired. The newspaper just hires fewer rookies next year.
+
+Economists Seyed Hosseini and Guy Lichtinger spotted this exact pattern in American companies. They compared firms that started weaving AI into daily work against similar firms that did not. Eighteen months later, the AI-using firms employed about a tenth fewer junior staff, simply by hiring fewer newcomers. Senior headcount stayed flat. In France, Antonin Bergeaud and his co-authors found that permanent hiring of workers in their twenties fell by over a quarter in the fifth of occupations where AI does the most.
+
+Entry-level tasks are the easiest to break down into clear rules, making them the easiest to hand over to software.
+
+If you are a student, look for early roles that still train you on real-world problems. If you run a company, remember that the juniors you do not hire today are the seasoned experts you will be short of in ten years.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar tallies studies looking at employment, hiring, or wages: orange marks drops, grey marks no clear change, and blue marks gains. Studies timing people on specific tasks find clear gains, studies tracking hiring find drops, and studies measuring overall employment find nothing so far. Neither of today's papers adds a new tally mark. Still, the worker interviews help explain all those grey bars: when AI handles barely a tenth of most people's jobs, big swings in total employment would be a surprise.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

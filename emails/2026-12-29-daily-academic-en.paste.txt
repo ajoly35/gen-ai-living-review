@@ -1,0 +1,37 @@
+# New study: The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews
+
+*One new study on AI and work, checked against its full text.*
+
+## Eckardt and Geiecke (2026), "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews"
+
+arXiv:2612.42986, 26 December 2026. [Paper](https://arxiv.org/abs/2612.42986). Survey evidence: AI-led voice interviews with 769 US workers on Prolific, September to October 2026, weighted by occupation; descriptive, outside the review's causal evidence standard; reported as context.
+
+**What it finds.** Half of US workers use AI, yet only for a small slice of their job, and it rarely handles a task alone. Eckardt and Geiecke (2026) asked 769 workers across every major occupation group about their key tasks before mentioning AI. Weighted by occupation, 51% use AI for at least one key task, comparing 68% in non-routine analytical jobs with 25% in routine manual ones. Users apply AI to 27% of their key tasks on average, while 57% of workers use it for a tenth or less. Only 3.5% of users report a task that AI does alone. Instead, 65% use it to save time and 57% to improve quality.
+
+**Why it matters.** Under [“Key concepts and definitions”](#key-concepts-and-definitions), this confirms the gap between exposure and actual use found in Bick et al. (2026) and Massenkoff and McCrory (2026). Full automation remains rare, which supports [“Does reorganisation create new tasks?”](#does-reorganisation-create-new-tasks): AI mostly saves time and raises quality inside existing jobs, matching Dillon et al. (2025). Physical work, human contact and rules hold back its spread, not capability alone.
+
+*Caveat.* The study relies on a small, self-selected online panel, which occupation weights cannot fully fix. Because it uses an AI interviewer and codes the transcripts with an open-weight model, the measures depend on both.
+
+## Chen and Zhang (2026), "AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment"
+
+arXiv:2612.38693, 23 December 2026 (University of California, Irvine). [Paper](https://arxiv.org/abs/2612.38693). Theory with a calibration: a general equilibrium model of occupational choice where automation displaces employees and widens entrepreneurs' span of control; no new data.
+
+**What it finds.** Wage employment climbs until automation is almost total, then collapses. In Chen and Zhang (2026), people can run a firm, earn a wage, or live on a tax-financed transfer. Automation cuts employee tasks, yet it also lets entrepreneurs supervise more people, pulling marginal business owners into wage work. In the calibrated model, labour's share of output peaks once 31% of tasks are automated. Meanwhile, the share of the population earning wages climbs from 43.0% to 54.8%, peaking only when 91.5% of tasks are automated. Near full automation, the after-tax income Gini sits at 0.04 if everyone owns capital equally, or 0.89 if one tenth of the population owns it all, compared with 0.49 without automation.
+
+**Why it matters.** For our companion review on who captures the gains, this echoes Restrepo (2025): labour's share of output drops well before employment does, and capital ownership drives inequality. Under our main patterns, it shows why scale effects can outweigh displacement early on. That matches firm studies where heavy adopters expand hiring, even as the wage share starts to fall.
+
+*Caveat.* The results hinge on the span-of-control mechanism and are calibrated to historical self-employment figures rather than AI data. Because the model's automation share is not tied to today's real-world level, the timing is not a forecast.
+
+### Main ideas
+
+- *Large gains on tasks, none yet in the aggregates.* In field experiments, generative AI raises output on narrow tasks by 14 to 34%, most for workers who were least productive before. In the Nordic registers, total employment, hours and earnings are unchanged so far.
+- *The adjustment runs through entry, not layoffs.* Young hires in the most exposed occupations have fallen in the US, Sweden, the UK and France, by up to a quarter relative to less exposed occupations, and contract ends fell too: firms stop hiring juniors rather than dismiss workers. Hires are a small flow, so the stock of jobs moves slowly and totals look flat.
+- *Exposed occupations adjust through pay as well.* Wages in the most exposed occupations fell by about 5% by 2026 with no change in headcount, and this explains close to a third of the fall in the college wage premium.
+- *Firm-level results split.* Some adopters cut junior employment by about 9% while senior employment is unchanged; others, especially the biggest spenders on AI, grew and hired more entrants. Who counts as an adopter drives much of the gap, and whether substitution or scale wins is the central open question.
+- *Juniors lose because their tasks are the most codifiable.* AI raises novices' output most, but hiring depends on demand for the firm's output, not on output per worker. If AI does the routine work juniors used to train on, firms have less reason to hire and train them.
+- *Organisation decides the direction.* Management quality, the cost of reorganising and the flexibility of labour law set how deeply firms adopt. So far AI mostly saves time within existing jobs and moves knowledge down the hierarchy; new tasks appear only where employers reorganise.
+- *What is still unknown.* How strongly demand responds to cheaper output, how much of the fall in entry is AI rather than remote work or a slowdown that began in 2022, where the fall in entry ends as models improve, and who captures the gains.
+
+[Read the full review](https://ajoly35.github.io/gen-ai-living-review/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
