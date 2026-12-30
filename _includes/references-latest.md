@@ -44,8 +44,6 @@ Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Lo
 
 Fan, Tianyu, and Pascual Restrepo. 2026. *A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?* Working Paper No. 36136. NBER, December. [Link](https://www.nber.org/papers/w36136).
 
-Faria-e-Castro, Miguel, and Serdar Ozkan. 2026. *Monetary Policy During Technological Transformation*. Working Paper 2026-029B. Federal Reserve Bank of St. Louis, December. [Link](https://doi.org/10.20955/wp.2026.029).
-
 Filippucci, Francesco, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, and Andrea Cancellieri. 2026. *AI Adoption Is Widespread but Still Shallow: Evidence from the New Global Economic Survey on AI*. OECD Artificial Intelligence Papers No. 71. OECD Publishing, Paris, December. [Link](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html).
 
 Fleck, Lara, Marie-Christine Fregin, Andries de Grip, and Sanne Steens. 2026. *AI Implementation at Work: Worker Preferences for Task Changes*. IZA Discussion Paper No. 19076. IZA@LISER Network, November. [Link](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes).
@@ -71,6 +69,8 @@ Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory.
 Legate-Yang, Russell, Eva Lyubich, Ryan Heller, Maxim Massenkoff, and Peter McCrory. 2026. *Anthropic Economic Index Report: Undercurrents*. Research report. Anthropic, 15 December. [Link](https://www.anthropic.com/research/economic-index-december-2026-report).
 
 Leung, Benson Tsz Kin. 2026. *Artificial Intelligence, Screening, and the Promotion Pipeline*. arXiv:2612.01082. Hong Kong Baptist University, November. [Link](https://arxiv.org/abs/2612.01082).
+
+Levy Yeyati, Eduardo, and Danilo Trupkin. 2026. *Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation*. arXiv:2612.44049. Universidad Torcuato Di Tella and Universidad de San Andrés, 28 December. [Link](https://arxiv.org/abs/2612.44049).
 
 Lichtinger, Guy, Seyed M. Hosseini, Alex Imas, and Benjamin Moll. 2026. *AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality*. arXiv:2612.29597. [Link](https://arxiv.org/abs/2612.29597).
 

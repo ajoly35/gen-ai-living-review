@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Levy Yeyati and Trupkin (2026), "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation"
+<!-- kind: paper -->
+<!-- topics: labour, growth -->
+
+arXiv:2612.44049, 28 December 2026 (Universidad Torcuato Di Tella and Universidad de San Andrés). [Paper](https://arxiv.org/abs/2612.44049). Theory with a calibration: a planner sets adoption speed while displaced workers queue for limited adjustment capacity; US CPS data; no causal design.
+
+**In brief.**
+What it explores: How the age of workers whose jobs AI can do, and how fast young workers arrive, should set the pace of adopting AI.
+Why it matters: Ageing countries hope automation fills their gaps. But AI needs people beside it, so fewer new workers also shrink what it adds.
+How it fits the evidence: It is a model, not new data. It adds age and population change to an earlier argument that adopting too fast is costly.
+
+**What it finds.** Adoption should be slowest when exposure falls on prime-age workers; slower renewal cuts AI's gains but barely changes the best speed. In January 2024 CPS data, displacement costs 1.20, 2.10 and 2.02 years of average earnings if young (20 to 34), prime-age (35 to 54) or older (55 to 67). In the lower OECD scenario (productivity up about 4% in ten years), with retirement vacancies refilled, going from 5% to 95% adoption optimally takes 16.6, 22.9 and 20.1 years. With strong complementarity (elasticity 0.23), zero immigration, against a stable workforce, cuts gains per potential worker-year by 6.2% and 7.1% across scenarios, yet lengthens the transition by at most 0.3 years.
+
+**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory) and the companion review on aggregating task gains. It extends Levy Yeyati (2026), where fast adoption overloads finite adjustment capacity, to age and renewal. Since gains rest on complementary labour, an ageing workforce caps them, as weak links do in Jones and Tonetti (2026).
+
+**Caveat.** Results are calibrated scenarios: total job elimination (35%), adjustment capacity and complementarity are set, not estimated, and the authors show the age ranking can flip. Exposure scores measure task overlap, not job loss.
+
 ### Eckardt and Geiecke (2026), "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews"
 <!-- kind: paper -->
 <!-- topics: tasks -->
@@ -322,20 +339,3 @@ How it fits the evidence: It confirms a gap between what AI could do and what it
 **Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): measured use supports the gap between exposure and use in Massenkoff and McCrory (2026), with exposure overpredicting clerical use. It questions occupation proxies built from chat logs, as in Massenkoff and McCrory (2026) and Legate-Yang et al. (2026), and extends the task survey of Humlum and Vestergaard (2025) to all US occupations.
 
 **Caveat.** An opt-in online panel; self-reports may miss AI built into software, so the authors call their figures a lower bound. Only ten tasks per occupation are covered.
-
-### Faria-e-Castro and Ozkan (2026), "Monetary Policy During Technological Transformation"
-<!-- kind: paper -->
-<!-- topics: growth, policy, productivity -->
-
-Federal Reserve Bank of St. Louis Working Paper 2026-029B, 5 December 2026. [Paper](https://doi.org/10.20955/wp.2026.029). Estimated New Keynesian model of AI adoption through intangible capital, with suggestive loan-level evidence from large US banks; theory and calibration, not a causal design.
-
-**In brief.**
-What it explores: Whether a central bank can fight inflation during the AI investment boom without slowing how fast firms put AI to use.
-Why it matters: Firms spend heavily on training and reorganising before AI pays off. That spending lifts prices before it lifts output.
-How it fits the evidence: It explains why productivity figures can dip before they rise, and suggests higher interest rates barely slow adoption.
-
-**What it finds.** Tighter monetary policy curbs boom inflation while barely slowing AI adoption. Firms must first build intangible capital (training, organisation), so measured TFP dips at first. A permanent 1% rise in the technology frontier lifts intangible investment about 7%, cuts measured TFP 0.4% and raises hours 1.3%; aggressive inflation targeting trims the inflation rise by 0.14 points, with nearly the same capital built. With US data to 2026Q3, AI shocks explain 7% to 36% of core PCE inflation above 2% since 2023. Investment credit to AI-buildout suppliers grew about 6% more than to other borrowers at the same bank, though their rates rose 40 basis points more.
-
-**Where it fits.** Companion review, what the data show so far: a productivity J-curve, as in Brynjolfsson et al. (2021), explains why the scope for gains in Filippucci et al. (2026) is not yet measured. Its failed-news scenario echoes the bubble in Hirano and Kishi (2026); unlike Fornaro and Wolf (2026), automation first raises demand rather than causing a slump.
-
-**Caveat.** Near-zero substitution between the frontier and intangible capital is assumed, and drives the finding that adoption ignores rates. The bank evidence covers suppliers, not adopters, and is not causal.

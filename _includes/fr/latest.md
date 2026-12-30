@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Levy Yeyati and Trupkin (2026), "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation" {#levy-yeyati-and-trupkin-2026-age-meets-ai-workforce-age-demographic-renewal-and-the-speed-of-automation}
+<!-- kind: paper -->
+
+arXiv:2612.44049, 28 décembre 2026 (Universidad Torcuato Di Tella et Universidad de San Andrés). [Article](https://arxiv.org/abs/2612.44049). Théorie avec calibrage : un planificateur fixe la vitesse d'adoption pendant que les travailleurs déplacés attendent une capacité d'ajustement limitée ; données CPS américaines ; pas de stratégie causale.
+
+**En bref.**
+Ce qu'elle explore : comment l'âge des travailleurs dont l'IA peut faire le travail, et le rythme d'arrivée des jeunes, devraient régler la vitesse d'adoption de l'IA.
+Pourquoi c'est important : les pays vieillissants espèrent que l'automatisation comblera leurs manques. Mais l'IA a besoin de personnes à ses côtés : moins de nouveaux travailleurs réduisent aussi ce qu'elle apporte.
+Ce que cela change aux preuves : c'est un modèle, pas de nouvelles données. Il ajoute l'âge et la démographie à un argument antérieur : adopter trop vite coûte cher.
+
+**Ce que l'étude trouve.** L'adoption devrait être la plus lente quand l'exposition touche les travailleurs d'âge médian ; un renouvellement plus lent réduit les gains de l'IA mais change à peine la vitesse optimale. Dans les données CPS de janvier 2024, un déplacement coûte 1,20, 2,10 et 2,02 années de salaire moyen pour un jeune (20 à 34 ans), un actif d'âge médian (35 à 54 ans) ou un senior (55 à 67 ans). Dans le scénario bas de l'OCDE (productivité en hausse d'environ 4% en dix ans), si les départs en retraite sont remplacés, passer de 5% à 95% d'adoption prend de façon optimale 16,6, 22,9 et 20,1 ans. Avec une forte complémentarité (élasticité de 0,23), l'immigration nulle, face à une population active stable, réduit les gains par année de travail potentielle de 6,2% et 7,1% selon le scénario, mais n'allonge la transition que de 0,3 an au plus.
+
+**Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) et revue compagnon, sur l'agrégation des gains par tâche. L'article étend Levy Yeyati (2026), où une adoption rapide sature une capacité d'ajustement finie, à l'âge et au renouvellement. Les gains reposant sur le travail complémentaire, une main-d'œuvre vieillissante les plafonne, comme les maillons faibles chez Jones et Tonetti (2026).
+
+**Limite.** Les résultats sont des scénarios calibrés : la destruction totale d'emplois (35%), la capacité d'ajustement et la complémentarité sont fixées, non estimées, et les auteurs montrent que le classement par âge peut s'inverser. Les indices d'exposition mesurent un recouvrement de tâches, pas des pertes d'emploi.
+
 ### Eckardt and Geiecke (2026), "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews" {#eckardt-and-geiecke-2026-the-reach-of-ai-at-work-evidence-from-large-scale-us-worker-interviews}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : elle confirme un écart entre ce que l'IA pour
 **Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : l'usage mesuré confirme l'écart entre exposition et usage de Massenkoff et McCrory (2026), l'exposition surestimant l'usage dans les métiers administratifs. L'étude met en doute les indicateurs par profession tirés des conversations, comme chez Massenkoff et McCrory (2026) et Legate-Yang et al. (2026), et étend l'enquête par tâche de Humlum et Vestergaard (2025) à toutes les professions américaines.
 
 **Limite.** Panel en ligne sur inscription volontaire ; les déclarations peuvent omettre l'IA intégrée aux logiciels, et les auteurs y voient un minorant. Seules dix tâches par profession sont couvertes.
-
-### Faria-e-Castro and Ozkan (2026), "Monetary Policy During Technological Transformation" {#faria-e-castro-and-ozkan-2026-monetary-policy-during-technological-transformation}
-<!-- kind: paper -->
-
-Federal Reserve Bank of St. Louis Working Paper 2026-029B, 5 décembre 2026. [Article](https://doi.org/10.20955/wp.2026.029). Modèle néo-keynésien estimé de l'adoption de l'IA par le capital immatériel, avec des indices suggestifs tirés de prêts de grandes banques américaines ; théorie et calibration, pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si une banque centrale peut combattre l'inflation pendant le boom d'investissement dans l'IA sans ralentir sa mise en service par les entreprises.
-Pourquoi c'est important : les entreprises dépensent beaucoup en formation et en réorganisation avant que l'IA ne rapporte. Ces dépenses font monter les prix avant la production.
-Ce que cela change aux preuves : cela explique pourquoi la productivité mesurée peut baisser avant de monter, et suggère que des taux plus élevés freinent peu l'adoption.
-
-**Ce que l'étude trouve.** Une politique monétaire plus stricte contient l'inflation du boom tout en freinant à peine l'adoption de l'IA. Les entreprises doivent d'abord accumuler du capital immatériel (formation, organisation), si bien que la PGF mesurée baisse dans un premier temps. Une hausse permanente de 1% de la frontière technologique accroît l'investissement immatériel d'environ 7%, réduit la PGF mesurée de 0,4% et augmente les heures de 1,3% ; un ciblage strict de l'inflation réduit la hausse de l'inflation de 0,14 point, pour un stock de capital presque identique. Avec les données américaines jusqu'au troisième trimestre 2026, les chocs d'IA expliquent de 7% à 36% de l'inflation PCE sous-jacente au-delà de 2% depuis 2023. Le crédit d'investissement aux fournisseurs de l'équipement en IA a crû d'environ 6% de plus que celui des autres emprunteurs de la même banque, alors que leurs taux ont augmenté de 40 points de base de plus.
-
-**Où cela se place.** Revue compagnon, ce que montrent les données jusqu'ici : une courbe en J de la productivité, comme chez Brynjolfsson et al. (2021), explique pourquoi le potentiel de gains de Filippucci et al. (2026) n'est pas encore mesuré. Le scénario de nouvelles démenties rejoint la bulle de Hirano et Kishi (2026) ; contrairement à Fornaro et Wolf (2026), l'automatisation accroît d'abord la demande au lieu de provoquer un marasme.
-
-**Limite.** Le modèle suppose une substituabilité quasi nulle entre la frontière et le capital immatériel, ce qui commande le résultat selon lequel l'adoption ignore les taux. Les données bancaires portent sur les fournisseurs, non sur les adoptants, et ne sont pas causales.
