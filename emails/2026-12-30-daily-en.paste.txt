@@ -1,0 +1,53 @@
+# AI and work, in brief: 30 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- A new study asks how fast an ageing country should adopt AI, and finds the answer depends on who loses their job.
+- Rushing costs the most when mid-career workers lose out, since they earn the most and still have decades of work ahead.
+- When fewer young people enter the workforce each year, AI adds less value, because machines still need people working alongside them.
+
+## New research, in plain words
+
+### Rushing AI in costs most when mid-career workers are the ones displaced
+
+**What it explores.** Buenos Aires economists Eduardo Levy Yeyati and Danilo Trupkin build a model of the American economy where AI takes over a fixed share of jobs. The only question is speed. Displaced workers line up for new roles, and the job market can absorb only so many people at once. Move too quickly, and some workers drop out of the workforce for good.
+
+**Why it matters.** American survey data show that losing a job costs a young worker about one year of average pay over their career, compared with about two years for a mid-career or older worker. When AI threatens mid-career jobs, the ideal rollout is slowest: about 23 years from almost no AI use to almost full use, compared with about 17 years if young workers take the hit and 20 years for older ones. Older workers have fewer working years left, and some of their roles simply disappear as they retire.
+
+**How it fits the evidence.** This paper relies on a theoretical model rather than actual job-loss counts, and the authors set several key numbers themselves. It builds on an earlier paper by Levy Yeyati, already covered in the review, showing that fast adoption can triple the share of displaced workers who stop working altogether. The new angle is population size. Compared with a steady American workforce, an America with no immigration and fewer new workers each year gets about one fifteenth less from AI per worker. Even so, the ideal rollout speed barely shifts, changing by a few months at most.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#levy-yeyati-and-trupkin-2026-age-meets-ai-workforce-age-demographic-renewal-and-the-speed-of-automation) · [Paper](https://arxiv.org/abs/2612.44049)
+
+## How it fits together
+
+The review's main question is which of two forces wins out. AI can help a business produce more and hire more, or let it do the same work with fewer people. Today's paper takes the second force as given and asks how to manage it. Its answer is that the speed of change matters as much as its scale, because workers need time to find new roles. That matches what the review sees so far: no wave of layoffs, but fewer first jobs for young people across the United States, Sweden, the United Kingdom and France, down by up to a quarter in the roles most open to AI.
+
+The authors also highlight a point that standard job studies miss. AI pays off most when human workers stand ready to use it. An ageing country with fewer young people entering the labour market lacks those extra hands, shrinking the economic gains. Growth from AI depends on people, not just on what machines can do.
+
+Much is still unknown: what share of jobs AI will finally take (the paper assumes about a third), and how fast real retraining can absorb people. Its numbers are a way of thinking, not a forecast.
+
+## One idea, explained: why the slowest step decides how fast the economy can grow
+
+Imagine a bakery that buys an oven twice as fast as its old one. If the bakers still knead every loaf by hand, the shop will not produce twice as much bread. It can bake only as much as the kneading allows. That slow step sets the pace for the whole shop.
+
+Economists Philippe Aghion, Benjamin Jones and Charles Jones argue that the wider economy works the same way. When machines make certain tasks very cheap, those tasks shrink as a share of total spending. Overall growth then depends on essential tasks that remain hard to speed up. A recent study by Johannes Hermle and colleagues on how scientists use Claude found the same bottleneck in research: AI sped up computer science and statistics the most, but did far less for chemistry and biology, where physical lab work sets the pace.
+
+Today's paper puts human workers on that list of slow steps. Because AI needs people working alongside it, a drop in young newcomers limits what the economy can gain, no matter how capable the machines become.
+
+For a worker, the economy will place the highest value on those slow-step roles: hands-on, human tasks that are hard to write down as rules. For an employer, buying the fast oven pays off only if you also speed up the kneading.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay: orange shows declines, grey shows no measurable effect, and blue shows gains. Studies that clock people at work find gains, studies of hiring find declines, and studies of total employment find nothing yet. Today's paper adds no bar, since it models theory rather than measuring real-world data. Still, it helps explain the mixed picture: if job losses happen gradually and partly through retirement, overall employment can look calm even as hiring of beginners drops.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*
