@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Pimentel, de Paiva and Junior (2026), "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale" {#pimentel-de-paiva-and-junior-2026-generative-ai-and-customer-service-performance-field-evidence-from-automation-and-augmentation-at-scale}
+<!-- kind: paper -->
+
+arXiv:2612.45694, 29 décembre 2026 (Sem Parar Corpay, Brésil). [Article](https://arxiv.org/abs/2612.45694). Données internes : série temporelle avant-après pour un chatbot et panel intra-opérateur avec effets fixes opérateur et prestataire-mois pour un copilote ; pas d'assignation aléatoire, donc des associations et non des effets causaux.
+
+**En bref.**
+Ce qu'elle explore : ce qui s'est passé dans une entreprise brésilienne de paiement quand l'IA a répondu directement aux clients, et quand elle a aidé les conseillers.
+Pourquoi c'est important : une entreprise peut confier le contact client à l'IA ou s'en servir pour aider ses conseillers. Peu d'études observent les deux dans une même entreprise.
+Ce que cela change aux preuves : comme dans les études antérieures de centres d'appels, l'IA aide : plus de problèmes réglés du premier coup, mais des appels ni plus courts ni mieux notés.
+
+**Ce que l'étude trouve.** L'IA règle davantage de conversations seule et les utilisateurs du copilote reçoivent moins de rappels ; la durée et la satisfaction ne bougent pas. Après le lancement d'un chatbot d'IA générative sur WhatsApp, la part des conversations closes sans humain passe de 69,3% à 74,6% sur une semaine de part et d'autre, et de 69,7% à 72,2% sur 90 jours ; sur 90 jours, le saut estimé au lancement (2,15 points) n'est pas significatif. Sur 4 841 mois-opérateur (950 opérateurs, deux prestataires externes, 12 mois), les mois avec usage enregistré du copilote comptent 1,03 point de rappels à 30 jours en moins que les autres mois du même opérateur, à volume de dossiers donné. Durée de traitement et satisfaction ne diffèrent pas significativement.
+
+**Où cela se place.** Section [« Expériences de terrain »](#field-experiments) : l'article étend Brynjolfsson, Li et Raymond (2025) à un centre d'appels brésilien externalisé, sans leur déploiement échelonné. Moins de rappels à durée inchangée suggère un gain de qualité plutôt que de vitesse, contrairement à la hausse de 14% des résolutions par heure qu'ils trouvent. Sans résultat sur l'emploi, il ne tranche pas entre effet d'échelle et substitution, question de la section [« Études d’adoption par les entreprises »](#firm-adoption-studies).
+
+**Limite.** Les auteurs travaillent pour l'entreprise. Les opérateurs choisissent quand utiliser le copilote : les bons mois peuvent entraîner l'usage. La comparaison du chatbot n'a pas de groupe témoin.
+
 ### Levy Yeyati and Trupkin (2026), "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation" {#levy-yeyati-and-trupkin-2026-age-meets-ai-workforce-age-demographic-renewal-and-the-speed-of-automation}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : elle trouve des gains nets pour les entreprise
 **Où cela se place.** Revue compagnon, agréger les gains par tâche sur la prochaine décennie : l'article ajoute un canal d'innovation absent de la somme par tâches d'Acemoglu (2025) et s'appuie sur des gains réalisés par les entreprises plutôt que sur des estimations par tâche. Il touche aussi l'automatisation des idées (Trammell et Korinek). La croissance des entreprises après l'adoption confirme Babina et al. (2024) et Barwick et al. (2026).
 
 **Limite.** Les entreprises choisissent d'adopter, et un gain ponctuel de PGF chez les adoptantes n'est pas un taux de croissance. Les données s'arrêtent en 2021, avant ChatGPT, et les brevets ne saisissent qu'une partie de l'innovation.
-
-### Bick et al. (2026), "What Work Does Generative AI Do?" {#bick-et-al-2026-what-work-does-generative-ai-do}
-<!-- kind: paper -->
-
-Federal Reserve Bank of St. Louis Working Paper 2026-017B, 7 décembre 2026 (première version avril 2026). [Article](https://doi.org/10.20955/wp.2026.017). Enquête descriptive auprès de travailleurs américains, d'août 2025 à mai 2026 ; hors du standard de preuve causale de la revue ; présentée comme contexte.
-
-**En bref.**
-Ce qu'elle explore : pour quelles tâches les travailleurs américains utilisent l'IA, et si les notes habituelles des métiers que l'IA pourrait faire le prédisent.
-Pourquoi c'est important : la plupart des études sur l'IA et l'emploi reposent sur ces notes ou sur des conversations avec des chatbots. Celle-ci les confronte à ce que disent les travailleurs.
-Ce que cela change aux preuves : elle confirme un écart entre ce que l'IA pourrait faire et ce qu'elle fait : un usage large, rarement intensif, inégal entre travailleurs semblables.
-
-**Ce que l'étude trouve.** L'usage de l'IA générative est large mais peu profond, et les scores d'exposition ne le prédisent qu'en partie. Dans la Real-Time Population Survey, enquête trimestrielle en ligne auprès d'adultes américains, les travailleurs indiquent lesquelles des dix principales tâches O\*NET de leur profession ils exercent et pour lesquelles ils utilisent l'IA, sur quatre vagues. En mai 2026, 45% des travailleurs utilisent l'IA au travail. Quatre professions sur cinq ont un taux d'adoption supérieur à 20%, une sur six supérieur à 70% ; aucune tâche ne dépasse 70%. Les scores d'exposition expliquent de 1% à 53% de la variation de l'adoption entre professions et de 7% à 44% entre tâches. Les mesures par tâche issues des conversations avec les chatbots ont une corrélation inférieure à 0,4 avec l'enquête.
-
-**Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : l'usage mesuré confirme l'écart entre exposition et usage de Massenkoff et McCrory (2026), l'exposition surestimant l'usage dans les métiers administratifs. L'étude met en doute les indicateurs par profession tirés des conversations, comme chez Massenkoff et McCrory (2026) et Legate-Yang et al. (2026), et étend l'enquête par tâche de Humlum et Vestergaard (2025) à toutes les professions américaines.
-
-**Limite.** Panel en ligne sur inscription volontaire ; les déclarations peuvent omettre l'IA intégrée aux logiciels, et les auteurs y voient un minorant. Seules dix tâches par profession sont couvertes.

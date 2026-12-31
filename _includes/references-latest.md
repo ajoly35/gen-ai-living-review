@@ -80,6 +80,8 @@ Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. *Coding Agents in
 
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
 
+Pimentel, Pedro C., Fernando S. de Paiva, and Herlani A. B. Junior. 2026. *Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale*. arXiv:2612.45694, December. [Link](https://arxiv.org/abs/2612.45694).
+
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 
 Rungcharoenkitkul, Phurichai. 2026. *Transformative AI and Demand Bottlenecks*. BIS Working Papers No. 1381. Bank for International Settlements. [Link](https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks).

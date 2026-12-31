@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Pimentel, de Paiva and Junior (2026), "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale"
+<!-- kind: paper -->
+<!-- topics: tasks, productivity -->
+
+arXiv:2612.45694, 29 December 2026 (Sem Parar Corpay, Brazil). [Paper](https://arxiv.org/abs/2612.45694). Firm records: a before-after time series for a chatbot and a within-operator panel with operator and provider-by-month fixed effects for a copilot; no random assignment, so associations rather than causal effects.
+
+**In brief.**
+What it explores: What happened at a Brazilian payments firm when AI answered customers directly, and when it helped call-centre staff.
+Why it matters: Firms can let AI replace front-line staff or help them. Few studies see both choices inside one firm.
+How it fits the evidence: As in earlier call-centre studies, AI helped: more problems solved first time, but calls no shorter and customers no happier.
+
+**What it finds.** AI resolved more chats alone and copilot users had fewer repeat calls; speed and satisfaction did not move. After a generative AI chatbot launched on WhatsApp, the share of chats ending without a human rose from 69.3% to 74.6% comparing one week either side, and from 69.7% to 72.2% over 90 days; at 90 days the time-series jump at launch (2.15 points) is not significant. In 4,841 operator-months (950 operators, two outsourced providers, 12 months), months with recorded copilot use had 1.03 points fewer repeat calls within 30 days than the same operator's other months, net of case volume. Handling time and satisfaction show no significant difference.
+
+**Where it fits.** Section [“Field experiments”](#field-experiments): it extends Brynjolfsson, Li and Raymond (2025) to an outsourced Brazilian call centre, without their staggered rollout. Fewer repeat calls at unchanged handling time point to quality rather than speed gains, unlike the 14% rise in resolutions per hour there. With no employment outcome, it cannot inform the scale versus substitution question of section [“Firm adoption studies”](#firm-adoption-studies).
+
+**Caveat.** The authors work for the firm. Operators choose when to use the copilot, so good months may drive use. The chatbot comparison has no control group.
+
 ### Levy Yeyati and Trupkin (2026), "Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation"
 <!-- kind: paper -->
 <!-- topics: labour, growth -->
@@ -322,20 +339,3 @@ How it fits the evidence: It finds sizeable gains for adopting firms and a small
 **Where it fits.** Companion review, aggregating task gains over the next decade: it adds an innovation channel missing from the task-based sum of Acemoglu (2025), and builds on realised firm gains rather than task estimates. It also bears on automating ideas (Trammell and Korinek). Firm growth after adoption confirms Babina et al. (2024) and Barwick et al. (2026).
 
 **Caveat.** Firms choose to adopt, and a one-off TFP gain across adopters is not a growth rate. The data end in 2021, before ChatGPT, and patents capture only part of innovation.
-
-### Bick et al. (2026), "What Work Does Generative AI Do?"
-<!-- kind: paper -->
-<!-- topics: tasks -->
-
-Federal Reserve Bank of St. Louis Working Paper 2026-017B, 7 December 2026 (first version April 2026). [Paper](https://doi.org/10.20955/wp.2026.017). Descriptive survey of US workers, August 2025 to May 2026; outside the review's causal evidence standard; reported as context.
-
-**In brief.**
-What it explores: Which tasks American workers use AI for, and whether the usual ratings of which jobs AI could do predict it.
-Why it matters: Most studies of AI and jobs rely on those ratings or on chatbot logs. This checks both against what workers say they do.
-How it fits the evidence: It confirms a gap between what AI could do and what it does: use is broad, rarely deep, and uneven among similar workers.
-
-**What it finds.** Generative AI use is broad but not deep, and exposure scores only partly predict it. In the Real-Time Population Survey, a quarterly online survey of US adults, workers say which of their occupation's ten main O\*NET tasks they do and which they use AI for, in four waves. In May 2026, 45% of workers used AI for work. Four in five occupations have adoption above 20%, one in six above 70%; no task exceeds 70%. Exposure scores explain 1% to 53% of adoption variation across occupations and 7% to 44% across tasks. Chat-log task measures correlate below 0.4 with the survey.
-
-**Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): measured use supports the gap between exposure and use in Massenkoff and McCrory (2026), with exposure overpredicting clerical use. It questions occupation proxies built from chat logs, as in Massenkoff and McCrory (2026) and Legate-Yang et al. (2026), and extends the task survey of Humlum and Vestergaard (2025) to all US occupations.
-
-**Caveat.** An opt-in online panel; self-reports may miss AI built into software, so the authors call their figures a lower bound. Only ten tasks per occupation are covered.
