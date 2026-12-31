@@ -1,0 +1,53 @@
+# AI and work, in brief: 31 December 2026
+
+# AI and work, in brief
+
+
+
+## Today in three lines
+
+- A Brazilian payments company tested AI in two ways: talking directly to customers, and helping the staff who answer the phone.
+- The AI chatbot resolved more requests without handing customers over to a person, while staff using an AI helper received fewer repeat calls.
+- Yet calls were no faster and customers were no happier, showing how AI can improve one piece of a job and leave the rest untouched.
+
+## New research, in plain words
+
+### An AI helper meant fewer customers had to call back, but calls were no shorter
+
+**What it explores.** Pedro Pimentel, Fernando de Paiva and Herlani Junior work at Sem Parar, a Brazilian toll and payments company. The firm put AI to work in two ways. It upgraded its WhatsApp chatbot to handle more customer requests on its own, and it gave workers in its outsourced call centres an AI assistant that suggests useful details and next steps during a live call.
+
+**Why it matters.** Every business serving the public faces a basic choice: let the machine talk to customers, or let it help the staff who do. Few studies examine both inside one company. Before the upgrade, about seven in ten chats ended without a person, rising to about three in four in the first week after launch. Over three months that gain settled down to about two or three chats in every hundred. For about a thousand call-centre staff, the authors compared each worker's months using the assistant against that same worker's months without it. During months with the assistant, roughly one customer in a hundred fewer called back about the same issue within a month. Call times and customer ratings stayed flat.
+
+**How it fits the evidence.** The best-known call-centre study, set at an American software firm, found that staff solved more problems per hour. At Sem Parar, calls did not get faster. Instead, workers got the answer right the first time, raising quality rather than speed. Two cautions apply. The authors work for the firm, and staff chose when to use the assistant, so strong months may have led to more use rather than the tool driving the improvement.
+
+[Full entry](https://ajoly35.github.io/gen-ai-living-review/latest/#pimentel-de-paiva-and-junior-2026-generative-ai-and-customer-service-performance-field-evidence-from-automation-and-augmentation-at-scale) · [Paper](https://arxiv.org/abs/2612.45694)
+
+## How it fits together
+
+The review's central question is which of two forces wins out. AI can help a business do more and hire more people, or do the same work with fewer staff. Today's company tested both at once. The chatbot represents the second force: every chat it closes alone is one a person no longer handles. The assistant sits closer to the first, keeping the worker on the line while trying to improve the service. Because the study does not count jobs, it cannot tell us which force won.
+
+Even so, the results match a pattern the review sees again and again. AI reshapes what happens inside a job, task by task, long before it shifts total headcount. Across the countries studied so far, including the United States, Sweden, the United Kingdom and France, there is no wave of layoffs, yet young people face up to a quarter fewer first jobs in work most open to AI. Call centres are a classic first job. When chatbots absorb the simplest queries, the easy calls that train beginners disappear first.
+
+Who makes the call matters too. Sem Parar chose where the machine acts alone and where it merely helps, and across the review such choices by managers do more to set the direction than the technology itself. Still open is whether better service attracts more customers and creates more work, or leaves fewer staff serving the same customers.
+
+## One idea, explained: handing a decision to a machine
+
+Picture a hotel front desk. Guests can check in at a machine in the lobby, or the receptionist can look at a screen suggesting the best room. In the first case, the machine decides. In the second, the receptionist still makes the call, backed by advice.
+
+Early experiments suggest the line between the two is thinner than it looks. In Herdağdelen, Joren and Tamkin (2026), experienced analysts paired with an AI agent picked the option it quietly favoured about six times in seven. Advice that strong acts almost like a decision. Looking at startup founders, Colaiacovo and Koning (2026) found that how much work firms handed over to AI depended less on what founders thought the tool could do than on whether they had rebuilt their way of working around it.
+
+Today's study puts both setups side by side. The chatbot settles three customers in four on its own. The assistant only gives advice, and its payoff comes from getting the answer right the first time.
+
+For a worker, the lasting skill is knowing when to overrule the machine. For an employer, deciding what the machine may settle on its own comes down to choosing who stays accountable for the outcome.
+
+## Where the evidence stands
+
+![Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-en.png)
+
+Each bar counts studies on jobs, hiring or pay: orange for drops, grey for no measurable effect, and blue for gains. Studies watching people at work find gains, studies tracking who gets hired find drops, and studies of total employment find nothing so far. Today's paper adds no bar because it tracks service quality rather than jobs. Still, it belongs alongside the workplace studies: AI helped staff perform part of their job better. Whether that leads to more or fewer jobs is what the hiring studies are trying to settle.
+
+## Read more
+
+[The living review](https://ajoly35.github.io/gen-ai-living-review/) · [Direction of the field](https://ajoly35.github.io/gen-ai-living-review/vitals/) · [Recent papers](https://ajoly35.github.io/gen-ai-living-review/latest/) · [Send a paper](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*A living review maintained by Adrien Joly, London School of Economics. Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.*

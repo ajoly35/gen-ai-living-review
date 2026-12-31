@@ -1,0 +1,57 @@
+IA GÉNÉRATIVE, EMPLOI ET CROISSANCE
+La nouvelle recherche du jour sur l'IA et le travail, en mots simples.
+
+IA et travail, en bref
+
+
+
+Aujourd'hui en trois lignes
+
+- Une entreprise brésilienne de paiement a testé deux usages de l'IA : répondre directement aux clients, et épauler les conseillers au téléphone.
+- Le chatbot a réglé plus de demandes sans passer le relais à un humain, et les conseillers équipés de l'IA ont reçu moins de rappels.
+- Mais la durée des appels et la satisfaction des clients n'ont pas bougé : l'IA peut améliorer une facette d'un métier sans toucher au reste.
+
+La nouvelle recherche, en mots simples
+
+Avec un assistant d'IA, moins de clients ont dû rappeler, mais les appels n'ont pas raccourci
+
+Ce qu'elle explore. Pedro Pimentel, Fernando de Paiva et Herlani Junior travaillent chez Sem Parar, une société brésilienne de péage et de paiement qui a déployé l'IA sur deux fronts. Elle a amélioré son chatbot WhatsApp pour qu'il règle seul davantage de demandes. En parallèle, elle a équipé les conseillers de ses centres d'appels sous-traités d'un assistant d'IA qui leur suggère des informations et des démarches en cours d'appel.
+
+Pourquoi c'est important. Faut-il laisser la machine répondre aux clients, ou s'en servir pour aider le conseiller ? Peu d'études observent les deux choix dans la même entreprise. Ici, environ sept conversations sur dix se réglaient sans humain avant le nouveau chatbot, contre environ trois sur quatre la première semaine suivant sa mise en place. Sur trois mois, le gain retombe à deux ou trois sur cent. Du côté des centres d'appels, les auteurs suivent environ mille conseillers et comparent, pour chacun, les mois passés avec l'assistant aux mois passés sans. Avec l'assistant, à peu près un client sur cent de moins rappelait dans le mois pour le même problème. Ni la durée des appels ni les notes données par les clients n'ont bougé.
+
+Ce que cela change aux preuves. L'étude de référence, menée dans un centre d'appels américain, montrait davantage de problèmes résolus par heure. Ici, les appels ne vont pas plus vite ; les conseillers règlent plus souvent le problème dès le premier contact, un gain de qualité plutôt que de rapidité. Deux réserves toutefois. D'abord, les auteurs sont salariés de l'entreprise. Ensuite, chaque conseiller décidait librement d'utiliser l'assistant : il se peut que les bons mois aient poussé à s'en servir davantage, plutôt que l'inverse.
+
+Entrée complète · Article
+
+Comment les pièces s'assemblent
+
+Notre revue de littérature pose une question centrale : l'IA sert-elle à produire davantage avec plus de salariés, ou à faire le même travail avec moins de monde ? L'entreprise étudiée ici a tenté les deux voies. Le chatbot va dans le second sens : chaque demande qu'il traite seul est un appel en moins pour un conseiller. L'assistant penche vers le premier : le salarié reste en poste et rend un meilleur service. Comme l'étude ne mesure pas les effectifs, on ne sait pas laquelle des deux logiques l'a emporté.
+
+Elle confirme un constat de la revue : l'IA change d'abord le contenu des métiers, tâche par tâche, bien avant le nombre de salariés. Dans les pays étudiés, dont les États-Unis, la Suède, le Royaume-Uni et la France, pas de vague de licenciements, mais jusqu'à un quart de premiers emplois en moins pour les jeunes dans les métiers les plus ouverts à l'IA. Le centre d'appels est un premier emploi classique. Si les chatbots prennent les demandes les plus simples, ce sont les appels faciles du débutant qui disparaissent d'abord.
+
+Qui décide compte aussi : ce sont les choix des dirigeants, plus que la technique, qui fixent la direction. Reste inconnu : un meilleur service attire-t-il plus de clients, ou sert-il les mêmes avec moins de personnel ?
+
+Une idée expliquée : confier une décision à une machine
+
+Imaginez la réception d'un hôtel. Le client peut s'enregistrer seul sur une borne, ou bien s'adresser à un réceptionniste dont l'écran suggère la meilleure chambre disponible. Dans le premier cas, la machine tranche ; dans le second, le réceptionniste garde la main, éclairé par un conseil.
+
+La frontière entre les deux est plus mince qu'il n'y paraît. Dans l'étude de Herdağdelen, Joren et Tamkin (2026), des analystes expérimentés épaulés par un agent d'IA retenaient environ six fois sur sept l'option que celui-ci mettait discrètement en avant. Un conseil suivi à ce point ressemble fort à une décision. Du côté des fondateurs de start-up, Colaiacovo et Koning (2026) montrent que la part du travail confiée à l'IA dépend moins de l'idée qu'ils se font de ses capacités que de la façon dont ils ont réorganisé leur travail autour d'elle.
+
+L'étude du jour met ces deux approches côte à côte. Le chatbot traite seul trois clients sur quatre. L'assistant se contente de suggérer des pistes, et son apport tient à une chose : donner la bonne réponse dès le premier appel.
+
+Pour un salarié, la compétence durable consiste à savoir quand écarter la suggestion de la machine. Pour un employeur, définir ce que la machine peut trancher seule revient à décider qui porte la responsabilité du résultat.
+
+Où en sont les preuves
+
+!Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.
+
+En orange les baisses, en gris l'absence d'effet mesurable, en bleu les gains. Les études qui suivent les salariés en poste relèvent des gains, celles qui portent sur les embauches montrent des baisses, et celles qui regardent l'emploi total ne détectent encore rien. L'article du jour n'ajoute pas de barre au graphique, puisqu'il mesure la qualité du service et non l'emploi. Il rejoint néanmoins les travaux sur les salariés au travail : l'IA a aidé les conseillers à mieux accomplir une partie de leur métier. Y aura-t-il plus ou moins d'emplois au bout du compte ? C'est précisément ce que scrutent les études sur les embauches.
+
+Pour aller plus loin
+
+La revue vivante · Où va la recherche · Articles récents · Proposer un article
+
+Se désabonner: {{ unsubscribe_url }}
+
+Une revue vivante tenue par Adrien Joly, London School of Economics.
+Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.
