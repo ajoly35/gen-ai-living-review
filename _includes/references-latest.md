@@ -1,7 +1,5 @@
 Abi-Rafeh, Rossi, Guillaume Aimard, Yiyuan Chen, Mihai Codreanu, Zanna Iscenko, Joseph Levine, Shree Pandya, Vivek Sampathkumar, Scott Strand, Jacob Light, Natalia Ordaz Reynoso, Arthur Turrell, Daniel Rock, Anu Madgavkar, Fabien Curto Millet, and James Manyika. 2026. *Useful, Ubiquitous, Uneven: Findings from Google’s AI & Economy ATLAS 2.0*. arXiv:2612.24667. Google AI & Economy Program, 15 December. [Link](https://arxiv.org/abs/2612.24667).
 
-Acharya, Viral V., Xuehua Shao, and Zhaoxia Xu. 2026. *AI and Productivity: The Role of Innovation*. Working paper. NYU Stern School of Business, 7 December. [Link](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf).
-
 Aghion, Philippe, Benjamin F. Jones, and Charles I. Jones. 2019. “Artificial Intelligence and Economic Growth.” In *The Economics of Artificial Intelligence: An Agenda*, edited by Ajay Agrawal, Joshua Gans, and Avi Goldfarb, 237–82. University of Chicago Press.
 
 Ahn, Hie Joo, and Nicholas A. Carollo. 2026. *Artificial Intelligence and Labor Market Reallocation*. Working paper. Board of Governors of the Federal Reserve System, 16 July; posted by the Federal Reserve Bank of San Francisco, 17 November. [Link](https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/).
@@ -81,6 +79,8 @@ Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. *Coding Agents in
 Mehdi, Tahsin, and Marc Frenette. 2026. *Hiring and Job Separation Rates in the Era of Generative Artificial Intelligence: Early Evidence*. Economic and Social Reports, Catalogue no. 36-28-0001. Statistics Canada, 28 October. [Link](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm).
 
 Pimentel, Pedro C., Fernando S. de Paiva, and Herlani A. B. Junior. 2026. *Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale*. arXiv:2612.45694, December. [Link](https://arxiv.org/abs/2612.45694).
+
+Ramani, Arjun, and Whitney Zhang. 2026. *Adversarial Hiring*. arXiv:2612.38607. Job market paper, MIT, 23 December. [Link](https://arxiv.org/abs/2612.38607).
 
 Raymond, Lindsey, and Eleanor Dillon. 2026. *AI-Assisted Programming and Labor Demand*. arXiv:2611.31083. [Link](https://arxiv.org/abs/2611.31083).
 

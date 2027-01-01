@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Ramani and Zhang (2026), "Adversarial Hiring" {#ramani-and-zhang-2026-adversarial-hiring}
+<!-- kind: paper -->
+
+arXiv:2612.38607, 23 décembre 2026 (MIT, job market paper). [Article](https://arxiv.org/abs/2612.38607). Modèle de sélection et études d'événement comparant, autour de 2022, les professions pauvres et riches en signaux à l'épreuve de l'IA (expérience, diplômes) ; 700 000 comptes rendus d'entretien Glassdoor (près de 10 000 entreprises) et données LinkedIn de Revelio.
+
+**En bref.**
+Ce qu'elle explore : si les CV écrits avec l'IA rendent les bons candidats plus difficiles à repérer, et ce que font alors les entreprises.
+Pourquoi c'est important : quand les candidatures en disent moins, les entreprises misent sur la cooptation, l'expérience et des entretiens plus longs. Les débutants, qui n'ont rien de tout cela, y perdent.
+Ce que cela change aux preuves : l'étude ajoute une seconde raison à la baisse des premiers emplois, à côté de l'IA qui fait les tâches des juniors, qui pèse environ un cinquième de la baisse.
+
+**Ce que l'étude trouve.** Là où les candidatures en disent moins, les entreprises sélectionnent plus durement et embauchent moins de débutants. Les modifications rédigées par l'IA sur les profils LinkedIn américains réduisent de 17,5% ce que le texte du profil ajoute à la prédiction du salaire de l'emploi suivant ; les modifications humaines, non. Dans les professions moins « lisibles » d'un écart-type (moins de signaux à l'épreuve de l'IA), la sélection à l'entrée est plus défensive de 0,28 écart-type en 2025-2026 qu'en 2019-2022 : davantage de cooptation, de recruteurs et des entretiens plus durs. En 2025, l'embauche des personnes ayant moins de trois ans d'expérience baisse de 4,7% par écart-type, contre 1,7% pour les plus expérimentés. Si l'on tient le cinquième des professions les plus lisibles pour non affecté, ce mécanisme explique 20% de la baisse relative des embauches à l'entrée depuis 2022.
+
+**Où cela se place.** Section [« Dispositifs d’exposition : embauches et entrée »](#exposure-designs-hiring-and-entry) : l'article ajoute un canal à la baisse des embauches de jeunes chez Hosseini et Lichtinger (2025) et Brynjolfsson et al. (2026). Ce canal passe par l'usage de l'IA par les candidats, non par l'automatisation des tâches des juniors. Il résiste aux contrôles pour l'exposition à l'IA (Massenkoff et McCrory 2026) et le télétravail : les estimations fondées sur l'exposition peuvent donc mêler les deux canaux.
+
+**Limite.** La lisibilité n'est pas assignée au hasard : les professions pauvres en diplômes, comme la vente, ont pu subir d'autres chocs d'embauche après 2022. Les contributeurs de Glassdoor s'auto-sélectionnent, et la part agrégée suppose que les professions les plus lisibles n'ont pas été touchées.
+
 ### Pimentel, de Paiva and Junior (2026), "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale" {#pimentel-de-paiva-and-junior-2026-generative-ai-and-customer-service-performance-field-evidence-from-automation-and-augmentation-at-scale}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : elle explique pourquoi l'IA aide surtout les d
 **Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le modèle englobe celui d'Autor et Thompson (2025) et nuance Gans et Goldfarb (2026), car les titulaires peuvent perdre quand l'IA touche le cœur. Ce biais vers le cœur concorde avec les gains des débutants chez Brynjolfsson, Li et Raymond (2025). Il fournit un mécanisme à l'ajustement des salaires d'Azar et al. (2026a), section [« Dispositifs d’exposition : salaires »](#exposure-designs-wages).
 
 **Limite.** Le caractère central et l'exposition sont notés par des modèles de langage, dont Claude ; les résultats historiques sont des corrélations entre professions, et les prévisions pour l'IA ne sont pas testées. Restrepo siège au conseil consultatif économique d'Anthropic.
-
-### Acharya, Shao and Xu (2026), "AI and Productivity: The Role of Innovation" {#acharya-shao-and-xu-2026-ai-and-productivity-the-role-of-innovation}
-<!-- kind: paper -->
-
-Document de travail de NYU Stern, version du 7 décembre 2026. [Article](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf). Doubles différences empilées : entreprises américaines cotées ayant installé des produits d'IA entre 2016 et 2021, comparées aux entreprises qui n'ont pas encore adopté ou n'adoptent jamais, avec un contrôle par instrument ; apprentissage automatique antérieur aux chatbots.
-
-**En bref.**
-Ce qu'elle explore : si les entreprises américaines qui ont installé des logiciels d'IA ont ensuite davantage innové et gagné en productivité que des entreprises semblables.
-Pourquoi c'est important : la plupart des estimations du rendement de l'IA comptent le temps gagné sur les tâches. Celle-ci examine une autre voie : inventer mieux et plus vite.
-Ce que cela change aux preuves : elle trouve des gains nets pour les entreprises qui adoptent et un léger effet sur la productivité nationale, mais avec des outils antérieurs aux chatbots.
-
-**Ce que l'étude trouve.** Les entreprises qui adoptent l'IA déposent plus de brevets, de meilleure qualité, et leur productivité mesurée progresse. Datant la première installation d'un produit d'IA (plateformes d'apprentissage automatique comme TensorFlow) à partir des registres de Spiceworks Ziff Davis, les auteurs suivent 2 600 entreprises américaines cotées titulaires de brevets de 2011 à 2021 et comparent 518 adoptantes aux autres. Trois ans après, les adoptantes déposent environ 19% de brevets en plus, avec 17% de revendications en plus, 18% de plus par inventeur et 19% de plus par dollar de R&D. Leur PGF en valeur ajoutée progresse d'environ 8,9% par rapport aux non-adoptantes. Pondérée par leur part de 8,72% du PIB et nette du recul de 0,7% des non-adoptantes, la PGF agrégée en valeur ajoutée est supérieure d'environ 0,61% une année type après l'adoption.
-
-**Où cela se place.** Revue compagnon, agréger les gains par tâche sur la prochaine décennie : l'article ajoute un canal d'innovation absent de la somme par tâches d'Acemoglu (2025) et s'appuie sur des gains réalisés par les entreprises plutôt que sur des estimations par tâche. Il touche aussi l'automatisation des idées (Trammell et Korinek). La croissance des entreprises après l'adoption confirme Babina et al. (2024) et Barwick et al. (2026).
-
-**Limite.** Les entreprises choisissent d'adopter, et un gain ponctuel de PGF chez les adoptantes n'est pas un taux de croissance. Les données s'arrêtent en 2021, avant ChatGPT, et les brevets ne saisissent qu'une partie de l'innovation.

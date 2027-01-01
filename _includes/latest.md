@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Ramani and Zhang (2026), "Adversarial Hiring"
+<!-- kind: paper -->
+<!-- topics: labour, reorganisation -->
+
+arXiv:2612.38607, 23 December 2026 (MIT, job market paper). [Paper](https://arxiv.org/abs/2612.38607). Screening model and event studies comparing occupations with few versus many AI-proof signals (experience, credentials) around 2022; 700,000 Glassdoor interview reports (nearly 10,000 firms) and Revelio LinkedIn data.
+
+**In brief.**
+What it explores: Whether CVs written with AI make good applicants harder to spot, and what firms then do.
+Why it matters: When applications say less, firms lean on referrals, experience and longer interviews. Beginners, who have none of these, lose out.
+How it fits the evidence: It adds a second reason for fewer first jobs, besides AI doing junior tasks, worth about a fifth of the fall.
+
+**What it finds.** Where applications say less, firms screen harder and hire fewer beginners. AI-written edits to US LinkedIn profiles cut how much profile text adds to predicting next-job wages by 17.5%; human edits do not. In occupations one standard deviation less "legible" (fewer AI-proof signals), entry-level screening was 0.28 standard deviations more defensive in 2025 to 2026 than in 2019 to 2022: more referrals, recruiters and harder interviews. By 2025, hiring of those with under three years of experience fell 4.7% per standard deviation, against 1.7% for experienced workers. Taking the most legible fifth of occupations as unaffected, this explains 20% of the relative fall in entry-level hiring since 2022.
+
+**Where it fits.** Section [“Exposure designs: hiring and entry”](#exposure-designs-hiring-and-entry): it adds a channel for the fall in young hires in Hosseini and Lichtinger (2025) and Brynjolfsson et al. (2026) that runs through applicants' AI use, not automation of junior tasks. It survives controls for AI exposure (Massenkoff and McCrory 2026) and remote work, so exposure-based estimates may mix both channels.
+
+**Caveat.** Legibility is not randomly assigned: occupations with few credentials, such as sales, may have met other hiring shocks after 2022. Glassdoor reviewers self-select, and the aggregate share assumes the most legible occupations were unaffected.
+
 ### Pimentel, de Paiva and Junior (2026), "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale"
 <!-- kind: paper -->
 <!-- topics: tasks, productivity -->
@@ -322,20 +339,3 @@ How it fits the evidence: It explains why AI helps novices most in experiments, 
 **Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory): it nests Autor and Thompson (2025) and qualifies Gans and Goldfarb (2026), since incumbents can lose when AI hits the core. The core tilt matches novice gains in Brynjolfsson, Li and Raymond (2025). It offers a mechanism for the pay adjustment in Azar et al. (2026a), section [“Exposure designs: wages”](#exposure-designs-wages).
 
 **Caveat.** Coreness and exposure are coded by language models, including Claude; the historical results are cross-occupation associations, and the AI forecasts are untested. Restrepo sits on Anthropic's Economic Advisory Council.
-
-### Acharya, Shao and Xu (2026), "AI and Productivity: The Role of Innovation"
-<!-- kind: paper -->
-<!-- topics: productivity, growth -->
-
-NYU Stern working paper, version of 7 December 2026. [Paper](https://w4.stern.nyu.edu/sternfin/vacharya/public_html/pdfs/working-papers/ai_innovation_2026.pdf). Stacked difference in differences: listed US firms that installed AI products in 2016 to 2021 against not yet and never adopters, with an instrument check; machine learning before chatbots.
-
-**In brief.**
-What it explores: Whether US firms that installed AI software went on to invent more and become more productive than similar firms.
-Why it matters: Most estimates of AI's payoff count time saved on tasks. This looks at another route: better and faster invention.
-How it fits the evidence: It finds sizeable gains for adopting firms and a small push to national productivity, but from tools that predate chatbots.
-
-**What it finds.** AI adopters patent more and better, and their measured productivity rises. Dating first installation of an AI product (machine learning platforms such as TensorFlow) from Spiceworks Ziff Davis records, the authors follow 2,600 listed US firms with patents over 2011 to 2021, comparing 518 adopters with not yet and never adopters. Three years on, adopters file about 19% more patents, with 17% more claims, 18% more per inventor and 19% more per R&D dollar. Value-added TFP rises about 8.9% relative to non-adopters. Weighting by adopters' 8.72% GDP share and netting non-adopters' 0.7% decline, aggregate value-added TFP is about 0.61% higher in a typical post-adoption year.
-
-**Where it fits.** Companion review, aggregating task gains over the next decade: it adds an innovation channel missing from the task-based sum of Acemoglu (2025), and builds on realised firm gains rather than task estimates. It also bears on automating ideas (Trammell and Korinek). Firm growth after adoption confirms Babina et al. (2024) and Barwick et al. (2026).
-
-**Caveat.** Firms choose to adopt, and a one-off TFP gain across adopters is not a growth rate. The data end in 2021, before ChatGPT, and patents capture only part of innovation.
