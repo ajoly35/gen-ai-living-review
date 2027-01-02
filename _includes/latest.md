@@ -1,5 +1,22 @@
 New papers on AI and labour markets and AI and growth, newest first, each placed against the review below. Every figure is checked against the paper itself.
 
+### Huang, Li and Zhou (2026), "A Model of Research Competition and AI"
+<!-- kind: paper -->
+<!-- topics: growth, policy -->
+
+arXiv:2612.50900, 31 December 2026 (Renmin University, Tsinghua University and Yale University). [Paper](https://arxiv.org/abs/2612.50900). Theory with numerical examples: researchers differing in idea and execution ability compete for recognition with routine and innovative projects; no data.
+
+**In brief.**
+What it explores: What happens to new ideas when AI makes research cheaper to carry out but no easier to think up.
+Why it matters: Long-run growth rests on new ideas. If AI floods science with routine papers, it could slow that search rather than speed it up.
+How it fits the evidence: A model, not new data. It fits early signs that researchers use AI to analyse and write, rarely to find ideas.
+
+**What it finds.** AI raises research output, but fiercer competition for recognition can crowd out innovative work. Cheaper execution lets everyone produce more, lowering the reward per project, so each researcher's innovative share weakly falls. Innovative output can rise with modest AI gains, then falls and can vanish as execution keeps improving; the aggregate innovative share can still rise if AI helps idea-rich researchers most. Researchers can end up worse off, those of intermediate idea ability most. A cap on projects per researcher complements AI. Even under the best cap, in one example at a high AI level, about 58% of researchers still do routine projects, about 43% of output.
+
+**Where it fits.** Companion growth review, on automating ideas and long-run growth: the research feedback loops of Davidson et al. (2026) and Trammell and Korinek (2026) assume AI raises idea production; here cheaper execution with rival rewards can lower it. If AI progress feeds on innovative research, this can cap AI itself. It formalises the usage pattern in Hermle et al. (2026).
+
+**Caveat.** Results rest on AI helping execution far more than ideas, and on rival rewards. Examples use chosen parameters; nothing is estimated.
+
 ### Ramani and Zhang (2026), "Adversarial Hiring"
 <!-- kind: paper -->
 <!-- topics: labour, reorganisation -->
@@ -322,20 +339,3 @@ How it fits the evidence: AI touches most jobs but rarely most of a job, which f
 **Where it fits.** Section [“Key concepts and definitions”](#key-concepts-and-definitions): it adds observed use from a second provider to Anthropic's index (Massenkoff and McCrory 2026), and its broad but shallow pattern matches the OECD survey of Filippucci et al. (2026). Low coverage of whole jobs keeps the diffusion term $$b_o\Delta a$$ small in Main patterns, consistent with flat aggregates in Humlum and Vestergaard (2025).
 
 **Caveat.** Google sells the products it measures, and the data exclude Workspace, enterprise accounts and agentic coding tools. Usage logs show what people ask, not time saved or jobs changed.
-
-### Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?"
-<!-- kind: paper -->
-<!-- topics: labour -->
-
-NBER Working Paper 36136, December 2026 (dated 5 December). [Paper](https://www.nber.org/papers/w36136). Theory, with long-difference regressions across 306 US occupations, 1980 to 2019, on task exposure rated by language models; associations, not causal.
-
-**In brief.**
-What it explores: Whether AI that takes over part of a job helps that job's best workers or its weakest, depending on which part it takes.
-Why it matters: Counting how many tasks AI can do says little about pay. Which tasks it takes decides who wins.
-How it fits the evidence: It explains why AI helps novices most in experiments, and predicts pay that narrows and falls where AI does a job's core.
-
-**What it finds.** Who gains depends on which parts of a job are automated, not how many. Automating core components, where skill pays most, compresses wages and hurts top incumbents; automating the periphery widens wages and helps them. Using language-model ratings of O\*NET tasks and Census and ACS data for 1980 to 2017–2019, full core exposure to past automation cut the variance of log wages by 0.099 (30% of its 1980 mean) and mean wages by 19%, against unexposed occupations; full peripheral exposure raised variance by 0.158 and mean wages by 17%. Current AI can perform 11.5% of tasks; core-tilted occupations hold 41.6% of employment, 69.6% under prospective AI.
-
-**Where it fits.** Section [“Why these patterns: theory”](#why-these-patterns-theory): it nests Autor and Thompson (2025) and qualifies Gans and Goldfarb (2026), since incumbents can lose when AI hits the core. The core tilt matches novice gains in Brynjolfsson, Li and Raymond (2025). It offers a mechanism for the pay adjustment in Azar et al. (2026a), section [“Exposure designs: wages”](#exposure-designs-wages).
-
-**Caveat.** Coreness and exposure are coded by language models, including Claude; the historical results are cross-occupation associations, and the AI forecasts are untested. Restrepo sits on Anthropic's Economic Advisory Council.

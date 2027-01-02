@@ -40,8 +40,6 @@ Eckardt, Dita, and Friedrich Geiecke. 2026. *The Reach of AI at Work: Evidence f
 
 Esposito, Mark, and Liu Zhang. 2026. *AI and the Two Margins of Work: Why Job Losses Show Up Before Job Creation*. arXiv:2611.17530. [Link](https://arxiv.org/abs/2611.17530).
 
-Fan, Tianyu, and Pascual Restrepo. 2026. *A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?* Working Paper No. 36136. NBER, December. [Link](https://www.nber.org/papers/w36136).
-
 Filippucci, Francesco, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, and Andrea Cancellieri. 2026. *AI Adoption Is Widespread but Still Shallow: Evidence from the New Global Economic Survey on AI*. OECD Artificial Intelligence Papers No. 71. OECD Publishing, Paris, December. [Link](https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html).
 
 Fleck, Lara, Marie-Christine Fregin, Andries de Grip, and Sanne Steens. 2026. *AI Implementation at Work: Worker Preferences for Task Changes*. IZA Discussion Paper No. 19076. IZA@LISER Network, November. [Link](https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes).
@@ -53,6 +51,8 @@ Heo, Jiseon, and Myeonghyeon Jang. 2026. *Youth Employment Shares and Prime-Age 
 Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. *AI for Scientific Discovery: How Researchers Use Claude*. Technical Report. The Anthropic Institute, 5 November. [Link](https://www.anthropic.com/research/how-researchers-use-claude).
 
 Hirano, Tomohiro, and Keiichi Kishi. 2026. *AI Booms or AI Bubbles: Uncertainty about Who Gains from AI*. arXiv:2612.24388. Royal Holloway, University of London, and Kansai University, December. [Link](https://arxiv.org/abs/2612.24388).
+
+Huang, Jingmin, Chengqing Li, and Jidong Zhou. 2026. *A Model of Research Competition and AI*. arXiv:2612.50900. Renmin University, Tsinghua University and Yale University, 31 December. [Link](https://arxiv.org/abs/2612.50900).
 
 Jin, Bruce (Siyuan), Lynn Wu, Wei Thoo Yue, Kar Yan Tam, and Eros Ye. 2026. *From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams*. arXiv:2612.32963. [Link](https://arxiv.org/abs/2612.32963).
 

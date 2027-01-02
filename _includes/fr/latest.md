@@ -1,5 +1,21 @@
 Nouveaux articles sur l'IA et les marchés du travail et sur l'IA et la croissance, du plus récent au plus ancien, chacun situé par rapport à la revue ci-dessous. Chaque chiffre est vérifié dans l'article lui-même.
 
+### Huang, Li and Zhou (2026), "A Model of Research Competition and AI" {#huang-li-and-zhou-2026-a-model-of-research-competition-and-ai}
+<!-- kind: paper -->
+
+arXiv:2612.50900, 31 décembre 2026 (Renmin University, Tsinghua University et Yale University). [Article](https://arxiv.org/abs/2612.50900). Théorie avec exemples numériques : des chercheurs aux capacités d'idée et d'exécution différentes se disputent la reconnaissance avec des projets routiniers et innovants ; pas de données.
+
+**En bref.**
+Ce qu'elle explore : ce que deviennent les idées nouvelles quand l'IA rend la recherche moins chère à mener, sans la rendre plus facile à imaginer.
+Pourquoi c'est important : la croissance de long terme repose sur les idées nouvelles. Si l'IA inonde la science d'articles routiniers, elle peut ralentir cette quête au lieu de l'accélérer.
+Ce que cela change aux preuves : un modèle, pas de nouvelles données. Il rejoint les premiers signes : les chercheurs utilisent l'IA pour analyser et rédiger, rarement pour trouver des idées.
+
+**Ce que l'étude trouve.** L'IA accroît la production de recherche, mais une concurrence plus vive pour la reconnaissance peut évincer le travail innovant. Une exécution moins coûteuse permet à chacun de produire davantage, ce qui réduit la récompense par projet : la part innovante de chaque chercheur baisse au sens faible. La production innovante peut croître avec des gains modestes de l'IA, puis baisser et disparaître à mesure que l'exécution progresse ; la part innovante agrégée peut toutefois augmenter si l'IA aide surtout les chercheurs riches en idées. Les chercheurs peuvent y perdre, surtout ceux dont la capacité d'idée est intermédiaire. Un plafond de projets par chercheur est complémentaire de l'IA. Même sous le plafond optimal, dans un exemple à un niveau élevé d'IA, environ 58% des chercheurs mènent encore des projets routiniers, soit environ 43% de la production.
+
+**Où cela se place.** Revue compagnon sur la croissance, partie sur l'automatisation des idées et la croissance de long terme : les boucles de rétroaction de la recherche chez Davidson et al. (2026) et Trammell et Korinek (2026) supposent que l'IA accroît la production d'idées ; ici, une exécution moins chère avec des récompenses rivales peut la réduire. Si le progrès de l'IA se nourrit de recherche innovante, cela peut plafonner l'IA elle-même. L'article formalise l'usage décrit par Hermle et al. (2026).
+
+**Limite.** Les résultats reposent sur une IA qui aide bien plus l'exécution que les idées, et sur des récompenses rivales. Les exemples utilisent des paramètres choisis ; rien n'est estimé.
+
 ### Ramani and Zhang (2026), "Adversarial Hiring" {#ramani-and-zhang-2026-adversarial-hiring}
 <!-- kind: paper -->
 
@@ -303,19 +319,3 @@ Ce que cela change aux preuves : l'IA touche la plupart des métiers mais rarem
 **Où cela se place.** Section [« Concepts clés et définitions »](#key-concepts-and-definitions) : l'étude ajoute l'usage observé d'un second fournisseur à l'indice d'Anthropic (Massenkoff et McCrory 2026), et son constat d'un usage large mais superficiel concorde avec l'enquête de l'OCDE de Filippucci et al. (2026). La faible couverture des métiers entiers maintient petit le terme de diffusion $$b_o\Delta a$$ des Principaux constats, en cohérence avec les agrégats stables de Humlum et Vestergaard (2025).
 
 **Limite.** Google vend les produits qu'il mesure, et les données excluent Workspace, les comptes entreprise et les outils de code agentiques. Les journaux d'usage montrent les demandes, pas le temps gagné ni les emplois modifiés.
-
-### Fan and Restrepo (2026), "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?" {#fan-and-restrepo-2026-a-theory-of-partial-automation-will-jobs-be-commoditized-or-winner-take-all}
-<!-- kind: paper -->
-
-NBER Working Paper 36136, décembre 2026 (daté du 5 décembre). [Article](https://www.nber.org/papers/w36136). Théorie, avec des régressions en différences longues sur 306 professions américaines, de 1980 à 2019, à partir d'une exposition des tâches notée par des modèles de langage ; des corrélations, pas un dispositif causal.
-
-**En bref.**
-Ce qu'elle explore : si une IA qui reprend une partie d'un métier aide les meilleurs de ce métier ou les plus faibles, selon la partie reprise.
-Pourquoi c'est important : compter les tâches que l'IA sait faire dit peu de chose des salaires. C'est la nature des tâches reprises qui désigne les gagnants.
-Ce que cela change aux preuves : elle explique pourquoi l'IA aide surtout les débutants dans les expériences, et prédit des salaires resserrés et en baisse là où l'IA fait le cœur du métier.
-
-**Ce que l'étude trouve.** Les gagnants dépendent des parties du métier automatisées, non de leur nombre. Automatiser les composantes centrales, où la compétence rapporte le plus, resserre les salaires et pénalise les meilleurs titulaires ; automatiser la périphérie les écarte et profite à ces derniers. Avec des notes de tâches O\*NET attribuées par des modèles de langage et les données du recensement et de l'ACS de 1980 à 2017–2019, une exposition complète du cœur aux automatisations passées a réduit la variance des log-salaires de 0,099 (30% de sa moyenne de 1980) et le salaire moyen de 19%, par rapport aux professions non exposées ; une exposition complète de la périphérie a accru la variance de 0,158 et le salaire moyen de 17%. L'IA actuelle peut accomplir 11,5% des tâches ; les professions exposées surtout par le cœur réunissent 41,6% de l'emploi, 69,6% avec l'IA prospective.
-
-**Où cela se place.** Section [« Pourquoi ces régularités : la théorie »](#why-these-patterns-theory) : le modèle englobe celui d'Autor et Thompson (2025) et nuance Gans et Goldfarb (2026), car les titulaires peuvent perdre quand l'IA touche le cœur. Ce biais vers le cœur concorde avec les gains des débutants chez Brynjolfsson, Li et Raymond (2025). Il fournit un mécanisme à l'ajustement des salaires d'Azar et al. (2026a), section [« Dispositifs d’exposition : salaires »](#exposure-designs-wages).
-
-**Limite.** Le caractère central et l'exposition sont notés par des modèles de langage, dont Claude ; les résultats historiques sont des corrélations entre professions, et les prévisions pour l'IA ne sont pas testées. Restrepo siège au conseil consultatif économique d'Anthropic.
