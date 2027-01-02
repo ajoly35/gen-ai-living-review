@@ -1,0 +1,57 @@
+GEN-AI, JOBS AND GROWTH
+Today's new research on AI and work, in plain words.
+
+AI and work, in brief
+
+
+
+Today in three lines
+
+- Three economists from China and the United States ask what AI does to science when it makes research faster to run, yet no easier to invent.
+- Their answer: far more papers, tougher competition for attention, and fewer bold projects once AI gets good enough.
+- This matters well beyond universities, because new ideas are what keep an economy growing over the long run.
+
+New research, in plain words
+
+When AI makes research cheap to do, bold ideas can get crowded out
+
+What it explores. Jingmin Huang, Chengqing Li and Jidong Zhou map out how researchers choose their work. Some are strong at finding ideas, others at seeing projects through. Each chooses a mix of safe, small studies and risky, ambitious ones, while competing for a shared pool of attention and credit. The authors then ask what happens when AI makes running projects much cheaper, while finding good ideas stays just as hard.
+
+Why it matters. At first, AI helps. Researchers with good ideas and too little time can finally finish them. Yet as AI improves, everyone publishes more, so each paper gets less attention. Safe projects become the smarter bet, and ambitious work can shrink or disappear. Many researchers end up worse off even though they work faster, especially those with decent rather than brilliant ideas. Capping how many papers each person can release changes the game, making AI support ambitious work again. The authors point out that the preprint server arXiv introduced a cap like this in October.
+
+How it fits the evidence. This paper is a mathematical thought experiment, not a count of actual publications. Still, it matches early clues from the field. A study of how scientists use Claude found they rely on AI to analyse data and write up results, far less to spark original ideas. Whether real science takes the paper's gloomier turn depends on numbers nobody has measured yet.
+
+Full entry · Paper
+
+How it fits together
+
+Our wider review focuses mostly on jobs. AI can help a firm produce more, or produce the same output with fewer staff. So far, the clearest shift is a drop in entry-level jobs for young workers in the roles AI handles best, down by up to a quarter in the United States, Sweden, the United Kingdom and France, alongside shifts in pay. Today's paper brings the same question to the engine of future growth: how we create new ideas.
+
+The parallel is striking. Inside a company, AI that speeds up routine tasks can crowd out the juniors who used to do them. Inside science, AI that speeds up routine studies can crowd out ambitious ones. Either way, the technology alone does not set the outcome. The rules of the workplace do: who gets rewarded, for what, and whether anyone sets limits. That is our review's core lesson, that how we organise work decides where AI takes us, applied to research.
+
+We still do not know how strong these forces are. Predictions that AI will bring much faster economic growth assume it will speed up the discovery of new ideas. If AI mainly speeds up execution, while fierce competition pushes scientists toward safe bets, those predictions may prove too sunny. Nobody knows yet.
+
+One idea, explained: What the growth figures cannot see
+
+Alex Imas and Benjamin Moll (2026) remind us what national growth statistics actually measure. They add up what people pay for things, not what those things are worth to the people using them. When something gets cheaper, it carries less weight in the numbers. When it becomes free, it vanishes from them.
+
+Picture a newsroom. An AI tool lets each reporter file three articles a day instead of one. Costs drop, and official figures might even show the newsroom shrinking. What readers actually gain is harder to spot. If the extra stories are genuinely useful, readers benefit in ways no price tag captures. If they are filler that drowns out the one story that mattered, readers lose out, and the official figures miss that too.
+
+Today's paper tells that exact newsroom story about science. More papers look like higher output. Whether they add up to more knowledge depends on what gets drowned out along the way.
+
+For students, workers and employers alike, the takeaway is to read growth headlines carefully. "AI has not raised growth" might just mean the benefits went directly to users, where national accounts do not look. "AI has raised output" might simply be counting volume rather than value.
+
+Where the evidence stands
+
+!Studies on jobs, hiring or pay, by research design. Orange: fewer jobs, hires or lower pay. Grey: no measurable effect. Blue: gains.
+
+Each bar counts studies on jobs, hiring or pay: orange for drops, grey for no clear change, blue for gains. Studies of existing workers mostly find gains, studies of new hiring find drops, and studies of overall employment find nothing so far. Today's paper would not show up on this chart at all. It tracks neither jobs nor wages, only how scientists might shift their research choices. It sits squarely in our review's chapter on long-term growth.
+
+Read more
+
+The living review · Direction of the field · Recent papers · Send a paper
+
+Unsubscribe: {{ unsubscribe_url }}
+
+A living review maintained by Adrien Joly, London School of Economics.
+Entries are written by an AI assistant from the paper itself and are not reviewed before they are sent. Figures are taken from the paper; the review's own assessment is in the caveat.

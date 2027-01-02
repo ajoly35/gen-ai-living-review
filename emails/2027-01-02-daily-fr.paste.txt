@@ -1,0 +1,53 @@
+# IA et travail, en bref : 2 janvier 2027
+
+# IA et travail, en bref
+
+
+
+## Aujourd'hui en trois lignes
+
+- Trois économistes, en Chine et aux États-Unis, cherchent ce que l'IA fait à la science quand elle accélère la conduite d'un projet sans aider à trouver l'idée.
+- Leur conclusion : une avalanche d'articles, une course plus dure à l'attention, et moins de projets audacieux dès que l'IA devient assez efficace.
+- L'enjeu dépasse l'université, puisque ce sont les idées neuves qui nourrissent la croissance économique à long terme.
+
+## La nouvelle recherche, en mots simples
+
+### Quand l'IA rend la recherche facile à mener, les idées audacieuses peuvent être évincées
+
+**Ce qu'elle explore.** Jingmin Huang, Chengqing Li et Jidong Zhou regardent comment les chercheurs choisissent leurs sujets. Certains excellent pour trouver des idées, d'autres pour mener les projets à terme. Chacun combine des sujets sûrs et modestes avec des pistes risquées et ambitieuses, tandis que tout le monde se dispute la même attention. Les auteurs demandent ce qui arrive quand l'IA réduit fortement le coût d'exécution, tout en laissant la quête d'idées aussi ardue qu'avant.
+
+**Pourquoi c'est important.** Au départ, l'IA rend service : les chercheurs pleins d'idées mais à court de temps peuvent enfin les concrétiser. Puis l'IA s'améliore, chacun publie davantage, et chaque article récolte moins d'attention. Les projets sûrs deviennent le meilleur calcul. Les travaux ambitieux reculent, et peuvent même disparaître. Beaucoup de chercheurs y perdent au change, tout en travaillant plus vite. Plafonner le nombre d'articles par personne inverse la tendance et remet l'IA au service de l'ambition. Les auteurs rappellent que le site de prépublication arXiv a posé une limite de ce genre en octobre.
+
+**Ce que cela change aux preuves.** Il s'agit d'un raisonnement théorique mis en équations, pas d'un comptage d'articles publiés. Il colle pourtant aux premiers indices disponibles : une étude sur l'usage de Claude par des scientifiques montre qu'ils l'utilisent pour analyser des données et rédiger, beaucoup moins pour trouver des idées. La suite dépendra de chiffres que personne n'a encore mesurés.
+
+[Entrée complète](https://ajoly35.github.io/gen-ai-living-review/fr/latest/#huang-li-and-zhou-2026-a-model-of-research-competition-and-ai) · [Article](https://arxiv.org/abs/2612.50900)
+
+## Comment les pièces s'assemblent
+
+Les grands constats de notre revue de littérature portent d'abord sur l'emploi. Le signal le plus clair à ce jour est le recul des embauches de jeunes débutants dans les métiers où l'IA se débrouille le mieux, avec jusqu'à un quart de postes en moins aux États-Unis, en Suède, au Royaume-Uni et en France. L'étude du jour déplace cette question vers la source même de la croissance future : la création d'idées neuves.
+
+Le rapprochement saute aux yeux. Dans une entreprise, une IA qui accélère les tâches courantes peut écarter les débutants qui s'en chargeaient. En science, une IA qui accélère les travaux courants peut écarter les recherches ambitieuses. Dans les deux cas, l'outil ne dicte rien à lui seul. Tout dépend de l'organisation du travail : qui l'on récompense, sur quels critères, et si l'on pose des garde-fous.
+
+Personne ne connaît encore l'ampleur de ces effets. Ceux qui annoncent une croissance nettement plus vive grâce à l'IA supposent qu'elle aide à découvrir de nouvelles idées. Si elle accélère surtout l'exécution et que la concurrence rabat les chercheurs vers les paris sans risque, ces prévisions pèchent peut-être par optimisme. La question reste ouverte.
+
+## Une idée expliquée : ce que les chiffres de la croissance ne voient pas
+
+Alex Imas et Benjamin Moll (2026) rappellent ce que mesurent vraiment les statistiques de la croissance. Elles additionnent ce que les gens paient, pas ce qu'ils retirent de ce qu'ils utilisent. Un bien qui devient moins cher pèse moins lourd dans les comptes. Un service devenu gratuit n'y apparaît plus du tout.
+
+Imaginez une rédaction. Grâce à un outil d'IA, chaque journaliste livre trois articles par jour au lieu d'un. Les coûts chutent. Pour les lecteurs, le bilan est moins lisible. Si ces textes supplémentaires leur servent, ils y gagnent, mais aucun prix ne vient l'inscrire dans les comptes. S'ils noient le seul article qui comptait vraiment, les lecteurs y perdent, et les statistiques n'en savent rien non plus.
+
+L'étude du jour transpose cette scène de salle de rédaction au monde scientifique. Publier plus d'articles ne veut pas dire produire plus de savoir.
+
+Pour un étudiant, un salarié ou un employeur, cela invite à lire les grands titres sur la croissance avec recul. « L'IA n'a pas dopé la croissance » peut simplement dire que les gains ont profité directement aux usagers, hors du radar des statistiques. À l'inverse, « l'IA a gonflé la production » peut refléter un bond du volume, pas de la valeur.
+
+## Où en sont les preuves
+
+![Études sur l'emploi, les embauches ou les salaires, par dispositif. Orange : moins d'emplois, d'embauches ou de salaire. Gris : pas d'effet mesurable. Bleu : gains.](https://ajoly35.github.io/gen-ai-living-review/assets/vitals/direction-by-design-fr.png)
+
+Chaque barre additionne des études sur l'emploi, les embauches ou les salaires : en orange les baisses, en gris l'absence d'effet mesurable, en bleu les hausses. Les travaux sur l'activité quotidienne relèvent des gains, ceux sur les embauches montrent des reculs, et ceux sur l'emploi total ne voient encore rien bouger. L'étude du jour ne figurerait pas sur ce graphique, puisqu'elle ne suit ni l'emploi ni les salaires. Elle alimente plutôt le volet croissance de notre revue.
+
+## Pour aller plus loin
+
+[La revue vivante](https://ajoly35.github.io/gen-ai-living-review/fr/) · [Où va la recherche](https://ajoly35.github.io/gen-ai-living-review/fr/vitals/) · [Articles récents](https://ajoly35.github.io/gen-ai-living-review/fr/latest/) · [Proposer un article](https://github.com/ajoly35/gen-ai-living-review/issues/new?template=paper.yml)
+
+*Une revue vivante tenue par Adrien Joly, London School of Economics. Les entrées sont rédigées par un assistant IA à partir de l'article lui-même et ne sont pas relues avant envoi. Les chiffres viennent de l'article ; l'appréciation de la revue est dans la limite.*
